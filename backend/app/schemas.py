@@ -5,6 +5,7 @@ This is the contract between "where data comes from" and the rest of the app:
 - SwiggyMCPProvider (Phase 6.5) will translate Swiggy's real responses into these SAME shapes.
 So routes, services and the frontend never care which provider is active.
 """
+from datetime import datetime
 from typing import Optional
 
 from pydantic import BaseModel
@@ -43,10 +44,22 @@ class MenuItem(BaseModel):
 # --- What the discovery API sends (Phase 2) ------------------------------------
 
 
+class Deadline(BaseModel):
+    """When the food must arrive (Phase 3). Worked out on the server with the app clock."""
+
+    kind: str  # "gate" | "class" | "custom"
+    label: str  # what the deadline is: "Girls Hostel B gate", "11:00 AM class", "Your time"
+    status: str  # "upcoming" | "passed" (the gate has already closed) | "none" (no more classes today)
+    due_at: Optional[datetime] = None  # naive IST; for comparing deadlines on the server only
+    due_label: str = ""  # "9:00 PM"
+    minutes_left: Optional[int] = None  # only when upcoming
+    message: str  # ready to show: "42 min left", "Girls Hostel B gate closed at 9:00 PM"
+
+
 class RestaurantCard(Restaurant):
     """A restaurant plus facts the backend works out for the user's location and the current time."""
 
-    distance_km: float
+    distance_km: float  # estimated ROAD distance (straight line x ROAD_FACTOR); shown as "~2.4 km"
     eta_minutes: int  # point estimate (prep + ride + buffer)
     eta_low: int  # 5-minute window shown to users, e.g. 25-30
     eta_high: int
@@ -54,6 +67,16 @@ class RestaurantCard(Restaurant):
     is_open: bool  # open right now (app clock)
     opens_at_label: str  # "6:30 AM"
     closes_at_label: str  # "11:00 PM"
+    badge: Optional[str] = None  # "ok" | "tight" | "late"; None when no deadline is set
+    badge_label: Optional[str] = None  # "🟢 Arrives by 8:45 PM · 15 min spare"
+
+
+class RestaurantList(BaseModel):
+    """GET /api/restaurants. The frontend refetches this every 60 s, so badges follow the clock."""
+
+    now_label: str  # app time when this was worked out, e.g. "8:52 PM"
+    deadline: Optional[Deadline] = None
+    restaurants: list[RestaurantCard]
 
 
 class MenuSection(BaseModel):
@@ -62,6 +85,8 @@ class MenuSection(BaseModel):
 
 
 class RestaurantDetail(BaseModel):
+    now_label: str
+    deadline: Optional[Deadline] = None
     restaurant: RestaurantCard
     sections: list[MenuSection]  # only non-empty sections, in menu order
 
@@ -92,6 +117,9 @@ class Campus(BaseModel):
     default_spot_id: str
     minutes_before_class: int  # "Before class" deadlines want food this many minutes early
     class_slots: list[str]  # ["09:00", "10:00", ...]
+    # Hostel gates reopen in the morning. Between a gate's closing time and this, its deadline
+    # has passed. Optional in campus.json (default 6:00 AM).
+    gates_reopen_at: str = "06:00"
     spots: list[CampusSpot]
 
 

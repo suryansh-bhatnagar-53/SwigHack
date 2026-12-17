@@ -25,6 +25,18 @@ def _flag(name: str, default: str = "false") -> bool:
     return _text(name, default).lower() in ("true", "1", "yes")
 
 
+def _number(name: str, default: str, low: float, high: float) -> float:
+    """Read a decimal setting. A typo or a silly value stops the server with a clear message."""
+    text = _text(name, default)
+    try:
+        value = float(text)
+    except ValueError:
+        raise ValueError(f"{name} must be a number, got '{text}'. Check backend/.env") from None
+    if not low <= value <= high:
+        raise ValueError(f"{name} must be between {low} and {high}, got {value}. Check backend/.env")
+    return value
+
+
 # --- Where Swiggy-type data comes from --------------------------------------
 DATA_MODE = _text("DATA_MODE", "mock").lower()  # "mock" = JSON files, "live" = Swiggy MCP
 if DATA_MODE not in ("mock", "live"):
@@ -47,6 +59,11 @@ MOCK_OTP = _text("MOCK_OTP", "1234")
 DELIVERY_FEE = int(_text("DELIVERY_FEE", "30"))
 PLATFORM_FEE = int(_text("PLATFORM_FEE", "6"))
 GST_PERCENT = int(_text("GST_PERCENT", "5"))  # GST on the food total only
+
+# --- Distance ------------------------------------------------------------------
+# Roads wind, so a rider covers more than the straight line between two points.
+# 1.35 = roads are about 35% longer. Used for the distance we show AND for the ETA.
+ROAD_FACTOR = _number("ROAD_FACTOR", "1.35", 1.0, 3.0)
 
 # --- Demo helpers --------------------------------------------------------------
 DEMO_CLOCK = _text("DEMO_CLOCK", "")        # e.g. "21:05" = pretend the server started at 9:05 PM

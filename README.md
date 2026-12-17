@@ -104,9 +104,9 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Demo clock | ✅ Phase 1 | `DEMO_CLOCK=21:05` in `.env` makes the app act as if the server started at 9:05 PM; the clock keeps ticking. All time logic asks `services/clock.py`, so the whole app agrees on the time. |
 | Responsive layout | ✅ Phase 1 (frame) | Phones: bottom tab bar. 768px+: top nav and side columns. 1024px+: squad/cart sidebar too. Tailwind breakpoints `md` and `lg`. |
 | Location (GPS + campus spots) | ✅ Phase 2 | Tap the location button. **Use my current location** sends GPS to `GET /api/location/resolve`: within 250 m of a campus spot it snaps to that spot ("Looks like you're at Boys Hostel A"); more than 3 km from campus it uses the Main Gate and says so. Or pick a hostel/campus spot from the list (with gate times), or type an address. The choice is saved in the browser (localStorage). |
-| Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance; ETA = prep time + travel at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). |
+| Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance × `ROAD_FACTOR` (1.35, because roads wind) = estimated road distance, shown as "~2.4 km". ETA = prep time + that road distance at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). |
 | Filters, sorting, ratings, menu | ✅ Phase 2 | Filters: Pure Veg, Non-Veg, Rating 4.0+, Under ₹300 (for two), Under 30 min, cuisines. Sort: Relevance (rating vs speed), Rating, Delivery time, Cost. Open places always come first. Menu: Recommended (bestsellers) then Starters, Mains, Combos, Desserts, Drinks; green/red veg dots; a Veg only switch. Phones get a Sort & filter bottom sheet; 768px+ gets a filter column. |
-| Time-bound ordering ⭐ | Phase 3 | |
+| Time-bound ordering ⭐ | ✅ Phase 3 | Tap **"Need it by a certain time?"** and pick a hostel gate, "before my next class" (class start − 10 min), or your own time. `services/time_filter.py` works out the deadline with the server clock and gives each restaurant a badge, using the *slow* end of its ETA window: 🟢 arrives with 10+ min spare · 🟠 tight (0–9 min spare) · 🔴 too late, closed, or closing before it can cook. 🔴 ones are hidden behind "Show". After a gate closes (until 6 AM) its deadline has *passed*; after the last class there's no class deadline. Pages refetch every 60 s, so a page left open counts down and badges change on their own. Group deadline = the earliest member's, with their name (`group_deadline()`, shown in Phase 4). |
 | Login (mock OTP) | Phase 4 | |
 | Solo + group cart | Phase 4 | |
 | Bill split + manual pay | Phase 5 | |
@@ -123,7 +123,7 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Health | `GET /api/health` ✅ |
 | Campus | `GET /api/campus` ✅ · `GET /api/location/resolve?lat=&lng=` ✅ |
 | Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` |
-| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ |
+| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ |
 | Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` |
 | Bill & pay | `GET …/bill` · `POST …/paid` · `POST …/members/{user_id}/received` |
 | Orders | `POST /api/carts/{code}/order` · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
@@ -131,6 +131,10 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 ## 7. Settings (`backend/.env`)
 See `backend/.env.example`. Each setting is explained there. Defaults are safe:
 mock data, real orders off, real clock.
+
+**Recording the demo at a set time:** put e.g. `DEMO_CLOCK=20:29` in `backend/.env` and restart
+the backend. The app clock starts at 8:29 PM and keeps ticking, so badges change live on screen
+as the hostel gate time gets closer. Empty `DEMO_CLOCK` = real time.
 
 ### Setting the real campus location
 `backend/app/data/campus.json` uses a **placeholder** centre for now (the app shows a small

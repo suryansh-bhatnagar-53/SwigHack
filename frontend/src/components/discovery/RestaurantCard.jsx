@@ -1,6 +1,8 @@
 // One restaurant in the list. Closed restaurants are faded and say when they open.
+// With a deadline set, open restaurants also show a 🟢/🟠/🔴 "arrives in time?" badge.
 import { Link } from "react-router";
-import { formatRupees } from "../../lib/format.js";
+import { formatKm, formatRupees } from "../../lib/format.js";
+import DeadlineBadge from "./DeadlineBadge.jsx";
 import RatingBadge from "./RatingBadge.jsx";
 
 export default function RestaurantCard({ restaurant: r }) {
@@ -37,7 +39,7 @@ export default function RestaurantCard({ restaurant: r }) {
 
         <p className="mt-1 truncate text-sm text-stone-500">{r.cuisines.join(", ")}</p>
         <p className="truncate text-sm text-stone-500">
-          {r.distance_km} km · {formatRupees(r.cost_for_two)} for two · {r.locality}
+          {formatKm(r.distance_km)} · {formatRupees(r.cost_for_two)} for two · {r.locality}
         </p>
 
         {r.is_open ? (
@@ -45,7 +47,8 @@ export default function RestaurantCard({ restaurant: r }) {
         ) : (
           <p className="mt-1 text-sm font-semibold text-late-500">Closed now · opens {r.opens_at_label}</p>
         )}
-        {/* Phase 3: the deadline badge ("Arrives 9:32 PM · 28 min before gate closes") goes here. */}
+        {/* Closed restaurants already say so above, so their "🔴 Closed now" badge would repeat it. */}
+        {r.is_open && <DeadlineBadge badge={r.badge} label={r.badge_label} className="mt-1.5" />}
       </div>
     </Link>
   );
