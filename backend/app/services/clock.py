@@ -48,8 +48,22 @@ def real_now() -> datetime:
     return datetime.now(IST).replace(tzinfo=None)
 
 
-# Worked out once when the server starts. Restarting the server restarts the demo clock.
-_OFFSET = demo_offset(config.DEMO_CLOCK, real_now())
+_demo_clock = ""  # the DEMO_CLOCK value in use ("" = real time)
+_OFFSET = timedelta(0)
+
+
+def start_demo_clock(demo_clock: str) -> None:
+    """Make the app clock show `demo_clock` right now, then keep ticking ("" = real time).
+
+    Called once below when the server starts (restarting the server restarts the demo clock).
+    Tests call it too, to set up a scene like "it's 8:30 PM".
+    """
+    global _demo_clock, _OFFSET
+    _demo_clock = demo_clock
+    _OFFSET = demo_offset(demo_clock, real_now())
+
+
+start_demo_clock(config.DEMO_CLOCK)
 
 
 def now() -> datetime:
@@ -58,7 +72,7 @@ def now() -> datetime:
 
 
 def is_demo_clock() -> bool:
-    return bool(config.DEMO_CLOCK)
+    return bool(_demo_clock)
 
 
 def format_time(moment: datetime) -> str:
@@ -70,3 +84,11 @@ def format_hhmm(hhmm: str) -> str:
     """'18:00' -> '6:00 PM' (for opening hours and gate times)."""
     hour, minute = parse_hhmm(hhmm)
     return format_time(datetime(2000, 1, 1, hour, minute))
+
+
+def format_minutes(minutes: int) -> str:
+    """45 -> '45 min', 60 -> '1 h', 125 -> '2 h 5 min' (for "time left" labels)."""
+    hours, mins = divmod(minutes, 60)
+    if hours == 0:
+        return f"{mins} min"
+    return f"{hours} h" if mins == 0 else f"{hours} h {mins} min"

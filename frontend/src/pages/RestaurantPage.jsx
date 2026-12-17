@@ -1,38 +1,44 @@
-// One restaurant: header (rating, ETA, cost), "Veg only" toggle, and the menu by section.
+// One restaurant: header (rating, ETA, cost, deadline badge), "Veg only" toggle, and the menu
+// by section. Refetched every minute, like the home page, so the badge follows the clock.
 import { useEffect, useMemo, useState } from "react";
 import { Link, useParams } from "react-router";
 import { apiGet } from "../api/client.js";
+import DeadlineBadge from "../components/discovery/DeadlineBadge.jsx";
+import DeadlineBar from "../components/discovery/DeadlineBar.jsx";
 import MenuItemRow from "../components/discovery/MenuItemRow.jsx";
 import RatingBadge from "../components/discovery/RatingBadge.jsx";
 import Chip from "../components/ui/Chip.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import PhasePlaceholder from "../components/ui/PhasePlaceholder.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
-import { formatCount, formatRupees } from "../lib/format.js";
+import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
+import { formatCount, formatKm, formatRupees } from "../lib/format.js";
+import { useTick } from "../lib/useTick.js";
 
 const sectionId = (name) => `section-${name.toLowerCase()}`;
 
 export default function RestaurantPage() {
   const { id } = useParams();
   const { location, campusError, reloadCampus } = useDeliveryLocation();
+  const { needBy } = useNeedBy();
   const [detail, setDetail] = useState(null);
   const [error, setError] = useState("");
   const [reloadKey, setReloadKey] = useState(0);
   const [vegOnly, setVegOnly] = useState(false);
+  const tick = useTick(); // +1 every minute -> refetch
 
-  const lat = location?.lat;
-  const lng = location?.lng;
+  const query = location ? `lat=${location.lat}&lng=${location.lng}${needByQuery(needBy)}` : null;
   useEffect(() => {
-    if (lat === undefined) return;
+    if (!query) return;
     let ignore = false;
     setError("");
-    apiGet(`/api/restaurants/${encodeURIComponent(id)}?lat=${lat}&lng=${lng}`)
+    apiGet(`/api/restaurants/${encodeURIComponent(id)}?${query}`)
       .then((data) => !ignore && setDetail(data))
       .catch((err) => !ignore && setError(err.message));
     return () => {
       ignore = true;
     };
-  }, [id, lat, lng, reloadKey]);
+  }, [id, query, reloadKey, tick]);
 
   // "Veg only" hides non-veg dishes, then drops any section left empty.
   const sections = useMemo(() => {
@@ -43,7 +49,8 @@ export default function RestaurantPage() {
   }, [detail, vegOnly]);
 
   if (campusError) return <ErrorBox message={campusError} onRetry={reloadCampus} />;
-  if (error) {
+  // A failed minute-refresh keeps the menu on screen; only a failed first load shows the error.
+  if (error && detail?.restaurant.id !== id) {
     return (
       <div className="space-y-3">
         <BackLink />
@@ -61,6 +68,15 @@ export default function RestaurantPage() {
       <div className="min-w-0">
         <BackLink />
 
+        <div className="mt-3">
+          <DeadlineBar deadline={detail.deadline} nowLabel={detail.now_label} />
+        </div>
+        {error && (
+          <p className="mt-2 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800" role="alert">
+            Couldn't refresh ({error}). Showing details from {detail.now_label}.
+          </p>
+        )}
+
         <header className="mt-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200 md:p-5">
           <div className="flex gap-4">
             <div
@@ -73,7 +89,7 @@ export default function RestaurantPage() {
               <h1 className="text-xl font-extrabold md:text-2xl">{r.name}</h1>
               <p className="text-sm text-stone-500">{r.cuisines.join(", ")}</p>
               <p className="text-sm text-stone-500">
-                {r.locality} · {r.distance_km} km
+                {r.locality} · {formatKm(r.distance_km)}
               </p>
               {r.pure_veg && (
                 <span className="mt-1 inline-block rounded-md bg-green-50 px-1.5 py-0.5 text-xs font-bold text-ok-500 ring-1 ring-green-200">
@@ -91,6 +107,7 @@ export default function RestaurantPage() {
             <Stat label="for two">{formatRupees(r.cost_for_two)}</Stat>
           </div>
 
+          {r.is_open && <DeadlineBadge badge={r.badge} label={r.badge_label} className="mt-3" />}
           {r.is_open ? (
             r.offer && <p className="mt-3 text-sm font-semibold text-brand-600">🏷️ {r.offer}</p>
           ) : (

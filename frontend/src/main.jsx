@@ -4,14 +4,17 @@ import { createRoot } from "react-dom/client";
 import { BrowserRouter } from "react-router";
 import App from "./App.jsx";
 import { LocationProvider } from "./context/LocationContext.jsx";
+import { NeedByProvider } from "./context/NeedByContext.jsx";
 import "./index.css";
 
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>
-      {/* Every page can read the delivery location and campus data */}
+      {/* Every page can read the delivery location, campus data and the "need by" deadline */}
       <LocationProvider>
-        <App />
+        <NeedByProvider>
+          <App />
+        </NeedByProvider>
       </LocationProvider>
     </BrowserRouter>
   </StrictMode>,

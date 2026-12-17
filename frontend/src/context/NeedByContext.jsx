@@ -1,0 +1,59 @@
+// "Need it by when?" The user's deadline CHOICE: a hostel gate, the next class, a time they
+// pick, or none. Only the choice lives here. The backend turns it into real times, minutes
+// left and badges using ITS clock (the browser clock is wrong when DEMO_CLOCK is set).
+import { createContext, useCallback, useContext, useState } from "react";
+import { useDeliveryLocation } from "./LocationContext.jsx";
+
+const STORAGE_KEY = "squadsync_need_by"; // remembered across visits
+const NO_DEADLINE = { kind: "none" };
+const NeedByContext = createContext(null);
+
+// A choice looks like one of:
+//   { kind: "none" }   { kind: "gate", spotId: "girls-hostel-b" }   { kind: "class" }
+//   { kind: "custom", time: "21:30" }
+function readSavedNeedBy() {
+  try {
+    return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? NO_DEADLINE;
+  } catch {
+    return NO_DEADLINE;
+  }
+}
+
+/** The choice as extra query parameters for /api/restaurants ("" when there's no deadline). */
+export function needByQuery(needBy) {
+  if (needBy.kind === "gate") return `&need_by=gate&gate_spot=${encodeURIComponent(needBy.spotId)}`;
+  if (needBy.kind === "class") return "&need_by=class";
+  if (needBy.kind === "custom") return `&need_by=custom&by=${encodeURIComponent(needBy.time)}`;
+  return "";
+}
+
+export function NeedByProvider({ children }) {
+  const { campus } = useDeliveryLocation();
+  const [savedNeedBy, setSavedNeedBy] = useState(readSavedNeedBy);
+  const [pickerOpen, setPickerOpen] = useState(false);
+  const closeNeedByPicker = useCallback(() => setPickerOpen(false), []);
+
+  function setNeedBy(next) {
+    setSavedNeedBy(next);
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(next));
+  }
+
+  // A saved hostel that is no longer in campus.json (renamed) means "no deadline", not an error.
+  let needBy = savedNeedBy;
+  if (needBy.kind === "gate" && campus && !campus.spots.some((s) => s.id === needBy.spotId && s.gate_closes)) {
+    needBy = NO_DEADLINE;
+  }
+
+  const value = {
+    needBy,
+    setNeedBy,
+    needByPickerOpen: pickerOpen,
+    openNeedByPicker: () => setPickerOpen(true),
+    closeNeedByPicker,
+  };
+  return <NeedByContext.Provider value={value}>{children}</NeedByContext.Provider>;
+}
+
+export function useNeedBy() {
+  return useContext(NeedByContext);
+}

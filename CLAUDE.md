@@ -61,7 +61,7 @@ backend/
     routes/            auth.py (C) · discovery.py (B: campus, location/resolve, restaurants) · carts.py (C) · orders.py (B)
     providers/         base.py (interface) · mock_provider.py · swiggy_mcp_provider.py (stub) · __init__.py (picks by DATA_MODE)
     services/          clock.py · campus.py (loads campus.json, GPS → spot) · geo.py (distance, ETA) ·
-                       time_filter.py (open hours now; deadlines in P3) · bill_split.py (P5) ·
+                       time_filter.py (open hours, deadlines, 🟢🟠🔴 badges, group deadline) · bill_split.py (P5) ·
                        delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
     data/campus.json   campus centre (PLACEHOLDER for now), spots, gate times, class slots
     mock_data/         restaurants.json (15), menus.json (fictional)
@@ -72,14 +72,17 @@ frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
   src/
     App.jsx            all routes
-    main.jsx           BrowserRouter > LocationProvider > App
+    main.jsx           BrowserRouter > LocationProvider > NeedByProvider > App
     index.css          Tailwind + design tokens
     api/client.js      the only place that calls fetch(); adds the token
-    context/           LocationContext (delivery location, saved in localStorage; opens the picker)
-    lib/               format.js (₹, counts, times) · filters.js (quick filters, sort, cuisines)
+    context/           LocationContext (delivery location; opens its picker) ·
+                       NeedByContext (deadline CHOICE only; the backend does the time maths). Both in localStorage.
+    lib/               format.js (₹, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
+                       useTick.js (refetch every 60 s so badges follow the server clock)
     components/layout/ AppLayout, TopNav, BottomNav, Footer, navItems
     components/ui/     BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder
-    components/discovery/ LocationPicker, RestaurantCard, FilterPanel, MenuItemRow, RatingBadge
+    components/discovery/ LocationPicker, NeedByPicker, DeadlineBar, DeadlineBadge, RestaurantCard,
+                       FilterPanel, MenuItemRow, RatingBadge
     pages/             one file per screen (Home, Restaurant, Status, NotFound, ComingSoon)
 ```
 
@@ -91,8 +94,9 @@ One branch per person, small PRs, `main` must always run.
 
 ## Phases (status)
 1. ✅ Skeleton: folders, FastAPI + React, Tailwind, docs, health check
-2. ✅ (pending team check) Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
-3. Time-bound ordering: need-by (gate / class / custom), badges, group = earliest deadline, tests
+2. ✅ Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
+3. ✅ Time-bound ordering: need-by (gate / class / custom), badges, group = earliest
+   deadline (service + tests; UI in Phase 4), 60 s refresh, tests
 4. Login + carts: mock OTP, solo cart, group order (code, link, tagging, shared items, lock, polling)
 5. Bill split + manual pay (tests)
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
@@ -109,6 +113,13 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
   coordinates; then run `scripts/move_campus.py LAT LNG` (moves spots + mock restaurants together).
   Realistic spot names; team corrects them later.
   Outside-campus fallback: if GPS is far from campus, use the campus default and say so.
+- Distance: straight line × `ROAD_FACTOR` (config/.env, default 1.35) = road estimate, used for ETA
+  and shown as "~X km". The provider's delivery radius stays straight-line.
+- Deadlines (Phase 3): badges use the HIGH end of the ETA window; 🟢 ≥ 10 min spare, 🟠 0–9, 🔴 late /
+  closed / closes before it can cook. "Min left" rounds down, arrival times round up, so labels add up.
+  A gate deadline has passed from closing until `gates_reopen_at` (campus.json, optional, default 06:00).
+  A custom time means its next occurrence. No class deadline after the last class (weekends ignored).
+  Pages refetch every 60 s (`useTick`); the browser never computes times.
 - `DEMO_CLOCK` in `.env` shifts app time for recording (shown as "🕘 Demo time").
 - Multi-user demo: three browser windows (e.g. Chrome, Chrome Incognito, Edge) + mock-only
   demo-login buttons. Token stays in localStorage.
