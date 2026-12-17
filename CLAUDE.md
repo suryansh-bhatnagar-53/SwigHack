@@ -1,0 +1,123 @@
+# SquadSync: rules for every Claude Code session
+
+SquadSync is a prototype for Swiggy's "Food for Thought 2.0" student case competition. It helps
+hostellers order food together, within hostel gate / class deadlines and individual budgets.
+The demo video is due **22 Dec 2026**. The repo is **private**: competition rules forbid publishing.
+
+## Work style (follow strictly)
+1. **Plan first.** For any new phase or big change, show a short plan and wait for "go".
+2. **Build in phases** (see below). After each phase: run the app, check it works (both layouts),
+   tell the team what to test by hand, and stop for confirmation. End each phase with
+   ✅ what was built · 🧪 how to test it manually · ⚠️ known limitations.
+3. **Simple and explainable.** Plain, well-named code; short comments that explain *why*.
+   No clever abstractions, no extra libraries without asking. Every file must be explainable to judges.
+4. **Never commit secrets.** Settings live in `backend/.env` (git-ignored); document new ones in
+   `backend/.env.example`. Never push or publish anything without the team asking.
+5. **Don't change the stack** without asking.
+6. If a Python package won't install on 3.14, switch the venv to Python 3.12; don't work around it.
+
+## Stack
+| Layer | Choice |
+|---|---|
+| Frontend | React 19 + Vite 8 + JavaScript (no TypeScript), Tailwind CSS v4, React Router 7 |
+| Backend | Python 3.14 (3.12 also fine) + FastAPI; API docs at `/docs` |
+| Database | SQLite via SQLModel; no migrations (delete `backend/squadsync.db` after changing `models.py`) |
+| Live updates | Polling every 2.5 s (no WebSockets) |
+| Swiggy data | Provider layer: `MockProvider` now, `SwiggyMCPProvider` later; `DATA_MODE=mock\|live` |
+| Tests | pytest (backend logic) |
+
+## Non-negotiable rules
+- **Provider rule:** routes and services get restaurant/menu data ONLY through the provider
+  (`Depends(get_provider)`). Only `providers/mock_provider.py` reads `app/mock_data/`.
+  `app/data/campus.json` is our own campus data (same in mock and live mode).
+- **Swiggy MCP:** never invent tool names or parameters. Phase 6.5 first connects to
+  `https://mcp.swiggy.com/food`, lists the real tools + schemas, shows them to the team, then maps
+  them into `schemas.py` shapes. Read-only. If live calls fail, fall back to mock with a "mock data" badge.
+- **No real orders:** `ALLOW_REAL_ORDERS=false` by default. A real order needs that flag AND
+  `host_confirmed=true` from the final confirm screen. No real payments: payment is simulated
+  and labelled "Payment simulated for prototype".
+- **One clock:** backend code uses `services/clock.now()`, never `datetime.now()`. Times are campus
+  local time (IST), stored without timezone info. The frontend never does time maths with the
+  browser clock (it is wrong when `DEMO_CLOCK` is set); the backend sends labels and minute counts.
+- **Money:** whole rupees (int). Bill split does exact maths (`fractions`), rounds once, and gives
+  the rounding remainder to the host so shares always add up to the total.
+- **AI (Phase 6.7):** suggests carts only. It never places orders or touches payments.
+  No API key in `.env` → the AI button stays disabled.
+- **Design:** our own warm orange (`brand-*` tokens in `frontend/src/index.css`), not Swiggy's
+  colours, logo, icons or screens. All restaurants/dishes are fictional; emoji instead of photos.
+- **Layouts:** phones < 768px (bottom nav, full-width cards, bottom sheets); `md` 768px+ (top nav,
+  filters | list); `lg` 1024px+ adds the squad/cart sidebar. Check 360, 768 and 1440 px wide.
+
+## Folder map
+```
+backend/
+  app/
+    main.py            app, router list, /api/health, 501 handler for unbuilt features
+    config.py          ALL settings from backend/.env (with safe defaults)
+    db.py              SQLite engine, create tables, get_session()
+    models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
+    schemas.py         provider/API shapes: Restaurant, MenuItem, PlaceOrderRequest/Result
+    routes/            auth.py (C) · discovery.py (B) · carts.py (C) · orders.py (B)
+    providers/         base.py (interface) · mock_provider.py · swiggy_mcp_provider.py (stub) · __init__.py (picks by DATA_MODE)
+    services/          clock.py · geo.py (P2) · time_filter.py (P3) · bill_split.py (P5) · delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
+    data/campus.json   campus spots, gate times, class slots (Phase 2)
+    mock_data/         restaurants.json, menus.json (fictional)
+  scripts/reset_demo.py  (Phase 7) wipe DB + seed a 3-person squad
+  tests/               pytest; conftest.py forces mock mode, real clock, temp DB
+frontend/
+  vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
+  src/
+    App.jsx            all routes
+    index.css          Tailwind + design tokens
+    api/client.js      the only place that calls fetch(); adds the token
+    components/layout/ AppLayout, TopNav, BottomNav, Footer, navItems
+    pages/             one file per screen
+```
+
+## Team ownership (to avoid merge conflicts)
+- **A, Frontend UI:** layout, Home, Restaurant/menu, pickers, tracking animation, responsive polish.
+- **B, Backend + data:** mock data, providers, campus, geo, time_filter, delivery_sim, orders API.
+- **C, Group cart + bill:** login, carts, polling, bill_split, pay flow (backend + frontend).
+One branch per person, small PRs, `main` must always run.
+
+## Phases (status)
+1. ✅ Skeleton: folders, FastAPI + React, Tailwind, docs, health check
+2. Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
+3. Time-bound ordering: need-by (gate / class / custom), badges, group = earliest deadline, tests
+4. Login + carts: mock OTP, solo cart, group order (code, link, tagging, shared items, lock, polling)
+5. Bill split + manual pay (tests)
+6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
+6.5. Live Swiggy MCP, read-only (list real tools first; never invent names; mock fallback)
+6.7. AI Mediator v1: one LLM call → 2-3 suggested carts; host taps "Use this"
+7. Responsive polish + demo seed/reset script
+
+Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6 + 6.5 · Mon 21 → 6.7 + 7 · Tue 22 AM → record + submit.
+If we slip, cut in this order: typed-address fallback → unlock/remove-member → extra sort options →
+mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase 6.5.
+
+## Decisions so far
+- Campus: our real campus (centre coordinates still needed); realistic spot names, team corrects later.
+  Outside-campus fallback: if GPS is far from campus, use the campus default and say so.
+- `DEMO_CLOCK` in `.env` shifts app time for recording (shown as "🕘 Demo time").
+- Multi-user demo: three browser windows (e.g. Chrome, Chrome Incognito, Edge) + mock-only
+  demo-login buttons. Token stays in localStorage.
+- Leaving a squad deletes the member's row (their items go too, and they drop out of shared items).
+  Leaving is **blocked** once the cart is locked, or once the member's pay_status is
+  `marked_paid`/`received`: the API answers 409 with a clear message, and the UI hides the Leave button.
+- Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
+
+## Commands (Windows PowerShell; macOS/Linux in README)
+```powershell
+# Backend (from backend/)
+py -3.14 -m venv .venv            # or: py -3.12 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m uvicorn app.main:app --reload --port 8000
+.venv\Scripts\python -m pytest -q
+
+# Frontend (from frontend/)
+npm install
+npm run dev                        # http://localhost:5173
+```
+Windows note: keep the repo at a short path (under ~60 characters, e.g. `D:\SwigHack`) and not
+inside OneDrive. Longer paths hit Windows' 260-character limit inside `.venv` / `node_modules`
+("DLL load failed ... The filename or extension is too long").

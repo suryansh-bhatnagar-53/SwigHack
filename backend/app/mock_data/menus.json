@@ -1,0 +1,11 @@
+[
+  {"id": "m-mm-1", "restaurant_id": "r-midnight-maggi", "name": "Cheese Chilli Maggi", "description": "Double masala, extra cheese", "price": 89, "is_veg": true, "section": "Mains", "bestseller": true, "emoji": "🍜"},
+  {"id": "m-mm-2", "restaurant_id": "r-midnight-maggi", "name": "Veg Spring Rolls (6 pcs)", "description": "Crispy, with schezwan dip", "price": 119, "is_veg": true, "section": "Starters", "bestseller": false, "emoji": "🥟"},
+  {"id": "m-mm-3", "restaurant_id": "r-midnight-maggi", "name": "Hostel Night Combo", "description": "Maggi + spring rolls + cola", "price": 199, "is_veg": true, "section": "Combos", "bestseller": true, "emoji": "🍱"},
+  {"id": "m-mm-4", "restaurant_id": "r-midnight-maggi", "name": "Masala Cutting Chai", "description": "", "price": 25, "is_veg": true, "section": "Drinks", "bestseller": false, "emoji": "☕"},
+
+  {"id": "m-bb-1", "restaurant_id": "r-butter-and-bones", "name": "Butter Chicken + 2 Rotis", "description": "Creamy tomato gravy", "price": 249, "is_veg": false, "section": "Mains", "bestseller": true, "emoji": "🍛"},
+  {"id": "m-bb-2", "restaurant_id": "r-butter-and-bones", "name": "Paneer Tikka (8 pcs)", "description": "Tandoor-grilled", "price": 219, "is_veg": true, "section": "Starters", "bestseller": true, "emoji": "🧀"},
+  {"id": "m-bb-3", "restaurant_id": "r-butter-and-bones", "name": "Dal Makhani Bowl", "description": "With jeera rice", "price": 179, "is_veg": true, "section": "Mains", "bestseller": false, "emoji": "🥣"},
+  {"id": "m-bb-4", "restaurant_id": "r-butter-and-bones", "name": "Gulab Jamun (2 pcs)", "description": "", "price": 69, "is_veg": true, "section": "Desserts", "bestseller": false, "emoji": "🍮"}
+]

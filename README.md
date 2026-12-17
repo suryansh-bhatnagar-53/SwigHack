@@ -1,0 +1,142 @@
+# 🍱 SquadSync
+
+**Order food together, before the hostel gate closes.**
+SquadSync helps college hostellers order as a group: everyone adds their own dishes to one cart,
+the app only suggests restaurants that can deliver before the earliest deadline (hostel gate
+closing or next class), and the bill is split fairly, with shared dishes divided among the
+people who share them.
+
+Student prototype for Swiggy's *Food for Thought 2.0* case competition.
+**Private repo: do not publish.** Mock data only: no real orders, no real payments.
+
+---
+
+## 1. Setup (one time)
+
+You need **Python 3.14 or 3.12**, **Node.js 20.19+ / 22.12+**, and **Git**.
+
+### Windows setup (read this first)
+Clone the repo into a **short path: under ~60 characters, and not inside OneDrive**.
+```powershell
+git clone <repo-url> D:\SwigHack
+cd D:\SwigHack
+(Get-Location).Path.Length     # should print less than 60
+```
+**Why:** most Windows programs can't use file paths longer than 260 characters. Files inside
+`backend\.venv` and `frontend\node_modules` already add ~80-100 characters of their own, so a
+long repo path breaks the install with errors like
+`DLL load failed ... The filename or extension is too long`.
+**Why not OneDrive:** OneDrive folders have long paths (`C:\Users\<you>\OneDrive - <College>\Documents\...`),
+and OneDrive tries to sync and lock the thousands of small files in `.venv` and `node_modules`.
+
+### Backend
+```powershell
+cd backend
+py -3.14 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+Copy-Item .env.example .env
+```
+- `py -3.14` says "No suitable Python runtime found"? Run `py -0` to see the installed versions,
+  then use the tag shown, e.g. `py -V:Astral/CPython3.14.3 -m venv .venv`.
+- macOS/Linux: `python3 -m venv .venv`, `.venv/bin/python -m pip install -r requirements.txt`, `cp .env.example .env`.
+- We call `.venv\Scripts\python` directly instead of "activating" the venv, because
+  PowerShell often blocks `Activate.ps1`.
+
+### Frontend
+```powershell
+cd frontend
+npm install
+```
+
+## 2. Run (two terminals)
+
+| Terminal 1: backend (in `backend/`) | Terminal 2: frontend (in `frontend/`) |
+|---|---|
+| `.venv\Scripts\python -m uvicorn app.main:app --reload --port 8000` | `npm run dev` |
+
+Open **http://localhost:5173**. The API docs are at **http://127.0.0.1:8000/docs**.
+
+To reset all data: stop the backend, delete `backend/squadsync.db`, start it again.
+(Phase 7 adds `scripts/reset_demo.py`, which also seeds a demo squad.)
+
+## 3. Test
+```powershell
+cd backend
+.venv\Scripts\python -m pytest -q
+```
+
+## 4. Architecture
+
+```
+  Browser (React + Tailwind)                      Phones / laptops of the squad
+  ┌──────────────────────────────┐                 each polls the shared cart every 2.5 s
+  │ pages/ ─► api/client.js      │
+  └──────────────┬───────────────┘
+                 │  fetch("/api/...")   (Vite dev server forwards /api to port 8000)
+                 ▼
+  FastAPI  backend/app/main.py
+  ┌──────────────────────────────────────────────────────────────────┐
+  │ routes/   auth · discovery · carts · orders                      │
+  │    │            │                                                 │
+  │    │            ├──► services/  clock · geo · time_filter ·       │
+  │    │            │               bill_split · delivery_sim ·       │
+  │    │            │               ai_mediator (Phase 6.7)           │
+  │    │            │                                                 │
+  │    │            └──► providers/  DataProvider (one interface)     │
+  │    │                    ├── MockProvider ──► mock_data/*.json     │
+  │    │                    └── SwiggyMCPProvider ──► Swiggy MCP      │
+  │    │                         (Phase 6.5, read-only)               │
+  │    ▼                                                              │
+  │ models.py ──► SQLite file (users, carts, items, orders)           │
+  └──────────────────────────────────────────────────────────────────┘
+         DATA_MODE=mock|live in backend/.env picks the provider
+```
+
+**Why a provider layer?** The rest of the app asks one interface for restaurants and menus,
+and doesn't know or care where the data comes from. Today it's our fictional JSON. In Phase 6.5
+the same calls go to Swiggy's MCP server, and nothing else in the app changes.
+
+## 5. How each feature works
+
+| Feature | Status | How it works (simple version) |
+|---|---|---|
+| Health check | ✅ Phase 1 | The home page calls `GET /api/health`. The backend answers with its data mode, the app's time, and how many restaurants the provider loaded. |
+| Demo clock | ✅ Phase 1 | `DEMO_CLOCK=21:05` in `.env` makes the app act as if the server started at 9:05 PM; the clock keeps ticking. All time logic asks `services/clock.py`, so the whole app agrees on the time. |
+| Responsive layout | ✅ Phase 1 (frame) | Phones: bottom tab bar. 768px+: top nav and side columns. 1024px+: squad/cart sidebar too. Tailwind breakpoints `md` and `lg`. |
+| Location (GPS + campus spots) | Phase 2 | |
+| Nearby restaurants, distance, ETA | Phase 2 | |
+| Filters, sorting, ratings, menu | Phase 2 | |
+| Time-bound ordering ⭐ | Phase 3 | |
+| Login (mock OTP) | Phase 4 | |
+| Solo + group cart | Phase 4 | |
+| Bill split + manual pay | Phase 5 | |
+| Order + delivery animation, history | Phase 6 | |
+| Live Swiggy data (read-only) | Phase 6.5 | |
+| AI Squad Mediator v1 | Phase 6.7 | |
+
+(Each phase fills in its row.)
+
+## 6. API (planned; live list at `/docs`)
+
+| Area | Endpoints |
+|---|---|
+| Health | `GET /api/health` ✅ |
+| Campus | `GET /api/campus` |
+| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` |
+| Discovery | `GET /api/restaurants` · `GET /api/restaurants/{id}` |
+| Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` |
+| Bill & pay | `GET …/bill` · `POST …/paid` · `POST …/members/{user_id}/received` |
+| Orders | `POST /api/carts/{code}/order` · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
+
+## 7. Settings (`backend/.env`)
+See `backend/.env.example`. Each setting is explained there. Defaults are safe:
+mock data, real orders off, real clock.
+
+## 8. Team
+| Person | Owns |
+|---|---|
+| A: Frontend UI | layout, home, menu, pickers, tracking animation, responsive polish |
+| B: Backend + data | mock data, providers, campus, geo, time filter, delivery sim, orders API |
+| C: Group cart + bill | login, carts, polling, bill split, pay flow |
+
+Rules for working together are in [CLAUDE.md](CLAUDE.md).

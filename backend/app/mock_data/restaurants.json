@@ -1,0 +1,36 @@
+[
+  {
+    "id": "r-midnight-maggi",
+    "name": "Midnight Maggi Point",
+    "emoji": "🍜",
+    "cuisines": ["Snacks", "Chinese"],
+    "pure_veg": true,
+    "rating": 4.3,
+    "rating_count": 1240,
+    "cost_for_two": 200,
+    "prep_minutes": 12,
+    "opens_at": "18:00",
+    "closes_at": "02:00",
+    "lat": 0.0,
+    "lng": 0.0,
+    "locality": "Sample (Phase 2 sets real coordinates)",
+    "offer": "Free cutting chai above ₹199"
+  },
+  {
+    "id": "r-butter-and-bones",
+    "name": "Butter & Bones Kitchen",
+    "emoji": "🍗",
+    "cuisines": ["North Indian", "Mughlai"],
+    "pure_veg": false,
+    "rating": 4.1,
+    "rating_count": 860,
+    "cost_for_two": 450,
+    "prep_minutes": 22,
+    "opens_at": "11:00",
+    "closes_at": "23:00",
+    "lat": 0.0,
+    "lng": 0.0,
+    "locality": "Sample (Phase 2 sets real coordinates)",
+    "offer": "20% off up to ₹80"
+  }
+]

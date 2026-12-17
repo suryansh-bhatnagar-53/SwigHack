@@ -1,0 +1,10 @@
+# Backend dependencies (pinned so all three laptops get the same versions).
+# Tested on Python 3.14.3. Python 3.12 also works.
+fastapi==0.168.2        # web framework; auto-generates API docs at /docs
+uvicorn==0.58.0         # the server that runs FastAPI
+sqlmodel==0.0.51        # database tables as Python classes (SQLite)
+python-dotenv==1.2.4    # reads backend/.env into environment variables
+
+# Testing
+pytest==9.2.0
+httpx2==2.18.1          # needed by FastAPI's TestClient (newer Starlette prefers httpx2 over httpx)
