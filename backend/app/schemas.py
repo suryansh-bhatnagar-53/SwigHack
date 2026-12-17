@@ -40,6 +40,75 @@ class MenuItem(BaseModel):
     emoji: str = "🍽️"
 
 
+# --- What the discovery API sends (Phase 2) ------------------------------------
+
+
+class RestaurantCard(Restaurant):
+    """A restaurant plus facts the backend works out for the user's location and the current time."""
+
+    distance_km: float
+    eta_minutes: int  # point estimate (prep + ride + buffer)
+    eta_low: int  # 5-minute window shown to users, e.g. 25-30
+    eta_high: int
+    eta_label: str  # "25–30 min"
+    is_open: bool  # open right now (app clock)
+    opens_at_label: str  # "6:30 AM"
+    closes_at_label: str  # "11:00 PM"
+
+
+class MenuSection(BaseModel):
+    name: str  # "Recommended", "Starters", ...
+    items: list[MenuItem]
+
+
+class RestaurantDetail(BaseModel):
+    restaurant: RestaurantCard
+    sections: list[MenuSection]  # only non-empty sections, in menu order
+
+
+# --- Our campus (app/data/campus.json): the same in mock and live mode -------
+
+
+class LatLng(BaseModel):
+    lat: float
+    lng: float
+
+
+class CampusSpot(BaseModel):
+    id: str  # "boys-hostel-a"
+    name: str  # "Boys Hostel A"
+    type: str  # "boys_hostel" | "girls_hostel" | "academic" | "gate" | "other"
+    lat: float
+    lng: float
+    gate_closes: Optional[str] = None  # hostels only, "22:00"
+
+
+class Campus(BaseModel):
+    name: str
+    is_placeholder_location: bool  # True until scripts/move_campus.py sets the real centre
+    centre: LatLng
+    outside_campus_km: float  # GPS farther than this from the centre -> use the default spot
+    nearby_spot_m: int  # GPS this close to a spot -> treat it as that spot
+    default_spot_id: str
+    minutes_before_class: int  # "Before class" deadlines want food this many minutes early
+    class_slots: list[str]  # ["09:00", "10:00", ...]
+    spots: list[CampusSpot]
+
+
+class ResolvedLocation(BaseModel):
+    """Where to deliver, worked out from raw GPS coordinates."""
+
+    label: str  # shown as "Delivering to: <label>"
+    lat: float
+    lng: float
+    spot_id: Optional[str] = None  # set when the GPS point is at (or defaulted to) a campus spot
+    source: str  # "gps" | "campus_default"
+    note: Optional[str] = None  # friendly explanation, e.g. why we used the default spot
+
+
+# --- Orders (Phase 6) ------------------------------------------------------
+
+
 class OrderLine(BaseModel):
     menu_item_id: str
     quantity: int

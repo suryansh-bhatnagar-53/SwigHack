@@ -14,6 +14,7 @@ from .providers import get_provider
 from .providers.base import DataProvider
 from .routes import auth, carts, discovery, orders
 from .services import clock
+from .services.campus import get_campus
 
 
 @asynccontextmanager
@@ -51,9 +52,9 @@ def root():
 @app.get("/api/health", tags=["health"])
 def health(provider: DataProvider = Depends(get_provider)):
     """Is the backend up, which data mode is it in, and what time does the app think it is?"""
+    centre = get_campus().centre
     try:
-        # Phase 2: ask for restaurants around the campus centre instead of (0, 0).
-        restaurants_available = len(provider.list_restaurants(0.0, 0.0))
+        restaurants_available = len(provider.list_restaurants(centre.lat, centre.lng))
     except NotImplementedError:
         restaurants_available = None  # live provider not built yet; the server itself is fine
 

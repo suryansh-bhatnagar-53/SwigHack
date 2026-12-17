@@ -1,8 +1,11 @@
 // Top bar. Phones: logo + location. Desktop (md = 768px and up): also the main nav links.
 import { Link, NavLink } from "react-router";
+import { useDeliveryLocation } from "../../context/LocationContext.jsx";
 import { NAV_ITEMS } from "./navItems.js";
 
 export default function TopNav({ demoClock }) {
+  const { location, openPicker } = useDeliveryLocation();
+
   return (
     <header className="sticky top-0 z-20 border-b border-stone-200 bg-white/95 backdrop-blur">
       <div className="mx-auto flex h-14 max-w-6xl items-center gap-3 px-4">
@@ -13,18 +16,18 @@ export default function TopNav({ demoClock }) {
           </span>
         </Link>
 
-        {/* Location picker: becomes a real button in Phase 2 */}
-        <div
-          className="flex min-w-0 items-center gap-1 rounded-full bg-stone-100 px-3 py-1.5 text-sm text-stone-500"
-          title="Location picker arrives in Phase 2"
+        {/* Opens the location picker (components/discovery/LocationPicker.jsx) */}
+        <button
+          onClick={openPicker}
+          className="flex min-w-0 items-center gap-1 rounded-full bg-stone-100 px-3 py-1.5 text-sm text-stone-500 hover:bg-stone-200"
         >
           <span aria-hidden="true">📍</span>
           <span className="truncate">
             <span className="hidden sm:inline">Delivering to: </span>
-            <span className="font-medium text-stone-700">Choose spot</span>
+            <span className="font-semibold text-stone-800">{location?.label ?? "Choose spot"}</span>
           </span>
           <span aria-hidden="true">▾</span>
-        </div>
+        </button>
 
         {demoClock && (
           <span

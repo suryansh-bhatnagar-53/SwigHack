@@ -56,22 +56,31 @@ backend/
     config.py          ALL settings from backend/.env (with safe defaults)
     db.py              SQLite engine, create tables, get_session()
     models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
-    schemas.py         provider/API shapes: Restaurant, MenuItem, PlaceOrderRequest/Result
-    routes/            auth.py (C) · discovery.py (B) · carts.py (C) · orders.py (B)
+    schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
+                       Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result
+    routes/            auth.py (C) · discovery.py (B: campus, location/resolve, restaurants) · carts.py (C) · orders.py (B)
     providers/         base.py (interface) · mock_provider.py · swiggy_mcp_provider.py (stub) · __init__.py (picks by DATA_MODE)
-    services/          clock.py · geo.py (P2) · time_filter.py (P3) · bill_split.py (P5) · delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
-    data/campus.json   campus spots, gate times, class slots (Phase 2)
-    mock_data/         restaurants.json, menus.json (fictional)
-  scripts/reset_demo.py  (Phase 7) wipe DB + seed a 3-person squad
+    services/          clock.py · campus.py (loads campus.json, GPS → spot) · geo.py (distance, ETA) ·
+                       time_filter.py (open hours now; deadlines in P3) · bill_split.py (P5) ·
+                       delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
+    data/campus.json   campus centre (PLACEHOLDER for now), spots, gate times, class slots
+    mock_data/         restaurants.json (15), menus.json (fictional)
+  scripts/move_campus.py  moves campus + mock restaurants to the real centre (keeps distances)
+  scripts/reset_demo.py   (Phase 7) wipe DB + seed a 3-person squad
   tests/               pytest; conftest.py forces mock mode, real clock, temp DB
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
   src/
     App.jsx            all routes
+    main.jsx           BrowserRouter > LocationProvider > App
     index.css          Tailwind + design tokens
     api/client.js      the only place that calls fetch(); adds the token
+    context/           LocationContext (delivery location, saved in localStorage; opens the picker)
+    lib/               format.js (₹, counts, times) · filters.js (quick filters, sort, cuisines)
     components/layout/ AppLayout, TopNav, BottomNav, Footer, navItems
-    pages/             one file per screen
+    components/ui/     BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder
+    components/discovery/ LocationPicker, RestaurantCard, FilterPanel, MenuItemRow, RatingBadge
+    pages/             one file per screen (Home, Restaurant, Status, NotFound, ComingSoon)
 ```
 
 ## Team ownership (to avoid merge conflicts)
@@ -82,7 +91,7 @@ One branch per person, small PRs, `main` must always run.
 
 ## Phases (status)
 1. ✅ Skeleton: folders, FastAPI + React, Tailwind, docs, health check
-2. Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
+2. ✅ (pending team check) Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
 3. Time-bound ordering: need-by (gate / class / custom), badges, group = earliest deadline, tests
 4. Login + carts: mock OTP, solo cart, group order (code, link, tagging, shared items, lock, polling)
 5. Bill split + manual pay (tests)
@@ -96,7 +105,9 @@ If we slip, cut in this order: typed-address fallback → unlock/remove-member �
 mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase 6.5.
 
 ## Decisions so far
-- Campus: our real campus (centre coordinates still needed); realistic spot names, team corrects later.
+- Campus: our real campus. Centre is a **placeholder** (20.0, 78.0) until the team sends real
+  coordinates; then run `scripts/move_campus.py LAT LNG` (moves spots + mock restaurants together).
+  Realistic spot names; team corrects them later.
   Outside-campus fallback: if GPS is far from campus, use the campus default and say so.
 - `DEMO_CLOCK` in `.env` shifts app time for recording (shown as "🕘 Demo time").
 - Multi-user demo: three browser windows (e.g. Chrome, Chrome Incognito, Edge) + mock-only

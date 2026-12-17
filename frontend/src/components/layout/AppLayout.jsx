@@ -2,6 +2,7 @@
 import { useCallback, useEffect, useState } from "react";
 import { Outlet } from "react-router";
 import { apiGet } from "../../api/client.js";
+import LocationPicker from "../discovery/LocationPicker.jsx";
 import BottomNav from "./BottomNav.jsx";
 import Footer from "./Footer.jsx";
 import TopNav from "./TopNav.jsx";
@@ -35,6 +36,8 @@ export default function AppLayout() {
       </main>
       <Footer dataMode={health?.data_mode} />
       <BottomNav />
+      {/* One location picker for the whole app; any page opens it with openPicker() */}
+      <LocationPicker />
     </div>
   );
 }

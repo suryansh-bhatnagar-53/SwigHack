@@ -7,7 +7,20 @@ import os
 import tempfile
 from pathlib import Path
 
+import pytest
+
 os.environ["DATA_MODE"] = "mock"
 os.environ["DEMO_CLOCK"] = ""  # tests that need a fixed time pass it in explicitly
 os.environ["ALLOW_REAL_ORDERS"] = "false"
 os.environ["DB_FILE"] = str(Path(tempfile.gettempdir()) / "squadsync_test.db")
+
+
+@pytest.fixture
+def client():
+    """A test browser for the API. Imported here (not at the top) so the settings above apply first."""
+    from fastapi.testclient import TestClient
+
+    from app.main import app
+
+    with TestClient(app) as test_client:  # "with" runs startup (creates tables)
+        yield test_client

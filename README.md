@@ -103,9 +103,9 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Health check | ✅ Phase 1 | The home page calls `GET /api/health`. The backend answers with its data mode, the app's time, and how many restaurants the provider loaded. |
 | Demo clock | ✅ Phase 1 | `DEMO_CLOCK=21:05` in `.env` makes the app act as if the server started at 9:05 PM; the clock keeps ticking. All time logic asks `services/clock.py`, so the whole app agrees on the time. |
 | Responsive layout | ✅ Phase 1 (frame) | Phones: bottom tab bar. 768px+: top nav and side columns. 1024px+: squad/cart sidebar too. Tailwind breakpoints `md` and `lg`. |
-| Location (GPS + campus spots) | Phase 2 | |
-| Nearby restaurants, distance, ETA | Phase 2 | |
-| Filters, sorting, ratings, menu | Phase 2 | |
+| Location (GPS + campus spots) | ✅ Phase 2 | Tap the location button. **Use my current location** sends GPS to `GET /api/location/resolve`: within 250 m of a campus spot it snaps to that spot ("Looks like you're at Boys Hostel A"); more than 3 km from campus it uses the Main Gate and says so. Or pick a hostel/campus spot from the list (with gate times), or type an address. The choice is saved in the browser (localStorage). |
+| Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance; ETA = prep time + travel at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). |
+| Filters, sorting, ratings, menu | ✅ Phase 2 | Filters: Pure Veg, Non-Veg, Rating 4.0+, Under ₹300 (for two), Under 30 min, cuisines. Sort: Relevance (rating vs speed), Rating, Delivery time, Cost. Open places always come first. Menu: Recommended (bestsellers) then Starters, Mains, Combos, Desserts, Drinks; green/red veg dots; a Veg only switch. Phones get a Sort & filter bottom sheet; 768px+ gets a filter column. |
 | Time-bound ordering ⭐ | Phase 3 | |
 | Login (mock OTP) | Phase 4 | |
 | Solo + group cart | Phase 4 | |
@@ -121,9 +121,9 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Area | Endpoints |
 |---|---|
 | Health | `GET /api/health` ✅ |
-| Campus | `GET /api/campus` |
+| Campus | `GET /api/campus` ✅ · `GET /api/location/resolve?lat=&lng=` ✅ |
 | Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` |
-| Discovery | `GET /api/restaurants` · `GET /api/restaurants/{id}` |
+| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ |
 | Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` |
 | Bill & pay | `GET …/bill` · `POST …/paid` · `POST …/members/{user_id}/received` |
 | Orders | `POST /api/carts/{code}/order` · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
@@ -131,6 +131,17 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 ## 7. Settings (`backend/.env`)
 See `backend/.env.example`. Each setting is explained there. Defaults are safe:
 mock data, real orders off, real clock.
+
+### Setting the real campus location
+`backend/app/data/campus.json` uses a **placeholder** centre for now (the app shows a small
+warning). Once we have the real centre, run this once (from `backend/`):
+```powershell
+.venv\Scripts\python scripts/move_campus.py LAT LNG
+```
+(replace `LAT LNG` with the real latitude and longitude in decimal degrees, e.g. from Google
+Maps → right-click → copy coordinates). It moves the campus
+spots **and** the mock restaurants together, so every distance stays the same, and it turns
+the warning off. Then check the spot names in `campus.json` and fix any that are wrong.
 
 ## 8. Team
 | Person | Owns |

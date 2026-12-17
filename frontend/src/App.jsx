@@ -4,6 +4,8 @@ import AppLayout from "./components/layout/AppLayout.jsx";
 import ComingSoon from "./pages/ComingSoon.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
+import RestaurantPage from "./pages/RestaurantPage.jsx";
+import StatusPage from "./pages/StatusPage.jsx";
 
 export default function App() {
   return (
@@ -11,6 +13,8 @@ export default function App() {
       {/* AppLayout = top bar + footer + mobile bottom nav around every page */}
       <Route element={<AppLayout />}>
         <Route index element={<HomePage />} />
+        <Route path="restaurant/:id" element={<RestaurantPage />} />
+        <Route path="status" element={<StatusPage />} />
         <Route
           path="squad"
           element={<ComingSoon emoji="👥" title="Your squad" phase={4} text="Start a group order or join one with a 6-character code." />}

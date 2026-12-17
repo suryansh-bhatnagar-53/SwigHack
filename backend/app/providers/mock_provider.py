@@ -9,9 +9,13 @@ from pathlib import Path
 from typing import Optional
 
 from ..schemas import MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from ..services import geo
 from .base import DataProvider
 
 MOCK_DIR = Path(__file__).resolve().parent.parent / "mock_data"
+
+# Pretend delivery area: restaurants farther than this from the user don't deliver there.
+DELIVERY_RADIUS_KM = 10
 
 
 def _load_json(file_name: str):
@@ -29,8 +33,7 @@ class MockProvider(DataProvider):
         self._menu_items = [MenuItem(**m) for m in _load_json("menus.json")]
 
     def list_restaurants(self, lat: float, lng: float) -> list[Restaurant]:
-        # Phase 1: return everything. Phase 2 adds distance (services/geo.py) and an 8 km limit.
-        return list(self._restaurants)
+        return [r for r in self._restaurants if geo.haversine_km(lat, lng, r.lat, r.lng) <= DELIVERY_RADIUS_KM]
 
     def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
         for restaurant in self._restaurants:

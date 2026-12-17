@@ -64,3 +64,9 @@ def is_demo_clock() -> bool:
 def format_time(moment: datetime) -> str:
     """datetime -> '9:05 PM' (strip the leading zero by hand; Windows has no %-I)."""
     return moment.strftime("%I:%M %p").lstrip("0")
+
+
+def format_hhmm(hhmm: str) -> str:
+    """'18:00' -> '6:00 PM' (for opening hours and gate times)."""
+    hour, minute = parse_hhmm(hhmm)
+    return format_time(datetime(2000, 1, 1, hour, minute))
