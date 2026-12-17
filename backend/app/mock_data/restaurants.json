@@ -1,0 +1,302 @@
+[
+  {
+    "id": "r-midnight-maggi",
+    "name": "Midnight Maggi Point",
+    "emoji": "🍜",
+    "cuisines": [
+      "Snacks",
+      "Chinese"
+    ],
+    "pure_veg": true,
+    "rating": 4.3,
+    "rating_count": 1240,
+    "cost_for_two": 200,
+    "prep_minutes": 12,
+    "opens_at": "18:00",
+    "closes_at": "02:00",
+    "lat": 20.006761,
+    "lng": 78.002619,
+    "locality": "University Road",
+    "offer": "Free cutting chai above ₹199"
+  },
+  {
+    "id": "r-butter-and-bones",
+    "name": "Butter & Bones Kitchen",
+    "emoji": "🍗",
+    "cuisines": [
+      "North Indian",
+      "Mughlai"
+    ],
+    "pure_veg": false,
+    "rating": 4.1,
+    "rating_count": 860,
+    "cost_for_two": 450,
+    "prep_minutes": 22,
+    "opens_at": "11:00",
+    "closes_at": "23:00",
+    "lat": 19.984738,
+    "lng": 78.016241,
+    "locality": "Civil Lines",
+    "offer": "20% off up to ₹80"
+  },
+  {
+    "id": "r-dosa-dynamics",
+    "name": "Dosa Dynamics",
+    "emoji": "🥞",
+    "cuisines": [
+      "South Indian"
+    ],
+    "pure_veg": true,
+    "rating": 4.6,
+    "rating_count": 2310,
+    "cost_for_two": 250,
+    "prep_minutes": 15,
+    "opens_at": "07:30",
+    "closes_at": "22:30",
+    "lat": 19.995079,
+    "lng": 77.985611,
+    "locality": "Canal Road",
+    "offer": "Free filter coffee with 2 dosas"
+  },
+  {
+    "id": "r-tawa-tales",
+    "name": "Tawa Tales Paratha House",
+    "emoji": "🫓",
+    "cuisines": [
+      "North Indian",
+      "Breakfast"
+    ],
+    "pure_veg": true,
+    "rating": 4.0,
+    "rating_count": 540,
+    "cost_for_two": 180,
+    "prep_minutes": 14,
+    "opens_at": "07:00",
+    "closes_at": "23:30",
+    "lat": 20.004946,
+    "lng": 77.990883,
+    "locality": "Hill View Colony",
+    "offer": null
+  },
+  {
+    "id": "r-momo-lab",
+    "name": "The Momo Lab",
+    "emoji": "🥟",
+    "cuisines": [
+      "Tibetan",
+      "Chinese"
+    ],
+    "pure_veg": false,
+    "rating": 4.4,
+    "rating_count": 1890,
+    "cost_for_two": 220,
+    "prep_minutes": 13,
+    "opens_at": "12:00",
+    "closes_at": "23:00",
+    "lat": 20.000937,
+    "lng": 78.005655,
+    "locality": "University Road",
+    "offer": "Buy 1 get 1 on steamed momos"
+  },
+  {
+    "id": "r-crust-and-crumbs",
+    "name": "Crust & Crumbs Pizzeria",
+    "emoji": "🍕",
+    "cuisines": [
+      "Pizza",
+      "Italian"
+    ],
+    "pure_veg": false,
+    "rating": 4.2,
+    "rating_count": 1430,
+    "cost_for_two": 500,
+    "prep_minutes": 20,
+    "opens_at": "11:00",
+    "closes_at": "01:00",
+    "lat": 20.028616,
+    "lng": 78.030453,
+    "locality": "Clock Tower Market",
+    "offer": "Free garlic bread above ₹499"
+  },
+  {
+    "id": "r-biryani-bandits",
+    "name": "Biryani Bandits",
+    "emoji": "🍚",
+    "cuisines": [
+      "Biryani",
+      "Hyderabadi"
+    ],
+    "pure_veg": false,
+    "rating": 4.5,
+    "rating_count": 3120,
+    "cost_for_two": 400,
+    "prep_minutes": 25,
+    "opens_at": "11:30",
+    "closes_at": "23:30",
+    "lat": 19.948632,
+    "lng": 77.990361,
+    "locality": "Old Bazaar",
+    "offer": "Free raita & salan"
+  },
+  {
+    "id": "r-green-leaf-thali",
+    "name": "Green Leaf Thali House",
+    "emoji": "🍛",
+    "cuisines": [
+      "Thali",
+      "Gujarati",
+      "Rajasthani"
+    ],
+    "pure_veg": true,
+    "rating": 4.7,
+    "rating_count": 980,
+    "cost_for_two": 300,
+    "prep_minutes": 18,
+    "opens_at": "11:00",
+    "closes_at": "22:00",
+    "lat": 20.022586,
+    "lng": 77.986123,
+    "locality": "Hill View Colony",
+    "offer": null
+  },
+  {
+    "id": "r-thick-and-frosty",
+    "name": "Thick & Frosty Shakes",
+    "emoji": "🥤",
+    "cuisines": [
+      "Beverages",
+      "Desserts"
+    ],
+    "pure_veg": true,
+    "rating": 4.0,
+    "rating_count": 610,
+    "cost_for_two": 200,
+    "prep_minutes": 8,
+    "opens_at": "10:00",
+    "closes_at": "00:00",
+    "lat": 19.997033,
+    "lng": 78.017907,
+    "locality": "Station Road",
+    "offer": "15% off on all shakes"
+  },
+  {
+    "id": "r-kathi-kahani",
+    "name": "Kathi Kahani Rolls",
+    "emoji": "🌯",
+    "cuisines": [
+      "Rolls",
+      "Street Food"
+    ],
+    "pure_veg": false,
+    "rating": 3.9,
+    "rating_count": 450,
+    "cost_for_two": 220,
+    "prep_minutes": 12,
+    "opens_at": "16:00",
+    "closes_at": "01:30",
+    "lat": 19.982866,
+    "lng": 77.989473,
+    "locality": "Old Bazaar",
+    "offer": null
+  },
+  {
+    "id": "r-burger-bureau",
+    "name": "Burger Bureau",
+    "emoji": "🍔",
+    "cuisines": [
+      "Burgers",
+      "Fast Food"
+    ],
+    "pure_veg": false,
+    "rating": 3.5,
+    "rating_count": 380,
+    "cost_for_two": 300,
+    "prep_minutes": 15,
+    "opens_at": "11:00",
+    "closes_at": "23:00",
+    "lat": 20.019993,
+    "lng": 77.941544,
+    "locality": "Ring Road",
+    "offer": "Meal upgrade at ₹49"
+  },
+  {
+    "id": "r-chaat-chowk",
+    "name": "Chaat Chowk Express",
+    "emoji": "🥙",
+    "cuisines": [
+      "Street Food",
+      "Chaat"
+    ],
+    "pure_veg": true,
+    "rating": 4.2,
+    "rating_count": 1120,
+    "cost_for_two": 150,
+    "prep_minutes": 10,
+    "opens_at": "16:00",
+    "closes_at": "22:00",
+    "lat": 19.969577,
+    "lng": 78.011784,
+    "locality": "Lake Side",
+    "offer": null
+  },
+  {
+    "id": "r-coastal-curry",
+    "name": "Coastal Curry Co.",
+    "emoji": "🐟",
+    "cuisines": [
+      "Seafood",
+      "Kerala"
+    ],
+    "pure_veg": false,
+    "rating": 3.2,
+    "rating_count": 210,
+    "cost_for_two": 600,
+    "prep_minutes": 28,
+    "opens_at": "12:00",
+    "closes_at": "22:30",
+    "lat": 20.023377,
+    "lng": 78.068348,
+    "locality": "Sector 9 Market",
+    "offer": "₹100 off above ₹599"
+  },
+  {
+    "id": "r-sweet-tooth",
+    "name": "Sweet Tooth Mithai & More",
+    "emoji": "🍮",
+    "cuisines": [
+      "Desserts",
+      "Sweets"
+    ],
+    "pure_veg": true,
+    "rating": 4.8,
+    "rating_count": 2650,
+    "cost_for_two": 250,
+    "prep_minutes": 8,
+    "opens_at": "09:00",
+    "closes_at": "22:00",
+    "lat": 20.035973,
+    "lng": 78.0,
+    "locality": "Clock Tower Market",
+    "offer": "Free gulab jamun above ₹299"
+  },
+  {
+    "id": "r-early-bird",
+    "name": "Early Bird Breakfast Club",
+    "emoji": "🍳",
+    "cuisines": [
+      "Breakfast",
+      "Cafe"
+    ],
+    "pure_veg": false,
+    "rating": 4.3,
+    "rating_count": 720,
+    "cost_for_two": 280,
+    "prep_minutes": 12,
+    "opens_at": "06:30",
+    "closes_at": "12:00",
+    "lat": 19.992485,
+    "lng": 77.990469,
+    "locality": "Canal Road",
+    "offer": null
+  }
+]

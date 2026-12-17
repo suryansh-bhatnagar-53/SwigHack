@@ -1,0 +1,71 @@
+"""FastAPI entry point: creates the app, plugs in the route files, and has the health check.
+
+Run (from backend/):   .venv\\Scripts\\python -m uvicorn app.main:app --reload --port 8000
+API docs:              http://127.0.0.1:8000/docs
+"""
+from contextlib import asynccontextmanager
+
+from fastapi import Depends, FastAPI, Request
+from fastapi.responses import JSONResponse, RedirectResponse
+
+from . import config
+from .db import create_db_and_tables
+from .providers import get_provider
+from .providers.base import DataProvider
+from .routes import auth, carts, discovery, orders
+from .services import clock
+from .services.campus import get_campus
+
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    create_db_and_tables()  # runs once when the server starts
+    yield
+
+
+app = FastAPI(
+    title="SquadSync API",
+    version="0.1.0",
+    description="Group food ordering for hostellers, within gate times and budgets. Prototype: mock data, no real orders or payments.",
+    lifespan=lifespan,
+)
+
+# One router file per area. Each teammate owns different files, so this list rarely changes.
+app.include_router(auth.router)
+app.include_router(discovery.router)
+app.include_router(carts.router)
+app.include_router(orders.router)
+
+
+@app.exception_handler(NotImplementedError)
+async def not_implemented_handler(request: Request, exc: NotImplementedError):
+    """Unbuilt features (e.g. live mode before Phase 6.5) answer 501 with a clear message, not a crash."""
+    return JSONResponse(status_code=501, content={"detail": str(exc)})
+
+
+@app.get("/", include_in_schema=False)
+def root():
+    """Opening the backend address in a browser shows the API docs instead of a 404."""
+    return RedirectResponse("/docs")
+
+
+@app.get("/api/health", tags=["health"])
+def health(provider: DataProvider = Depends(get_provider)):
+    """Is the backend up, which data mode is it in, and what time does the app think it is?"""
+    centre = get_campus().centre
+    try:
+        restaurants_available = len(provider.list_restaurants(centre.lat, centre.lng))
+    except NotImplementedError:
+        restaurants_available = None  # live provider not built yet; the server itself is fine
+
+    current = clock.now()
+    return {
+        "status": "ok",
+        "app": "SquadSync",
+        "data_mode": provider.name,
+        "allow_real_orders": config.ALLOW_REAL_ORDERS,
+        "server_time": clock.format_time(current),
+        "server_date": current.strftime("%a %d %b"),
+        "demo_clock": clock.is_demo_clock(),
+        "restaurants_available": restaurants_available,
+    }

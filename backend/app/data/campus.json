@@ -1,0 +1,86 @@
+{
+  "_note": "PLACEHOLDER campus centre (20.0, 78.0). Move everything to the real campus with: python scripts/move_campus.py <lat> <lng>   (run from backend/). Spot names and gate times are editable.",
+  "name": "Our Campus",
+  "is_placeholder_location": true,
+  "centre": {
+    "lat": 20.0,
+    "lng": 78.0
+  },
+  "outside_campus_km": 3.0,
+  "nearby_spot_m": 250,
+  "default_spot_id": "main-gate",
+  "minutes_before_class": 10,
+  "class_slots": [
+    "09:00",
+    "10:00",
+    "11:00",
+    "12:00",
+    "13:00",
+    "14:00",
+    "15:00",
+    "16:00",
+    "17:00"
+  ],
+  "spots": [
+    {
+      "id": "main-gate",
+      "name": "Main Gate",
+      "type": "gate",
+      "lat": 19.995953,
+      "lng": 78.0
+    },
+    {
+      "id": "academic-block",
+      "name": "Academic Block",
+      "type": "academic",
+      "lat": 20.00054,
+      "lng": 77.999139
+    },
+    {
+      "id": "central-library",
+      "name": "Central Library",
+      "type": "academic",
+      "lat": 20.001349,
+      "lng": 78.001531
+    },
+    {
+      "id": "boys-hostel-a",
+      "name": "Boys Hostel A",
+      "type": "boys_hostel",
+      "lat": 20.003417,
+      "lng": 77.996937,
+      "gate_closes": "22:00"
+    },
+    {
+      "id": "boys-hostel-b",
+      "name": "Boys Hostel B",
+      "type": "boys_hostel",
+      "lat": 20.004227,
+      "lng": 77.998947,
+      "gate_closes": "22:30"
+    },
+    {
+      "id": "girls-hostel-a",
+      "name": "Girls Hostel A",
+      "type": "girls_hostel",
+      "lat": 20.002698,
+      "lng": 78.003445,
+      "gate_closes": "21:30"
+    },
+    {
+      "id": "girls-hostel-b",
+      "name": "Girls Hostel B",
+      "type": "girls_hostel",
+      "lat": 20.003867,
+      "lng": 78.004785,
+      "gate_closes": "21:00"
+    },
+    {
+      "id": "sports-complex",
+      "name": "Sports Complex",
+      "type": "other",
+      "lat": 19.998021,
+      "lng": 78.004115
+    }
+  ]
+}
