@@ -1,15 +1,18 @@
-// One restaurant: header (rating, ETA, cost, deadline badge), "Veg only" toggle, and the menu
-// by section. Refetched every minute, like the home page, so the badge follows the clock.
+// One restaurant: header (rating, ETA, cost, deadline badge), "Start Group Order", "Veg only",
+// and the menu by section with ADD buttons. Refetched every minute, like the home page, so the
+// badge follows the clock. lg (1024px+): the cart sidebar on the right.
 import { useEffect, useMemo, useState } from "react";
-import { Link, useParams } from "react-router";
+import { Link, useNavigate, useParams } from "react-router";
 import { apiGet } from "../api/client.js";
+import CartSidebar from "../components/cart/CartSidebar.jsx";
 import DeadlineBadge from "../components/discovery/DeadlineBadge.jsx";
 import DeadlineBar from "../components/discovery/DeadlineBar.jsx";
 import MenuItemRow from "../components/discovery/MenuItemRow.jsx";
 import RatingBadge from "../components/discovery/RatingBadge.jsx";
 import Chip from "../components/ui/Chip.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
-import PhasePlaceholder from "../components/ui/PhasePlaceholder.jsx";
+import { useAuth } from "../context/AuthContext.jsx";
+import { useCart } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatCount, formatKm, formatRupees } from "../lib/format.js";
@@ -120,13 +123,7 @@ export default function RestaurantPage() {
           </p>
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
-            <button
-              disabled
-              title="Group ordering arrives in Phase 4"
-              className="rounded-xl border-2 border-brand-500 px-4 py-2 text-sm font-bold text-brand-600 disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              👥 Start Group Order
-            </button>
+            <StartGroupButton restaurant={r} />
             {!r.pure_veg && <VegOnlySwitch checked={vegOnly} onChange={setVegOnly} />}
           </div>
         </header>
@@ -156,7 +153,7 @@ export default function RestaurantPage() {
               {section.name} <span className="text-sm font-medium text-stone-400">({section.items.length})</span>
             </h2>
             {section.items.map((item) => (
-              <MenuItemRow key={item.id} item={item} />
+              <MenuItemRow key={item.id} item={item} restaurant={r} />
             ))}
           </section>
         ))}
@@ -164,11 +161,59 @@ export default function RestaurantPage() {
 
       <aside className="hidden lg:block">
         <div className="sticky top-20 mt-8">
-          <PhasePlaceholder title="🛒 Your cart" phase={4}>
-            Add dishes, see who added what, and split shared ones.
-          </PhasePlaceholder>
+          <CartSidebar />
         </div>
       </aside>
+    </div>
+  );
+}
+
+/** Starts a squad cart here and opens the squad screen (with the code to share). */
+function StartGroupButton({ restaurant }) {
+  const { user } = useAuth();
+  const { cart, startCart, askBeforeSwitching } = useCart();
+  const navigate = useNavigate();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  async function start() {
+    if (!user) {
+      navigate(`/login?next=${encodeURIComponent(`/restaurant/${restaurant.id}`)}`);
+      return;
+    }
+    if (cart?.restaurant.id === restaurant.id) {
+      navigate("/squad"); // my cart here is already a squad (or becomes one when someone joins)
+      return;
+    }
+    setBusy(true);
+    setError("");
+    try {
+      await askBeforeSwitching(async (replace) => {
+        await startCart(restaurant, "group", replace);
+        navigate("/squad");
+      }, `start a group order from ${restaurant.name}`);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
+  const label = cart?.restaurant.id === restaurant.id ? "👥 Invite your squad" : "👥 Start Group Order";
+  return (
+    <div>
+      <button
+        onClick={start}
+        disabled={busy}
+        className="rounded-xl border-2 border-brand-500 px-4 py-2 text-sm font-bold text-brand-600 hover:bg-brand-50 disabled:opacity-50"
+      >
+        {busy ? "Starting…" : label}
+      </button>
+      {error && (
+        <p className="mt-1 text-xs font-semibold text-red-700" role="alert">
+          {error}
+        </p>
+      )}
     </div>
   );
 }

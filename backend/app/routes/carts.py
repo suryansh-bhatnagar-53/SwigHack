@@ -1,27 +1,304 @@
-"""Solo + group cart routes, bill and manual pay (Phases 4-5). Owner: Person C.
+"""Solo + group cart routes (Phase 4; Phase 5 adds the bill and manual pay). Owner: Person C.
 
-Planned endpoints (all need login):
-    POST   /api/carts                          start a cart (solo or group) at one restaurant
-    GET    /api/carts/mine                     my open cart, if any
-    GET    /api/carts/{code}                   full cart view; the frontend polls this every 2.5 s
-    POST   /api/carts/{code}/join | /leave
+All need login. Every change answers with the fresh cart view, and the frontend also polls
+GET /api/carts/mine every 2.5 s, so everyone in the squad sees changes within seconds.
+
+    POST   /api/carts                          start a cart at one restaurant (solo; becomes a group when someone joins)
+    GET    /api/carts/mine                     my open/locked cart, or {"cart": null}
+    GET    /api/carts/{code}                   the cart view (members only)
+    GET    /api/carts/{code}/preview           what the join screen shows
+    POST   /api/carts/{code}/join              {need_by..., replace_current}
+    POST   /api/carts/{code}/leave
+    PATCH  /api/carts/{code}/me                my "need by" deadline
     POST   /api/carts/{code}/items             add an item (tagged with who added it)
-    PATCH  /api/carts/{code}/items/{item_id}   quantity, shared on/off, shared_with
-    DELETE /api/carts/{code}/items/{item_id}   own items; the host can remove anyone's
-    PATCH  /api/carts/{code}/me                my "Need it by" deadline
+    PATCH  /api/carts/{code}/items/{item_id}   quantity, shared on/off, who splits it (adder only)
+    DELETE /api/carts/{code}/items/{item_id}   (adder only)
     POST   /api/carts/{code}/lock | /unlock | /cancel      host only
-    GET    /api/carts/{code}/bill              bill + each member's share (services/bill_split.py)
-    POST   /api/carts/{code}/paid              member: "I've paid"
-    POST   /api/carts/{code}/members/{user_id}/received    host: "Received ✓"
+    (placing the order: routes/orders.py)
 
-The server enforces the rules (only host locks/places, locked carts can't change),
-not just the UI.
+The rules are in services/cart_logic.py. In short: only the host locks, unlocks, cancels and
+orders; everyone (host included) changes only their OWN items; nothing changes on a locked cart.
 
-Leaving (decided 17 Dec): leaving deletes the member's CartMember row and their items, and
-removes them from shared items. It is BLOCKED (409 with a clear message) once the cart is
-locked, or once the member's pay_status is "marked_paid" or "received". The UI hides the
-Leave button in those cases. The host can't leave; the host cancels the cart instead.
+Leaving (decided 17 Dec): deletes the member's row and items and removes them from every shared
+item's split. Blocked (409) once the cart is locked or the member has marked paid; the host can't
+leave (they cancel instead). Being in another cart when starting/joining one: 409 "already_in_cart",
+unless the request says replace_current=true (the user confirmed "Discard it and join?").
 """
-from fastapi import APIRouter
+from fastapi import APIRouter, Depends
+from sqlmodel import Session
+
+from ..db import get_session
+from ..models import Cart, CartItem, CartMember, User
+from ..providers import get_provider
+from ..providers.base import DataProvider
+from ..schemas import (
+    AddItemRequest,
+    CartPreview,
+    CartView,
+    CreateCartRequest,
+    JoinCartRequest,
+    MyCart,
+    NeedByChoice,
+    UpdateItemRequest,
+)
+from ..services import cart_logic as rules
+from ..services import clock
+from ..services.errors import api_error
+from .auth import get_current_user
 
 router = APIRouter(prefix="/api", tags=["carts"])
+
+
+@router.post("/carts", response_model=CartView, status_code=201)
+def create_cart(
+    body: CreateCartRequest,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    restaurant = provider.get_restaurant(body.restaurant_id)
+    if restaurant is None:
+        raise api_error(404, "restaurant_not_found", "We couldn't find that restaurant.")
+    deadline = rules.resolve_choice(body, clock.now())  # check it BEFORE discarding anything
+    rules.make_room_for_new_cart(session, user, body.replace_current)
+
+    cart = Cart(
+        code=rules.new_code(session),
+        restaurant_id=restaurant.id,
+        restaurant_name=restaurant.name,
+        host_id=user.id,
+        mode=body.mode,
+        delivery_label=body.delivery_label.strip(),
+        delivery_spot_id=body.delivery_spot_id,
+        delivery_lat=body.delivery_lat,
+        delivery_lng=body.delivery_lng,
+    )
+    session.add(cart)
+    session.flush()  # gives the cart its id
+    host = CartMember(cart_id=cart.id, user_id=user.id, is_host=True)
+    rules.apply_deadline(host, deadline)
+    session.add(host)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.get("/carts/mine", response_model=MyCart)
+def my_cart(
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    current = rules.active_membership(session, user)
+    return MyCart(cart=rules.build_view(session, current[0], user, provider) if current else None)
+
+
+@router.get("/carts/{code}", response_model=CartView)
+def get_cart(
+    code: str,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    rules.require_member(session, cart, user)
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.get("/carts/{code}/preview", response_model=CartPreview)
+def preview_cart(
+    code: str,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    return rules.build_preview(session, rules.get_cart(session, code), user, provider)
+
+
+@router.post("/carts/{code}/join", response_model=CartView)
+def join_cart(
+    code: str,
+    body: JoinCartRequest,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    if rules.find_member(session, cart, user):  # already in: joining twice is harmless
+        return rules.build_view(session, cart, user, provider)
+    if cart.status == "locked":
+        raise api_error(409, "cart_locked", "The host has locked this cart, so nobody new can join.")
+    if cart.status != "open":
+        raise api_error(409, "cart_closed", "This squad has closed (ordered or cancelled).")
+    deadline = rules.resolve_choice(body, clock.now())
+    rules.make_room_for_new_cart(session, user, body.replace_current)
+
+    member = CartMember(cart_id=cart.id, user_id=user.id)
+    rules.apply_deadline(member, deadline)
+    cart.mode = "group"  # a second person makes it a group order
+    session.add(member)
+    session.add(cart)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/leave")
+def leave_cart(code: str, user: User = Depends(get_current_user), session: Session = Depends(get_session)):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    problem = rules.leave_problem(cart, member)
+    if problem:
+        raise problem
+    rules.remove_member(session, cart, member)
+    session.commit()
+    return {"left": True}
+
+
+@router.patch("/carts/{code}/me", response_model=CartView)
+def set_my_deadline(
+    code: str,
+    body: NeedByChoice,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    rules.require_open(cart)
+    rules.apply_deadline(member, rules.resolve_choice(body, clock.now()))
+    session.add(member)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/items", response_model=CartView, status_code=201)
+def add_item(
+    code: str,
+    body: AddItemRequest,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    rules.require_member(session, cart, user)
+    rules.require_open(cart)
+    menu_item = next((m for m in provider.get_menu(cart.restaurant_id) if m.id == body.menu_item_id), None)
+    if menu_item is None:
+        raise api_error(404, "menu_item_not_found", "That dish isn't on this restaurant's menu.")
+
+    # Pressing ADD again on a dish you already have (not shared) just adds one more.
+    mine = next(
+        (i for i in rules.items_of(session, cart) if i.added_by == user.id and i.menu_item_id == menu_item.id and not i.is_shared),
+        None,
+    )
+    if mine:
+        mine.quantity = min(20, mine.quantity + body.quantity)
+        session.add(mine)
+    else:
+        session.add(
+            CartItem(
+                cart_id=cart.id,
+                menu_item_id=menu_item.id,
+                name=menu_item.name,
+                price=menu_item.price,
+                is_veg=menu_item.is_veg,
+                quantity=body.quantity,
+                added_by=user.id,
+            )
+        )
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.patch("/carts/{code}/items/{item_id}", response_model=CartView)
+def update_item(
+    code: str,
+    item_id: int,
+    body: UpdateItemRequest,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    rules.require_member(session, cart, user)
+    rules.require_open(cart)
+    item = rules.get_item(session, cart, item_id)
+    rules.require_own_item(item, user)  # only the adder changes quantity or who splits it
+
+    if body.quantity is not None:
+        item.quantity = body.quantity
+    if body.is_shared is False:
+        rules.set_sharing(session, cart, item, shared=False, shared_with=None)
+    elif body.is_shared or body.shared_with is not None:
+        rules.set_sharing(session, cart, item, shared=True, shared_with=body.shared_with)
+
+    session.add(item)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.delete("/carts/{code}/items/{item_id}", response_model=CartView)
+def delete_item(
+    code: str,
+    item_id: int,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    rules.require_member(session, cart, user)
+    rules.require_open(cart)
+    item = rules.get_item(session, cart, item_id)
+    rules.require_own_item(item, user)
+    rules.delete_item(session, item)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/lock", response_model=CartView)
+def lock_cart(
+    code: str,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    card, _, _ = rules.squad_card(session, cart, provider, clock.now())
+    problem = rules.lock_problem(cart, member, rules.items_of(session, cart), card)
+    if problem:
+        raise problem
+    cart.status = "locked"
+    session.add(cart)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/unlock", response_model=CartView)
+def unlock_cart(
+    code: str,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    problem = rules.unlock_problem(cart, member)
+    if problem:
+        raise problem
+    cart.status = "open"
+    session.add(cart)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/cancel")
+def cancel_cart(code: str, user: User = Depends(get_current_user), session: Session = Depends(get_session)):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    problem = rules.cancel_problem(session, cart, member)
+    if problem:
+        raise problem
+    cart.status = "cancelled"
+    session.add(cart)
+    session.commit()
+    return {"cancelled": True}

@@ -1,0 +1,149 @@
+// My current cart (solo or squad), shared by every page, the nav badge and the sidebar.
+//
+// Live updates = polling: GET /api/carts/mine every 2.5 s while logged in. So when Arjun adds
+// a dish, Riya's window shows it within 2.5 s. Every cart action also answers with the fresh
+// cart, which we show straight away (no waiting for the next poll).
+//
+// All rules (who may lock, edit, leave...) are checked by the backend. The cart view says what
+// I'm allowed to do (cart.me.can_lock, ...), and pages only use that to show or hide buttons.
+import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { apiDelete, apiGet, apiPatch, apiPost } from "../api/client.js";
+import { useAuth } from "./AuthContext.jsx";
+import { useDeliveryLocation } from "./LocationContext.jsx";
+import { needByBody, useNeedBy } from "./NeedByContext.jsx";
+
+export const POLL_MS = 2500;
+const CartContext = createContext(null);
+
+export function CartProvider({ children }) {
+  const { user } = useAuth();
+  const { location } = useDeliveryLocation();
+  const { needBy } = useNeedBy();
+  // Whose cart it is, so a different login never sees the previous person's cart for a moment.
+  const [state, setState] = useState({ userId: null, cart: null });
+  const [pollError, setPollError] = useState("");
+  // The "You already have a cart... Discard it?" question, when one is open (see askBeforeSwitching).
+  const [switchQuestion, setSwitchQuestion] = useState(null);
+  // Counts finished actions. A poll that started BEFORE an action may answer AFTER it with
+  // older data; comparing counts lets us drop that stale answer.
+  const actionCount = useRef(0);
+
+  const userId = user?.id ?? null;
+  const loaded = userId !== null && state.userId === userId;
+  const cart = loaded ? state.cart : null;
+
+  const refreshCart = useCallback(async () => {
+    if (userId === null) return;
+    const before = actionCount.current;
+    try {
+      const mine = await apiGet("/api/carts/mine");
+      if (actionCount.current === before) setState({ userId, cart: mine.cart });
+      setPollError("");
+    } catch (err) {
+      setPollError(err.message); // keep showing the last cart; the next poll may work
+    }
+  }, [userId]);
+
+  useEffect(() => {
+    if (userId === null) return;
+    refreshCart();
+    const timer = setInterval(refreshCart, POLL_MS);
+    return () => clearInterval(timer);
+  }, [userId, refreshCart]);
+
+  /** Send a cart request. Its answer is the fresh cart view ({code, ...}) or e.g. {left: true}. */
+  const cartRequest = useCallback(
+    async (send) => {
+      const result = await send();
+      actionCount.current += 1;
+      if (result?.code) setState({ userId, cart: result });
+      else await refreshCart();
+      return result;
+    },
+    [userId, refreshCart],
+  );
+
+  // --- Starting, joining, adding (these may hit "you already have a cart") ---------
+
+  const startCart = useCallback(
+    (restaurant, mode, replaceCurrent = false) =>
+      cartRequest(() =>
+        apiPost("/api/carts", {
+          restaurant_id: restaurant.id,
+          mode,
+          delivery_label: location.label.slice(0, 80),
+          delivery_spot_id: location.spotId ?? null,
+          delivery_lat: location.lat,
+          delivery_lng: location.lng,
+          ...needByBody(needBy), // my deadline
+          replace_current: replaceCurrent,
+        }),
+      ),
+    [cartRequest, location, needBy],
+  );
+
+  const joinSquad = useCallback(
+    (code, replaceCurrent = false) =>
+      cartRequest(() =>
+        apiPost(`/api/carts/${encodeURIComponent(code)}/join`, { ...needByBody(needBy), replace_current: replaceCurrent }),
+      ),
+    [cartRequest, needBy],
+  );
+
+  /** ADD on a menu: into my cart if it's from this restaurant, else start a solo cart first. */
+  const addDish = useCallback(
+    async (restaurant, menuItemId, replaceCurrent = false) => {
+      let code = cart?.restaurant.id === restaurant.id ? cart.code : null;
+      if (!code) code = (await startCart(restaurant, "solo", replaceCurrent)).code;
+      return cartRequest(() => apiPost(`/api/carts/${code}/items`, { menu_item_id: menuItemId, quantity: 1 }));
+    },
+    [cart, startCart, cartRequest],
+  );
+
+  /**
+   * Run `action(replaceCurrent)`. If the server says I'm already in another cart, ask first
+   * ("Discard it and join Riya's squad?"); on "yes" the action runs again with replaceCurrent=true.
+   * `goal` finishes the question, e.g. "join Riya's squad". Other errors are thrown as usual.
+   */
+  const askBeforeSwitching = useCallback(async (action, goal) => {
+    try {
+      return await action(false);
+    } catch (err) {
+      if (err.code !== "already_in_cart") throw err;
+      setSwitchQuestion({ current: err.data.current, goal, retry: () => action(true) });
+      return null;
+    }
+  }, []);
+
+  // --- Changing my cart (cart.code is the current cart) --------------------------
+
+  const value = {
+    cart,
+    loaded,
+    pollError,
+    refreshCart,
+    startCart,
+    joinSquad,
+    addDish,
+    askBeforeSwitching,
+    switchQuestion,
+    closeSwitchQuestion: () => setSwitchQuestion(null),
+    setQuantity: (item, quantity) =>
+      cartRequest(() => apiPatch(`/api/carts/${cart.code}/items/${item.id}`, { quantity })),
+    removeItem: (item) => cartRequest(() => apiDelete(`/api/carts/${cart.code}/items/${item.id}`)),
+    setSharing: (item, isShared, sharedWith) =>
+      cartRequest(() =>
+        apiPatch(`/api/carts/${cart.code}/items/${item.id}`, isShared ? { is_shared: true, shared_with: sharedWith } : { is_shared: false }),
+      ),
+    updateMyDeadline: (choice) => cartRequest(() => apiPatch(`/api/carts/${cart.code}/me`, needByBody(choice))),
+    lock: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/lock`)),
+    unlock: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/unlock`)),
+    leave: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/leave`)),
+    cancel: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/cancel`)),
+  };
+  return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
+}
+
+export function useCart() {
+  return useContext(CartContext);
+}

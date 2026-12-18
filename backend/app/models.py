@@ -8,9 +8,11 @@ Conventions:
 - Datetimes are campus local time (IST) without timezone info; see services/clock.py.
 - Status fields are plain strings; the allowed values are listed in the comment.
 """
-from datetime import datetime
 from typing import Optional
 
+# NaiveDatetime = a datetime WITHOUT timezone info. This SQLModel version refuses to store a plain
+# datetime unless it is timezone-aware; our rule is naive campus time (IST), so we say so here.
+from pydantic import NaiveDatetime
 from sqlmodel import Field, SQLModel
 
 from .services.clock import now
@@ -21,7 +23,7 @@ class User(SQLModel, table=True):
     name: str
     phone: str = Field(index=True, unique=True)  # login identity (mock OTP in mock mode)
     upi_id: Optional[str] = None  # mock UPI ID a host shows to members ("Pay ₹X to ...")
-    created_at: datetime = Field(default_factory=now)
+    created_at: NaiveDatetime = Field(default_factory=now)
 
 
 class AuthToken(SQLModel, table=True):
@@ -29,7 +31,7 @@ class AuthToken(SQLModel, table=True):
 
     token: str = Field(primary_key=True)
     user_id: int = Field(foreign_key="user.id", index=True)
-    created_at: datetime = Field(default_factory=now)
+    created_at: NaiveDatetime = Field(default_factory=now)
 
 
 class Cart(SQLModel, table=True):
@@ -47,8 +49,8 @@ class Cart(SQLModel, table=True):
     delivery_spot_id: Optional[str] = None  # campus spot id, if picked from campus.json
     delivery_lat: float
     delivery_lng: float
-    created_at: datetime = Field(default_factory=now)
-    updated_at: datetime = Field(default_factory=now)
+    created_at: NaiveDatetime = Field(default_factory=now)
+    updated_at: NaiveDatetime = Field(default_factory=now)
 
 
 class CartMember(SQLModel, table=True):
@@ -61,11 +63,13 @@ class CartMember(SQLModel, table=True):
     cart_id: int = Field(foreign_key="cart.id", index=True)
     user_id: int = Field(foreign_key="user.id", index=True)
     is_host: bool = False
-    # This member's own "Need it by". The group deadline = earliest of these.
-    need_by_at: Optional[datetime] = None
-    need_by_label: Optional[str] = None  # e.g. "Gate closes · Girls Hostel B"
+    # This member's own "Need it by", fixed to a real time when they set it (so "next class"
+    # doesn't jump to the class after once it passes). The group deadline = earliest of these.
+    need_by_kind: Optional[str] = None  # "gate" | "class" | "custom"
+    need_by_at: Optional[NaiveDatetime] = None
+    need_by_label: Optional[str] = None  # e.g. "Girls Hostel B gate"
     pay_status: str = "pending"  # "pending" -> "marked_paid" (member) -> "received" (host)
-    joined_at: datetime = Field(default_factory=now)
+    joined_at: NaiveDatetime = Field(default_factory=now)
 
 
 class CartItem(SQLModel, table=True):
@@ -79,7 +83,7 @@ class CartItem(SQLModel, table=True):
     quantity: int = 1
     added_by: int = Field(foreign_key="user.id")  # every item is tagged with who added it
     is_shared: bool = False  # True -> split among the users in SharedItemMember
-    created_at: datetime = Field(default_factory=now)
+    created_at: NaiveDatetime = Field(default_factory=now)
 
 
 class SharedItemMember(SQLModel, table=True):
@@ -105,13 +109,13 @@ class Order(SQLModel, table=True):
     # The bill as it was when the order was placed (JSON text), so history never changes.
     bill_json: str
     provider_order_id: Optional[str] = None  # "MOCK-..." in mock mode
-    placed_at: datetime = Field(default_factory=now)
+    placed_at: NaiveDatetime = Field(default_factory=now)
     # The group deadline at the moment of ordering, for "arrives X min before gate closes"
-    need_by_at: Optional[datetime] = None
+    need_by_at: Optional[NaiveDatetime] = None
     need_by_label: Optional[str] = None
     # Delivery simulation inputs (used by services/delivery_sim.py in Phase 6)
     prep_minutes: int
     travel_minutes: int
     sim_speed: int = 1  # 1 = real time, 60 = one minute per second
     sim_elapsed_before: float = 0.0  # simulated seconds that passed before the last speed change
-    sim_rebased_at: datetime = Field(default_factory=now)  # app time when the current speed started
+    sim_rebased_at: NaiveDatetime = Field(default_factory=now)  # app time when the current speed started

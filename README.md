@@ -59,6 +59,22 @@ Open **http://localhost:5173**. The API docs are at **http://127.0.0.1:8000/docs
 To reset all data: stop the backend, delete `backend/squadsync.db`, start it again.
 (Phase 7 adds `scripts/reset_demo.py`, which also seeds a demo squad.)
 
+### After pulling Phase 4 (do this once)
+Phase 4 added a column to the database (`CartMember.need_by_kind`), and we have no migrations.
+**Stop the backend, delete `backend/squadsync.db`, then start the backend again**; it creates the
+new tables and the three demo users by itself.
+```powershell
+Remove-Item backend\squadsync.db    # from the repo folder, with the backend stopped
+```
+Do the same whenever someone changes `backend/app/models.py`.
+
+### Trying a squad on one laptop
+Each browser address keeps its own login, so you can be three people at once:
+open **http://localhost:5173**, **http://arjun.localhost:5173** and **http://kabir.localhost:5173**
+(Chrome and Edge send any `*.localhost` address to your own computer), and on each one tap a
+different **Log in as …** demo button. For the recorded demo, use three windows instead
+(e.g. Chrome, Chrome Incognito, Edge) so all three are on screen.
+
 ## 3. Test
 ```powershell
 cd backend
@@ -106,9 +122,10 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Location (GPS + campus spots) | ✅ Phase 2 | Tap the location button. **Use my current location** sends GPS to `GET /api/location/resolve`: within 250 m of a campus spot it snaps to that spot ("Looks like you're at Boys Hostel A"); more than 3 km from campus it uses the Main Gate and says so. Or pick a hostel/campus spot from the list (with gate times), or type an address. The choice is saved in the browser (localStorage). |
 | Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance × `ROAD_FACTOR` (1.35, because roads wind) = estimated road distance, shown as "~2.4 km". ETA = prep time + that road distance at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). |
 | Filters, sorting, ratings, menu | ✅ Phase 2 | Filters: Pure Veg, Non-Veg, Rating 4.0+, Under ₹300 (for two), Under 30 min, cuisines. Sort: Relevance (rating vs speed), Rating, Delivery time, Cost. Open places always come first. Menu: Recommended (bestsellers) then Starters, Mains, Combos, Desserts, Drinks; green/red veg dots; a Veg only switch. Phones get a Sort & filter bottom sheet; 768px+ gets a filter column. |
-| Time-bound ordering ⭐ | ✅ Phase 3 | Tap **"Need it by a certain time?"** and pick a hostel gate, "before my next class" (class start − 10 min), or your own time. `services/time_filter.py` works out the deadline with the server clock and gives each restaurant a badge, using the *slow* end of its ETA window: 🟢 arrives with 10+ min spare · 🟠 tight (0–9 min spare) · 🔴 too late, closed, or closing before it can cook. 🔴 ones are hidden behind "Show". After a gate closes (until 6 AM) its deadline has *passed*; after the last class there's no class deadline. Pages refetch every 60 s, so a page left open counts down and badges change on their own. Group deadline = the earliest member's, with their name (`group_deadline()`, shown in Phase 4). |
-| Login (mock OTP) | Phase 4 | |
-| Solo + group cart | Phase 4 | |
+| Time-bound ordering ⭐ | ✅ Phase 3 | Tap **"Need it by a certain time?"** and pick a hostel gate, "before my next class" (class start − 10 min), or your own time. `services/time_filter.py` works out the deadline with the server clock and gives each restaurant a badge, using the *slow* end of its ETA window: 🟢 arrives with 10+ min spare · 🟠 tight (0–9 min spare) · 🔴 too late, closed, or closing before it can cook. 🔴 ones are hidden behind "Show". After a gate closes (until 6 AM) its deadline has *passed*; after the last class there's no class deadline. Pages refetch every 60 s, so a page left open counts down and badges change on their own. Group deadline = the earliest member's, with their name (`group_deadline()`, shown on the squad and cart screens). |
+| Login (mock OTP) | ✅ Phase 4 | Name + 10-digit mobile → "Send OTP". No SMS is sent: the prototype shows the OTP (`MOCK_OTP`, default 1234). The first login creates the account. The backend gives a random token, which the browser keeps in localStorage and sends with every request. **Mock mode only:** three one-tap demo logins (Riya, Arjun, Kabir), each living in a different hostel with a different gate time; logging in as one also sets their hostel and its gate as the deadline. Outside mock mode the buttons disappear and the API refuses demo logins. |
+| Solo + group cart ⭐ | ✅ Phase 4 | **ADD** on any dish starts a solo cart (one restaurant per cart). **Start Group Order** makes a squad with a 6-character code and an invite link (`/join/CODE`). Every item is tagged with who added it, and the cart is grouped by person. Each member joins with their *own* "need it by" deadline; the **squad deadline is the earliest one, and the screen says whose it is** ("Squad deadline: 9:00 PM · Riya's (Girls Hostel B gate)"). If that makes the restaurant 🔴, every member sees a red strip naming the person ("Food would arrive after Riya's deadline…"); adding items still works. Everyone's screen updates within 2.5 s (polling `GET /api/carts/mine`). |
+| Squad rules (server-side) | ✅ Phase 4 | Checked by the backend (`services/cart_logic.py`), not just hidden in the UI, and covered by tests: only the **host** can lock, unlock, cancel and (Phase 6) place the order; everyone, host included, can change or remove **only their own items**; nothing changes once the cart is **locked**; locking and ordering are refused while the **restaurant is closed**. **Shared dishes:** only the person who added a dish can mark it shared and choose who splits it; they are always included. **Leaving:** removes your items and takes you out of every split; not allowed once the cart is locked or after you've marked your share paid; the host cancels instead. **Already in another cart?** Starting or joining asks "You already have a cart from X. Discard it and join Riya's squad?" (a member *leaves* their squad instead of discarding it). |
 | Bill split + manual pay | Phase 5 | |
 | Order + delivery animation, history | Phase 6 | |
 | Live Swiggy data (read-only) | Phase 6.5 | |
@@ -122,11 +139,12 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 |---|---|
 | Health | `GET /api/health` ✅ |
 | Campus | `GET /api/campus` ✅ · `GET /api/location/resolve?lat=&lng=` ✅ |
-| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` |
+| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` · mock only: `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
 | Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ |
-| Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` |
+| Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `GET …/preview` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` ✅ |
+| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `already_in_cart`) · 422 bad input. The UI shows `message`. |
 | Bill & pay | `GET …/bill` · `POST …/paid` · `POST …/members/{user_id}/received` |
-| Orders | `POST /api/carts/{code}/order` · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
+| Orders | `POST /api/carts/{code}/order` (rules checked ✅; answers 501 until Phase 6) · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
 
 ## 7. Settings (`backend/.env`)
 See `backend/.env.example`. Each setting is explained there. Defaults are safe:

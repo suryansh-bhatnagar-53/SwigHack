@@ -1,0 +1,107 @@
+// The squad/cart panel on wide screens (lg = 1024px+), beside the restaurant list and the menu.
+// A short summary of CartContext's cart; the full cart is on /cart.
+import { Link, useLocation } from "react-router";
+import { useAuth } from "../../context/AuthContext.jsx";
+import { useCart } from "../../context/CartContext.jsx";
+import { formatRupees } from "../../lib/format.js";
+import DeadlineBadge from "../discovery/DeadlineBadge.jsx";
+
+const PANEL = "rounded-2xl bg-white p-4 text-sm shadow-sm ring-1 ring-stone-200";
+
+export default function CartSidebar() {
+  const { user } = useAuth();
+  const { cart } = useCart();
+  const { pathname } = useLocation();
+
+  if (!user) {
+    return (
+      <div className={PANEL}>
+        <p className="font-bold">👥 Your squad & cart</p>
+        <p className="mt-1 text-stone-500">Log in to add dishes, start a group order or join your friends.</p>
+        <Link
+          to={`/login?next=${encodeURIComponent(pathname)}`}
+          className="mt-3 inline-block rounded-xl bg-brand-500 px-4 py-2 font-semibold text-white hover:bg-brand-600"
+        >
+          Log in
+        </Link>
+      </div>
+    );
+  }
+
+  if (!cart) {
+    return (
+      <div className={PANEL}>
+        <p className="font-bold">🛒 Your cart is empty</p>
+        <p className="mt-1 text-stone-500">Tap ADD on any dish, or join your squad with their code.</p>
+        <Link to="/squad" className="mt-2 inline-block font-semibold text-brand-600 hover:underline">
+          Join a squad →
+        </Link>
+      </div>
+    );
+  }
+
+  const r = cart.restaurant;
+  const owner = cart.group_deadline;
+
+  return (
+    <div className={PANEL}>
+      <div className="flex items-center gap-2">
+        <span className="text-2xl" aria-hidden="true">
+          {r.emoji}
+        </span>
+        <div className="min-w-0 flex-1">
+          <Link to={`/restaurant/${r.id}`} className="block truncate font-bold hover:underline">
+            {r.name}
+          </Link>
+          <p className="text-xs text-stone-500">
+            {cart.members.length > 1 ? `${cart.host_name}'s squad · ${cart.members.length} people` : "Solo cart"}
+            {cart.status === "locked" && " · 🔒 locked"}
+          </p>
+        </div>
+      </div>
+
+      {owner && (
+        <p className="mt-3 text-xs text-stone-600">
+          ⏰ By {owner.deadline.due_label} · set by {owner.name} ({owner.deadline.label})
+        </p>
+      )}
+      {r.is_open && <DeadlineBadge badge={r.badge} label={r.badge_label} className="mt-1" />}
+      {cart.warning && (
+        <p className="mt-2 rounded-lg bg-red-50 px-2 py-1.5 text-xs font-medium text-red-800" role="alert">
+          🔴 {cart.warning}
+        </p>
+      )}
+
+      <ul className="mt-3 space-y-1.5 border-t border-stone-100 pt-3">
+        {cart.items.length === 0 && <li className="text-stone-400">No dishes yet.</li>}
+        {cart.items.map((item) => (
+          <li key={item.id} className="flex gap-2">
+            <span className="min-w-0 flex-1">
+              <span className="block truncate">
+                {item.name} × {item.quantity}
+              </span>
+              <span className="block text-xs text-stone-500">
+                {item.is_mine ? "You" : item.added_by_name}
+                {item.is_shared && ` · split ${item.shared_with.length} ways`}
+              </span>
+            </span>
+            <span className="shrink-0 font-semibold">{formatRupees(item.line_total)}</span>
+          </li>
+        ))}
+      </ul>
+
+      <div className="mt-3 flex justify-between border-t border-stone-100 pt-3 font-bold">
+        <span>Item total</span>
+        <span>{formatRupees(cart.item_total)}</span>
+      </div>
+      <Link to="/cart" className="mt-3 block rounded-xl bg-brand-500 py-2 text-center font-semibold text-white hover:bg-brand-600">
+        Open cart
+      </Link>
+      {cart.status === "open" && cart.mode === "group" && (
+        <Link to="/squad" className="mt-2 block text-center text-xs font-semibold text-brand-600 hover:underline">
+          Invite code {cart.code}
+        </Link>
+      )}
+    </div>
+  );
+}

@@ -15,17 +15,7 @@ GATE_PARAMS = {**AT_HOSTEL, "need_by": "gate", "gate_spot": HOSTEL.id}
 NOT_A_HOSTEL = next(spot for spot in get_campus().spots if not spot.gate_closes)
 
 
-@pytest.fixture
-def frozen_clock(monkeypatch):
-    """Freeze REAL time at 3:00 PM so a test decides exactly how many minutes pass.
-
-    Then clock.start_demo_clock("20:30") works like DEMO_CLOCK=20:30 in .env:
-    the app clock shows 8:30 PM and moves when the test moves real time forward.
-    """
-    real = {"now": datetime(2026, 12, 18, 15, 0)}
-    monkeypatch.setattr(clock, "real_now", lambda: real["now"])
-    yield real
-    clock.start_demo_clock("")  # back to real time for the other tests
+# frozen_clock (freezes real time at 3:00 PM) lives in conftest.py; the cart tests use it too.
 
 
 def tonight_at(hhmm: str) -> datetime:

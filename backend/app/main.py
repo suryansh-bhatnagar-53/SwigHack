@@ -8,18 +8,24 @@ from contextlib import asynccontextmanager
 from fastapi import Depends, FastAPI, Request
 from fastapi.responses import JSONResponse, RedirectResponse
 
+from sqlmodel import Session
+
 from . import config
-from .db import create_db_and_tables
+from .db import create_db_and_tables, engine
 from .providers import get_provider
 from .providers.base import DataProvider
 from .routes import auth, carts, discovery, orders
 from .services import clock
 from .services.campus import get_campus
+from .services.demo_users import seed_demo_users
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     create_db_and_tables()  # runs once when the server starts
+    if config.DATA_MODE == "mock":  # the 3 demo users for the login page's demo buttons
+        with Session(engine) as session:
+            seed_demo_users(session)
     yield
 
 

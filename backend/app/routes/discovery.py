@@ -23,17 +23,9 @@ from fastapi import APIRouter, Depends, HTTPException, Query
 
 from ..providers import get_provider
 from ..providers.base import DataProvider
-from ..schemas import (
-    Campus,
-    Deadline,
-    MenuSection,
-    ResolvedLocation,
-    Restaurant,
-    RestaurantCard,
-    RestaurantDetail,
-    RestaurantList,
-)
-from ..services import campus, clock, geo, time_filter
+from ..schemas import Campus, MenuSection, ResolvedLocation, RestaurantDetail, RestaurantList
+from ..services import campus, clock, time_filter
+from ..services.cards import to_card
 
 router = APIRouter(prefix="/api", tags=["discovery"])
 
@@ -53,37 +45,6 @@ def deadline_or_422(need_by: Optional[str], gate_spot: Optional[str], by: Option
         return time_filter.deadline_for(need_by, gate_spot, by, now, campus.get_campus())
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from None
-
-
-def to_card(restaurant: Restaurant, lat: float, lng: float, now: datetime, deadline: Optional[Deadline]) -> RestaurantCard:
-    """Add the facts that depend on WHERE the user is, WHAT time it is and their deadline."""
-    straight = geo.haversine_km(lat, lng, restaurant.lat, restaurant.lng)
-    road = geo.road_km(straight)  # riders follow roads, so estimate the longer road distance
-    eta = geo.eta_minutes(restaurant.prep_minutes, road)
-    low, high = geo.eta_range(eta)
-    is_open = time_filter.is_open_at(restaurant.opens_at, restaurant.closes_at, now)
-    badge, badge_label = time_filter.deadline_badge(
-        is_open=is_open,
-        opens_at=restaurant.opens_at,
-        closes_at=restaurant.closes_at,
-        prep_minutes=restaurant.prep_minutes,
-        eta_high=high,
-        deadline=deadline,
-        now=now,
-    )
-    return RestaurantCard(
-        **restaurant.model_dump(),
-        distance_km=round(road, 1),
-        eta_minutes=eta,
-        eta_low=low,
-        eta_high=high,
-        eta_label=f"{low}–{high} min",
-        is_open=is_open,
-        opens_at_label=clock.format_hhmm(restaurant.opens_at),
-        closes_at_label=clock.format_hhmm(restaurant.closes_at),
-        badge=badge,
-        badge_label=badge_label,
-    )
 
 
 @router.get("/campus", response_model=Campus)

@@ -1,16 +1,16 @@
 // Home: restaurants near the chosen location, with filters, sorting and deadline badges.
 // Phones: one column, chip row + "Sort & filter" sheet. md (768px+): filters on the left.
-// lg (1024px+): squad/cart panel on the right (Phase 4).
+// lg (1024px+): squad/cart panel on the right (components/cart/CartSidebar.jsx).
 // The list is refetched every minute so badges and open/closed follow the server clock.
 import { useEffect, useMemo, useState } from "react";
 import { apiGet } from "../api/client.js";
+import CartSidebar from "../components/cart/CartSidebar.jsx";
 import DeadlineBar from "../components/discovery/DeadlineBar.jsx";
 import FilterPanel from "../components/discovery/FilterPanel.jsx";
 import RestaurantCard from "../components/discovery/RestaurantCard.jsx";
 import BottomSheet from "../components/ui/BottomSheet.jsx";
 import Chip from "../components/ui/Chip.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
-import PhasePlaceholder from "../components/ui/PhasePlaceholder.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { QUICK_FILTERS, SORT_OPTIONS, allCuisines, applyFilters, toggleQuickFilter } from "../lib/filters.js";
@@ -208,9 +208,7 @@ export default function HomePage() {
 
         <aside className="hidden lg:block">
           <div className="sticky top-20">
-            <PhasePlaceholder title="👥 Your squad & cart" phase={4}>
-              Start a group order from any menu. Members, their items and per-person totals will show here, live.
-            </PhasePlaceholder>
+            <CartSidebar />
           </div>
         </aside>
       </div>
