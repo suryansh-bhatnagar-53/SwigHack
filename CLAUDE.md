@@ -117,12 +117,14 @@ One branch per person, small PRs, `main` must always run.
    lock/unlock, leave, switch carts), squad deadline + 🔴 warning, polling, server-side permission tests
 5. ✅ Bill split + manual pay: real GST + Rounding line, exact split, I've paid / Received ✓ / Place anyway,
    bill frozen on lock (re-lock resets only changed shares), squad deadline on home/menu badges, tests
-6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
+Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the numbers stay as they were).
 6.5. Live Swiggy MCP, read-only (list real tools first; never invent names; mock fallback)
 6.7. AI Mediator v1: one LLM call → 2-3 suggested carts; host taps "Use this"
+6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 7. Responsive polish + demo seed/reset script
 
-Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6 + 6.5 · Mon 21 → 6.7 + 7 · Tue 22 AM → record + submit.
+Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6.5 + 6.7 · Mon 21 → 6 + 7 · Tue 22 AM → record + submit.
+(Phases 4-5 were finished on Fri 18, a day early.)
 If we slip, cut in this order: typed-address fallback → unlock/remove-member → extra sort options →
 mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase 6.5.
 
