@@ -154,13 +154,18 @@ One branch per person, small PRs, `main` must always run.
 Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the numbers stay as they were).
 6.5. ✅ Live Swiggy MCP, read-only: real tool list, allowlist, mapping, 5-min cache, live → recording → mock
    fallback, replay mode, data-source badge, tests
-6.7. 🔨 AI Mediator v1 + squad lobby: built 18 Dec (preferences, plan with checks + non-AI fallback,
-   "Use this", "Planned in", tests; Gemini added as a second provider, "Use this" re-checks the deadline,
-   planning stages). Real Gemini runs passed in mock and live mode (18 Dec); waiting for the team's manual check.
+6.7. ✅ AI Mediator v1 + squad lobby: preferences, plan with checks + non-AI fallback, "Use this"
+   (re-checks the deadline), "Planned in", planning stages, Claude or Gemini, tests. Real Gemini runs
+   passed in mock and live mode; approved after the team's manual check (18 Dec).
    Seen in real runs: the AI sometimes overshoots a member's budget; the checker drops those options
    (and retries once), so only valid ones are shown.
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
-7. Responsive polish + demo seed/reset script
+7. Responsive polish + demo seed/reset script. Phase 7 list (agreed 18 Dec; don't build before Phase 7):
+   - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
+   - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
+   - replace the browser's native confirm boxes with our own dialog
+   - one-command reset script + a seeded demo scenario
+   - UI redesign (the design comes from the team)
 
 Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6.5 + 6.7 · Mon 21 → 6 + 7 · Tue 22 AM → record + submit.
 (Phases 4-5 were finished on Fri 18, a day early.)
