@@ -79,8 +79,9 @@ class Idea:
 
 
 class Mediator(Protocol):
-    """What the planner needs from an AI (ai_mediator.ClaudeMediator, or a fake in tests)."""
+    """What the planner needs from an AI (ai_mediator's Claude/Gemini mediators, or a fake in tests)."""
 
+    model: str
     calls: int
     input_tokens: int
     output_tokens: int
@@ -144,7 +145,7 @@ def plan_order(
         for restaurant in provider.search_restaurants(word, lat, lng):
             found.setdefault(restaurant.id, restaurant)
     cards = [to_card(r, lat, lng, now, deadline) for r in found.values()]
-    in_time = [c for c in cards if c.is_open and c.badge in (None, "ok", "tight")]  # None = nobody set a deadline
+    in_time = [c for c in cards if makes_deadline(c)]
     candidates = []
     for card in sorted(in_time, key=relevance, reverse=True)[:MAX_MENUS]:
         stats["menus"] += 1
@@ -184,6 +185,7 @@ def plan_order(
     if mediator:
         cost = mediator.cost_usd()
         stats.update(
+            model=mediator.model,
             llm_calls=mediator.calls,
             tokens_in=mediator.input_tokens,
             tokens_out=mediator.output_tokens,
@@ -194,6 +196,12 @@ def plan_order(
 
 def ai_failed_note(error: MediatorError) -> str:
     return f"The AI couldn't help this time ({error}), so this plan was made without AI."
+
+
+def makes_deadline(card: RestaurantCard) -> bool:
+    """Open and 🟢/🟠 against the squad deadline (badge None = nobody set a deadline).
+    Planning keeps only these restaurants; "Use this" checks it again (routes/lobby.py)."""
+    return card.is_open and card.badge in (None, "ok", "tight")
 
 
 def relevance(card: RestaurantCard) -> tuple:

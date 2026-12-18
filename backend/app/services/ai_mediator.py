@@ -1,5 +1,7 @@
-"""AI Squad Mediator (Phase 6.7): the ONLY file that talks to an LLM (Claude, via the official
-`anthropic` SDK). squad_planner.py decides everything else and checks every answer.
+"""AI Squad Mediator (Phase 6.7): the ONLY file that talks to an LLM. AI_PROVIDER in backend/.env
+picks Claude (official `anthropic` SDK) or Gemini (Google's official `google-genai` SDK). Both
+get the same prompts and must answer in the same shapes; only `_ask` (one call) differs.
+squad_planner.py decides everything else and checks every answer.
 
 Two small calls per plan (three if the first options fail our checks):
     search_words  the squad's cravings -> at most 3 food search words
@@ -15,19 +17,26 @@ Safety rules (CLAUDE.md, decided 18 Dec):
 - The LLM never learns who people are: members are "m1", "m2"... (no names, no user ids).
 - Structured output: the reply must match a JSON schema (pydantic models below), so we never
   parse free text. Anything odd (refusal, cut off, wrong shape) -> MediatorError -> no AI.
+- Every call: 20 s timeout and 1 retry (config.AI_TIMEOUT_SECONDS / AI_RETRIES), then no AI.
 """
 import json
 from typing import Optional
 
 import anthropic
+import httpx2  # the HTTP library both SDKs use; Google's SDK lets its network errors through
+from google import genai
+from google.genai import errors as genai_errors
+from google.genai import types as genai_types
 from pydantic import BaseModel
 
 from .. import config
 from .squad_planner import MAX_DISHES_EACH, MAX_OPTIONS, MAX_QTY, MAX_SEARCHES, Candidate, Diner, Idea, MediatorError, food_budget
 
 MAX_DISHES_IN_PROMPT = 100  # per restaurant: keeps a run around 10k input tokens
-EFFORT = "low"  # short, well-specified tasks: less thinking = faster and cheaper
-# US$ per million tokens (input, output), from Anthropic's price list; unknown model -> cost "?".
+EFFORT = "low"  # Claude: short, well-specified tasks: less thinking = faster and cheaper
+THINKING_LEVEL = "low"  # Gemini's version of the same setting
+# Claude's US$ per million tokens (input, output), from Anthropic's price list; unknown model -> "?".
+# Gemini runs on Google's free tier, so its cost is 0 (see GeminiMediator.cost_usd).
 PRICES_PER_MILLION = {
     "claude-haiku-5-5": (0.10, 0.50),
     "claude-sonnet-5-5": (2.00, 10.00),
@@ -151,12 +160,13 @@ def plan_prompt(candidates: list[Candidate], diners: list[Diner], problems: list
 # --- The client ----------------------------------------------------------------------
 
 
-class ClaudeMediator:
-    """One per plan run: it counts that run's calls and tokens for the METRICS line."""
+class BaseMediator:
+    """One per plan run: it counts that run's calls and tokens for the METRICS line.
+    ClaudeMediator and GeminiMediator below only differ in how they send ONE question (`_ask`)."""
 
-    def __init__(self, client: Optional[anthropic.Anthropic] = None, model: str = config.AI_MODEL):
-        self.client = client or shared_client()
-        self.model = model
+    def __init__(self, client, model: Optional[str] = None):
+        self.client = client
+        self.model = model or config.AI_MODEL
         self.calls = 0
         self.input_tokens = 0
         self.output_tokens = 0
@@ -176,13 +186,25 @@ class ClaudeMediator:
         return ideas
 
     def cost_usd(self) -> Optional[float]:
+        raise NotImplementedError
+
+    def _ask(self, system: str, prompt: str, shape: type[BaseModel], max_tokens: int):
+        """One call -> an instance of `shape`. Every way it can go wrong becomes a MediatorError
+        with a plain reason (then the planner carries on without AI)."""
+        raise NotImplementedError
+
+
+class ClaudeMediator(BaseMediator):
+    def __init__(self, client: Optional[anthropic.Anthropic] = None, model: Optional[str] = None):
+        super().__init__(client or claude_client(), model)
+
+    def cost_usd(self) -> Optional[float]:
         prices = PRICES_PER_MILLION.get(self.model)
         if prices is None:
             return None
         return (self.input_tokens * prices[0] + self.output_tokens * prices[1]) / 1_000_000
 
     def _ask(self, system: str, prompt: str, shape: type[BaseModel], max_tokens: int):
-        """One call. Every way it can go wrong becomes a MediatorError with a plain reason."""
         self.calls += 1
         try:
             reply = self.client.messages.parse(
@@ -215,20 +237,96 @@ class ClaudeMediator:
         return reply.parsed_output
 
 
-_client: Optional[anthropic.Anthropic] = None
+# Gemini stops with one of these when its safety rules block the answer.
+GEMINI_DECLINED = {"SAFETY", "RECITATION", "BLOCKLIST", "PROHIBITED_CONTENT", "SPII", "LANGUAGE"}
 
 
-def shared_client() -> anthropic.Anthropic:
-    """One SDK client for the whole app (it keeps connections open between runs)."""
-    global _client
-    if _client is None:
-        _client = anthropic.Anthropic(
-            api_key=config.ANTHROPIC_API_KEY, timeout=config.AI_TIMEOUT_SECONDS, max_retries=1
+class GeminiMediator(BaseMediator):
+    def __init__(self, client: Optional[genai.Client] = None, model: Optional[str] = None):
+        super().__init__(client or gemini_client(), model)
+
+    def cost_usd(self) -> Optional[float]:
+        return 0.0  # Google's free tier doesn't charge (paid-tier prices are not tracked here)
+
+    def _ask(self, system: str, prompt: str, shape: type[BaseModel], max_tokens: int):
+        self.calls += 1
+        try:
+            reply = self.client.models.generate_content(
+                model=self.model,
+                contents=prompt,
+                config=genai_types.GenerateContentConfig(
+                    system_instruction=system,
+                    max_output_tokens=max_tokens,  # includes Gemini's thinking tokens
+                    response_mime_type="application/json",
+                    response_json_schema=shape.model_json_schema(),
+                    thinking_config=genai_types.ThinkingConfig(thinking_level=THINKING_LEVEL),
+                ),
+            )
+        except genai_errors.APIError as error:
+            raise MediatorError(gemini_error_reason(error)) from error
+        except httpx2.TransportError as error:  # no network, or the timeout (after the retry)
+            raise MediatorError("couldn't reach the AI") from error
+
+        usage = reply.usage_metadata
+        if usage:
+            self.input_tokens += usage.prompt_token_count or 0
+            # thinking tokens count (and are billed) as output, like Claude's
+            self.output_tokens += (usage.candidates_token_count or 0) + (usage.thoughts_token_count or 0)
+        if reply.prompt_feedback and reply.prompt_feedback.block_reason:
+            raise MediatorError("the AI declined")
+        finish = reply.candidates[0].finish_reason if reply.candidates else None
+        finish = getattr(finish, "value", finish)  # the SDK's enum -> plain text like "STOP"
+        if finish == "MAX_TOKENS":
+            raise MediatorError("the AI's answer was cut off")
+        if finish in GEMINI_DECLINED:
+            raise MediatorError("the AI declined")
+        if not reply.text:
+            raise MediatorError("the AI gave no answer")
+        try:
+            # We check the schema ourselves too: Gemini drops schema rules it doesn't support.
+            return shape.model_validate_json(reply.text)
+        except ValueError as error:
+            raise MediatorError("the AI's answer was in the wrong shape") from error
+
+
+def gemini_error_reason(error: genai_errors.APIError) -> str:
+    # Google answers a wrong key with 400 "API key not valid" (not 401), so check the words too.
+    if error.code in (401, 403) or "api key" in str(error.message or "").lower():
+        return "the AI key was refused"
+    if error.code == 429:  # too many requests, or the free tier's daily limit is used up
+        return "the AI is busy right now"
+    return f"the AI service answered with error {error.code}"
+
+
+# One SDK client per provider for the whole app (they keep connections open between runs).
+_clients: dict = {}
+
+
+def claude_client() -> anthropic.Anthropic:
+    if "anthropic" not in _clients:
+        _clients["anthropic"] = anthropic.Anthropic(
+            api_key=config.ANTHROPIC_API_KEY, timeout=config.AI_TIMEOUT_SECONDS, max_retries=config.AI_RETRIES
         )
-    return _client
+    return _clients["anthropic"]
 
 
-def get_mediator() -> Optional[ClaudeMediator]:
-    """FastAPI dependency: a fresh mediator per run, or None when no key is set (then the
-    planner runs the non-AI fallback, labelled as such). Tests replace this with a fake."""
-    return ClaudeMediator() if config.ai_available() else None
+def gemini_client() -> genai.Client:
+    if "gemini" not in _clients:
+        _clients["gemini"] = genai.Client(
+            api_key=config.GEMINI_API_KEY,
+            http_options=genai_types.HttpOptions(
+                timeout=int(config.AI_TIMEOUT_SECONDS * 1000),  # Google's SDK counts milliseconds
+                # "attempts" includes the first try; the SDK retries timeouts, 429 and 5xx answers
+                retry_options=genai_types.HttpRetryOptions(attempts=1 + config.AI_RETRIES),
+            ),
+        )
+    return _clients["gemini"]
+
+
+MEDIATORS = {"anthropic": ClaudeMediator, "gemini": GeminiMediator}
+
+
+def get_mediator() -> Optional[BaseMediator]:
+    """FastAPI dependency: a fresh mediator per run for AI_PROVIDER, or None when its key is
+    empty (then the planner runs the non-AI fallback, labelled as such). Tests replace this."""
+    return MEDIATORS[config.AI_PROVIDER]() if config.ai_available() else None

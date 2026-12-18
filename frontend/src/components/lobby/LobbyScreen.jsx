@@ -3,7 +3,7 @@
 // suggested carts. Updates by itself every 2.5 s (CartContext polls), like every cart screen.
 //
 // Phones: one column. lg (1024px+): the squad on the left, the plan on the right.
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useCart } from "../../context/CartContext.jsx";
 import InviteCard from "../cart/InviteCard.jsx";
 import SquadDeadline from "../cart/SquadDeadline.jsx";
@@ -99,6 +99,37 @@ function ReadyList({ cart }) {
   );
 }
 
+// What "Plan our order" does, in order. Planning is ONE request, so the browser can't know
+// exactly where the server is: it moves on every few seconds and waits on the last stage.
+// That's why earlier stages are only dimmed, never ticked ✓.
+const STAGES = ["Reading cravings…", "Finding restaurants…", "Checking budgets…"];
+const STAGE_MS = 2500;
+
+function PlanningStages() {
+  const [stage, setStage] = useState(0);
+  useEffect(() => {
+    const timer = setInterval(() => setStage((s) => Math.min(s + 1, STAGES.length - 1)), STAGE_MS);
+    return () => clearInterval(timer);
+  }, []);
+  return (
+    <ol className="mt-3 flex flex-col items-center gap-1 text-sm" role="status" aria-live="polite">
+      {STAGES.map((text, i) => (
+        <li
+          key={text}
+          className={i === stage ? "font-semibold text-brand-700" : i < stage ? "text-stone-400" : "text-stone-300"}
+        >
+          {i === stage && (
+            <span className="mr-1 inline-block animate-pulse" aria-hidden="true">
+              ⏳
+            </span>
+          )}
+          {text}
+        </li>
+      ))}
+    </ol>
+  );
+}
+
 function PlanPanel({ cart }) {
   const { planOrder } = useCart();
   const [busy, setBusy] = useState(false);
@@ -145,11 +176,7 @@ function PlanPanel({ cart }) {
               : `⏳ Waiting for ${cart.host_name} to plan the order. Fill in your preferences so you're included.`}
           </p>
         )}
-        {busy && (
-          <p className="mt-2 text-center text-sm text-stone-600" role="status">
-            Finding places that make the deadline{lobby.ai_available ? ", asking the AI" : ""} and checking every budget…
-          </p>
-        )}
+        {busy && <PlanningStages />}
         {error && (
           <p className="mt-2 rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
             {error}

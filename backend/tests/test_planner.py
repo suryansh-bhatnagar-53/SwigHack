@@ -7,9 +7,12 @@ from datetime import datetime, timedelta
 from types import SimpleNamespace
 
 import anthropic
-import httpx2  # the HTTP library the anthropic SDK uses (installed with it)
+import httpx2  # the HTTP library both AI SDKs use (installed with them)
 import pytest
+from google.genai import errors as genai_errors
+from google.genai import types as genai_types
 
+from app import config
 from app.providers.mock_provider import MockProvider
 from app.services import ai_mediator
 from app.services import squad_planner as planner
@@ -146,6 +149,7 @@ def test_an_ai_plan(fake_ai):
     assert result.planned_by == "ai" and result.note is None and len(result.options) == 1
     assert source.searches == ["momos"]
     assert result.stats["llm_calls"] == 2 and result.stats["retry"] == "no" and result.stats["valid"] == 1
+    assert result.stats["model"] == "fake-llm"  # the METRICS line names the model
 
 
 def test_at_most_3_searches_3_menus_and_3_ai_calls(fake_ai):
@@ -330,3 +334,95 @@ def test_every_ai_failure_becomes_a_plain_reason(problem, reason):
 
 def test_no_key_means_no_mediator():
     assert ai_mediator.get_mediator() is None  # conftest sets an empty key
+    assert config.AI_MODEL == "claude-haiku-5-5"  # AI_MODEL empty = the provider's default
+
+
+# --- The Gemini client wrapper (a fake google-genai client, real SDK reply types: no network) ---
+
+
+class FakeGemini:
+    def __init__(self, reply=None, error=None):
+        self.reply, self.error, self.sent = reply, error, []
+        self.models = self  # client.models.generate_content(...)
+
+    def generate_content(self, **request):
+        self.sent.append(request)
+        if self.error:
+            raise self.error
+        return self.reply
+
+
+def gemini_reply(text="", finish="STOP", blocked=None):
+    return genai_types.GenerateContentResponse(
+        candidates=[genai_types.Candidate(content=genai_types.Content(parts=[genai_types.Part(text=text)]), finish_reason=finish)]
+        if not blocked
+        else None,
+        prompt_feedback=genai_types.GenerateContentResponsePromptFeedback(block_reason=blocked) if blocked else None,
+        usage_metadata=genai_types.GenerateContentResponseUsageMetadata(
+            prompt_token_count=10_000, candidates_token_count=800, thoughts_token_count=200
+        ),
+    )
+
+
+def test_gemini_is_asked_for_schema_json_with_low_thinking():
+    dish = ai_mediator.PlannedDish(menu_item_id=VEG_MOMOS, qty=2)
+    answer = ai_mediator.PlanIdeas(
+        options=[ai_mediator.PlanIdea(restaurant_id=MOMO, members=[ai_mediator.MemberDishes(member="m1", dishes=[dish])], why="Momos")]
+    )
+    client = FakeGemini(gemini_reply(answer.model_dump_json()))
+    mediator = ai_mediator.GeminiMediator(client=client, model="gemini-3.5-flash-lite")
+    ideas = mediator.propose([candidate(MOMO)], squad(), [])
+
+    sent = client.sent[0]
+    settings = sent["config"]
+    assert sent["model"] == "gemini-3.5-flash-lite"
+    assert settings.system_instruction == ai_mediator.PLAN_SYSTEM
+    assert settings.response_mime_type == "application/json"
+    assert settings.response_json_schema == ai_mediator.PlanIdeas.model_json_schema()
+    assert settings.thinking_config.thinking_level == genai_types.ThinkingLevel.LOW
+    assert sent["contents"].startswith("<data>") and "Riya" not in sent["contents"]
+    assert ideas[0].restaurant_id == MOMO and ideas[0].dishes == {"m1": [(VEG_MOMOS, 2)]}
+    # thinking tokens count as output; the free tier costs nothing
+    assert (mediator.calls, mediator.input_tokens, mediator.output_tokens) == (1, 10_000, 1_000)
+    assert mediator.cost_usd() == 0.0
+
+
+def google_error(kind, code, message):
+    return kind(code, {"error": {"code": code, "message": message, "status": "X"}})
+
+
+@pytest.mark.parametrize(
+    "problem, reason",
+    [
+        ({"error": google_error(genai_errors.ClientError, 400, "API key not valid. Please pass a valid API key.")}, "key was refused"),
+        ({"error": google_error(genai_errors.ClientError, 429, "Resource has been exhausted")}, "busy"),
+        ({"error": google_error(genai_errors.ServerError, 503, "The model is overloaded")}, "error 503"),
+        ({"error": httpx2.ConnectTimeout("timed out")}, "couldn't reach"),
+        ({"reply": gemini_reply('{"words": "pizza"}')}, "wrong shape"),  # a string, not a list
+        ({"reply": gemini_reply("{not json")}, "wrong shape"),
+        ({"reply": gemini_reply('{"words": ["piz', finish="MAX_TOKENS")}, "cut off"),
+        ({"reply": gemini_reply(finish="SAFETY")}, "declined"),
+        ({"reply": gemini_reply(blocked="SAFETY")}, "declined"),
+        ({"reply": gemini_reply("")}, "no answer"),
+    ],
+)
+def test_every_gemini_failure_becomes_a_plain_reason(problem, reason):
+    mediator = ai_mediator.GeminiMediator(client=FakeGemini(**problem), model="gemini-3.5-flash-lite")
+    with pytest.raises(MediatorError, match=reason):
+        mediator.search_words(squad())
+
+
+def test_ai_provider_gemini_picks_gemini_with_a_timeout_and_one_retry(monkeypatch):
+    monkeypatch.setattr(config, "AI_PROVIDER", "gemini")
+    monkeypatch.setattr(config, "AI_MODEL", config.DEFAULT_AI_MODELS["gemini"])
+    assert ai_mediator.get_mediator() is None  # Gemini chosen but GEMINI_API_KEY empty -> fallback
+
+    made = {}
+    monkeypatch.setattr(config, "GEMINI_API_KEY", "test-key")
+    monkeypatch.setattr(ai_mediator, "_clients", {})
+    monkeypatch.setattr(ai_mediator.genai, "Client", lambda **settings: made.update(settings) or SimpleNamespace())
+    mediator = ai_mediator.get_mediator()
+    assert isinstance(mediator, ai_mediator.GeminiMediator) and mediator.model == "gemini-3.5-flash-lite"
+    assert made["api_key"] == "test-key"
+    assert made["http_options"].timeout == 20_000  # milliseconds
+    assert made["http_options"].retry_options.attempts == 2  # the first try + 1 retry

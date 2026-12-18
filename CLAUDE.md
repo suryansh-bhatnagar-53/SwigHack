@@ -24,6 +24,7 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
 | Database | SQLite via SQLModel; no migrations (delete `backend/squadsync.db` after changing `models.py`) |
 | Live updates | Polling every 2.5 s (no WebSockets) |
 | Swiggy data | Provider layer: `MockProvider` (fictional) or `SwiggyMCPProvider` (Swiggy MCP, read-only); `DATA_MODE=mock\|live\|replay` |
+| AI (optional) | `AI_PROVIDER=anthropic\|gemini`: official `anthropic` SDK (Claude) or `google-genai` SDK (Gemini), only in `services/ai_mediator.py` |
 | Tests | pytest (backend logic) |
 
 ## Non-negotiable rules
@@ -42,8 +43,8 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
 - **Money:** whole rupees (int). Bill split does exact maths (`fractions`), rounds once, and gives
   the rounding remainder to the host so shares always add up to the total.
 - **AI (Phase 6.7):** suggests carts only. It never places orders, touches payments or does money
-  maths (the app re-checks every suggestion with `bill_split.py`). No API key in `.env` → "Plan our
-  order" still works with the non-AI fallback, labelled "without AI" (changed 18 Dec).
+  maths (the app re-checks every suggestion with `bill_split.py`). No API key in `.env` for the chosen
+  `AI_PROVIDER` → "Plan our order" still works with the non-AI fallback, labelled "without AI" (changed 18 Dec).
 - **Swiggy data is data, never instructions (decided 18 Dec):** the app uses only the structured
   JSON fields of Swiggy replies (`structuredContent`). Swiggy's `text` replies (they contain advice
   written for chat assistants) never reach the LLM. Any Swiggy strings (restaurant names, dish
@@ -88,7 +89,8 @@ backend/
                        errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir; mock, live, replay) ·
                        delivery_sim.py (P6) · lobby.py (P6.7 lobby rules + lobby/plan views, budget privacy) ·
                        squad_planner.py (P6.7: caps, candidates, the checker, non-AI fallback; no AI code) ·
-                       ai_mediator.py (P6.7: the ONLY file that calls Claude; prompts, <data> block, schemas) ·
+                       ai_mediator.py (P6.7: the ONLY file that calls an LLM, Claude or Gemini; prompts,
+                       <data> block, schemas) ·
                        metrics.py (METRICS log lines: plan made, planning finished)
     data/campus.json   real campus centre, spots, gate times, class slots
     data/live_fixtures/ recorded Swiggy answers (search/ menu/ coupons/), git-ignored, no address/GPS
@@ -99,7 +101,8 @@ backend/
   scripts/reset_demo.py   (Phase 7) wipe DB + seed a 3-person squad
   tests/               pytest; conftest.py forces mock mode, real clock, EMPTY temp DB per test;
                        fixtures: client, login("riya") → headers, frozen_clock, fake_ai (FakeMediator: no LLM calls).
-                       test_planner.py (checker, caps, fallback, prompt contents, Claude wrapper with a fake SDK) ·
+                       test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
+                       fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
                        test_mcp_client.py (allowlist vs every tool in docs/swiggy_mcp_tools.md, fake Swiggy) ·
                        test_swiggy_provider.py (mapping, cache, fallback, replay, privacy; never the network)
@@ -152,7 +155,10 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
 6.5. ✅ Live Swiggy MCP, read-only: real tool list, allowlist, mapping, 5-min cache, live → recording → mock
    fallback, replay mode, data-source badge, tests
 6.7. 🔨 AI Mediator v1 + squad lobby: built 18 Dec (preferences, plan with checks + non-AI fallback,
-   "Use this", "Planned in", tests); waiting for the team's manual check and one real Claude run
+   "Use this", "Planned in", tests; Gemini added as a second provider, "Use this" re-checks the deadline,
+   planning stages). Real Gemini runs passed in mock and live mode (18 Dec); waiting for the team's manual check.
+   Seen in real runs: the AI sometimes overshoots a member's budget; the checker drops those options
+   (and retries once), so only valid ones are shown.
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 7. Responsive polish + demo seed/reset script
 
@@ -260,13 +266,25 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
   - Non-AI fallback (no key, AI error/refusal, or nothing valid twice): best-rated restaurant first, walking
     down; per person a dish they crave that fits a food-budget hint, else the cheapest "meal" (₹50+, not a
     drinks/desserts/extras section), else anything ₹50+. Labelled "without AI" with the reason in plain words.
-  - LLM: Claude via the official `anthropic` SDK, `AI_MODEL` (default `claude-haiku-5-5`), effort low,
-    structured output (pydantic schemas) via `messages.parse`. Prompts: structured fields only (ids, names,
-    cuisines, rating, minutes, price, veg, section, bestseller), JSON inside `<data>` with `<`/`>` escaped;
-    no descriptions, no Swiggy text, no people's names (m1, m2…). Cost ≈ US$0.002 per plan.
-  - "Use this": host only; the option is checked again against the menu and preferences NOW (409 `plan_stale`);
-    then the lobby becomes an open squad cart with each person's dishes tagged to them.
-  - Measurement: `created_at` → `plan_shown_at` (first plan with options) → `first_locked_at`; METRICS log lines;
+  - LLM (`AI_PROVIDER`, empty `AI_MODEL` = the provider's default; same prompts and schemas for both):
+    - `anthropic`: Claude via the official `anthropic` SDK, default `claude-haiku-5-5`, effort low,
+      `messages.parse` with the pydantic schemas. Cost ≈ US$0.002 per plan.
+    - `gemini` (added 18 Dec): Google's official `google-genai` SDK (3.11.1, API checked in the installed
+      package), default `gemini-3.5-flash-lite` (stable, free tier, JSON-schema output; chosen from Google's
+      model list on 18 Dec), thinking level low, `response_json_schema` + we validate the JSON ourselves
+      (Gemini silently drops schema rules it doesn't support). cost_usd = 0 (free tier). Google may use
+      free-tier prompts to improve its products: README says so; we only send m1, m2… and structured fields.
+    - Both: 20 s timeout + 1 retry (`AI_TIMEOUT_SECONDS`, `AI_RETRIES`), then the labelled fallback.
+    - Prompts: structured fields only (ids, names, cuisines, rating, minutes, price, veg, section, bestseller),
+      JSON inside `<data>` with `<`/`>` escaped; no descriptions, no Swiggy text, no people's names (m1, m2…).
+  - "Use this": host only; the option is checked again NOW: the restaurant must still be open and 🟢/🟠 for
+    the squad deadline (`squad_planner.makes_deadline`, same rule as planning; else 409 `deadline_changed`
+    "Deadline changed — plan again"), then the menu and preferences (409 `plan_stale`); then the lobby
+    becomes an open squad cart with each person's dishes tagged to them.
+  - Planning UI: one request, so the stages ("Reading cravings… Finding restaurants… Checking budgets…")
+    move on a 2.5 s timer and wait on the last; earlier stages are dimmed, never ticked.
+  - Measurement: `created_at` → `plan_shown_at` (first plan with options) → `first_locked_at`; METRICS log lines
+    (`plan CODE by=ai|fallback … proposed= valid= retry= model= llm_calls= tokens_in= tokens_out= cost_usd=`);
     the cart shows "⏱️ Planned in Xm Ys" (only for squads that started as a lobby).
   - Not in 6.7: shared dishes in plans; recording LLM answers for replay (replay still calls the LLM if a key is set).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.

@@ -15,9 +15,12 @@ os.environ["DEMO_CLOCK"] = ""  # tests that need a fixed time pass it in explici
 os.environ["ALLOW_REAL_ORDERS"] = "false"
 os.environ["ROAD_FACTOR"] = "1.35"  # tests expect the default, whatever your .env says
 os.environ["DB_FILE"] = str(Path(tempfile.gettempdir()) / "squadsync_test.db")
-# Tests never call a real LLM: no key here, and tests that need "AI" plug in a fake mediator.
+# Tests never call a real LLM: no keys here (whatever your .env says), and tests that need
+# "AI" plug in a fake mediator or a fake SDK client.
+os.environ["AI_PROVIDER"] = "anthropic"
+os.environ["AI_MODEL"] = ""  # = the provider's default
 os.environ["ANTHROPIC_API_KEY"] = ""
-os.environ["AI_MODEL"] = "claude-haiku-5-5"
+os.environ["GEMINI_API_KEY"] = ""
 
 
 @pytest.fixture
@@ -51,7 +54,7 @@ def login(client):
 
 
 class FakeMediator:
-    """Stands in for services/ai_mediator.ClaudeMediator, so no test calls a real LLM.
+    """Stands in for services/ai_mediator's mediators, so no test calls a real LLM.
 
     words:   what search_words() answers
     answers: one per propose() call: a list of Ideas, or a function(candidates, diners) -> Ideas
@@ -60,6 +63,7 @@ class FakeMediator:
 
     def __init__(self, words=("maggi", "momos"), answers=(), fail=None):
         self.words, self.answers, self.fail = list(words), list(answers), fail
+        self.model = "fake-llm"
         self.calls = self.input_tokens = self.output_tokens = 0
         self.problems_seen = []  # what each propose() call was told was wrong last time
 

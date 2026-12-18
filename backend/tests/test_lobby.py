@@ -199,6 +199,25 @@ def test_use_this_refuses_a_plan_that_no_longer_fits(client, lobby, with_ai):
     assert view(client, lobby.riya, lobby.code)["status"] == "lobby"
 
 
+def test_use_this_refuses_a_restaurant_that_is_now_red(client, lobby, with_ai, evening):
+    ready_two(client, lobby)
+    with_ai(momos_for_two)
+    assert plan(client, lobby).json()["lobby"]["plan"]["options"][0]["restaurant"]["badge"] is None  # no deadlines yet
+
+    # Arjun now needs it by 7:10 PM: Momo Lab can't make that -> 🔴
+    me = client.patch(f"/api/carts/{lobby.code}/me", json={"need_by": "custom", "by": "19:10"}, headers=lobby.arjun)
+    assert me.status_code == 200, me.text
+    late = use(client, lobby)
+    assert late.status_code == 409 and error_code(late) == "deadline_changed"
+    assert late.json()["detail"]["message"] == "Deadline changed — plan again"
+
+    # No deadline again, but it's 11:30 PM: Momo Lab (closes 11 PM) is closed -> 🔴 too
+    client.patch(f"/api/carts/{lobby.code}/me", json={}, headers=lobby.arjun)
+    evening["now"] += timedelta(hours=4, minutes=30)
+    assert error_code(use(client, lobby)) == "deadline_changed"
+    assert view(client, lobby.riya, lobby.code)["status"] == "lobby"  # nothing was added
+
+
 def test_preferences_and_plans_only_in_a_lobby(client, lobby, with_ai):
     ready_two(client, lobby)
     with_ai(momos_for_two)

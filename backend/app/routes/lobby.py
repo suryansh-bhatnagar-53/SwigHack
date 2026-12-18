@@ -7,8 +7,10 @@ part), and the frontend polls GET /api/carts/mine as for any cart.
                                         to the HOST's spot for everyone (the lobby screen says so).
     PATCH /api/carts/{code}/prefs       my budget (₹, fees included), veg/non-veg, cravings
     POST  /api/carts/{code}/plan        host: make 1-3 options (AI, or the non-AI fallback)
-    POST  /api/carts/{code}/plan/use    host: {option} -> the lobby becomes an open squad cart,
-                                        each member's dishes added and tagged to them
+    POST  /api/carts/{code}/plan/use    host: {option} -> checked again (409 deadline_changed if the
+                                        restaurant is now 🔴, 409 plan_stale if dishes/budgets fail),
+                                        then the lobby becomes an open squad cart, each member's
+                                        dishes added and tagged to them
 
 Joining, leaving, deadlines and cancelling work exactly as for any squad (routes/carts.py).
 After "Use this" it's a normal cart: members edit their items, then lock -> bill -> pay.
@@ -26,7 +28,8 @@ from ..providers.base import DataProvider
 from ..schemas import CartView, CreateLobbyRequest, PrefsRequest, UsePlanRequest
 from ..services import cart_logic as rules
 from ..services import clock, lobby, metrics, squad_planner
-from ..services.ai_mediator import ClaudeMediator, get_mediator
+from ..services.ai_mediator import BaseMediator, get_mediator
+from ..services.cards import to_card
 from ..services.errors import api_error
 from .auth import get_current_user
 
@@ -88,7 +91,7 @@ def plan_our_order(
     user: User = Depends(get_current_user),
     session: Session = Depends(get_session),
     provider: DataProvider = Depends(get_provider),
-    mediator: Optional[ClaudeMediator] = Depends(get_mediator),
+    mediator: Optional[BaseMediator] = Depends(get_mediator),
 ):
     cart = rules.get_cart(session, code)
     me = rules.require_member(session, cart, user)
@@ -134,16 +137,23 @@ def use_plan(
     if problem:
         raise problem
 
-    # Check the option again: dishes may have sold out, or someone changed their budget or left.
-    members = rules.members_of(session, cart)
-    diners, people = lobby.diners_of(members, rules.names_of(session, {m.user_id for m in members}))
     option = lobby.stored_plan(cart)["options"][body.option]
-    checked, problems = squad_planner.recheck_option(provider, option, diners, people, cart.host_id)
-    if checked is None:
-        raise api_error(409, "plan_stale", f"This option doesn't work any more ({problems[0]}). Plan the order again.")
     restaurant = provider.get_restaurant(option["restaurant"]["id"])
     if restaurant is None:
         raise api_error(404, "restaurant_gone", "That restaurant isn't available any more. Plan the order again.")
+
+    # Check the option again. Time has passed since planning, or someone changed their deadline:
+    # the restaurant must still be open and 🟢/🟠 for the squad deadline (the same rule as planning).
+    now = clock.now()
+    group, members = rules.squad_group(session, cart, now)
+    card = to_card(restaurant, cart.delivery_lat, cart.delivery_lng, now, group[1] if group else None)
+    if not squad_planner.makes_deadline(card):
+        raise api_error(409, "deadline_changed", "Deadline changed — plan again")
+    # Dishes may have sold out, or someone changed their budget or left.
+    diners, people = lobby.diners_of(members, rules.names_of(session, {m.user_id for m in members}))
+    checked, problems = squad_planner.recheck_option(provider, option, diners, people, cart.host_id)
+    if checked is None:
+        raise api_error(409, "plan_stale", f"This option doesn't work any more ({problems[0]}). Plan the order again.")
 
     cart.restaurant_id = restaurant.id
     cart.restaurant_name = restaurant.name
