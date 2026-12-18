@@ -29,7 +29,7 @@ export default function LiveOrderBar({ aboveCartBar }) {
       {/* Tablets and wider: one line under the top bar */}
       <Link
         to={to}
-        className="mx-auto mt-3 hidden w-[calc(100%-2rem)] max-w-6xl items-center justify-between gap-3 rounded-xl bg-stone-900 px-4 py-2 text-sm text-white hover:bg-stone-800 md:flex"
+        className="mx-auto mt-3 hidden w-[calc(100%-4rem)] max-w-[1216px] items-center justify-between gap-3 rounded-xl bg-stone-900 px-4 py-2 text-sm text-white hover:bg-stone-800 md:flex"
       >
         <span className="min-w-0 truncate">
           🛵 <strong>Order on the way</strong> · {liveOrder.restaurant_name} · {liveOrder.stage_label}

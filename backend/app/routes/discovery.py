@@ -1,14 +1,17 @@
 """Campus + restaurant discovery routes (Phase 2) with deadline badges (Phase 3). Owner: Person B.
 
     GET /api/campus                  campus spots, hostel gate times, class slots
-    GET /api/location/resolve        GPS reading -> delivery location (with outside-campus fallback)
+    GET /api/location/resolve        GPS reading -> delivery location (any city; a campus spot if at one)
     GET /api/restaurants             restaurants near a location: distance, ETA, open/closed, badge
     GET /api/restaurants/{id}        one restaurant + its menu grouped into sections
+    GET /api/categories              food categories ("What's on your mind?"), our own data
+    GET /api/restaurants?category=ID only the restaurants in that category (category page)
 
 Deadline ("need by") query parameters, on both restaurant routes:
     need_by=gate&gate_spot=girls-hostel-b    that hostel's gate closing time
     need_by=class                            the next class (minus a few minutes)
     need_by=custom&by=21:30                  a time the user picked
+    need_by=custom&by=21:00&label=Curfew     a time the user SAVED under a name (frontend, localStorage)
 All time maths happens here with clock.now(). The frontend refetches every 60 s, so badges
 and open/closed stay correct on a page left open while the clock moves toward gate time.
 
@@ -20,6 +23,10 @@ If the code is wrong or I'm not in that squad, it quietly falls back to my own d
 Data source (Phase 6.5): every answer says data_source = "live" | "replay" | "mock", the least-live
 source among what's on the page, for the "Live Swiggy data" / "Replay" / "Mock data" badge.
 
+Any city (UI Step 3): hostel gate and class deadlines only apply near campus; far from it they are
+ignored (the picker offers only a custom time there). area_note explains what the data means far
+from campus: mock restaurants moved to the pin, no mock restaurants, or replayed campus answers.
+
 Rule: restaurant data comes only from the provider (Depends(get_provider)), never from JSON files.
 Filtering and sorting happen in the browser (frontend/src/lib/filters.js): the list is small,
 and chips should react instantly.
@@ -30,12 +37,14 @@ from typing import Literal, Optional
 from fastapi import APIRouter, Depends, HTTPException, Query
 from sqlmodel import Session
 
+from .. import config
 from ..db import get_session
 from ..models import User
 from ..providers import get_provider
 from ..providers.base import DataProvider
 from ..schemas import (
     Campus,
+    Category,
     Deadline,
     MenuItem,
     MenuSection,
@@ -44,8 +53,8 @@ from ..schemas import (
     RestaurantList,
     SquadDeadlineInfo,
 )
-from ..services import campus, cart_logic, clock, time_filter
-from ..services.cards import to_card
+from ..services import campus, cart_logic, categories, clock, time_filter
+from ..services.cards import make_card, make_cards
 from .auth import optional_user
 
 router = APIRouter(prefix="/api", tags=["discovery"])
@@ -61,14 +70,41 @@ LNG = Query(..., ge=-180, le=180, description="Delivery longitude")
 NEED_BY = Query(None, description="Deadline kind: gate, class or custom (leave out for no deadline)")
 GATE_SPOT = Query(None, description="Hostel spot id, for need_by=gate")
 BY = Query(None, description="Time like 21:30, for need_by=custom")
+LABEL = Query(None, max_length=30, description="need_by=custom: the saved time's name, e.g. Hostel curfew")
 SQUAD = Query(None, description="My squad's code: badges then use the squad's earliest deadline")
+CATEGORY = Query(None, description="Food category id (GET /api/categories): only restaurants in it")
 
 
-def deadline_or_422(need_by: Optional[str], gate_spot: Optional[str], by: Optional[str], now: datetime):
+def deadline_or_422(
+    need_by: Optional[str],
+    gate_spot: Optional[str],
+    by: Optional[str],
+    now: datetime,
+    lat: float,
+    lng: float,
+    label: Optional[str] = None,
+):
+    if need_by in ("gate", "class") and not campus.is_near_campus(lat, lng):
+        return None  # campus deadlines mean nothing far from campus; only a custom time does
     try:
-        return time_filter.deadline_for(need_by, gate_spot, by, now, campus.get_campus())
+        return time_filter.deadline_for(need_by, gate_spot, by, now, campus.get_campus(), label)
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from None
+
+
+def area_note(source: str, lat: float, lng: float, shown: int) -> Optional[str]:
+    """A banner line when the pin is far from campus, so nobody mistakes what they see. None near campus."""
+    if campus.is_near_campus(lat, lng):
+        return None
+    if source == "mock":
+        if config.MOCK_FOLLOWS_LOCATION:
+            return "Demo restaurants (fictional) near your pin."
+        return None if shown else "No demo restaurants here: use live mode."
+    if source == "replay":
+        return ("Replay: these Swiggy answers were recorded near campus, so distances and times "
+                "are for campus, not your pin.")
+    return ("Live Swiggy restaurants near your pin. Menus load for the saved Swiggy address "
+            "(near campus), so a few may not open.")
 
 
 def page_source(sources: list[str], fallback: str) -> str:
@@ -112,6 +148,11 @@ def resolve_location(lat: float = LAT, lng: float = LNG):
     return campus.resolve_gps(lat, lng)
 
 
+@router.get("/categories", response_model=list[Category])
+def list_categories():
+    return categories.all_categories()
+
+
 @router.get("/restaurants", response_model=RestaurantList)
 def list_restaurants(
     lat: float = LAT,
@@ -119,20 +160,29 @@ def list_restaurants(
     need_by: Optional[Literal["gate", "class", "custom"]] = NEED_BY,
     gate_spot: Optional[str] = GATE_SPOT,
     by: Optional[str] = BY,
+    label: Optional[str] = LABEL,
     squad: Optional[str] = SQUAD,
+    category: Optional[str] = CATEGORY,
     provider: DataProvider = Depends(get_provider),
     user: Optional[User] = Depends(optional_user),
     session: Session = Depends(get_session),
 ):
     now = clock.now()  # one timestamp for the whole list, so every card agrees
-    deadline, squad_info = pick_deadline(session, user, squad, deadline_or_422(need_by, gate_spot, by, now), now)
+    deadline, squad_info = pick_deadline(session, user, squad, deadline_or_422(need_by, gate_spot, by, now, lat, lng, label), now)
     restaurants = provider.list_restaurants(lat, lng)
+    if category is not None:
+        chosen = categories.find(category)
+        if chosen is None:
+            raise HTTPException(status_code=404, detail="We don't have that food category.")
+        restaurants = [r for r in restaurants if categories.matches(chosen, r)]
+    source = page_source([r.data_source for r in restaurants], provider.name)
     return RestaurantList(
         now_label=clock.format_time(now),
         deadline=deadline,
         squad_deadline=squad_info,
-        restaurants=[to_card(r, lat, lng, now, deadline) for r in restaurants],
-        data_source=page_source([r.data_source for r in restaurants], provider.name),
+        restaurants=make_cards(restaurants, lat, lng, now, deadline),
+        data_source=source,
+        area_note=area_note(source, lat, lng, len(restaurants)),
     )
 
 
@@ -144,25 +194,28 @@ def restaurant_detail(
     need_by: Optional[Literal["gate", "class", "custom"]] = NEED_BY,
     gate_spot: Optional[str] = GATE_SPOT,
     by: Optional[str] = BY,
+    label: Optional[str] = LABEL,
     squad: Optional[str] = SQUAD,
     provider: DataProvider = Depends(get_provider),
     user: Optional[User] = Depends(optional_user),
     session: Session = Depends(get_session),
 ):
     now = clock.now()
-    deadline, squad_info = pick_deadline(session, user, squad, deadline_or_422(need_by, gate_spot, by, now), now)
-    restaurant = provider.get_restaurant(restaurant_id)
+    deadline, squad_info = pick_deadline(session, user, squad, deadline_or_422(need_by, gate_spot, by, now, lat, lng, label), now)
+    restaurant = provider.get_restaurant(restaurant_id, lat, lng)
     if restaurant is None:
         raise HTTPException(status_code=404, detail="We couldn't find that restaurant.")
 
     items = provider.get_menu(restaurant_id)
     extras = provider.get_menu_extras(restaurant_id)
+    source = page_source([restaurant.data_source] + [item.data_source for item in items], provider.name)
     return RestaurantDetail(
         now_label=clock.format_time(now),
         deadline=deadline,
         squad_deadline=squad_info,
-        restaurant=to_card(restaurant, lat, lng, now, deadline),
+        restaurant=make_card(restaurant, lat, lng, now, deadline),
         sections=menu_sections(items, extras.more_per_section),
         coupons=extras.coupons,
-        data_source=page_source([restaurant.data_source] + [item.data_source for item in items], provider.name),
+        data_source=source,
+        area_note=area_note(source, lat, lng, 1),
     )

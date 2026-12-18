@@ -4,6 +4,8 @@
 backend/.swiggy_tokens.json
 # Real Swiggy responses recorded for DATA_MODE=replay (Phase 6.5): private, never commit
 backend/app/data/live_fixtures/
+# How many TomTom calls were made today (for the daily cap); local bookkeeping only
+backend/.tomtom_usage.json
 
 # Python
 .venv/

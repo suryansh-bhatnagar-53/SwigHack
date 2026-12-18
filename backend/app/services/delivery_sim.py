@@ -121,6 +121,8 @@ def deadline_note(
         before, missed = f"{whose} gate closes", f"{whose} gate"
     elif kind == "class":
         before = missed = f"{whose} {label} deadline"  # label: "11:00 AM class"
+    elif label and label not in ("Own time", "Your time"):
+        before = missed = f"{whose} {label}"  # a saved time: "Arjun's Hostel curfew"
     else:
         before = missed = f"{whose} own deadline"
     if spare > 0:

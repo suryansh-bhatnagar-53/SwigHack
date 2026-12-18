@@ -8,26 +8,15 @@ Usage (from backend/):
 Then restart the backend. Check the result with:  .venv\\Scripts\\python -m pytest -q
 """
 import json
-import math
 import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # so "app" imports from backend/
+from app.services.geo import shift_point as shift  # noqa: E402  (the same maths the mock provider uses)
 
 APP_DIR = Path(__file__).resolve().parent.parent / "app"
 CAMPUS_FILE = APP_DIR / "data" / "campus.json"
 RESTAURANTS_FILE = APP_DIR / "mock_data" / "restaurants.json"
-
-
-def shift(lat: float, lng: float, old_centre: tuple, new_centre: tuple) -> tuple:
-    """Move one point so it sits the same km north/south and east/west of the new centre."""
-    old_lat, old_lng = old_centre
-    new_lat, new_lng = new_centre
-    # A degree of latitude is ~111 km everywhere, so north/south offsets copy across as-is.
-    moved_lat = new_lat + (lat - old_lat)
-    # A degree of longitude gets shorter as you move away from the equator, so
-    # rescale the east/west offset to keep the same distance in km.
-    scale = math.cos(math.radians(old_lat)) / math.cos(math.radians(new_lat))
-    moved_lng = new_lng + (lng - old_lng) * scale
-    return round(moved_lat, 6), round(moved_lng, 6)
 
 
 def _read(path: Path):

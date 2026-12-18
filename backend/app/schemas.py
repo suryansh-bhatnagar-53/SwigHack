@@ -88,6 +88,23 @@ class Deadline(BaseModel):
     message: str  # ready to show: "42 min left", "Girls Hostel B gate closed at 9:00 PM"
 
 
+class EtaBreakdown(BaseModel):
+    """UI Step 4, mock restaurants only: where the delivery minutes come from.
+    cooking + ride + traffic + handover = total (eta_minutes). Deadlines, badges and the delivery
+    sim use planned (eta_high, the slow end of the window), which is always a bit more."""
+
+    cooking_min: int  # the restaurant's prep time
+    ride_min: int  # road distance at city speed, rounded up
+    traffic_min: int = 0  # extra minutes from live traffic (TomTom, Step 5); 0 when not live
+    live_traffic: bool = False  # True: traffic_min is TomTom's live delay; False: our estimate only
+    handover_min: int  # parking, finding the gate, handing over
+    total_min: int  # the sum of the parts = eta_minutes
+    planned_min: int  # eta_high: the number deadlines use
+    label: str  # "🍳 ~15 min cooking + 🛵 ~12 min ride (+3 min traffic) + 5 min handover"
+    traffic_label: str  # "Live traffic (TomTom)" | "Estimate (no live traffic)"
+    total_label: str  # "≈ 32 min. Deadlines use 35 min, the slow end of 30–35 min."
+
+
 class RestaurantCard(Restaurant):
     """A restaurant plus facts the backend works out for the user's location and the current time."""
 
@@ -98,11 +115,24 @@ class RestaurantCard(Restaurant):
     eta_low: int  # window shown to users, e.g. 25-30
     eta_high: int
     eta_label: str  # "25–30 min"
+    eta_breakdown: Optional[EtaBreakdown] = None  # mock only; None = Swiggy's own estimate
     is_open: bool  # open right now (mock: opening hours + app clock; live: Swiggy says so)
     opens_at_label: Optional[str] = None  # "6:30 AM"; None when the provider has no opening hours
     closes_at_label: Optional[str] = None  # "11:00 PM"
     badge: Optional[str] = None  # "ok" | "tight" | "late"; None when no deadline is set
-    badge_label: Optional[str] = None  # "🟢 Arrives by 8:45 PM · 15 min spare"
+    badge_label: Optional[str] = None  # "Arrives by 8:45 PM · 15 min spare"
+    category_id: Optional[str] = None  # its main food category (services/categories.py), for photos
+
+
+class Category(BaseModel):
+    """A food category (app/data/categories.json, our own data): "What's on your mind?"."""
+
+    id: str
+    name: str
+    tagline: str
+    image: str  # one of our mock dish photos, e.g. "/images/dishes/m-cc-1.jpg"
+    cuisines: list[str]  # a restaurant with any of these cuisines belongs here
+    keywords: list[str]  # ... or with any of these words in its name (lower case)
 
 
 class SquadDeadlineInfo(BaseModel):
@@ -120,6 +150,7 @@ class RestaurantList(BaseModel):
     squad_deadline: Optional[SquadDeadlineInfo] = None  # Phase 5: "Squad deadline · Kabir's"
     restaurants: list[RestaurantCard]
     data_source: str  # "live" | "replay" | "mock": the least-live source on this page (badge)
+    area_note: Optional[str] = None  # UI Step 3: e.g. "Demo restaurants (fictional) near your pin"
 
 
 class MenuSection(BaseModel):
@@ -136,6 +167,7 @@ class RestaurantDetail(BaseModel):
     sections: list[MenuSection]  # only non-empty sections, in menu order
     coupons: Optional[CouponSummary] = None  # live/replay only
     data_source: str  # "live" | "replay" | "mock" (badge)
+    area_note: Optional[str] = None  # UI Step 3: banner when the pin is far from campus
 
 
 # --- Our campus (app/data/campus.json): the same in mock and live mode -------
@@ -159,7 +191,7 @@ class Campus(BaseModel):
     name: str
     is_placeholder_location: bool  # True until scripts/move_campus.py sets the real centre
     centre: LatLng
-    outside_campus_km: float  # GPS farther than this from the centre -> use the default spot
+    outside_campus_km: float  # farther than this from the centre = off campus: no gate/class deadlines
     nearby_spot_m: int  # GPS this close to a spot -> treat it as that spot
     default_spot_id: str
     minutes_before_class: int  # "Before class" deadlines want food this many minutes early
@@ -176,9 +208,36 @@ class ResolvedLocation(BaseModel):
     label: str  # shown as "Delivering to: <label>"
     lat: float
     lng: float
-    spot_id: Optional[str] = None  # set when the GPS point is at (or defaulted to) a campus spot
-    source: str  # "gps" | "campus_default"
-    note: Optional[str] = None  # friendly explanation, e.g. why we used the default spot
+    spot_id: Optional[str] = None  # set when the GPS point is at a campus spot
+    source: str  # "gps"
+    near_campus: bool = True  # False: far from campus, so only a custom deadline time applies
+    note: Optional[str] = None  # friendly explanation, e.g. "Looks like you're at Sai Hostel"
+
+
+class GeoPlace(BaseModel):
+    """One address-search suggestion (TomTom, via services/tomtom.py)."""
+
+    label: str  # place name, or the address when it's just an address
+    detail: str = ""  # the address under a place name
+    lat: float
+    lng: float
+
+
+class GeoSearchAnswer(BaseModel):
+    """GET /api/geo/search: suggestions as you type, or why there are none."""
+
+    available: bool  # False = no key / daily limit / TomTom error: "Address search unavailable"
+    message: Optional[str] = None
+    results: list[GeoPlace] = []
+
+
+class PinLabel(BaseModel):
+    """GET /api/geo/reverse: what to call a pin on the map."""
+
+    label: str  # campus spot name, TomTom's address, or "Pinned location (30.2688, 77.9931)"
+    spot_id: Optional[str] = None  # set when the pin is within nearby_spot_m of a campus spot
+    source: Literal["spot", "tomtom", "fallback"]
+    message: Optional[str] = None  # why it's a fallback
 
 
 # --- Login (Phase 4) ---------------------------------------------------------
@@ -230,6 +289,7 @@ class NeedByChoice(BaseModel):
     need_by: Optional[Literal["gate", "class", "custom"]] = None  # None = no deadline
     gate_spot: Optional[str] = None  # hostel spot id, for "gate"
     by: Optional[str] = None  # "21:30", for "custom"
+    label: Optional[str] = Field(None, max_length=30)  # custom: the saved time's name ("Hostel curfew")
 
 
 class CreateCartRequest(NeedByChoice):
@@ -240,6 +300,26 @@ class CreateCartRequest(NeedByChoice):
     delivery_lat: float = Field(ge=-90, le=90)
     delivery_lng: float = Field(ge=-180, le=180)
     replace_current: bool = False  # True = the user confirmed "discard / leave my current cart first"
+
+
+class SetDeliveryRequest(BaseModel):
+    """Host: where the squad's food goes (lobby or open cart). A campus spot id wins over the
+    label/coordinates (the server uses the spot's own name and position)."""
+
+    delivery_label: str = Field(min_length=1, max_length=80)
+    delivery_spot_id: Optional[str] = None
+    delivery_lat: float = Field(ge=-90, le=90)
+    delivery_lng: float = Field(ge=-180, le=180)
+
+
+class DeliveryHint(BaseModel):
+    """A gentle suggestion for a mixed-hostel squad: deliver to a shared spot (never forced)."""
+
+    message: str  # "Your squad lives in different hostels. Deliver to Main Gate so everyone can collect?"
+    spot_id: str  # "main-gate"
+    label: str  # "Main Gate"
+    lat: float
+    lng: float
 
 
 class JoinCartRequest(NeedByChoice):
@@ -265,8 +345,18 @@ class PrefsRequest(BaseModel):
     cravings: str = Field("", max_length=100)
 
 
+class ChooseRestaurantRequest(BaseModel):
+    """C2, "Pick food ourselves": the host picks the restaurant; everyone adds their own dishes."""
+
+    restaurant_id: str = Field(min_length=1, max_length=80)
+
+
 class UsePlanRequest(BaseModel):
     option: int = Field(ge=0, le=2)  # which option card the host tapped
+
+
+class VoteRequest(BaseModel):
+    option: Optional[int] = Field(default=None, ge=0, le=2)  # the option I want; None = take my vote back
 
 
 class AddItemRequest(BaseModel):
@@ -335,6 +425,7 @@ class MyCartRights(BaseModel):
     order_blocked_reason: Optional[str] = None
     can_mark_paid: bool = False  # member: the bill is frozen and I owe something I haven't marked
     can_mark_received: bool = False  # host: the bill is frozen, so the checklist works
+    can_change_delivery: bool = False  # host, lobby or open cart: change the squad's delivery spot
 
 
 # --- The bill (Phase 5) --------------------------------------------------------
@@ -405,12 +496,18 @@ class PlanOption(BaseModel):
     people: list[PlanMemberLine]  # host first
     total: int
     why: str  # one line: AI-written, or our own sentence for the fallback
+    updated_note: Optional[str] = None  # "Updated for Riya's change": refreshed without AI (C1)
+    votes: list[str] = []  # who tapped "I want this" ("you" for me), in member order
+    my_vote: bool = False
+    most_wanted: bool = False  # the most votes (a tie: none of them)
 
 
 class PlanView(BaseModel):
     planned_by: str  # "ai" | "fallback"
     note: Optional[str] = None  # why it was planned without AI, in plain words
     message: Optional[str] = None  # when there are no options: why not
+    dropped: list[str] = []  # options removed by an update, with the reason ("Momo Lab can't make...")
+    asked_by: Optional[str] = None  # a member (not the host) asked for this plan: their name, or "you"
     options: list[PlanOption]
 
 
@@ -432,6 +529,10 @@ class CartView(BaseModel):
     now_label: str
     restaurant: Optional[RestaurantCard] = None  # None in a lobby; its badge races the squad's earliest deadline
     delivery_label: str
+    delivery_spot_id: Optional[str] = None
+    delivery_lat: Optional[float] = None  # where the map picker starts when the host changes the spot
+    delivery_lng: Optional[float] = None
+    delivery_hint: Optional[DeliveryHint] = None  # mixed-hostel squad: "Deliver to Main Gate?"
     host_name: str
     members: list[CartMemberView]  # host first
     items: list[CartItemView]
@@ -445,6 +546,9 @@ class CartView(BaseModel):
     me: MyCartRights
     lobby: Optional[LobbyView] = None  # only while status == "lobby"
     planned_in_label: Optional[str] = None  # "Planned in 3m 15s": lobby started -> first lock
+    # C2: MY budget from the lobby (only ever sent to me) and a private warning when my share is over it
+    my_budget: Optional[int] = None
+    budget_note: Optional[str] = None  # "Your share is ₹212, over your ₹180 budget."
 
 
 class MyCart(BaseModel):
@@ -534,6 +638,7 @@ class OrderView(BaseModel):
     progress: float  # 0..1: where the rider is between the restaurant (0) and the door (1)
     minutes_left: int  # simulated minutes to the door; 0 once delivered
     eta_label: str  # "12 min" / "Delivered"
+    eta_breakdown: Optional[EtaBreakdown] = None  # frozen at ordering; None = Swiggy's estimate
     arrive_label: str  # "8:47 PM": when it reaches the door (or reached it)
     delivered: bool
     deadline_note: Optional[str] = None  # "13 min before Arjun's gate closes (9:00 PM)"; None = no deadline
@@ -572,3 +677,67 @@ class LiveOrder(BaseModel):
 
 
 MyCart.model_rebuild()  # MyCart (above) names LiveOrder before it is defined
+
+
+# --- Apka AI (C3): the chat and its carts ------------------------------------------------
+
+
+class AssistantBrief(BaseModel):
+    """What the person wants, filled in during the chat (services/apka_ai.py cleans it)."""
+
+    who: Optional[Literal["me", "squad"]] = None
+    veg: Optional[bool] = None
+    mood: str = ""
+    food: str = ""
+    budget: Optional[int] = None  # whole rupees, fees + GST included: the most they'll pay
+    by: Optional[str] = None  # "21:30"
+    no_deadline: bool = False
+
+
+class ChatMessage(BaseModel):
+    role: Literal["user", "assistant"]
+    text: str = Field(max_length=600)
+
+
+class ChatRequest(BaseModel):
+    messages: list[ChatMessage] = Field(max_length=40)  # the page keeps the chat; newest last
+    brief: AssistantBrief = AssistantBrief()
+
+
+class ChatReply(BaseModel):
+    reply: str
+    brief: AssistantBrief
+    ready: bool  # the brief is complete: the page asks for carts (me) or starts a squad (squad)
+    by_ai: bool
+    note: Optional[str] = None  # why this answer came without AI
+
+
+class AssistantCartsRequest(BaseModel):
+    brief: AssistantBrief
+    delivery_lat: float = Field(ge=-90, le=90)
+    delivery_lng: float = Field(ge=-180, le=180)
+    exclude: list[str] = Field(default_factory=list, max_length=12)  # restaurant ids already shown
+
+
+class AssistantCarts(BaseModel):
+    planned_by: str  # "ai" | "fallback"
+    note: Optional[str] = None
+    message: Optional[str] = None  # no carts: why not
+    deadline_label: Optional[str] = None  # "By 9:30 PM · 2 h 10 min left"
+    options: list[PlanOption]
+
+
+class AssistantDish(BaseModel):
+    menu_item_id: str = Field(max_length=80)
+    qty: int = Field(ge=1, le=3)
+
+
+class AssistantUseRequest(BaseModel):
+    brief: AssistantBrief
+    restaurant_id: str = Field(max_length=80)
+    dishes: list[AssistantDish] = Field(min_length=1, max_length=3)
+    delivery_label: str = Field(min_length=1, max_length=80)
+    delivery_spot_id: Optional[str] = None
+    delivery_lat: float = Field(ge=-90, le=90)
+    delivery_lng: float = Field(ge=-180, le=180)
+    replace_current: bool = False

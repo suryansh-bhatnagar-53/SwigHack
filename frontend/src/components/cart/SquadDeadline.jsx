@@ -4,6 +4,7 @@
 // backend (cart.group_deadline, cart.warning), worked out with the server clock.
 import { useNeedBy } from "../../context/NeedByContext.jsx";
 import DeadlineBadge from "../discovery/DeadlineBadge.jsx";
+import { AlertIcon, ClockIcon } from "../ui/Icons.jsx";
 
 export default function SquadDeadline({ cart }) {
   const { openNeedByPicker } = useNeedBy();
@@ -24,14 +25,14 @@ export default function SquadDeadline({ cart }) {
     <div className="space-y-2">
       {cart.warning && (
         <p className="flex gap-2 rounded-2xl bg-red-50 px-3 py-2 text-sm font-medium text-red-800 ring-1 ring-red-200" role="alert">
-          <span aria-hidden="true">🔴</span>
+          <AlertIcon className="mt-0.5 h-4 w-4 shrink-0" />
           <span>{cart.warning}</span>
         </p>
       )}
       <div className="rounded-2xl bg-white px-3 py-2.5 text-sm shadow-sm ring-1 ring-stone-200">
         <div className="flex items-start gap-3">
-          <span className="text-xl" aria-hidden="true">
-            ⏰
+          <span className="grid h-8 w-8 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-600">
+            <ClockIcon className="h-4 w-4" />
           </span>
           <div className="min-w-0 flex-1" aria-live="polite">
             <p className="font-semibold">{title}</p>

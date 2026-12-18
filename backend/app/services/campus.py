@@ -33,38 +33,41 @@ def find_spot(spot_id: str, campus: Optional[Campus] = None) -> Optional[CampusS
     return None
 
 
-def resolve_gps(lat: float, lng: float, campus: Optional[Campus] = None) -> ResolvedLocation:
-    """Turn the browser's GPS reading into a delivery location.
+def spot_near(lat: float, lng: float, campus: Optional[Campus] = None) -> Optional[CampusSpot]:
+    """The campus spot within `nearby_spot_m` of this point (the closest one), or None.
+    A pin or GPS reading that close counts as that spot, so its hostel gate time applies."""
+    campus = campus or _campus
+    nearest = min(campus.spots, key=lambda spot: geo.haversine_km(lat, lng, spot.lat, spot.lng))
+    metres = geo.haversine_km(lat, lng, nearest.lat, nearest.lng) * 1000
+    return nearest if metres <= campus.nearby_spot_m else None
 
-    1. Far from campus (e.g. testing from home) -> use the campus default spot, and say so.
-    2. Very close to a known spot -> use that spot (so hostel gate times apply).
-    3. Otherwise -> "Current location" with the raw coordinates.
+
+def is_near_campus(lat: float, lng: float, campus: Optional[Campus] = None) -> bool:
+    """True within `outside_campus_km` of the campus centre. Only there do campus things apply:
+    hostel gate and class deadlines, campus spot chips. Elsewhere (any city) the app works too,
+    with a custom deadline time only."""
+    campus = campus or _campus
+    return geo.haversine_km(lat, lng, campus.centre.lat, campus.centre.lng) <= campus.outside_campus_km
+
+
+def resolve_gps(lat: float, lng: float, campus: Optional[Campus] = None) -> ResolvedLocation:
+    """Turn the browser's GPS reading into a delivery location (any city, no snapping to campus).
+
+    1. Very close to a known campus spot -> that spot (so its hostel gate time applies).
+    2. Otherwise -> "Current location" with the raw coordinates, near campus or not.
     """
     campus = campus or _campus
-    km_from_centre = geo.haversine_km(lat, lng, campus.centre.lat, campus.centre.lng)
-
-    if km_from_centre > campus.outside_campus_km:
-        default = find_spot(campus.default_spot_id, campus)
-        return ResolvedLocation(
-            label=default.name,
-            lat=default.lat,
-            lng=default.lng,
-            spot_id=default.id,
-            source="campus_default",
-            note=f"You seem to be about {km_from_centre:.0f} km from campus, so we're delivering to "
-            f"{default.name}. You can pick a different spot anytime.",
-        )
-
-    nearest = min(campus.spots, key=lambda spot: geo.haversine_km(lat, lng, spot.lat, spot.lng))
-    metres_to_nearest = geo.haversine_km(lat, lng, nearest.lat, nearest.lng) * 1000
-    if metres_to_nearest <= campus.nearby_spot_m:
+    near = is_near_campus(lat, lng, campus)
+    nearest = spot_near(lat, lng, campus)
+    if nearest is not None:
         return ResolvedLocation(
             label=nearest.name,
             lat=nearest.lat,
             lng=nearest.lng,
             spot_id=nearest.id,
             source="gps",
+            near_campus=True,
             note=f"Looks like you're at {nearest.name}.",
         )
-
-    return ResolvedLocation(label="Current location (on campus)", lat=lat, lng=lng, source="gps")
+    label = "Current location (on campus)" if near else "Current location"
+    return ResolvedLocation(label=label, lat=lat, lng=lng, source="gps", near_campus=near)

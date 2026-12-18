@@ -22,7 +22,7 @@ export default function ViewCartBar() {
           {cart.restaurant.name}
           {cart.members.length > 1 ? ` · ${cart.members.length} in squad` : ""}
           {myShare ? ` · your share ${formatRupees(myShare.pays)}` : ""}
-          {cart.warning ? " · 🔴 check deadline" : ""}
+          {cart.warning ? " · check deadline" : ""}
         </span>
       </span>
       <span className="shrink-0 font-bold">View cart →</span>

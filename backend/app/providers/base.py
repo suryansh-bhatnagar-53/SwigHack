@@ -30,8 +30,11 @@ class DataProvider(ABC):
         """Restaurants for one search word, e.g. "biryani" (Phase 6.7: "Plan our order")."""
 
     @abstractmethod
-    def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
-        """One restaurant, or None if the id is unknown."""
+    def get_restaurant(
+        self, restaurant_id: str, lat: Optional[float] = None, lng: Optional[float] = None
+    ) -> Optional[Restaurant]:
+        """One restaurant, or None if the id is unknown. lat/lng = the delivery location, when known:
+        mock restaurants move to sit around a far-away pin (MOCK_FOLLOWS_LOCATION); Swiggy ignores it."""
 
     @abstractmethod
     def get_menu(self, restaurant_id: str) -> list[MenuItem]:

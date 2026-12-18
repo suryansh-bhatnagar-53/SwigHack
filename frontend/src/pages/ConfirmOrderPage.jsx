@@ -7,6 +7,7 @@ import { Link, useNavigate, useOutletContext } from "react-router";
 import BillCard from "../components/cart/BillCard.jsx";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import DeadlineBadge from "../components/discovery/DeadlineBadge.jsx";
+import { AlertIcon } from "../components/ui/Icons.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import VegDot from "../components/ui/VegDot.jsx";
@@ -77,8 +78,8 @@ export default function ConfirmOrderPage() {
       </section>
 
       {cart.warning && (
-        <p className="rounded-2xl bg-red-50 px-3 py-2 text-sm font-medium text-red-800 ring-1 ring-red-200" role="alert">
-          🔴 {cart.warning}
+        <p className="flex items-start gap-2 rounded-2xl bg-red-50 px-3 py-2 text-sm font-medium text-red-800 ring-1 ring-red-200" role="alert">
+          <AlertIcon className="mt-0.5 h-4 w-4 shrink-0" /> {cart.warning}
         </p>
       )}
 

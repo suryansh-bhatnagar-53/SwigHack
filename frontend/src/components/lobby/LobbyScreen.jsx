@@ -1,47 +1,50 @@
 // The squad lobby (Phase 6.7): a squad that hasn't picked a restaurant yet.
-// Everyone fills in their preferences; the host taps "Plan our order" and picks one of the
+// Everyone fills in their preferences; anyone can ask for a plan, and the host picks one of the
 // suggested carts. Updates by itself every 2.5 s (CartContext polls), like every cart screen.
 //
 // Phones: one column. lg (1024px+): the squad on the left, the plan on the right.
 import { useEffect, useState } from "react";
+import { useNavigate } from "react-router";
 import { useCart } from "../../context/CartContext.jsx";
 import InviteCard from "../cart/InviteCard.jsx";
+import SquadDeliverySpot from "../cart/SquadDeliverySpot.jsx";
 import SquadDeadline from "../cart/SquadDeadline.jsx";
 import Avatar from "../ui/Avatar.jsx";
 import PlanOptionCard from "./PlanOptionCard.jsx";
 import PrefsForm from "./PrefsForm.jsx";
+import { SearchIcon, SparkIcon } from "../ui/Icons.jsx";
 
 export default function LobbyScreen({ cart }) {
+  // "Plan with AI" is one request; the choice card starts it and the plan panel shows its stages.
+  const { planOrder } = useCart();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  async function runPlan() {
+    setBusy(true);
+    setError("");
+    try {
+      await planOrder();
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setBusy(false);
+    }
+  }
+
   return (
     <div className="mx-auto max-w-2xl space-y-3 lg:grid lg:max-w-5xl lg:grid-cols-2 lg:items-start lg:gap-4 lg:space-y-0">
       <div className="space-y-3">
-        <DeliveringTo cart={cart} />
+        <SquadDeliverySpot cart={cart} />
         <InviteCard cart={cart} />
         <SquadDeadline cart={cart} />
         <PrefsForm saved={cart.lobby.my_prefs} />
+        <ChooseHow cart={cart} busy={busy} onPlan={runPlan} />
         <ReadyList cart={cart} />
       </div>
       <div className="space-y-3">
-        <PlanPanel cart={cart} />
+        <PlanPanel cart={cart} busy={busy} error={error} />
         <LobbyActions cart={cart} />
-      </div>
-    </div>
-  );
-}
-
-/** Everyone's food goes to the host's spot: say so, so nobody waits at the wrong hostel. */
-function DeliveringTo({ cart }) {
-  return (
-    <div className="flex gap-3 rounded-2xl bg-brand-50 px-4 py-3 ring-1 ring-brand-100">
-      <span className="text-2xl" aria-hidden="true">
-        📍
-      </span>
-      <div className="min-w-0">
-        <p className="font-bold text-stone-800">Delivering to {cart.delivery_label}</p>
-        <p className="text-xs text-stone-600">
-          {cart.me.is_host ? "Your delivery spot" : `${cart.host_name}'s delivery spot (the host's)`}, for the whole squad.
-          Restaurants and delivery times are checked for this spot.
-        </p>
       </div>
     </div>
   );
@@ -130,50 +133,80 @@ function PlanningStages() {
   );
 }
 
-function PlanPanel({ cart }) {
-  const { planOrder } = useCart();
-  const [busy, setBusy] = useState(false);
-  const [error, setError] = useState("");
+/** Right under "Your preferences": the two ways to pick food, side by side (asked 18 Dec).
+ *  ✨ AI: the app finds the best-suited dishes for each person (budget, veg, craving, deadline).
+ *  Browse: the normal home/menu pages; the host picks the restaurant, everyone adds their own dishes. */
+function ChooseHow({ cart, busy, onPlan }) {
+  const navigate = useNavigate();
+  const lobby = cart.lobby;
+  const isHost = cart.me.is_host;
+
+  function browse() {
+    navigate("/");
+    window.scrollTo(0, 0); // the "Picking food yourselves" banner is at the top
+  }
+
+  const aiTitle = lobby.plan ? "Plan again" : "Let AI pick for each of us";
+  const aiHelp = lobby.ai_available
+    ? "Finds the best dishes for every person: their budget, veg or not, craving and the deadline. Every option is checked by the app."
+    : "No AI key is set, so simple rules pick: a dish each person craves, else the cheapest proper dish.";
+
+  return (
+    <section className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
+      <h2 className="font-bold">How do we pick the food?</h2>
+      <p className="text-xs text-stone-500">
+        {isHost
+          ? "Choose one. You can switch until you lock the cart."
+          : `Anyone can ask the AI for options; ${cart.host_name} (host) picks the one you order.`}
+      </p>
+      <div className="mt-3 grid gap-2 sm:grid-cols-2">
+        <button
+          onClick={onPlan}
+          disabled={busy || !lobby.can_plan}
+          className="flex flex-col items-start gap-1 rounded-xl border-2 border-brand-500 bg-brand-50 p-3 text-left hover:bg-brand-100 disabled:cursor-not-allowed disabled:border-stone-200 disabled:bg-stone-50"
+        >
+          <span className="flex items-center gap-1.5 font-semibold text-brand-700">
+            <SparkIcon className="h-4 w-4" /> {busy ? "Planning…" : aiTitle}
+            {!lobby.ai_available && <span className="font-normal text-stone-500"> (without AI)</span>}
+          </span>
+          <span className="text-xs text-stone-600">{aiHelp}</span>
+        </button>
+        <button
+          onClick={browse}
+          className="flex flex-col items-start gap-1 rounded-xl border-2 border-stone-200 p-3 text-left hover:border-stone-400"
+        >
+          <span className="flex items-center gap-1.5 font-semibold">
+            <SearchIcon className="h-4 w-4" /> {isHost ? "Browse & pick ourselves" : "Browse restaurants"}
+          </span>
+          <span className="text-xs text-stone-600">
+            {isHost
+              ? "Pick a restaurant from the menus; everyone adds their own dishes. Anyone over budget is warned privately."
+              : `Look around. Once ${cart.host_name} picks a restaurant, you add your own dishes.`}
+          </span>
+        </button>
+      </div>
+      {lobby.plan_blocked_reason && (
+        <p className="mt-2 text-xs text-stone-500">AI plan: {lobby.plan_blocked_reason}</p>
+      )}
+    </section>
+  );
+}
+
+function PlanPanel({ cart, busy, error }) {
   const lobby = cart.lobby;
   const plan = lobby.plan;
   const isHost = cart.me.is_host;
-
-  async function run() {
-    setBusy(true);
-    setError("");
-    try {
-      await planOrder();
-    } catch (err) {
-      setError(err.message);
-    } finally {
-      setBusy(false);
-    }
-  }
-
-  const label = `${plan ? "↻ Plan again" : "✨ Plan our order"}${lobby.ai_available ? "" : " (without AI)"}`;
-  const help = lobby.ai_available
-    ? "The AI suggests up to 3 carts. The app checks every dish, veg rule, budget and the deadline before showing them."
-    : "No AI key is set, so SquadSync picks dishes by simple rules: a dish you're craving, or the cheapest proper dish.";
+  const showBox = busy || error || !isHost;
 
   return (
     <section className="space-y-3">
+      {showBox && (
       <div className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
-        {isHost ? (
-          <>
-            <button
-              onClick={run}
-              disabled={busy || !lobby.can_plan}
-              className="w-full rounded-xl bg-brand-500 py-3 font-semibold text-white hover:bg-brand-600 disabled:cursor-not-allowed disabled:opacity-50"
-            >
-              {busy ? "Planning…" : label}
-            </button>
-            <p className="mt-2 text-center text-xs text-stone-500">{lobby.plan_blocked_reason ?? help}</p>
-          </>
-        ) : (
+        {!isHost && (
           <p className="text-sm text-stone-600">
-            {plan
-              ? `${cart.host_name} is choosing one of these. You can still change your preferences until then.`
-              : `⏳ Waiting for ${cart.host_name} to plan the order. Fill in your preferences so you're included.`}
+            {plan?.options.length > 0
+              ? `${cart.host_name} picks one of these. You can still change your preferences until then.`
+              : `Fill in your preferences so you're included, then ask the AI, or wait for ${cart.host_name}.`}
           </p>
         )}
         {busy && <PlanningStages />}
@@ -183,12 +216,23 @@ function PlanPanel({ cart }) {
           </p>
         )}
       </div>
+      )}
 
       {plan && (
         <>
+          {plan.asked_by && (
+            <p className="flex items-center gap-1.5 text-xs font-semibold text-brand-700">
+              <SparkIcon className="h-3.5 w-3.5" /> Asked by {plan.asked_by}
+            </p>
+          )}
           {plan.note && (
             <p className="rounded-xl bg-sky-50 px-3 py-2 text-sm text-sky-800" role="status">
               ℹ️ {plan.note}
+            </p>
+          )}
+          {plan.dropped?.length > 0 && plan.options.length > 0 && (
+            <p className="rounded-xl bg-stone-100 px-3 py-2 text-xs text-stone-600" role="status">
+              Removed after a change: {plan.dropped.join("; ")}.
             </p>
           )}
           {plan.message && (

@@ -67,8 +67,10 @@ if AI_PROVIDER not in DEFAULT_AI_MODELS:
 AI_MODEL = _text("AI_MODEL", "") or DEFAULT_AI_MODELS[AI_PROVIDER]
 ANTHROPIC_API_KEY = _text("ANTHROPIC_API_KEY", "")
 GEMINI_API_KEY = _text("GEMINI_API_KEY", "")
-AI_TIMEOUT_SECONDS = 20.0  # per call; after that (and one retry) the plan is made without AI
-AI_RETRIES = 1
+AI_TIMEOUT_SECONDS = 20.0  # per call; after that (and the retries) the plan is made without AI
+# Retries per AI call (the SDKs wait a little between them). 2 since 18 Dec: Gemini's free tier
+# often answers 503 "busy" for a moment, and one retry wasn't always enough.
+AI_RETRIES = 2
 
 
 def ai_key() -> str:
@@ -104,6 +106,19 @@ GST_PERCENT = int(_text("GST_PERCENT", "5"))  # GST on the food total only
 # Roads wind, so a rider covers more than the straight line between two points.
 # 1.35 = roads are about 35% longer. Used for the distance we show AND for the ETA.
 ROAD_FACTOR = _number("ROAD_FACTOR", "1.35", 1.0, 3.0)
+
+# Mock data only (UI Step 3): when the delivery pin is far from campus, move the fictional mock
+# restaurants (in memory) so they sit around the pin, each at the same distance and direction as
+# from the campus centre. false = far pins get no mock restaurants ("use live mode").
+MOCK_FOLLOWS_LOCATION = _flag("MOCK_FOLLOWS_LOCATION", "true")
+
+# --- TomTom (address search + reverse geocoding, later live traffic) -----------
+# Empty key = feature off: the map, the pin and GPS still work, labels fall back to
+# "Pinned location (lat, lng)". The key stays on the server: the browser only talks to our API.
+TOMTOM_API_KEY = _text("TOMTOM_API_KEY", "")
+# Most TomTom calls per day, all APIs together. Each API also stops at its free MONTHLY amount / 30
+# per day (services/tomtom.py), because TomTom's free tier is counted per API per month.
+TOMTOM_DAILY_CAP = int(_number("TOMTOM_DAILY_CAP", "2000", 0, 100000))
 
 # --- Demo helpers --------------------------------------------------------------
 DEMO_CLOCK = _text("DEMO_CLOCK", "")        # e.g. "21:05" = pretend the server started at 9:05 PM

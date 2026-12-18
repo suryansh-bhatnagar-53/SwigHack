@@ -137,7 +137,7 @@ def badge(minutes_left: int, eta_high: int, **overrides):
 def test_green_when_food_arrives_with_time_to_spare():
     kind, label = badge(minutes_left=45, eta_high=30)
     assert kind == "ok"
-    assert label == "🟢 Arrives by 8:30 PM · 15 min spare"
+    assert label == "Arrives by 8:30 PM · 15 min spare"
 
 
 def test_tight_when_spare_time_is_under_the_threshold():
@@ -149,7 +149,7 @@ def test_tight_when_spare_time_is_under_the_threshold():
 def test_late_when_food_arrives_after_the_deadline():
     kind, label = badge(minutes_left=29, eta_high=30)
     assert kind == "late"
-    assert label == "🔴 Arrives ~8:30 PM, 1 min too late"
+    assert label == "Late · arrives ~8:30 PM · 1 min over"
 
 
 def test_labels_add_up_when_the_clock_is_between_minutes():
@@ -158,11 +158,11 @@ def test_labels_add_up_when_the_clock_is_between_minutes():
     now = datetime(2026, 12, 18, 20, 30, 5)
     kind, label = badge(minutes_left=0, eta_high=20, deadline=custom_deadline("21:00", now), now=now)
     assert kind == "tight"
-    assert label == "🟠 Tight · arrives by 8:51 PM, 9 min spare"
+    assert label == "Tight · arrives by 8:51 PM · 9 min spare"
 
 
 def test_closed_restaurant_is_late():
-    assert badge(minutes_left=60, eta_high=30, is_open=False) == ("late", "🔴 Closed now")
+    assert badge(minutes_left=60, eta_high=30, is_open=False) == ("late", "Closed now")
 
 
 def test_restaurant_closing_before_it_can_cook_is_late():
@@ -184,7 +184,7 @@ def test_passed_deadline_makes_every_open_restaurant_late():
     gate = gate_deadline("Girls Hostel B", "21:00", "06:00", at("21:20"))
     kind, label = badge(minutes_left=60, eta_high=30, deadline=gate, now=at("21:20"))
     assert kind == "late"
-    assert label == "🔴 Girls Hostel B gate closed at 9:00 PM"
+    assert label == "Girls Hostel B gate closed at 9:00 PM"
 
 
 # --- Phase 3: group deadline = the earliest member ------------------------------

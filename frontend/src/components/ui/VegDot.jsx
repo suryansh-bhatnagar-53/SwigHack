@@ -1,27 +1,25 @@
-// The standard Indian food label: green square with a dot = veg,
-// red square with a triangle = non-veg.
-export default function VegDot({ isVeg, className = "" }) {
-  if (isVeg) {
-    return (
-      <span
-        className={`inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-ok-500 ${className}`}
-        role="img"
-        aria-label="Veg"
-        title="Veg"
-      >
-        <span className="h-1.5 w-1.5 rounded-full bg-ok-500" />
-      </span>
-    );
-  }
+// The official Indian (FSSAI) food marks, drawn as SVG:
+//   Veg     = green square outline with a filled green circle
+//   Non-veg = brown square outline with a filled brown triangle (FSSAI symbol since 2022)
+// Public labelling symbols, not any company's logo.
+const GREEN = "#008a00";
+const BROWN = "#7b3f00";
+
+export default function VegDot({ isVeg, size = 16, className = "" }) {
+  const colour = isVeg ? GREEN : BROWN;
+  const label = isVeg ? "Veg" : "Non-veg";
   return (
-    <span
-      className={`inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-late-500 ${className}`}
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 16 16"
       role="img"
-      aria-label="Non-veg"
-      title="Non-veg"
+      aria-label={label}
+      className={`inline-block shrink-0 ${className}`}
     >
-      {/* A CSS triangle: only the bottom border is coloured */}
-      <span className="h-0 w-0 border-x-4 border-b-[7px] border-x-transparent border-b-late-500" />
-    </span>
+      <title>{label}</title>
+      <rect x="0.75" y="0.75" width="14.5" height="14.5" rx="1.5" fill="#fff" stroke={colour} strokeWidth="1.5" />
+      {isVeg ? <circle cx="8" cy="8" r="3.75" fill={colour} /> : <path d="M8 3.6 L12.4 11.6 H3.6 Z" fill={colour} />}
+    </svg>
   );
 }

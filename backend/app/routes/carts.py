@@ -10,6 +10,7 @@ GET /api/carts/mine every 2.5 s, so everyone in the squad sees changes within se
     POST   /api/carts/{code}/join              {need_by..., replace_current}
     POST   /api/carts/{code}/leave
     PATCH  /api/carts/{code}/me                my "need by" deadline
+    PATCH  /api/carts/{code}/delivery          host, lobby or open cart: the squad's delivery spot
     POST   /api/carts/{code}/items             add an item (tagged with who added it)
     PATCH  /api/carts/{code}/items/{item_id}   quantity, shared on/off, who splits it (adder only)
     DELETE /api/carts/{code}/items/{item_id}   (adder only)
@@ -36,6 +37,7 @@ from ..models import Cart, CartItem, CartMember, User
 from ..providers import get_provider
 from ..providers.base import DataProvider
 from ..schemas import (
+    SetDeliveryRequest,
     AddItemRequest,
     CartPreview,
     CartView,
@@ -61,7 +63,7 @@ def create_cart(
     session: Session = Depends(get_session),
     provider: DataProvider = Depends(get_provider),
 ):
-    restaurant = provider.get_restaurant(body.restaurant_id)
+    restaurant = provider.get_restaurant(body.restaurant_id, body.delivery_lat, body.delivery_lng)
     if restaurant is None:
         raise api_error(404, "restaurant_not_found", "We couldn't find that restaurant.")
     deadline = rules.resolve_choice(body, clock.now())  # check it BEFORE discarding anything
@@ -82,6 +84,7 @@ def create_cart(
     session.flush()  # gives the cart its id
     host = CartMember(cart_id=cart.id, user_id=user.id, is_host=True)
     rules.apply_deadline(host, deadline)
+    rules.remember_home(host, user, body)
     session.add(host)
     session.commit()
     return rules.build_view(session, cart, user, provider)
@@ -142,6 +145,7 @@ def join_cart(
 
     member = CartMember(cart_id=cart.id, user_id=user.id)
     rules.apply_deadline(member, deadline)
+    rules.remember_home(member, user, body)
     cart.mode = "group"  # a second person makes it a group order
     session.add(member)
     session.add(cart)
@@ -173,7 +177,29 @@ def set_my_deadline(
     member = rules.require_member(session, cart, user)
     rules.require_deadline_editable(cart)
     rules.apply_deadline(member, rules.resolve_choice(body, clock.now()))
+    rules.remember_home(member, user, body)
     session.add(member)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.patch("/carts/{code}/delivery", response_model=CartView)
+def set_squad_delivery(
+    code: str,
+    body: SetDeliveryRequest,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    """Host: move the squad's delivery spot (lobby or open cart). Badges, the planner, "Use this"
+    and the order all read the cart's spot, so they follow it on the next request."""
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    problem = rules.delivery_problem(cart, member)
+    if problem:
+        raise problem
+    rules.set_delivery(cart, body)
+    session.add(cart)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 

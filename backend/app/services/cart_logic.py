@@ -39,13 +39,15 @@ from ..schemas import (
     CartView,
     Deadline,
     DeadlineOwner,
+    DeliveryHint,
     MyCartRights,
     NeedByChoice,
     RestaurantCard,
+    SetDeliveryRequest,
 )
-from . import campus, clock, lobby, time_filter
+from . import campus, clock, demo_users, lobby, squad_planner, time_filter
 from .bill_split import BillMaths, Dish, split_bill, to_paise
-from .cards import to_card
+from .cards import make_card
 from .errors import api_error
 
 ACTIVE = ("lobby", "open", "locked")
@@ -315,13 +317,65 @@ def make_room_for_new_cart(session: Session, user: User, replace_current: bool) 
         remove_member(session, cart, member)
 
 
+# --- The squad's delivery spot ---------------------------------------------------------
+# One spot for the whole squad (the food arrives once). Default: the host's location when the
+# squad started. The host may change it in the lobby or on the open cart, e.g. to Main Gate when
+# the squad lives in different hostels. Each member keeps their own deadline.
+
+SHARED_SPOT_ID = "main-gate"  # campus.json: the spot everyone can walk to
+
+
+def delivery_problem(cart: Cart, member: CartMember) -> Optional[HTTPException]:
+    if not member.is_host:
+        return api_error(403, "not_host", "Only the host can change where the squad's food goes.")
+    if cart.status == "locked":
+        return api_error(409, "cart_locked", "The cart is locked. Unlock it to change the delivery spot.")
+    if cart.status not in ("lobby", "open"):
+        return api_error(409, "cart_closed", "This cart is closed (it was ordered or cancelled).")
+    return None
+
+
+def set_delivery(cart: Cart, body: SetDeliveryRequest) -> None:
+    """Move the squad's delivery spot. A campus spot id uses the spot's own name and position."""
+    if body.delivery_spot_id:
+        spot = campus.find_spot(body.delivery_spot_id)
+        if spot is None:
+            raise api_error(422, "bad_spot", "That campus spot doesn't exist.")
+        cart.delivery_label, cart.delivery_spot_id = spot.name, spot.id
+        cart.delivery_lat, cart.delivery_lng = spot.lat, spot.lng
+    else:
+        cart.delivery_label, cart.delivery_spot_id = body.delivery_label.strip(), None
+        cart.delivery_lat, cart.delivery_lng = body.delivery_lat, body.delivery_lng
+    cart.updated_at = clock.now()
+
+
+def delivery_hint(cart: Cart, members: list[CartMember]) -> Optional[DeliveryHint]:
+    """Suggest the shared spot when the squad's known hostels differ from each other or from the
+    delivery spot. Never when the food already goes to the shared spot, or for a squad of one."""
+    shared = campus.find_spot(SHARED_SPOT_ID)
+    if shared is None or cart.delivery_spot_id == SHARED_SPOT_ID or len(members) < 2:
+        return None
+    homes = {m.home_spot_id for m in members if m.home_spot_id}
+    if not homes or (len(homes) == 1 and cart.delivery_spot_id in homes):
+        return None
+    return DeliveryHint(
+        message=f"Your squad lives in different hostels. Deliver to {shared.name} so everyone can collect?",
+        spot_id=shared.id,
+        label=shared.name,
+        lat=shared.lat,
+        lng=shared.lng,
+    )
+
+
 # --- Deadlines ----------------------------------------------------------------------
 
 
 def resolve_choice(choice: NeedByChoice, now: datetime) -> Optional[Deadline]:
     """The member's "need by" choice -> a real deadline right now (422 if it makes no sense)."""
     try:
-        return time_filter.deadline_for(choice.need_by, choice.gate_spot, choice.by, now, campus.get_campus())
+        return time_filter.deadline_for(
+            choice.need_by, choice.gate_spot, choice.by, now, campus.get_campus(), choice.label
+        )
     except ValueError as error:
         raise api_error(422, "bad_deadline", str(error)) from None
 
@@ -333,8 +387,20 @@ def apply_deadline(member: CartMember, deadline: Optional[Deadline]) -> None:
     else:
         member.need_by_kind = deadline.kind
         member.need_by_at = deadline.due_at
-        # "Your time" reads wrong when a squad-mate sees it, so a custom time is stored as "Own time".
-        member.need_by_label = "Own time" if deadline.kind == "custom" else deadline.label
+        # "Your time" reads wrong when a squad-mate sees it, so an unnamed custom time is stored as
+        # "Own time"; a saved time keeps its name ("Hostel curfew").
+        unnamed = deadline.kind == "custom" and deadline.label == "Your time"
+        member.need_by_label = "Own time" if unnamed else deadline.label
+
+
+def remember_home(member: CartMember, user: User, choice: NeedByChoice) -> None:
+    """Where this member lives, if we can tell: the hostel of their gate deadline, else (first
+    time) a demo user's hostel. A later custom/class deadline keeps what we knew."""
+    if choice.need_by == "gate" and choice.gate_spot and campus.find_spot(choice.gate_spot):
+        member.home_spot_id = choice.gate_spot
+    elif member.home_spot_id is None:
+        demo = next((d for d in demo_users.DEMO_USERS if d["phone"] == user.phone), None)
+        member.home_spot_id = demo["hostel"] if demo else None
 
 
 def member_deadline(member: CartMember, now: datetime) -> Optional[Deadline]:
@@ -354,10 +420,10 @@ def squad_card(
     group, members = squad_group(session, cart, now)
     if cart.restaurant_id is None:  # a lobby: lock/order/add-item routes end up here
         raise api_error(409, "no_restaurant_yet", "This squad hasn't picked a restaurant yet: plan the order first.")
-    restaurant = provider.get_restaurant(cart.restaurant_id)
+    restaurant = provider.get_restaurant(cart.restaurant_id, cart.delivery_lat, cart.delivery_lng)
     if restaurant is None:
         raise api_error(404, "restaurant_gone", "This cart's restaurant isn't available any more.")
-    card = to_card(restaurant, cart.delivery_lat, cart.delivery_lng, now, group[1] if group else None)
+    card = make_card(restaurant, cart.delivery_lat, cart.delivery_lng, now, group[1] if group else None)
     return card, group, members
 
 
@@ -646,6 +712,7 @@ def build_lobby_view(session: Session, cart: Cart, viewer: User) -> CartView:
         can_cancel=cancel is None,
         can_order=False,
         order_blocked_reason=no_restaurant,
+        can_change_delivery=delivery_problem(cart, me) is None,
     )
     return CartView(
         code=cart.code,
@@ -654,6 +721,10 @@ def build_lobby_view(session: Session, cart: Cart, viewer: User) -> CartView:
         now_label=clock.format_time(now),
         restaurant=None,
         delivery_label=cart.delivery_label,
+        delivery_spot_id=cart.delivery_spot_id,
+        delivery_lat=cart.delivery_lat,
+        delivery_lng=cart.delivery_lng,
+        delivery_hint=delivery_hint(cart, members),
         host_name=names.get(cart.host_id, "Host"),
         members=member_views,
         items=[],
@@ -665,8 +736,52 @@ def build_lobby_view(session: Session, cart: Cart, viewer: User) -> CartView:
     )
 
 
+def squad_signature(cart: Cart, members: list[CartMember], group: Optional[tuple[int, Deadline]]) -> str:
+    """Everything a plan depends on: who is in, their preferences, the spot and the squad deadline.
+    A plan stores the signature it was made (or last updated) for; a different one = update it."""
+    return json.dumps(
+        {
+            "people": sorted([m.user_id, m.budget, m.diet, m.cravings or ""] for m in members),
+            "spot": [round(cart.delivery_lat, 5), round(cart.delivery_lng, 5)],
+            "due": group[1].due_at.isoformat() if group and group[1].due_at else None,
+        }
+    )
+
+
+def stamp_plan(stored: dict, diners: list, signature: str) -> dict:
+    """Remember what the plan was made for, so refresh_lobby_plan can tell what changed."""
+    return {**stored, "signature": signature, "prefs": {str(d.user_id): squad_planner.prefs_key(d) for d in diners}}
+
+
+def refresh_lobby_plan(session: Session, cart: Cart, provider: DataProvider) -> None:
+    """C1: someone changed their preferences, joined or left (or the spot/deadline moved) since the
+    plan was shown: update the options in place, without AI (squad_planner.refresh_options).
+    Runs when the cart view is built, only when the squad's signature changed, so any route that
+    changes the squad (prefs, join, leave, switch, deadline, spot) is covered by the next poll."""
+    plan = lobby.stored_plan(cart)
+    if not plan or not plan.get("options"):
+        return
+    now = clock.now()
+    group, members = squad_group(session, cart, now)
+    signature = squad_signature(cart, members, group)
+    if plan.get("signature") == signature:
+        return
+    deadline = group[1] if group else None
+
+    def card_for(restaurant_id: str) -> Optional[RestaurantCard]:
+        restaurant = provider.get_restaurant(restaurant_id, cart.delivery_lat, cart.delivery_lng)
+        return make_card(restaurant, cart.delivery_lat, cart.delivery_lng, now, deadline) if restaurant else None
+
+    diners, people = lobby.diners_of(members, names_of(session, {m.user_id for m in members}))
+    updated = squad_planner.refresh_options(provider, plan, diners, people, cart.host_id, card_for)
+    cart.plan_json = json.dumps({**updated, "signature": signature})
+    session.add(cart)
+    session.commit()
+
+
 def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvider) -> CartView:
     if cart.status == "lobby":
+        refresh_lobby_plan(session, cart, provider)
         return build_lobby_view(session, cart, viewer)
     now = clock.now()
     card, group, members = squad_card(session, cart, provider, now)
@@ -742,6 +857,7 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         order_blocked_reason=order.detail["message"] if order else None,
         can_mark_paid=me.pay_status == "pending" and mark_paid_problem(cart, me, my_pays) is None,
         can_mark_received=me.is_host and cart.status == "locked",
+        can_change_delivery=cart.mode == "group" and delivery_problem(cart, me) is None,
     )
 
     return CartView(
@@ -751,6 +867,10 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         now_label=clock.format_time(now),
         restaurant=card,
         delivery_label=cart.delivery_label,
+        delivery_spot_id=cart.delivery_spot_id,
+        delivery_lat=cart.delivery_lat,
+        delivery_lng=cart.delivery_lng,
+        delivery_hint=delivery_hint(cart, members) if cart.status == "open" else None,
         host_name=host_name,
         members=member_views,
         items=item_views,
@@ -763,13 +883,24 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         pay_notice=pay_notice(cart, me, my_pays, host_name, members),
         me=rights,
         planned_in_label=lobby.planned_in_label(cart),
+        my_budget=me.budget,
+        budget_note=budget_note(me.budget, my_pays, cart.mode == "group"),
     )
+
+
+def budget_note(budget: Optional[int], my_pays: int, squad: bool) -> Optional[str]:
+    """C2: a private warning, never a block: my share (fees + GST included, the bill's own maths)
+    against the budget I gave in the lobby. Others never see my budget or this line."""
+    if budget is None or my_pays <= budget:
+        return None
+    share = "Your share" if squad else "Your total"
+    return f"{share} is ₹{my_pays}, ₹{my_pays - budget} over your ₹{budget} budget."
 
 
 def build_preview(session: Session, cart: Cart, viewer: User, provider: DataProvider) -> CartPreview:
     members = members_of(session, cart)
     host = session.get(User, cart.host_id)
-    restaurant = provider.get_restaurant(cart.restaurant_id) if cart.restaurant_id else None  # None: a lobby
+    restaurant = provider.get_restaurant(cart.restaurant_id, cart.delivery_lat, cart.delivery_lng) if cart.restaurant_id else None  # None: a lobby
     is_member = any(m.user_id == viewer.id for m in members)
     reason = None
     if cart.status == "locked":

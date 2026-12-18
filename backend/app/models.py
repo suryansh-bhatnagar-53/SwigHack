@@ -83,6 +83,9 @@ class CartMember(SQLModel, table=True):
     need_by_kind: Optional[str] = None  # "gate" | "class" | "custom"
     need_by_at: Optional[NaiveDatetime] = None
     need_by_label: Optional[str] = None  # e.g. "Girls Hostel B gate"
+    # Where they live (a campus hostel spot id), if we know: the hostel of their gate deadline, or a
+    # demo user's hostel. Only used for the "deliver to Main Gate?" hint in mixed-hostel squads.
+    home_spot_id: Optional[str] = None
     pay_status: str = "pending"  # "pending" -> "marked_paid" (member) -> "received" (host)
     # Their share (₹) when they were last marked paid or received. If a new bill changes their
     # share, the mark is reset and this explains it: "you'd paid ₹120; it's now ₹130".
@@ -148,3 +151,6 @@ class Order(SQLModel, table=True):
     prep_minutes: int  # cooking time
     total_minutes: int  # placed -> at the door: the slow end of the ETA the badge used
     sim_speed: int = 60  # simulated minutes per real minute (DEMO_SPEED when placed)
+    # UI Step 4: the ETA breakdown (schemas.EtaBreakdown as JSON) as it was when placed; None for
+    # Swiggy restaurants (their ETA is one number). Its planned_min == total_minutes.
+    eta_breakdown_json: Optional[str] = None

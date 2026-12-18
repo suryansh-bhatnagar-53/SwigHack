@@ -1,24 +1,29 @@
-// One dish on a restaurant menu, with ADD (or − 2 + once it's in my cart), or "Sold out".
+// One dish on a restaurant menu: its photo (lib/photos.js: our own illustrative photos) with ADD (or − 2 + once it's in my cart),
+// or "Sold out".
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router";
 import { useAuth } from "../../context/AuthContext.jsx";
 import { useCart } from "../../context/CartContext.jsx";
 import { formatRupees } from "../../lib/format.js";
+import { dishPhoto } from "../../lib/photos.js";
+import { useCategories } from "../../lib/useCategories.js";
+import FoodImage from "../ui/FoodImage.jsx";
 import VegDot from "../ui/VegDot.jsx";
 
 export default function MenuItemRow({ item, restaurant }) {
   const [error, setError] = useState("");
+  const categories = useCategories();
 
   return (
-    <div className="flex gap-4 border-b border-stone-100 py-4 last:border-0">
+    <div className="flex gap-4 border-b border-stone-100 py-5 last:border-0">
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
           <VegDot isVeg={item.is_veg} />
           {item.bestseller && <span className="text-xs font-bold text-brand-600">★ Bestseller</span>}
         </div>
-        <h3 className="mt-1 font-semibold text-stone-800">{item.name}</h3>
-        <p className="text-sm font-semibold">{formatRupees(item.price)}</p>
-        {item.description && <p className="mt-1 text-sm text-stone-500">{item.description}</p>}
+        <h3 className="mt-1 text-lg font-bold text-stone-800">{item.name}</h3>
+        <p className="font-semibold text-stone-800">{formatRupees(item.price)}</p>
+        {item.description && <p className="mt-2 text-sm text-stone-500">{item.description}</p>}
         {error && (
           <p className="mt-1 text-xs font-semibold text-red-700" role="alert">
             {error}
@@ -26,20 +31,25 @@ export default function MenuItemRow({ item, restaurant }) {
         )}
       </div>
 
-      <div className="flex w-24 shrink-0 flex-col items-center">
-        <div
-          className={`grid h-20 w-24 place-items-center rounded-xl bg-brand-50 text-4xl ${item.in_stock ? "" : "grayscale opacity-60"}`}
-          aria-hidden="true"
-        >
-          {item.emoji}
+      {/* Photo (hand-matched for mock dishes, else our photo of its food type; emoji if none) with the ADD button overlapping its bottom edge */}
+      <div className="relative w-32 shrink-0 pb-4 md:w-40">
+        <FoodImage
+          src={dishPhoto(item, restaurant, categories)}
+          emoji={item.emoji}
+          alt={item.name}
+          seed={item.id}
+          emojiSize="text-5xl"
+          className={`h-28 w-full rounded-2xl md:h-36 ${item.in_stock ? "" : "opacity-60 grayscale"}`}
+        />
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2">
+          <AddControl item={item} restaurant={restaurant} onError={setError} />
         </div>
-        <AddControl item={item} restaurant={restaurant} onError={setError} />
       </div>
     </div>
   );
 }
 
-const BOX = "-mt-4 flex h-9 w-24 items-center justify-center rounded-lg border bg-white text-sm font-extrabold shadow-sm";
+const BOX = "flex h-10 w-24 items-center justify-center rounded-lg border bg-white text-sm font-extrabold shadow-md";
 
 function AddControl({ item, restaurant, onError }) {
   const { user } = useAuth();
@@ -79,7 +89,7 @@ function AddControl({ item, restaurant, onError }) {
 
   if (mine) {
     return (
-      <div className={`${BOX} justify-between border-brand-500 px-1 text-brand-600`}>
+      <div className={`${BOX} justify-between border-stone-300 px-1 text-green-700`}>
         <button
           aria-label={`One less ${item.name}`}
           disabled={busy}
@@ -114,7 +124,7 @@ function AddControl({ item, restaurant, onError }) {
     <button
       onClick={add}
       disabled={busy}
-      className={`${BOX} border-stone-200 px-6 text-brand-600 hover:bg-brand-50 disabled:opacity-60`}
+      className={`${BOX} border-stone-300 px-6 text-green-700 hover:bg-green-50 disabled:opacity-60`}
     >
       {busy ? "…" : "ADD"}
     </button>

@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { useCart } from "../../context/CartContext.jsx";
 import Chip from "../ui/Chip.jsx";
+import VegDot from "../ui/VegDot.jsx";
 
 const MAX_CRAVINGS = 100; // same limit as the backend (PrefsRequest)
 
@@ -74,10 +75,10 @@ export default function PrefsForm({ saved }) {
         <legend className="text-sm font-semibold">I eat</legend>
         <div className="mt-1 flex gap-2">
           <Chip active={diet === "veg"} onClick={() => edit(setDiet)("veg")}>
-            🟢 Veg only
+            <span className="inline-flex items-center gap-1.5"><VegDot isVeg size={14} /> Veg only</span>
           </Chip>
           <Chip active={diet === "nonveg"} onClick={() => edit(setDiet)("nonveg")}>
-            🔴 Non-veg too
+            <span className="inline-flex items-center gap-1.5"><VegDot isVeg={false} size={14} /> Non-veg too</span>
           </Chip>
         </div>
       </fieldset>

@@ -88,14 +88,15 @@ export function CartProvider({ children }) {
   /** "Plan with squad" (Phase 6.7): a squad with no restaurant yet. MY delivery spot becomes
    * everyone's, and my "need by" choice is my deadline. */
   const startLobby = useCallback(
-    (replaceCurrent = false) =>
+    // choice: a deadline for this squad only (Apka AI passes the time from the chat); default = my need-by
+    (replaceCurrent = false, choice = null) =>
       cartRequest(() =>
         apiPost("/api/carts/lobby", {
           delivery_label: location.label.slice(0, 80),
           delivery_spot_id: location.spotId ?? null,
           delivery_lat: location.lat,
           delivery_lng: location.lng,
-          ...needByBody(needBy),
+          ...needByBody(choice ?? needBy),
           replace_current: replaceCurrent,
         }),
       ),
@@ -168,8 +169,23 @@ export function CartProvider({ children }) {
       cartRequest(() => apiPost(`/api/carts/${cart.code}/members/${userId}/received`, { received })),
     // Squad lobby (Phase 6.7). The AI only suggests; "Use this" fills the cart, and the usual
     // lock -> bill -> pay flow follows.
+    // Host: the squad's delivery spot ({label, lat, lng, spotId}), lobby or open cart.
+    setSquadDelivery: (place) =>
+      cartRequest(() =>
+        apiPatch(`/api/carts/${cart.code}/delivery`, {
+          delivery_label: place.label,
+          delivery_spot_id: place.spotId ?? null,
+          delivery_lat: place.lat,
+          delivery_lng: place.lng,
+        }),
+      ),
     savePrefs: (prefs) => cartRequest(() => apiPatch(`/api/carts/${cart.code}/prefs`, prefs)),
+    // C2: host, lobby -> an open squad cart at this restaurant ("Pick food ourselves").
+    chooseRestaurant: (restaurantId) =>
+      cartRequest(() => apiPost(`/api/carts/${cart.code}/restaurant`, { restaurant_id: restaurantId })),
     planOrder: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan`)),
+    // "I want this" on a plan option (any member; option null = take my vote back)
+    votePlan: (option) => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan/vote`, { option })),
     choosePlan: (option) => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan/use`, { option })),
     // Phase 6: ONLY the final confirm screen (/cart/confirm) calls this. The order is simulated
     // in our database (never sent to Swiggy); the answer is the order's tracking view ({id, ...}).

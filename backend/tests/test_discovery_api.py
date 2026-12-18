@@ -3,6 +3,7 @@ from datetime import datetime, timedelta
 
 import pytest
 
+from app import config
 from app.services import clock, geo, time_filter
 from app.services.campus import get_campus
 
@@ -57,7 +58,9 @@ def test_distance_shown_is_the_road_estimate(client):
     assert card["eta_minutes"] == geo.eta_minutes(card["prep_minutes"], straight * 1.35)
 
 
-def test_far_away_location_gets_no_restaurants(client):
+def test_far_away_location_gets_no_restaurants(client, monkeypatch):
+    # With MOCK_FOLLOWS_LOCATION on (the default) they would move to the pin: see test_any_city.py.
+    monkeypatch.setattr(config, "MOCK_FOLLOWS_LOCATION", False)
     body = client.get("/api/restaurants", params={"lat": CENTRE.lat + 1, "lng": CENTRE.lng}).json()
     assert body["restaurants"] == []  # ~111 km away: outside the mock delivery radius
 
@@ -81,9 +84,11 @@ def test_unknown_restaurant_is_a_friendly_404(client):
     assert "couldn't find" in response.json()["detail"]
 
 
-def test_location_resolve_falls_back_when_far_away(client):
+def test_location_resolve_keeps_a_far_away_point(client):
     body = client.get("/api/location/resolve", params={"lat": CENTRE.lat + 5, "lng": CENTRE.lng}).json()
-    assert body["source"] == "campus_default"
+    assert body["source"] == "gps"
+    assert body["near_campus"] is False
+    assert body["lat"] == CENTRE.lat + 5
 
 
 # --- Phase 3: deadlines and badges ----------------------------------------------
@@ -113,7 +118,7 @@ def test_badge_goes_green_then_tight_then_late_as_the_demo_clock_ticks(client, f
     frozen_clock["now"] += timedelta(minutes=2)  # 2 minutes pass: 9 min spare -> 🟠
     card = cards_by_id(client.get("/api/restaurants", params=GATE_PARAMS))[target["id"]]
     assert card["badge"] == "tight"
-    assert card["badge_label"].startswith("🟠 Tight")
+    assert card["badge_label"].startswith("Tight")
 
     frozen_clock["now"] += timedelta(minutes=10)  # 10 more: food would arrive 1 min late -> 🔴
     card = cards_by_id(client.get("/api/restaurants", params=GATE_PARAMS))[target["id"]]

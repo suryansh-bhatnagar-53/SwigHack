@@ -79,6 +79,17 @@ def ordered(client, squad):
 # --- Placing ----------------------------------------------------------------------
 
 
+def test_the_order_freezes_the_eta_breakdown_the_badge_used(client, ordered):
+    """UI Step 4: tracking shows the same cooking/ride/handover split as the menu page, and the
+    delivery sim runs to planned_min (eta_high), the number the badge raced."""
+    card = ordered.locked["restaurant"]
+    frozen = ordered.order["eta_breakdown"]
+    assert frozen == card["eta_breakdown"]
+    assert frozen["planned_min"] == card["eta_high"]
+    tracked = client.get(f"/api/orders/{ordered.order['id']}", headers=ordered.riya).json()
+    assert tracked["eta_breakdown"] == frozen
+
+
 def test_placing_needs_the_final_confirm_screen(client, squad):
     assert error_code(place(client, squad, place_anyway=True)) == "not_confirmed"
     assert error_code(place(client, squad, host_confirmed=True)) == "not_everyone_paid"  # the money check still runs

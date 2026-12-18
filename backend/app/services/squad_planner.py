@@ -26,10 +26,13 @@ from .. import config
 from ..providers.base import DataProvider
 from ..schemas import Deadline, MenuItem, RestaurantCard
 from .bill_split import Dish, split_bill
-from .cards import to_card
+from .cards import make_cards
 
 MAX_SEARCHES = 3  # hard caps per run (Swiggy rate-limits us; see providers/)
-MAX_MENUS = 3
+MAX_MENUS = 3  # menus the AI gets (restaurants with dishes in stock)
+# Menus we may READ (per pass) to find those 3: a menu can come back empty (Swiggy busy and nothing recorded,
+# or everything sold out), and then we try the next restaurant instead of giving up (18 Dec).
+MAX_MENU_TRIES = 8
 MAX_OPTIONS = 3
 MAX_DISHES_EACH = 3  # different dishes per person in one option
 MAX_QTY = 3
@@ -38,9 +41,10 @@ FALLBACK_MIN_PRICE = 50  # the fallback skips cheap extras (a ₹20 chutney isn'
 NO_KEY_NOTE = "No AI key is set, so this plan was made without AI."
 AI_INVALID_NOTE = "The AI's suggestions didn't pass our checks (twice), so this plan was made without AI."
 FALLBACK_WHY = "Each person's cheapest suitable dish (or one they're craving), from the best-rated place that makes the deadline."
-NO_RESTAURANT_MESSAGE = (
-    "No open restaurant can make the squad's deadline for these cravings. "
-    "Try other cravings, or a later deadline."
+NO_RESTAURANT_MESSAGE = "No open restaurant can make the squad's deadline right now. Try a later deadline."
+NO_MENUS_MESSAGE = (
+    "Restaurants were found, but their menus couldn't be loaded right now (Swiggy may be busy). "
+    "Try again in a few minutes."
 )
 
 
@@ -124,6 +128,7 @@ def plan_order(
     lng: float,
     deadline: Optional[Deadline],
     now: datetime,
+    exclude_ids: Optional[set[str]] = None,  # Apka AI "Show other carts": restaurants already shown
 ) -> PlanResult:
     note = None if mediator else NO_KEY_NOTE  # set as soon as we stop using the AI, saying why
     stats = {"searches": 0, "menus": 0, "proposed": 0, "valid": 0, "retry": "no"}
@@ -138,25 +143,41 @@ def plan_order(
     if not words:
         words = keyword_words(diners)
 
-    # b. Restaurants: at most MAX_SEARCHES searches and MAX_MENUS menus
+    # b. Restaurants: at most MAX_SEARCHES searches; up to MAX_MENUS usable menus (MAX_MENU_TRIES reads)
     found = {}
     for word in words[:MAX_SEARCHES]:
         stats["searches"] += 1
         for restaurant in provider.search_restaurants(word, lat, lng):
             found.setdefault(restaurant.id, restaurant)
-    cards = [to_card(r, lat, lng, now, deadline) for r in found.values()]
-    in_time = [c for c in cards if makes_deadline(c)]
-    candidates = []
-    for card in sorted(in_time, key=relevance, reverse=True)[:MAX_MENUS]:
-        stats["menus"] += 1
-        menu = provider.get_menu(card.id)
-        if any(item.in_stock for item in menu):
-            candidates.append(Candidate(card=card, menu=menu))
+    skip = set(exclude_ids or set())
+    in_time_count = [0]
+
+    def read_menus(restaurants: list, candidates: list) -> None:
+        cards = make_cards(restaurants, lat, lng, now, deadline)
+        in_time = [c for c in cards if makes_deadline(c) and c.id not in skip]
+        in_time_count[0] += len(in_time)
+        tries = 0  # each pass (search words, then the home list) gets its own MAX_MENU_TRIES
+        for card in sorted(in_time, key=relevance, reverse=True):
+            if len(candidates) >= MAX_MENUS or tries >= MAX_MENU_TRIES:
+                return
+            tries += 1
+            skip.add(card.id)
+            stats["menus"] += 1
+            menu = provider.get_menu(card.id)
+            if any(item.in_stock for item in menu):
+                candidates.append(Candidate(card=card, menu=menu))
+
+    candidates: list[Candidate] = []
+    read_menus(list(found.values()), candidates)
+    if not candidates:
+        # Nothing usable for these search words: widen to the home page's restaurants (same list the
+        # user sees; cached). The cravings still steer which dishes are picked.
+        read_menus(provider.list_restaurants(lat, lng), candidates)
 
     options: list[dict] = []
     message = None
     if not candidates:
-        message = NO_RESTAURANT_MESSAGE
+        message = NO_MENUS_MESSAGE if in_time_count[0] else NO_RESTAURANT_MESSAGE
     else:
         # c + d. AI options, checked; one retry with the problems
         if mediator and note is None:
@@ -169,6 +190,9 @@ def plan_order(
                     break
                 stats["proposed"] += len(ideas)
                 options, problems = check_all(ideas, candidates, diners, people, host_id)
+                if not options:  # often just a budget overshoot: fix it ourselves before asking again
+                    options = repair_all(ideas, candidates, diners, people, host_id)
+                    stats["repaired"] = len(options)
                 if options:
                     break
                 if attempt == 1:
@@ -256,6 +280,41 @@ def check_all(
             seen.add(key)
             options.append(option)
     return options, problems
+
+
+def repair_all(
+    ideas: list[Idea], candidates: list[Candidate], diners: list[Diner], people: list[tuple[int, str]], host_id: int
+) -> list[dict]:
+    """The AI's options failed the checks (seen most: someone ₹10-60 over budget). Keep the AI's
+    restaurant and everyone else's dishes; give each person with a problem the fallback's dish
+    (pick_dish: a craving that fits, else the cheapest meal). If that still fails, re-pick everyone
+    once. No AI call; the app's own checker decides, and the card says what was changed."""
+    by_id = {c.card.id: c for c in candidates}
+    options, seen = [], set()
+    for idea in ideas:
+        candidate = by_id.get(idea.restaurant_id)
+        if candidate is None or len(options) >= MAX_OPTIONS:
+            continue
+        _, problems = check_option(idea, by_id, diners, people, host_id, for_ai=True)
+        named = {d.ref for d in diners if any(p.startswith(f"{d.ref} ") or f" {d.ref} " in p for p in problems)}
+        for fix in (named, {d.ref for d in diners if d.budget}):
+            if not fix:
+                continue
+            dishes = dict(idea.dishes)
+            for diner in diners:
+                if diner.ref in fix and diner.budget:
+                    item = pick_dish(candidate.menu, diner, food_budget(diner, len(diners)))
+                    dishes[diner.ref] = [(item.id, 1)] if item else []
+            option, _ = check_option(Idea(idea.restaurant_id, dishes, idea.why), by_id, diners, people, host_id)
+            if option is not None:
+                key = (idea.restaurant_id, tuple(sorted((ref, tuple(sorted(d))) for ref, d in dishes.items())))
+                if key not in seen:
+                    seen.add(key)
+                    names = [d.name for d in diners if d.ref in fix]
+                    option["updated_note"] = f"Adjusted by the app (budget/diet check): other dishes for {', '.join(names)}"
+                    options.append(option)
+                break
+    return options
 
 
 def check_option(
@@ -414,3 +473,79 @@ def recheck_option(
     candidate = Candidate(card=RestaurantCard(**option["restaurant"]), menu=provider.get_menu(restaurant_id))
     idea = Idea(restaurant_id=restaurant_id, dishes=dishes, why=option["why"])
     return check_option(idea, {restaurant_id: candidate}, diners, people, host_id)
+
+
+# --- C1: keep a shown plan up to date (no AI) -------------------------------------------
+# When someone changes their preferences, joins or leaves, the options on screen are updated in
+# place instead of asking the host to plan again: each option keeps its restaurant and the dishes
+# of everyone whose preferences didn't change; people who changed (or are new) get dishes picked
+# by the same rules as the non-AI fallback (pick_dish); people who left drop out. Then the usual
+# check_option runs (menu, veg, exact shares vs budgets). An option that can't work any more is
+# dropped with a reason. No LLM call: instant and free.
+
+
+def prefs_key(diner: Diner) -> str:
+    """What a person's dishes were picked for. A different key = pick their dishes again."""
+    return f"{diner.budget}|{int(diner.veg)}|{diner.cravings}"
+
+
+def refresh_options(
+    provider: DataProvider,
+    plan: dict,
+    diners: list[Diner],
+    people: list[tuple[int, str]],
+    host_id: int,
+    card_for,  # restaurant id -> its RestaurantCard now (raced against the squad deadline), or None
+) -> dict:
+    """The stored plan, updated for the squad as it is now. Returns a new plan dict."""
+    old_keys = {int(uid): key for uid, key in (plan.get("prefs") or {}).items()}
+    in_squad = {uid for uid, _ in people}
+    options, reasons = [], []
+    for option in plan["options"]:
+        restaurant_id = option["restaurant"]["id"]
+        name = option["restaurant"]["name"]
+        card = card_for(restaurant_id)
+        if card is None or not makes_deadline(card):
+            reasons.append(f"{name} can't make the squad deadline any more")
+            continue
+        candidate = Candidate(card=card, menu=provider.get_menu(restaurant_id))
+        before = {p["user_id"]: p for p in option["people"]}
+        left = [p["name"] for p in option["people"] if p["dishes"] and p["user_id"] not in in_squad]
+
+        changed, dishes = [], {}
+        for diner in diners:
+            kept = before.get(diner.user_id, {}).get("dishes") or []
+            if kept and old_keys.get(diner.user_id) == prefs_key(diner):
+                dishes[diner.ref] = [(d["menu_item_id"], d["qty"]) for d in kept]
+                continue
+            changed.append(diner.name)
+            item = pick_dish(candidate.menu, diner, food_budget(diner, len(diners)))
+            if item is not None:
+                dishes[diner.ref] = [(item.id, 1)]
+        if not changed and not left and len(before) == len(people):
+            options.append({**option, "restaurant": card.model_dump(mode="json")})  # nothing to redo
+            continue
+
+        idea = Idea(restaurant_id=restaurant_id, dishes=dishes, why=option["why"])
+        checked, problems = check_option(idea, {restaurant_id: candidate}, diners, people, host_id)
+        if checked is None:  # e.g. a kept dish no longer fits now the fees split differently:
+            redo = {d.ref: [(i.id, 1)] for d in diners if (i := pick_dish(candidate.menu, d, food_budget(d, len(diners))))}
+            idea = Idea(restaurant_id=restaurant_id, dishes=redo, why=FALLBACK_WHY)
+            checked, problems = check_option(idea, {restaurant_id: candidate}, diners, people, host_id)
+        if checked is None:
+            reasons.append(f"at {name}, {problems[0]}")
+            continue
+        what = [f"{n}'s change" for n in changed] + [f"{n} leaving" for n in left]
+        checked["updated_note"] = f"Updated for {', '.join(what)}" if what else "Updated for the squad"
+        options.append(checked)
+
+    message = plan.get("message")
+    if plan["options"] and not options:
+        message = f"The plan doesn't work any more ({reasons[0]}). Plan again."
+    return {
+        **plan,
+        "options": options,
+        "message": message,
+        "dropped": reasons,
+        "prefs": {str(d.user_id): prefs_key(d) for d in diners},
+    }

@@ -164,10 +164,34 @@ def test_at_most_3_searches_3_menus_and_3_ai_calls(fake_ai):
 
 
 def test_one_retry_with_the_problems(fake_ai):
-    ai = fake_ai(words=["momos"], answers=[[momo_idea(m1=CHICKEN_MOMOS)], [momo_idea()]])
+    # A restaurant we never showed the AI can't be repaired by the app: the AI is asked again.
+    elsewhere = Idea(restaurant_id="r-nowhere", dishes={"m1": [(VEG_MOMOS, 1)], "m2": [(CHICKEN_MOMOS, 1)]}, why="")
+    ai = fake_ai(words=["momos"], answers=[[elsewhere], [momo_idea()]])
     result, _ = run(ai)
-    assert ai.problems_seen == [[], ["option 1: m1 is vegetarian, but dish m-ml-2 is not veg"]]
+    assert len(ai.problems_seen) == 2 and ai.problems_seen[1]
     assert result.planned_by == "ai" and result.stats["retry"] == "yes" and len(result.options) == 1
+
+
+def test_an_ai_option_that_breaks_a_rule_is_fixed_by_the_app_without_another_ai_call(fake_ai):
+    # Riya (m1) is veg: the AI gave her chicken momos. The app swaps only her dish, keeps the rest.
+    ai = fake_ai(words=["momos"], answers=[[momo_idea(m1=CHICKEN_MOMOS)]])
+    result, _ = run(ai)
+    assert ai.problems_seen == [[]]  # no retry needed
+    assert result.planned_by == "ai" and result.note is None and len(result.options) == 1
+    option = result.options[0]
+    assert option["restaurant"]["id"] == MOMO
+    assert option["updated_note"] == "Adjusted by the app (budget/diet check): other dishes for Riya"
+    riya = next(p for p in option["people"] if p["name"] == "Riya")
+    assert riya["dishes"] and CHICKEN_MOMOS not in [d["menu_item_id"] for d in riya["dishes"]]
+    arjun = next(p for p in option["people"] if p["name"] == "Arjun")
+    assert [d["menu_item_id"] for d in arjun["dishes"]] == [CHICKEN_MOMOS]  # untouched
+
+
+def test_an_over_budget_ai_option_is_repaired_to_fit(fake_ai):
+    ai = fake_ai(words=["momos"], answers=[[momo_idea(qty=3)]])  # 3 plates: over Riya's budget
+    result, _ = run(ai)
+    assert result.planned_by == "ai" and result.options
+    assert result.options[0]["updated_note"].startswith("Adjusted by the app (budget/diet check)")
 
 
 def test_duplicate_options_are_shown_once(fake_ai):
@@ -198,6 +222,49 @@ def test_nothing_makes_the_deadline():
     result, source = run(None, deadline=soon)
     assert result.options == [] and result.message == planner.NO_RESTAURANT_MESSAGE
     assert source.menus == []  # no menu is read for restaurants that can't make it
+
+
+class MenusMissingProvider(CountingProvider):
+    """Like Swiggy while it rate-limits us: some menus come back empty (nothing recorded)."""
+
+    def __init__(self, empty=None, words_find_nothing=False):
+        super().__init__()
+        self.empty, self.words_find_nothing = empty, words_find_nothing
+
+    def search_restaurants(self, query, lat, lng):
+        found = super().search_restaurants(query, lat, lng)
+        return [] if self.words_find_nothing else found
+
+    def get_menu(self, restaurant_id):
+        menu = super().get_menu(restaurant_id)
+        return [] if self.empty is None or restaurant_id in self.empty else menu
+
+
+def plan_with(source, mediator=None):
+    return planner.plan_order(source, mediator, squad(), PEOPLE, RIYA, CENTRE.lat, CENTRE.lng, None, EVENING)
+
+
+def test_empty_menus_are_skipped_and_the_next_restaurants_tried():
+    first = CountingProvider()
+    plan_with(first)
+    skipped = set(first.menus)  # the 3 menus the planner would normally read: now all empty
+    source = MenusMissingProvider(empty=skipped)
+    result = plan_with(source)
+    assert result.options and result.message is None
+    assert not skipped & {o["restaurant"]["id"] for o in result.options}
+    assert len(source.menus) <= planner.MAX_MENU_TRIES
+
+
+def test_search_words_finding_nothing_widen_to_the_home_list():
+    result = plan_with(MenusMissingProvider(empty=set(), words_find_nothing=True))
+    assert result.options and result.message is None
+
+
+def test_no_menu_at_all_says_menus_could_not_load_and_stops_trying():
+    source = MenusMissingProvider()  # every menu empty
+    result = plan_with(source)
+    assert result.options == [] and result.message == planner.NO_MENUS_MESSAGE
+    assert len(source.menus) <= 2 * planner.MAX_MENU_TRIES  # search words, then the home list
 
 
 def test_fallback_dish_prefers_a_craving_then_a_proper_meal():
@@ -412,7 +479,7 @@ def test_every_gemini_failure_becomes_a_plain_reason(problem, reason):
         mediator.search_words(squad())
 
 
-def test_ai_provider_gemini_picks_gemini_with_a_timeout_and_one_retry(monkeypatch):
+def test_ai_provider_gemini_picks_gemini_with_a_timeout_and_retries(monkeypatch):
     monkeypatch.setattr(config, "AI_PROVIDER", "gemini")
     monkeypatch.setattr(config, "AI_MODEL", config.DEFAULT_AI_MODELS["gemini"])
     assert ai_mediator.get_mediator() is None  # Gemini chosen but GEMINI_API_KEY empty -> fallback
@@ -425,4 +492,4 @@ def test_ai_provider_gemini_picks_gemini_with_a_timeout_and_one_retry(monkeypatc
     assert isinstance(mediator, ai_mediator.GeminiMediator) and mediator.model == "gemini-3.5-flash-lite"
     assert made["api_key"] == "test-key"
     assert made["http_options"].timeout == 20_000  # milliseconds
-    assert made["http_options"].retry_options.attempts == 2  # the first try + 1 retry
+    assert made["http_options"].retry_options.attempts == 3  # the first try + 2 retries (Gemini 503s)

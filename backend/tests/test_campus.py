@@ -8,12 +8,16 @@ from scripts.move_campus import shift
 KM_PER_DEGREE_LAT = 111.195
 
 
-def test_far_from_campus_falls_back_to_default_spot_and_explains():
+def test_far_from_campus_keeps_the_real_location():
+    """Any city (UI Step 3): no snapping back to campus; it just says it's off campus."""
     campus = get_campus()
-    result = resolve_gps(campus.centre.lat + 5, campus.centre.lng)  # ~556 km north
-    assert result.source == "campus_default"
-    assert result.spot_id == campus.default_spot_id
-    assert "km from campus" in result.note
+    lat = campus.centre.lat + 5  # ~556 km north
+    result = resolve_gps(lat, campus.centre.lng)
+    assert result.source == "gps"
+    assert result.spot_id is None
+    assert result.lat == lat
+    assert result.near_campus is False
+    assert result.label == "Current location"
 
 
 def test_standing_at_a_hostel_snaps_to_that_hostel():
@@ -31,6 +35,7 @@ def test_on_campus_but_not_near_a_spot_keeps_raw_gps():
     assert result.spot_id is None
     assert result.label == "Current location (on campus)"
     assert result.lat == lat
+    assert result.near_campus is True
 
 
 def test_every_hostel_has_a_gate_time_and_default_spot_exists():

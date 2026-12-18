@@ -1,0 +1,216 @@
+
+{
+  "restaurants": {
+    "r-tawa-tales": {
+      "cover": "/images/restaurants/r-tawa-tales.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-tawa-tales-1.jpg",
+          "label": "Inside the outlet"
+        },
+        {
+          "src": "/images/places/r-tawa-tales-2.jpg",
+          "label": "Kitchen"
+        }
+      ]
+    },
+    "r-butter-and-bones": {
+      "cover": "/images/restaurants/r-butter-and-bones.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-butter-and-bones-1.jpg",
+          "label": "Inside the outlet"
+        },
+        {
+          "src": "/images/places/r-butter-and-bones-2.jpg",
+          "label": "Kitchen"
+        }
+      ]
+    },
+    "r-dosa-dynamics": {
+      "cover": "/images/restaurants/r-dosa-dynamics.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-dosa-dynamics-1.jpg",
+          "label": "Inside the outlet"
+        },
+        {
+          "src": "/images/places/r-dosa-dynamics-2.jpg",
+          "label": "Kitchen"
+        }
+      ]
+    },
+    "r-momo-lab": {
+      "cover": "/images/restaurants/r-momo-lab.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-momo-lab-1.jpg",
+          "label": "Inside the outlet"
+        },
+        {
+          "src": "/images/places/r-momo-lab-2.jpg",
+          "label": "Kitchen"
+        }
+      ]
+    },
+    "r-midnight-maggi": {
+      "cover": "/images/restaurants/r-midnight-maggi.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-midnight-maggi-1.jpg",
+          "label": "Inside the outlet"
+        }
+      ]
+    },
+    "r-crust-and-crumbs": {
+      "cover": "/images/restaurants/r-crust-and-crumbs.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-crust-and-crumbs-1.jpg",
+          "label": "Inside the outlet"
+        },
+        {
+          "src": "/images/places/r-crust-and-crumbs-2.jpg",
+          "label": "Kitchen"
+        }
+      ]
+    },
+    "r-biryani-bandits": {
+      "cover": "/images/restaurants/r-biryani-bandits.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-biryani-bandits-1.jpg",
+          "label": "Inside the outlet"
+        }
+      ]
+    },
+    "r-kathi-kahani": {
+      "cover": "/images/restaurants/r-kathi-kahani.jpg",
+      "places": [
+        {
+          "src": "/images/places/r-kathi-kahani-1.jpg",
+          "label": "Inside the outlet"
+        }
+      ]
+    },
+    "r-green-leaf-thali": {
+      "cover": "/images/restaurants/r-green-leaf-thali.jpg",
+      "places": []
+    },
+    "r-thick-and-frosty": {
+      "cover": "/images/restaurants/r-thick-and-frosty.jpg",
+      "places": []
+    },
+    "r-burger-bureau": {
+      "cover": "/images/restaurants/r-burger-bureau.jpg",
+      "places": []
+    },
+    "r-chaat-chowk": {
+      "cover": "/images/restaurants/r-chaat-chowk.jpg",
+      "places": []
+    },
+    "r-coastal-curry": {
+      "cover": "/images/restaurants/r-coastal-curry.jpg",
+      "places": []
+    },
+    "r-sweet-tooth": {
+      "cover": "/images/restaurants/r-sweet-tooth.jpg",
+      "places": []
+    },
+    "r-early-bird": {
+      "cover": "/images/restaurants/r-early-bird.jpg",
+      "places": []
+    }
+  },
+  "dishes": {
+    "m-mm-4": "/images/dishes/m-mm-4.jpg",
+    "m-mm-5": "/images/dishes/m-mm-5.jpg",
+    "m-mm-8": "/images/dishes/m-mm-8.jpg",
+    "m-bb-1": "/images/dishes/m-bb-1.jpg",
+    "m-bb-2": "/images/dishes/m-bb-2.jpg",
+    "m-bb-3": "/images/dishes/m-bb-3.jpg",
+    "m-bb-4": "/images/dishes/m-bb-4.jpg",
+    "m-bb-5": "/images/dishes/m-bb-5.jpg",
+    "m-bb-7": "/images/dishes/m-bb-7.jpg",
+    "m-bb-8": "/images/dishes/m-bb-8.jpg",
+    "m-bb-9": "/images/dishes/m-bb-9.jpg",
+    "m-dd-1": "/images/dishes/m-dd-1.jpg",
+    "m-dd-2": "/images/dishes/m-dd-2.jpg",
+    "m-dd-3": "/images/dishes/m-dd-3.jpg",
+    "m-dd-4": "/images/dishes/m-dd-4.jpg",
+    "m-dd-7": "/images/dishes/m-dd-7.jpg",
+    "m-dd-8": "/images/dishes/m-dd-8.jpg",
+    "m-tt-1": "/images/dishes/m-tt-1.jpg",
+    "m-tt-2": "/images/dishes/m-tt-2.jpg",
+    "m-tt-3": "/images/dishes/m-tt-3.jpg",
+    "m-tt-5": "/images/dishes/m-tt-5.jpg",
+    "m-tt-6": "/images/dishes/m-tt-6.jpg",
+    "m-tt-7": "/images/dishes/m-tt-7.jpg",
+    "m-ml-1": "/images/dishes/m-ml-1.jpg",
+    "m-ml-2": "/images/dishes/m-ml-2.jpg",
+    "m-ml-3": "/images/dishes/m-ml-3.jpg",
+    "m-ml-4": "/images/dishes/m-ml-4.jpg",
+    "m-ml-6": "/images/dishes/m-ml-6.jpg",
+    "m-ml-7": "/images/dishes/m-ml-7.jpg",
+    "m-ml-8": "/images/dishes/m-ml-8.jpg",
+    "m-ml-9": "/images/dishes/m-ml-9.jpg",
+    "m-cc-1": "/images/dishes/m-cc-1.jpg",
+    "m-cc-2": "/images/dishes/m-cc-2.jpg",
+    "m-cc-3": "/images/dishes/m-cc-3.jpg",
+    "m-cc-4": "/images/dishes/m-cc-4.jpg",
+    "m-cc-5": "/images/dishes/m-cc-5.jpg",
+    "m-cc-6": "/images/dishes/m-cc-6.jpg",
+    "m-cc-7": "/images/dishes/m-cc-7.jpg",
+    "m-cc-8": "/images/dishes/m-cc-8.jpg",
+    "m-cc-9": "/images/dishes/m-cc-9.jpg",
+    "m-bz-1": "/images/dishes/m-bz-1.jpg",
+    "m-bz-2": "/images/dishes/m-bz-2.jpg",
+    "m-bz-3": "/images/dishes/m-bz-3.jpg",
+    "m-bz-5": "/images/dishes/m-bz-5.jpg",
+    "m-bz-6": "/images/dishes/m-bz-6.jpg",
+    "m-bz-7": "/images/dishes/m-bz-7.jpg",
+    "m-bz-8": "/images/dishes/m-bz-8.jpg",
+    "m-gl-1": "/images/dishes/m-gl-1.jpg",
+    "m-gl-2": "/images/dishes/m-gl-2.jpg",
+    "m-gl-3": "/images/dishes/m-gl-3.jpg",
+    "m-gl-9": "/images/dishes/m-gl-9.jpg",
+    "m-tf-1": "/images/dishes/m-tf-1.jpg",
+    "m-tf-2": "/images/dishes/m-tf-2.jpg",
+    "m-tf-4": "/images/dishes/m-tf-4.jpg",
+    "m-tf-5": "/images/dishes/m-tf-5.jpg",
+    "m-tf-6": "/images/dishes/m-tf-6.jpg",
+    "m-tf-8": "/images/dishes/m-tf-8.jpg",
+    "m-kk-1": "/images/dishes/m-kk-1.jpg",
+    "m-kk-2": "/images/dishes/m-kk-2.jpg",
+    "m-kk-3": "/images/dishes/m-kk-3.jpg",
+    "m-kk-4": "/images/dishes/m-kk-4.jpg",
+    "m-kk-5": "/images/dishes/m-kk-5.jpg",
+    "m-kk-7": "/images/dishes/m-kk-7.jpg",
+    "m-kk-8": "/images/dishes/m-kk-8.jpg",
+    "m-bu-1": "/images/dishes/m-bu-1.jpg",
+    "m-bu-2": "/images/dishes/m-bu-2.jpg",
+    "m-bu-3": "/images/dishes/m-bu-3.jpg",
+    "m-bu-4": "/images/dishes/m-bu-4.jpg",
+    "m-bu-5": "/images/dishes/m-bu-5.jpg",
+    "m-bu-6": "/images/dishes/m-bu-6.jpg",
+    "m-bu-7": "/images/dishes/m-bu-7.jpg",
+    "m-bu-8": "/images/dishes/m-bu-8.jpg",
+    "m-bu-9": "/images/dishes/m-bu-9.jpg",
+    "m-cx-1": "/images/dishes/m-cx-1.jpg",
+    "m-cx-2": "/images/dishes/m-cx-2.jpg",
+    "m-cy-1": "/images/dishes/m-cy-1.jpg",
+    "m-cy-2": "/images/dishes/m-cy-2.jpg",
+    "m-cy-3": "/images/dishes/m-cy-3.jpg",
+    "m-cy-7": "/images/dishes/m-cy-7.jpg",
+    "m-cy-8": "/images/dishes/m-cy-8.jpg",
+    "m-st-1": "/images/dishes/m-st-1.jpg",
+    "m-st-2": "/images/dishes/m-st-2.jpg",
+    "m-eb-2": "/images/dishes/m-eb-2.jpg",
+    "m-eb-3": "/images/dishes/m-eb-3.jpg",
+    "m-eb-5": "/images/dishes/m-eb-5.jpg",
+    "m-eb-6": "/images/dishes/m-eb-6.jpg",
+    "m-eb-7": "/images/dishes/m-eb-7.jpg",
+    "m-eb-8": "/images/dishes/m-eb-8.jpg",
+    "m-eb-9": "/images/dishes/m-eb-9.jpg"
+  }
+}

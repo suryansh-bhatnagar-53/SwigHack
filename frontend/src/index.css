@@ -4,16 +4,16 @@
   Our design tokens. Tailwind turns each --color-* below into classes,
   e.g. --color-brand-500 -> bg-brand-500, text-brand-500, border-brand-500.
 
-  Brand: our OWN warm orange (deliberately not Swiggy's brand colour).
-  Change the shades here and the whole app follows.
+  Brand: our OWN warm orange (deliberately not Swiggy's brand colour). Same shades as the
+  team's reference design (Dec 2026). Change them here and the whole app follows.
 */
 @theme {
-  --color-brand-50: #fff5ef;
-  --color-brand-100: #ffe6d6;
-  --color-brand-200: #ffc9a8;
-  --color-brand-500: #ee6c2f;
-  --color-brand-600: #d9581c;
-  --color-brand-700: #b34514;
+  --color-brand-50: #fff4ed;
+  --color-brand-100: #ffe5d3;
+  --color-brand-200: #ffc7a5;
+  --color-brand-500: #e8590c;
+  --color-brand-600: #cc4a06;
+  --color-brand-700: #a63c08;
 
   /* Status colours for time badges and veg dots */
   --color-ok-500: #1f9d55;   /* green: on time / veg */
@@ -32,4 +32,25 @@ body {
 /* Space for the iPhone home bar under the mobile bottom nav */
 .pb-safe {
   padding-bottom: env(safe-area-inset-bottom);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbars on sideways rows (chips, carousels); they still scroll by swipe/trackpad */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Bottom sheets slide up a little when they open */
+@keyframes sheet-in {
+  from { transform: translateY(24px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+.sheet-in {
+  animation: sheet-in 180ms ease-out;
 }

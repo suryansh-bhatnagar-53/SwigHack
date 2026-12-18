@@ -122,8 +122,18 @@ def class_deadline(class_slots: list[str], minutes_before: int, now: datetime) -
     return Deadline(kind="class", label="Next class", status="none", message="No more classes today")
 
 
-def custom_deadline(hhmm: str, now: datetime) -> Deadline:
-    return _upcoming("custom", "Your time", next_occurrence(hhmm, now), now)
+CUSTOM_LABEL_MAX = 30  # a saved time's name, e.g. "Hostel curfew" (the user's own words)
+
+
+def clean_label(label: Optional[str]) -> Optional[str]:
+    """A user's name for a saved time: spaces tidied, at most CUSTOM_LABEL_MAX characters, or None."""
+    text = " ".join((label or "").split())[:CUSTOM_LABEL_MAX]
+    return text or None
+
+
+def custom_deadline(hhmm: str, now: datetime, label: Optional[str] = None) -> Deadline:
+    """A time the user picked. label = the name they saved it under ("Hostel curfew"), else "Your time"."""
+    return _upcoming("custom", clean_label(label) or "Your time", next_occurrence(hhmm, now), now)
 
 
 def fixed_deadline(kind: str, label: str, due_at: datetime, now: datetime) -> Deadline:
@@ -139,7 +149,12 @@ def fixed_deadline(kind: str, label: str, due_at: datetime, now: datetime) -> De
 
 
 def deadline_for(
-    need_by: Optional[str], gate_spot_id: Optional[str], by: Optional[str], now: datetime, campus: Campus
+    need_by: Optional[str],
+    gate_spot_id: Optional[str],
+    by: Optional[str],
+    now: datetime,
+    campus: Campus,
+    label: Optional[str] = None,  # custom only: the saved time's name
 ) -> Optional[Deadline]:
     """Turn the user's "need by" choice into a Deadline. None = no deadline chosen.
 
@@ -159,7 +174,7 @@ def deadline_for(
             parse_hhmm(by or "")
         except ValueError:
             raise ValueError("Custom time must look like 21:30.") from None
-        return custom_deadline(by, now)
+        return custom_deadline(by, now, label)
     raise ValueError(f"need_by must be one of {', '.join(NEED_BY_KINDS)}.")
 
 
@@ -203,23 +218,23 @@ def deadline_badge(
     deadline: Optional[Deadline],
     now: datetime,
 ) -> tuple[Optional[str], Optional[str]]:
-    """(badge, label) for one restaurant, e.g. ("ok", "🟢 Arrives by 8:45 PM · 15 min spare").
+    """(badge, label) for one restaurant, e.g. ("ok", "Arrives by 8:45 PM · 15 min spare").
 
     (None, None) when there's no deadline to check against.
     """
     if deadline is None or deadline.status == "none":
         return None, None
     if not is_open:
-        return "late", "🔴 Closed now"
+        return "late", "Closed now"
     if closes_too_soon(opens_at, closes_at, prep_minutes, now):
-        return "late", f"🔴 Closes at {format_hhmm(closes_at)}, too soon to cook"
+        return "late", f"Closes at {format_hhmm(closes_at)}, too soon to cook"
     if deadline.status == "passed":
-        return "late", f"🔴 {deadline.message}"
+        return "late", f"{deadline.message}"
 
     arrive = format_time(round_up_to_minute(now + timedelta(minutes=eta_high)))
     spare = deadline.minutes_left - eta_high
     if spare >= TIGHT_SPARE_MIN:
-        return "ok", f"🟢 Arrives by {arrive} · {format_minutes(spare)} spare"
+        return "ok", f"Arrives by {arrive} · {format_minutes(spare)} spare"
     if spare >= 0:
-        return "tight", f"🟠 Tight · arrives by {arrive}, {spare} min spare"
-    return "late", f"🔴 Arrives ~{arrive}, {format_minutes(-spare)} too late"
+        return "tight", f"Tight · arrives by {arrive} · {spare} min spare"
+    return "late", f"Late · arrives ~{arrive} · {format_minutes(-spare)} over"

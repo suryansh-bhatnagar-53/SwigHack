@@ -41,6 +41,10 @@ CACHE_SECONDS = 5 * 60
 # After a network or login failure, use recordings for a minute instead of making every page
 # wait for Swiggy to time out again.
 SWIGGY_DOWN_SECONDS = 60
+# If Swiggy refuses again right after a rest (e.g. HTTP 429 "too many requests"), retrying every
+# minute keeps its limit from ever resetting: each failure in a row doubles the rest, up to 10 min.
+# One live answer resets it to a minute.
+SWIGGY_DOWN_MAX_SECONDS = 10 * 60
 MENU_PAGE_SIZE = 8  # categories per page: the most get_restaurant_menu allows
 MAX_MENU_PAGES = 4  # 32 categories is plenty for one restaurant
 
@@ -57,6 +61,13 @@ class SwiggyMCPProvider(DataProvider):
         self._cache: dict[tuple, tuple[float, Answer]] = {}
         self._seen: dict[str, Restaurant] = {}  # id -> restaurant from the latest search (it has the distance)
         self._swiggy_down_until = 0.0
+        self._failures_in_a_row = 0
+
+    def _rest_seconds(self) -> int:
+        """How long the CURRENT rest is: 60 s, 120 s, 240 s, ... up to SWIGGY_DOWN_MAX_SECONDS."""
+        if self._failures_in_a_row == 0:
+            return SWIGGY_DOWN_SECONDS
+        return min(SWIGGY_DOWN_SECONDS * 2 ** (self._failures_in_a_row - 1), SWIGGY_DOWN_MAX_SECONDS)
 
     # --- DataProvider -------------------------------------------------------------------
     def list_restaurants(self, lat: float, lng: float) -> list[Restaurant]:
@@ -96,9 +107,12 @@ class SwiggyMCPProvider(DataProvider):
         self._seen.update({r.id: r for r in found})  # so the cart can show its distance later
         return found
 
-    def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
+    def get_restaurant(
+        self, restaurant_id: str, lat: Optional[float] = None, lng: Optional[float] = None
+    ) -> Optional[Restaurant]:
+        """lat/lng only matter for a mock fallback restaurant; Swiggy gives its own distance."""
         if self._is_mock_id(restaurant_id):
-            return self._mock.get_restaurant(restaurant_id)
+            return self._mock.get_restaurant(restaurant_id, lat, lng)
         seen = self._seen.get(restaurant_id)
         menu = self._menu(restaurant_id)
         if menu is None:
@@ -175,13 +189,17 @@ class SwiggyMCPProvider(DataProvider):
         if self.mode == "live" and time.monotonic() >= self._swiggy_down_until:
             try:
                 data = ask_swiggy()
+                self._failures_in_a_row = 0
                 self._fixtures.save(kind, key, data)
                 return (data, "live"), CACHE_SECONDS
             except ToolError as error:  # Swiggy answered, but not this request: others may still work
                 log.warning("Swiggy %s '%s': %s. Trying the recording.", kind, key, error)
-            except McpError as error:  # network or login trouble: rest Swiggy for a minute
-                self._swiggy_down_until = time.monotonic() + SWIGGY_DOWN_SECONDS
-                log.warning("Swiggy unavailable (%s). Using recordings for %d s.", error, SWIGGY_DOWN_SECONDS)
+            except McpError as error:  # network/login trouble or 429: rest Swiggy (longer each time in a row)
+                now = time.monotonic()
+                if now >= self._swiggy_down_until:  # parallel searches failing together count once
+                    self._failures_in_a_row += 1
+                    self._swiggy_down_until = now + self._rest_seconds()
+                    log.warning("Swiggy unavailable (%s). Using recordings for %d s.", error, self._rest_seconds())
         recorded = self._fixtures.load(kind, key)
         answer = (recorded, "replay") if recorded is not None else None
         # A fallback is kept only a minute in live mode, so live data comes back soon.

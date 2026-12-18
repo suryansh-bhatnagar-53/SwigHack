@@ -1,6 +1,7 @@
-"""Distance and delivery-time estimates.
+"""Distance and delivery-time estimates (mock data; Swiggy gives its own).
 
-ETA = time to cook + time to ride + a small buffer.
+ETA = cooking + ride + handover (UI Step 4 shows it as exactly that breakdown).
+Each part is a whole number of minutes, so the parts always add up to the ETA.
 The numbers below are assumptions from our brief, kept as named constants so they
 are easy to find, explain and change.
 """
@@ -26,6 +27,20 @@ def haversine_km(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
     return 2 * EARTH_RADIUS_KM * math.asin(math.sqrt(a))
 
 
+def shift_point(lat: float, lng: float, old_centre: tuple, new_centre: tuple) -> tuple:
+    """Move a point so it sits the same km north/south and east/west of new_centre as it did of
+    old_centre. Used by scripts/move_campus.py and by the mock provider (mock follows the pin)."""
+    old_lat, old_lng = old_centre
+    new_lat, new_lng = new_centre
+    # A degree of latitude is ~111 km everywhere, so north/south offsets copy across as-is.
+    moved_lat = new_lat + (lat - old_lat)
+    # A degree of longitude gets shorter away from the equator, so rescale the east/west
+    # offset to keep the same distance in km.
+    scale = math.cos(math.radians(old_lat)) / math.cos(math.radians(new_lat))
+    moved_lng = new_lng + (lng - old_lng) * scale
+    return round(moved_lat, 6), round(moved_lng, 6)
+
+
 def road_km(straight_km: float, factor: float = ROAD_FACTOR) -> float:
     """Estimated road distance: the straight line times ROAD_FACTOR.
 
@@ -38,12 +53,15 @@ def travel_minutes(distance_km: float) -> float:
     return distance_km / CITY_SPEED_KMPH * 60
 
 
+def ride_minutes(distance_km: float) -> int:
+    """Whole minutes on the road for the ROAD distance, rounded UP: better early than late."""
+    return math.ceil(travel_minutes(distance_km))
+
+
 def eta_minutes(prep_minutes: int, distance_km: float) -> int:
     """Minutes from ordering to food at the door. Pass the ROAD distance (road_km()).
-
-    Rounded UP: better early than late.
-    """
-    return math.ceil(prep_minutes + travel_minutes(distance_km) + HANDOVER_BUFFER_MIN)
+    = cooking + ride (rounded up) + handover, the same parts the breakdown shows."""
+    return prep_minutes + ride_minutes(distance_km) + HANDOVER_BUFFER_MIN
 
 
 def eta_range(eta: int) -> tuple[int, int]:

@@ -10,6 +10,8 @@ import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import PayPanel from "../components/cart/PayPanel.jsx";
 import ShareSheet from "../components/cart/ShareSheet.jsx";
 import SquadDeadline from "../components/cart/SquadDeadline.jsx";
+import SquadDeliverySpot from "../components/cart/SquadDeliverySpot.jsx";
+import BudgetNote from "../components/cart/BudgetNote.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import VegDot from "../components/ui/VegDot.jsx";
@@ -70,6 +72,8 @@ export default function CartPage() {
         </p>
       )}
 
+      <BudgetNote cart={cart} />
+      {cart.mode === "group" && <SquadDeliverySpot cart={cart} />}
       <SquadDeadline cart={cart} />
 
       {cart.members.map((member) => (

@@ -11,6 +11,7 @@ from pathlib import Path
 import pytest
 
 os.environ["DATA_MODE"] = "mock"
+os.environ["MOCK_FOLLOWS_LOCATION"] = "true"  # the default; tests that need "false" monkeypatch config
 os.environ["DEMO_CLOCK"] = ""  # tests that need a fixed time pass it in explicitly
 os.environ["DEMO_SPEED"] = "60"  # delivery sim: one simulated minute per real second
 os.environ["ALLOW_REAL_ORDERS"] = "false"
@@ -22,6 +23,9 @@ os.environ["AI_PROVIDER"] = "anthropic"
 os.environ["AI_MODEL"] = ""  # = the provider's default
 os.environ["ANTHROPIC_API_KEY"] = ""
 os.environ["GEMINI_API_KEY"] = ""
+# Tests never call TomTom either: no key; tests that need it fake the HTTP call (tests/test_geo_api.py).
+os.environ["TOMTOM_API_KEY"] = ""
+os.environ["TOMTOM_DAILY_CAP"] = "2000"
 
 
 @pytest.fixture
@@ -67,6 +71,7 @@ class FakeMediator:
         self.model = "fake-llm"
         self.calls = self.input_tokens = self.output_tokens = 0
         self.problems_seen = []  # what each propose() call was told was wrong last time
+        self.chats = []  # Apka AI: the ChatTurns chat() answers, in order
 
     def search_words(self, diners):
         from app.services.squad_planner import MediatorError
@@ -85,6 +90,16 @@ class FakeMediator:
             raise MediatorError("the AI declined")
         answer = self.answers.pop(0) if self.answers else []
         return answer(candidates, diners) if callable(answer) else answer
+
+    def chat(self, messages, known):
+        """Apka AI (C3): answers with the next ChatTurn from `chats` (set by a test)."""
+        from app.services.squad_planner import MediatorError
+
+        self.calls += 1
+        self.chats_seen = getattr(self, "chats_seen", []) + [(messages, known)]
+        if self.fail == "chat":
+            raise MediatorError("couldn't reach the AI")
+        return self.chats.pop(0)
 
     def cost_usd(self):
         return 0.0

@@ -10,9 +10,10 @@ export default function Footer({ dataMode }) {
   }[dataMode] ?? "Data: fictional mock restaurants";
   return (
     <footer className="border-t border-stone-200 bg-white">
-      <div className="mx-auto max-w-6xl px-4 py-4 text-center text-xs text-stone-500 md:text-left">
+      <div className="mx-auto max-w-[1280px] px-4 py-4 text-center text-xs text-stone-500 md:px-8 md:text-left">
         <span className="font-semibold text-stone-600">SquadSync</span> · student prototype ·{" "}
-        {dataLabel} · No real orders or payments ·{" "}
+        {dataLabel} · No real orders or payments · Not an official Swiggy product · Illustrative photos (mock
+        restaurants only): Wikimedia Commons, see IMAGE_CREDITS.md ·{" "}
         <Link to="/status" className="underline hover:text-stone-700">
           Server status
         </Link>

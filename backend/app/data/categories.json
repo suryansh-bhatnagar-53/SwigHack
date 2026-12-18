@@ -1,0 +1,17 @@
+[
+  {"id": "pizza", "name": "Pizzas", "tagline": "Cheesy, saucy slices for the whole squad.", "image": "/images/dishes/m-cc-1.jpg", "cuisines": ["Pizza"], "keywords": ["pizza"]},
+  {"id": "biryani", "name": "Biryani", "tagline": "Slow-cooked, fragrant and worth the wait.", "image": "/images/dishes/m-bz-1.jpg", "cuisines": ["Biryani"], "keywords": ["biryani"]},
+  {"id": "burgers", "name": "Burgers", "tagline": "Stacked, crispy and quick.", "image": "/images/dishes/m-bu-4.jpg", "cuisines": ["Burgers"], "keywords": ["burger"]},
+  {"id": "rolls", "name": "Rolls", "tagline": "Wrapped up and ready to go.", "image": "/images/dishes/m-kk-1.jpg", "cuisines": ["Rolls"], "keywords": ["roll", "kathi"]},
+  {"id": "momos", "name": "Momos", "tagline": "Steamed, fried and dunked in fiery chutney.", "image": "/images/dishes/m-ml-1.jpg", "cuisines": ["Tibetan", "Momos"], "keywords": ["momo"]},
+  {"id": "paratha", "name": "Paratha", "tagline": "Buttery, stuffed and straight off the tawa.", "image": "/images/dishes/m-tt-1.jpg", "cuisines": [], "keywords": ["paratha"]},
+  {"id": "north-indian", "name": "North Indian", "tagline": "Curries, naans and tikkas that feel like home.", "image": "/images/dishes/m-bb-1.jpg", "cuisines": ["North Indian", "Mughlai", "Punjabi"], "keywords": ["butter chicken", "dal makhani", "naan", "tikka"]},
+  {"id": "thali", "name": "Thali", "tagline": "A little of everything on one plate.", "image": "/images/dishes/m-gl-1.jpg", "cuisines": ["Thali", "Gujarati", "Rajasthani"], "keywords": ["thali"]},
+  {"id": "south-indian", "name": "South Indian", "tagline": "Crispy dosas, soft idlis and filter coffee.", "image": "/images/dishes/m-dd-1.jpg", "cuisines": ["South Indian"], "keywords": ["dosa", "idli", "vada", "uttapam"]},
+  {"id": "noodles", "name": "Noodles", "tagline": "Slurp-worthy bowls, from hakka to late-night maggi.", "image": "/images/dishes/m-mm-5.jpg", "cuisines": ["Chinese"], "keywords": ["noodle", "chowmein", "maggi", "thukpa"]},
+  {"id": "chaat", "name": "Chaat", "tagline": "Tangy, crunchy street-side favourites.", "image": "/images/dishes/m-cx-2.jpg", "cuisines": ["Chaat", "Street Food"], "keywords": ["chaat", "pani puri", "pav bhaji"]},
+  {"id": "desserts", "name": "Desserts", "tagline": "Sweet treats for the sweet tooth.", "image": "/images/dishes/m-tf-5.jpg", "cuisines": ["Desserts", "Sweets", "Ice Cream"], "keywords": ["dessert", "sweet", "mithai", "ice cream", "brownie"]},
+  {"id": "shakes", "name": "Shakes & Coffee", "tagline": "Cold coffees, shakes and smoothies.", "image": "/images/dishes/m-tf-4.jpg", "cuisines": ["Beverages", "Cafe"], "keywords": ["shake", "coffee", "smoothie", "juice"]},
+  {"id": "chai-snacks", "name": "Chai & Snacks", "tagline": "Study-break fuel: chai, poha and more.", "image": "/images/dishes/m-eb-8.jpg", "cuisines": ["Snacks", "Breakfast"], "keywords": ["chai", "poha", "snack"]},
+  {"id": "seafood", "name": "Seafood", "tagline": "Coastal curries and crispy fish fry.", "image": "/images/dishes/m-cy-1.jpg", "cuisines": ["Seafood", "Kerala"], "keywords": ["fish", "prawn", "seafood"]}
+]

@@ -11,7 +11,7 @@ const NeedByContext = createContext(null);
 
 // A choice looks like one of:
 //   { kind: "none" }   { kind: "gate", spotId: "girls-hostel-b" }   { kind: "class" }
-//   { kind: "custom", time: "21:30" }
+//   { kind: "custom", time: "21:30" }   { kind: "custom", time: "21:00", label: "Hostel curfew" } (a saved time)
 function readSavedNeedBy() {
   try {
     return JSON.parse(localStorage.getItem(STORAGE_KEY)) ?? NO_DEADLINE;
@@ -24,7 +24,10 @@ function readSavedNeedBy() {
 export function needByQuery(needBy) {
   if (needBy.kind === "gate") return `&need_by=gate&gate_spot=${encodeURIComponent(needBy.spotId)}`;
   if (needBy.kind === "class") return "&need_by=class";
-  if (needBy.kind === "custom") return `&need_by=custom&by=${encodeURIComponent(needBy.time)}`;
+  if (needBy.kind === "custom") {
+    const label = needBy.label ? `&label=${encodeURIComponent(needBy.label)}` : "";
+    return `&need_by=custom&by=${encodeURIComponent(needBy.time)}${label}`;
+  }
   return "";
 }
 
@@ -32,7 +35,7 @@ export function needByQuery(needBy) {
 export function needByBody(needBy) {
   if (needBy.kind === "gate") return { need_by: "gate", gate_spot: needBy.spotId };
   if (needBy.kind === "class") return { need_by: "class" };
-  if (needBy.kind === "custom") return { need_by: "custom", by: needBy.time };
+  if (needBy.kind === "custom") return { need_by: "custom", by: needBy.time, label: needBy.label ?? null };
   return { need_by: null };
 }
 
@@ -40,12 +43,12 @@ export function needByBody(needBy) {
 export function describeNeedBy(needBy, campus) {
   if (needBy.kind === "gate") return `${campus?.spots.find((s) => s.id === needBy.spotId)?.name ?? "Hostel"} gate`;
   if (needBy.kind === "class") return "Before my next class";
-  if (needBy.kind === "custom") return `By ${formatHhmm(needBy.time)}`;
+  if (needBy.kind === "custom") return needBy.label ? `${needBy.label} · ${formatHhmm(needBy.time)}` : `By ${formatHhmm(needBy.time)}`;
   return "No deadline";
 }
 
 export function NeedByProvider({ children }) {
-  const { campus } = useDeliveryLocation();
+  const { campus, nearCampus } = useDeliveryLocation();
   const [savedNeedBy, setSavedNeedBy] = useState(readSavedNeedBy);
   const [pickerOpen, setPickerOpen] = useState(false);
   const closeNeedByPicker = useCallback(() => setPickerOpen(false), []);
@@ -60,10 +63,17 @@ export function NeedByProvider({ children }) {
   if (needBy.kind === "gate" && campus && !campus.spots.some((s) => s.id === needBy.spotId && s.gate_closes)) {
     needBy = NO_DEADLINE;
   }
+  // Far from campus (any city), hostel gates and classes mean nothing: no deadline until the user
+  // picks a custom time. The saved choice is kept, so it comes back when the pin is back on campus.
+  const campusDeadlinesOff = !nearCampus;
+  if (campusDeadlinesOff && (needBy.kind === "gate" || needBy.kind === "class")) {
+    needBy = NO_DEADLINE;
+  }
 
   const value = {
     needBy,
     setNeedBy,
+    campusDeadlinesOff,
     needByPickerOpen: pickerOpen,
     openNeedByPicker: () => setPickerOpen(true),
     closeNeedByPicker,

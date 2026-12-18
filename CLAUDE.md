@@ -30,7 +30,7 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
 ## Non-negotiable rules
 - **Provider rule:** routes and services get restaurant/menu data ONLY through the provider
   (`Depends(get_provider)`). Only `providers/mock_provider.py` reads `app/mock_data/`.
-  `app/data/campus.json` is our own campus data (same in mock and live mode).
+  `app/data/campus.json` and `app/data/categories.json` are our own data (same in mock and live mode).
 - **Swiggy MCP:** never invent tool names or parameters. Phase 6.5 first connects to
   `https://mcp.swiggy.com/food`, lists the real tools + schemas, shows them to the team, then maps
   them into `schemas.py` shapes. Read-only. If live calls fail, fall back to mock with a "mock data" badge.
@@ -52,10 +52,26 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   written for chat assistants) never reach the LLM. Any Swiggy strings (restaurant names, dish
   names, descriptions) go into prompts only inside a clearly delimited data block, never as
   instructions.
-- **Design:** our own warm orange (`brand-*` tokens in `frontend/src/index.css`), not Swiggy's
-  colours, logo, icons or screens. All restaurants/dishes are fictional; emoji instead of photos.
-- **Layouts:** phones < 768px (bottom nav, full-width cards, bottom sheets); `md` 768px+ (top nav,
-  filters | list); `lg` 1024px+ adds the squad/cart sidebar. Check 360, 768 and 1440 px wide.
+- **Design (changed 18 Dec, UI port):** the team's reference design: our own warm orange (`brand-*` tokens
+  in `frontend/src/index.css`), our own logo (`components/ui/Logo.jsx`, `public/favicon.svg`), not Swiggy's
+  colours, logo, icons or screens. All mock restaurants/dishes are fictional. **Photos: only OUR files**
+  from Wikimedia Commons, every file credited in `IMAGE_CREDITS.md` (+ `public/images/credits.json`), shown
+  with the line "Illustrative photos". Mock restaurants/dishes (ids `r-…` / `m-…`): the hand-matched files in
+  `lib/mockPhotos.json` (place photos are mock only). Every other dish (changed 18 Dec: no emoji by default):
+  the photo of its food TYPE read from its name, then its section (`photos.js` FOOD_WORDS: "… Biryani" → our
+  biryani photo), else the restaurant's category photo; the emoji only if nothing matches. Swiggy restaurants:
+  their food category's photo (`category_id`). The menu says "Dish photos are illustrative … not this
+  restaurant's dishes". Never download or show Swiggy's images, logo, icons or colours.
+- **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets); `md` 768px+
+  (left sidebar with « Collapse, remembered in localStorage `squadsync_nav_collapsed`; top bar with
+  "Delivering to" + the deadline picker); `lg` 1024px+ adds the squad/cart sidebar on home and menu pages, ONLY while I'm logged in with a
+  cart/squad that has a restaurant (`useShowCartPanel`; not for a lobby); otherwise the content takes the full width
+  (changed 18 Dec). Squad/order news: the bell in the top bar + a red count on "Squad" (`NotificationsContext`:
+  built from the polled cart, read ids in localStorage `squadsync_seen_notes`). No deadline set → no prompt on
+  the page; the top bar's "Need it by…" button sets it.
+  Small print hidden (18 Dec, team's request): the footer and the "Illustrative photos" lines are off via
+  `lib/smallPrint.js` `SHOW_SMALL_PRINT = false`; flip it to true if they're needed (e.g. for the submission). The card grid counts columns from its own width (Tailwind container queries `@lg/@3xl/@6xl`).
+  Check 360, 768 and 1440 px wide.
 
 ## Folder map
 ```
@@ -70,7 +86,8 @@ backend/
                        P6.7: Cart status "lobby" (restaurant_id None), plan_json, planned_by, plan_shown_at,
                        first_locked_at; CartMember budget, diet, cravings
                        P6: Order = a simulated order: bill_json + people_json (who had what, who paid) frozen,
-                       data_mode, squad deadline + whose it is frozen, prep/total minutes, sim_speed
+                       data_mode, squad deadline + whose it is frozen, prep/total minutes, sim_speed,
+                       eta_breakdown_json (UI Step 4: the ETA split as it was when placed; None for Swiggy)
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
                        Campus, CampusSpot, ResolvedLocation; login shapes;
                        cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
@@ -79,10 +96,13 @@ backend/
                        ready_count, can_plan, ai_available, plan = PlanView/PlanOption/PlanMemberLine), planned_in_label
                        P6: OrderRequest, OrderView (+ OrderStage, OrderPerson, OrderDish), OrderSummary,
                        LiveOrder (MyCart.live_order)
-    routes/            auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
-                       discovery.py (B: campus, location/resolve, restaurants; &squad=CODE → squad deadline) ·
+    routes/            geo.py (UI Step 2: address search + pin labels via TomTom; no key → fallbacks) ·
+                       auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
+                       discovery.py (B: campus, location/resolve, categories, restaurants; &squad=CODE → squad
+                       deadline; &category=ID → only that category) ·
                        carts.py (C: + paid / received; /mine also sends live_order) ·
                        orders.py (B, P6: place a simulated order, GET /api/orders, GET /api/orders/{id}) ·
+                       assistant.py (C3, Apka AI: /api/assistant/chat, /carts, /use) ·
                        lobby.py (P6.7: start lobby, my prefs, plan, "Use this")
     providers/         base.py (READ-ONLY interface, no place-order method + text_matches) · mock_provider.py ·
                        __init__.py (picks by DATA_MODE) ·
@@ -90,9 +110,10 @@ backend/
                        swiggy_mapping.py (pure: Swiggy JSON → our shapes; MISSING_IN_STOCK_MEANS_SOLD_OUT) ·
                        live_fixtures.py (save/load recorded answers) · swiggy_mcp_provider.py (live/replay:
                        cache, 60 s breaker, fallback live → recording → mock, data_source on everything)
-    services/          clock.py · campus.py (loads campus.json, GPS → spot) · geo.py (distance, ETA) ·
+    services/          clock.py · campus.py (loads campus.json, GPS → spot, is_near_campus) · geo.py (distance, ETA, shift_point) ·
                        time_filter.py (open hours, deadlines, 🟢🟠🔴 badges, group deadline) · cards.py (restaurant →
-                       card with distance/ETA/badge) · cart_logic.py (ALL cart rules, bill freeze, pay marks,
+                       card with distance/ETA/badge/category_id + eta_breakdown for mock; make_cards/make_card add live traffic) · categories.py (loads categories.json, which
+                       restaurant is in which category) · cart_logic.py (ALL cart rules, bill freeze, pay marks,
                        squad deadline for discovery, the cart view) · bill_split.py (pure bill maths, Fractions) ·
                        errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir; mock, live, replay) ·
                        delivery_sim.py (P6, pure: stages, rider progress, ETA, deadline line) ·
@@ -100,22 +121,34 @@ backend/
                        lobby.py (P6.7 lobby rules + lobby/plan views, budget privacy) ·
                        squad_planner.py (P6.7: caps, candidates, the checker, non-AI fallback; no AI code) ·
                        ai_mediator.py (P6.7: the ONLY file that calls an LLM, Claude or Gemini; prompts,
-                       <data> block, schemas) ·
-                       metrics.py (METRICS log lines: plan made, planning finished)
+                       <data> block, schemas; + chat() for Apka AI) ·
+                       apka_ai.py (C3: the chat brief, cleaning, rules without AI, per-person AI limit) ·
+                       metrics.py (METRICS log lines: plan made, planning finished) ·
+                       tomtom.py (UI Step 2: the ONLY file that calls TomTom; key, cache, daily caps, 60 s rest) ·
+                       traffic.py (UI Step 5: TomTom Routing traffic delay for mock rides, via tomtom.call; ≤ 20 per
+                       page, ≤ 3 s per page, in parallel)
     data/campus.json   real campus centre, spots, gate times, class slots
+    data/categories.json  "What's on your mind?" food categories (cuisines + name keywords + one mock dish photo)
     data/live_fixtures/ recorded Swiggy answers (search/ menu/ coupons/), git-ignored, no address/GPS
     mock_data/         restaurants.json (15), menus.json (fictional)
   .swiggy_tokens.json  Swiggy login tokens (git-ignored; never print or commit)
   scripts/move_campus.py  moves campus + mock restaurants to the real centre (keeps distances)
   scripts/swiggy_login.py · swiggy_addresses.py (ids + labels only) · record_live_fixtures.py (for replay)
-  scripts/reset_demo.py   (Phase 7) wipe DB + seed a 3-person squad
+  scripts/reset_demo.py   (Phase 7) back up + wipe DB, seed the demo squad through our API (TestClient);
+                          --stage lobby|cart, --allow-live; refuses live by default
   tests/               pytest; conftest.py forces mock mode, real clock, EMPTY temp DB per test;
                        fixtures: client, login("riya") → headers, frozen_clock, fake_ai (FakeMediator: no LLM calls).
+                       test_any_city.py (no snapping, mock follows a far pin, area notes, campus deadlines
+                       ignored far away) · test_geo_api.py (TomTom faked: search, reverse, spot pins, no key, errors + rest, caps,
+                       cache, no addresses/coords in logs) · test_categories.py (categories API, matching, every category photo exists + credited) ·
                        test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
                        test_orders.py (P6: confirm needed, frozen bill, live_order, new lobby after ordering,
-                       stages at frozen times, deadline line, history; delivery_sim maths) ·
+                       stages at frozen times, deadline line, history, frozen ETA breakdown; delivery_sim maths) ·
+                       test_eta.py (UI Step 4: parts add up, wording, every mock card's breakdown = its badge numbers) ·
+                       test_traffic.py (UI Step 5, TomTom faked: request params, cache, errors + rest, 400 no rest,
+                       cap, 20 per page, 3 s page limit, order freezes traffic, no coordinates in logs) ·
                        test_mcp_client.py (allowlist vs every tool in docs/swiggy_mcp_tools.md, fake Swiggy) ·
                        test_swiggy_provider.py (mapping, cache, fallback, replay, privacy, a live order calls
                        only read-only tools; never the network)
@@ -123,8 +156,8 @@ docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) 
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
   src/
-    App.jsx            all routes (/, /restaurant/:id, /login, /squad, /join/:code, /cart, /cart/confirm, /orders,
-                       /orders/:id, /status)
+    App.jsx            all routes (/, /restaurant/:id, /category/:id, /login, /squad, /join/:code, /cart, /cart/confirm,
+                       /orders, /orders/:id, /ai (Apka AI), /status)
     main.jsx           BrowserRouter > LocationProvider > NeedByProvider > AuthProvider > CartProvider > App
     index.css          Tailwind + design tokens
     api/client.js      the only place that calls fetch(); adds the token; errors carry .code/.data; 401 → logged out
@@ -134,24 +167,31 @@ frontend/
                        2.5 s; all cart actions incl. markPaid/markReceived/placeOrder (confirm page only);
                        askBeforeSwitching → "Discard it and join?" dialog; useSquadQuery → &squad=CODE for
                        home/menu in a squad of 2+; useFollowOrder → my squad got ordered: go to its tracking)
-    lib/               format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
-                       useTick.js (refetch every 60 s so badges follow the server clock)
-    components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), TopNav, BottomNav,
-                       Footer, navItems
-    components/ui/     Avatar, BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder,
+    lib/               geo.js (straight-line km + isNearCampus, display decisions only) · format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
+                       useTick.js (refetch every 60 s so badges follow the server clock) · photos.js (which photo
+                       for a restaurant/dish: mock hand-matched, else our photo of the food type, emoji last) · mockPhotos.json ·
+                       useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
+                       filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`)
+    components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
+                       TopNav (Delivering to, VEG switch, deadline picker, demo time), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
+    components/ui/     Avatar, BottomSheet (footer, wide), Chip, VegDot (FSSAI marks), LoadState (error box, skeletons),
+                       Logo, Icons (our own line icons: nav, clock, gate, cap, alert, pin, chef, scooter, filter…; no emoji in status UI), FoodImage (photo or emoji tile), PhasePlaceholder,
                        DataSourceBadge (Live Swiggy data / Replay / Mock data)
-    components/discovery/ LocationPicker, NeedByPicker (also PATCHes my squad deadline), DeadlineBar,
-                       DeadlineBadge, RestaurantCard, FilterPanel, MenuItemRow (ADD / − n + / Sold out), RatingBadge
+    components/discovery/ LocationPicker (map + search + GPS + campus chips), MapPicker (Leaflet, lazy), NeedByPicker (my saved times first, add a time (save or once), campus presets folded + near campus only;
+                       also PATCHes my squad deadline), AreaNote (far-from-campus banner), EtaBreakdown (🍳 + 🛵 (+ traffic) + handover + live/estimate, or "Swiggy's estimate"), DeadlineBar (+ 🟢🟠🔴 counts),
+                       DeadlineBadge, RestaurantCard (photo card), FilterPanel, MenuItemRow (photo + ADD / − n + / Sold out),
+                       RatingBadge (+ StarIcon), Explorer (filter pills, sort dropdown, card grid, Carousel)
     components/cart/   CartSidebar (lg), ViewCartBar (phones), SquadDeadline (earliest + whose + 🔴 strip),
                        ShareSheet (split a dish), SwitchCartDialog, LoginPrompt, BillCard (lines + who pays what),
                        PayPanel (member: Pay ₹X / Copy UPI / I've paid; host: Received ✓ checklist), UpiField,
                        InviteCard (code + link; squad page and lobby)
-    components/lobby/  P6.7: LobbyScreen ("Delivering to", invite, deadline, ready list, plan, leave/cancel),
+    components/lobby/  P6.7: LobbyScreen ("Delivering to", invite, deadline, prefs, "How do we pick the food?" card
+                       (✨ AI picks for each of us | Browse & pick ourselves; anyone asks the AI, the host picks; browsing: the host picks the restaurant), ready list, plan, leave/cancel),
                        PrefsForm (budget, veg/non-veg, cravings), PlanOptionCard (shares, my budget, "Use this")
     components/order/  P6: RouteMap (SVG 🏪 — 🛵 — 🏠, rider at the server's progress, CSS glide between polls),
                        LiveOrderBar ("🛵 Order on the way": phones above the bottom nav, md+ a strip under the top bar)
-    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, ConfirmOrder, Order, Orders,
-                       Status, NotFound); SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
+    pages/             one file per screen (Home, Category, Restaurant, Login, Squad, Join, Cart, ConfirmOrder, Order,
+                       Orders, Status, NotFound); HomePage also exports useRestaurantList (Category reuses it); SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
 ```
 
 ## Team ownership (to avoid merge conflicts)
@@ -184,8 +224,22 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
    - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
    - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
    - replace the browser's native confirm boxes with our own dialog
-   - one-command reset script + a seeded demo scenario
-   - UI redesign (the design comes from the team)
+   - ✅ one-command reset script + a seeded demo scenario (`scripts/reset_demo.py`, built 18 Dec, waiting
+     for the team's check) + squad delivery spot (host changes it; "Use Main Gate" hint)
+   - UI redesign (the design comes from the team): being done now as "UI port + real location" below
+UI port + real location (asked 18 Dec, 5 steps, one at a time, each waits for the team's OK):
+   1. ✅ UI port from the team's reference design (approved 18 Dec): sidebar + top bar,
+      photo cards, "What's on your mind?" categories + /category/:id, Top restaurants row, filter pills,
+      place photos + dish photos on the menu (mock only), new brand shades, logo, credits
+   2. ✅ Real delivery location (approved 18 Dec): Leaflet map + pin, TomTom address search
+      + reverse geocoding (backend only), GPS, campus chips near campus
+   3. ✅ Any city (approved 18 Dec): no campus snapping; campus deadlines only near campus;
+      live search by the pin's lat/lng (menus still need SWIGGY_ADDRESS_ID: get_restaurant_menu has no
+      lat/lng); MOCK_FOLLOWS_LOCATION; area_note banners
+   4. ✅ ETA breakdown (approved 18 Dec): cooking + ride (+ traffic) + handover on the
+      menu page and tracking (mock); "Swiggy's estimate" (live/replay); frozen on the order
+   5. ✅ Live traffic (approved 18 Dec): TomTom Routing's traffic delay added to the ride
+      (mock restaurants only), cached + daily cap, "Estimate (no live traffic)" fallback
 
 Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6.5 + 6.7 · Mon 21 → 6 + 7 · Tue 22 AM → record + submit.
 (Phases 4-5 were finished on Fri 18, a day early.)
@@ -197,14 +251,22 @@ cart, bill split, Phase 6.5.
 - Campus: our real campus, centre 30.2688452, 77.9931416 (set 18 Dec with `scripts/move_campus.py LAT LNG`,
   which moves spots + mock restaurants together). Spot names: "Sai Hostel (Boys)" (`sai-hostel-boys`,
   gate 21:00) is real; the others are realistic placeholders the team corrects later (rename = change
-  `name` only, keep the `id`). Outside-campus fallback: if GPS is far from campus, use the campus default and say so.
+  `name` only, keep the `id`). Far from campus (UI Step 3): no snapping back to campus; the location is used as it is.
 - Distance (mock data only): straight line × `ROAD_FACTOR` (config/.env, default 1.35) = road estimate,
   used for ETA and shown as "~X km". The provider's delivery radius stays straight-line.
   Swiggy data uses Swiggy's own `distanceKm` and delivery time as they are (no ROAD_FACTOR).
+- Status look (18 Dec, "make it professional"): badge labels carry no emoji ("Arrives by 8:45 PM · 15 min spare",
+  "Tight · arrives by …", "Late · arrives ~… · 1 min over"); `DeadlineBadge` adds a coloured dot from `badge`
+  (`StatusDot` for counts). Status lines use SVG icons from `components/ui/Icons.jsx`, not emoji. The VEG switch
+  in the top bar is the same `useVegOnly` choice; the deadline bar's counts follow it.
 - Deadlines (Phase 3): badges use the HIGH end of the ETA window; 🟢 ≥ 10 min spare, 🟠 0–9, 🔴 late /
   closed / closes before it can cook. "Min left" rounds down, arrival times round up, so labels add up.
   A gate deadline has passed from closing until `gates_reopen_at` (campus.json, optional, default 06:00).
-  A custom time means its next occurrence. No class deadline after the last class (weekends ignored).
+  A custom time means its next occurrence. Saved times (18 Dec): the user names and keeps them like saved
+  addresses (`lib/useSavedTimes.js`, localStorage `squadsync_saved_times`, max 8); sent as
+  `need_by=custom&by=21:00&label=Hostel curfew` (cart APIs: `label`, ≤ 30 chars, spaces tidied). The name is
+  the deadline's label ("Hostel curfew · 3 h left"), squad-mates see it, tracking says "… before Arjun's Hostel
+  curfew"; an unnamed time stays "Your time" / "Own time". No class deadline after the last class (weekends ignored).
   Pages refetch every 60 s (`useTick`); the browser never computes times.
 - `DEMO_CLOCK` in `.env` shifts app time for recording (shown as "🕘 Demo time").
 - Multi-user demo: three browser windows (e.g. Chrome, Chrome Incognito, Edge) + demo-login buttons
@@ -248,6 +310,69 @@ cart, bill split, Phase 6.5.
   - UPI ID: shape check only (`name@bank`), 422 `bad_upi`. No UPI deep links or QR codes, ever.
   - Discovery `&squad=CODE` (+ login): badges race the squad's earliest deadline for a member of an
     active squad of 2+; anything else silently falls back to the personal deadline.
+- Live traffic (UI Step 5, decided 18 Dec; `services/traffic.py`; tests in `tests/test_traffic.py`):
+  - TomTom Routing v1 (docs.tomtom.com, checked Dec 2026): `GET /routing/1/calculateRoute/{lat,lon}:{lat,lon}/json`
+    `?key&traffic=true&departAt=now&travelMode=car&routeRepresentation=summaryOnly`; we read ONLY
+    `routes[0].summary.trafficDelayInSeconds` (delay vs free flow, live), rounded UP to minutes, and add it to
+    OUR ride estimate (TomTom's travel time is for a car; `motorcycle` is BETA in the docs, so we ask for `car`).
+  - Mock restaurants only (Swiggy's ETA is Swiggy's own). Same key, cache (5 min, both ends rounded to ~100 m =
+    one call per restaurant + pin per 5 min), daily caps (Routing ≤ 666/day) and 60 s rest as Step 2; an
+    HTTP 400 (e.g. no route) doesn't rest TomTom. Per page: the 20 nearest restaurants at most, in parallel,
+    and the page waits ≤ 3 s in total; whatever isn't back (or failed) → "Estimate (no live traffic)".
+  - Every card that races a deadline comes from `cards.make_cards`/`make_card` (pages, cart view, planner,
+    "Use this", ordering), so the badge, the deadline and the delivery sim use the same traffic-aware eta_high;
+    the order freezes it. `to_card` stays pure (traffic passed in).
+  - Breakdown: "🛵 ~9 min ride (+3 min traffic)", `traffic_label` "Live traffic (TomTom)" / "Estimate (no live traffic)".
+- ETA breakdown (UI Step 4, decided 18 Dec; `cards.eta_breakdown`; tests in `tests/test_eta.py` + `test_orders.py`):
+  - Mock: ETA = cooking (`prep_minutes`) + ride (`geo.ride_minutes`: road km at 20 km/h, rounded UP) + traffic
+    (0 until Step 5) + handover (5). Whole minutes each, so the parts add up exactly to `eta_minutes` (the
+    old formula gave the same number). `RestaurantCard.eta_breakdown` = parts + `label` ("🍳 ~15 min cooking +
+    🛵 ~12 min ride + 5 min handover") + `total_label` ("≈ 32 min. Deadlines use 35 min, the slow end of 30–35 min.").
+  - One number for deadlines: badges, "Plan our order", "Use this" and the delivery sim all use `eta_high`
+    (= `planned_min`), the slow end of the 5-minute window; it is always a little more than the sum.
+  - Swiggy (live/replay): `eta_breakdown` is None (Swiggy's ETA is one number) → "Swiggy's estimate".
+  - Frozen on the order (`Order.eta_breakdown_json`, `planned_min == total_minutes`) and shown on tracking.
+    The sim's cooking stage = the breakdown's cooking minutes. `models.py` changed: delete `squadsync.db`.
+- Any city (UI Step 3, decided 18 Dec; tests in `tests/test_any_city.py`):
+  - "Near campus" = within `outside_campus_km` (campus.json, 3 km) of the centre: `campus.is_near_campus` (backend)
+    and `isNearCampus` (lib/geo.js, display only). `resolve_gps` never snaps to campus any more
+    (`ResolvedLocation.near_campus`); a point within `nearby_spot_m` of a spot is still that spot.
+  - Off campus: hostel gate and class deadlines don't apply. The frontend treats a saved gate/class choice as
+    "no deadline" (kept in localStorage, so it comes back on campus) and the picker offers only a custom time,
+    with a line saying why. The backend ignores `need_by=gate|class` far from campus too (discovery routes).
+    Deadlines already pinned in a squad stay as they are.
+  - Mock (`MOCK_FOLLOWS_LOCATION`, default true): far from campus the mock provider moves COPIES of the
+    restaurants (memory only) around the pin with `geo.shift_point` (the same maths as `scripts/move_campus.py`):
+    same distance and direction as from the campus centre. Near campus nothing moves. `get_restaurant(id, lat,
+    lng)` takes the delivery location (carts pass `delivery_lat/lng`) so the cart's distance stays right.
+    false → far pins get no mock restaurants.
+  - `area_note` on the restaurant list and detail (backend words, `AreaNote` banner), only off campus:
+    mock moved → "Demo restaurants (fictional) near your pin."; mock off + nothing shown → "No demo restaurants
+    here: use live mode."; replay → recorded near campus, so distances/times are for campus; live → menus load
+    for the saved Swiggy address (near campus), so a few may not open.
+  - Live: the pin's lat/lng already goes to `search_restaurants` (~1 km grid cache). Menus and coupons keep
+    `SWIGGY_ADDRESS_ID` (Swiggy's `get_restaurant_menu` requires `addressId`, no lat/lng). Allowlist unchanged.
+- Location picker rules (UI port Step 2, decided 18 Dec; `routes/geo.py` + `services/tomtom.py`; tests in
+  `tests/test_geo_api.py`):
+  - Map: Leaflet + OpenStreetMap tiles (`components/discovery/MapPicker.jsx`, loaded lazily when the picker
+    opens), draggable 📍 pin, tap to move. Address search as you type (3+ characters, 300 ms pause).
+    "Use my current location" = browser GPS (same friendly errors + https/localhost note). Campus spots are
+    orange dots + chips only while the pin is within `outside_campus_km` of the centre; a pin within
+    `nearby_spot_m` of a spot IS that spot (`campus.spot_near`), so gate deadlines work.
+    Saved: `{label, lat, lng, spotId|null, source: "map"|"search"|"gps"|"spot", note}`. Old "typed"
+    locations (no coordinates) fall back to the default spot.
+  - TomTom only on the server: `GET /api/geo/search?q=&lat=&lng=` (Fuzzy Search, `typeahead=true`,
+    `countrySet=IN`, `lat`/`lon` without `radius` = bias to the pin) and `GET /api/geo/reverse?lat=&lng=`
+    (Reverse Geocode; a campus spot answers without calling TomTom). Endpoints/params checked in TomTom's
+    docs (docs.tomtom.com, Dec 2026). No nominatim.openstreetmap.org (its policy forbids autocomplete).
+  - Guards: `TOMTOM_API_KEY` empty = off; 5-min cache (query/coords rounded to 3 decimals ≈ 100 m);
+    daily caps = `TOMTOM_DAILY_CAP` (all APIs) AND per API its free MONTHLY amount / 30 (TomTom's free tier is
+    monthly per API: Search 2,500 → ~83/day; Reverse + Routing 20,000 → 666/day), counted in
+    `backend/.tomtom_usage.json` (git-ignored); any error (timeout 3 s, network, HTTP 403 = bad key/over quota,
+    429 = too fast) → 60 s rest. Fallbacks: "Address search unavailable: …" and "Pinned location (lat, lng)".
+    Real time for cache/day, like the Swiggy token code.
+  - Privacy: addresses and coordinates are never logged (`HideQueryStrings` strips query strings from the
+    uvicorn access log; TomTom log lines name only the API and the error) and never go into live fixtures.
 - Phase 6.5 rules (decided 18 Dec; tests in `tests/test_mcp_client.py` + `tests/test_swiggy_provider.py`):
   - Allowlist in `mcp_client.py`: the app may call ONLY `search_restaurants`, `get_restaurant_menu`,
     `search_menu`, `fetch_food_coupons` (setup scripts add `get_addresses`). Anything else, incl.
@@ -269,7 +394,8 @@ cart, bill split, Phase 6.5.
     COD-only list is always empty): the 🎟️ line shows a count only when Swiggy has > 0 coupons.
   - Adding a sold-out dish → 409 `sold_out`.
   - Caching + fallback: answers cached 5 min. Live answers are recorded to `data/live_fixtures/` (no address,
-    address id or GPS in the files). A network/login/HTTP 429 error rests Swiggy for 60 s (breaker); a
+    address id or GPS in the files). A network/login/HTTP 429 error rests Swiggy for 60 s (breaker), doubling for each failure in a row
+    (60 → 120 → 240 → 480 → 600 s max; one live answer resets it, 18 Dec: retrying every minute kept the 429 going); a
     request-specific error (`ToolError`) doesn't. Fallback order: live → recording → mock (mock ids start "r-").
     Replay never touches the network. Every Restaurant/MenuItem carries `data_source`; the page badge shows
     the least live one on the page.
@@ -278,11 +404,13 @@ cart, bill split, Phase 6.5.
 - Phase 6.7 rules (decided 18 Dec; tests in `tests/test_planner.py` + `tests/test_lobby.py`):
   - Lobby = a Cart with status "lobby" and no restaurant (`ACTIVE` = lobby/open/locked). Joining, leaving,
     deadlines, cancelling and "one active cart" work as for any squad. Items, lock and order answer
-    409 `no_restaurant_yet`. Delivery goes to the HOST's spot for everyone ("Delivering to …" on the lobby).
+    409 `no_restaurant_yet`. Delivery goes to ONE spot for everyone: the host's location at first.
   - Preferences: budget ₹50–5000 (my share, fees + GST included), veg/non-veg, cravings ≤ 100 chars. Budget
     privacy: others see only "✓ ready"; my budget shows only on my own line (lobby and plan cards).
-  - "Plan our order": host only, 2+ members with preferences. Members without preferences get no dishes
-    (still in the bill split). Hard caps per run: 3 searches, 3 menus, 3 LLM calls (words, options, ONE retry).
+  - "Plan our order": ANY member (changed 18 Dec; the plan only suggests), 2+ members with preferences; the plan
+    stores who asked (`PlanView.asked_by`: a member's name or "you"; None when the host asked). "Use this" stays host only. Members without preferences get no dishes
+    (still in the bill split). Hard caps per run: 3 searches, 3 usable menus (≤ 8 menu reads per pass: an empty menu → try the next
+    restaurant; nothing for the search words → the home list; none at all → "menus couldn't be loaded"), 3 LLM calls (words, options, ONE retry).
     Restaurants: open and 🟢/🟠 against the squad deadline (any open one with no deadline), ranked like
     the home page's Relevance (rating × 20 − minutes).
   - The checker (`squad_planner.check_option`) re-does everything the AI suggests: dish ids on THAT menu,
@@ -300,9 +428,14 @@ cart, bill split, Phase 6.5.
       model list on 18 Dec), thinking level low, `response_json_schema` + we validate the JSON ourselves
       (Gemini silently drops schema rules it doesn't support). cost_usd = 0 (free tier). Google may use
       free-tier prompts to improve its products: README says so; we only send m1, m2… and structured fields.
-    - Both: 20 s timeout + 1 retry (`AI_TIMEOUT_SECONDS`, `AI_RETRIES`), then the labelled fallback.
+    - Both: 20 s timeout + 2 retries (`AI_TIMEOUT_SECONDS`, `AI_RETRIES`; 2 since 18 Dec: Gemini 503s), then the labelled fallback.
     - Prompts: structured fields only (ids, names, cuisines, rating, minutes, price, veg, section, bestseller),
       JSON inside `<data>` with `<`/`>` escaped; no descriptions, no Swiggy text, no people's names (m1, m2…).
+  - Votes (18 Dec, chosen over mixing restaurants: a Swiggy order has ONE restaurant): any member taps "I want this"
+    on one option (`POST /api/carts/{code}/plan/vote {option|null}`; one vote each, tap again = take back). Stored in
+    plan_json `votes` {user_id: restaurant_id} (survives C1 updates; a new plan or a dropped option clears them; leavers'
+    votes go). `PlanOption.votes` (names, "you"), `my_vote`, `most_wanted` (a clear winner only). The bell shows
+    others' votes. Voting never picks: the host still taps "Use this" on one option.
   - "Use this": host only; the option is checked again NOW: the restaurant must still be open and 🟢/🟠 for
     the squad deadline (`squad_planner.makes_deadline`, same rule as planning; else 409 `deadline_changed`
     "Deadline changed — plan again"), then the menu and preferences (409 `plan_stale`); then the lobby
@@ -313,6 +446,51 @@ cart, bill split, Phase 6.5.
     (`plan CODE by=ai|fallback … proposed= valid= retry= model= llm_calls= tokens_in= tokens_out= cost_usd=`);
     the cart shows "⏱️ Planned in Xm Ys" (only for squads that started as a lobby).
   - Not in 6.7: shared dishes in plans; recording LLM answers for replay (replay still calls the LLM if a key is set).
+- Squad delivery spot (Phase 7 Step A, decided 18 Dec; `cart_logic.delivery_problem/set_delivery/delivery_hint`,
+  `PATCH /api/carts/{code}/delivery`; tests in `tests/test_delivery_spot.py`):
+  - One spot per squad (the food arrives once). Default = the host's location at start. Host only (403
+    `not_host`), lobby or open cart only (409 `cart_locked` / `cart_closed`). A `delivery_spot_id` must exist
+    (422 `bad_spot`) and wins: the server uses the spot's own name and coordinates.
+  - Everyone keeps their own deadline; the squad deadline stays the earliest. Badges, the planner, "Use this"
+    (re-checked: `deadline_changed` / `plan_stale`) and the order all read the cart's spot. The delivery fee is
+    the flat `DELIVERY_FEE`, so moving the spot changes distance/ETA, not the fee. A shown plan is kept; "Use
+    this" re-checks it.
+  - `CartMember.home_spot_id` = the hostel of the member's gate deadline (else a demo user's hostel); a later
+    custom/class deadline keeps it. `delivery_hint` (never forced): 2+ members, the spot isn't `main-gate`, and
+    the known homes differ from each other or from the spot → "Your squad lives in different hostels. Deliver
+    to Main Gate so everyone can collect?" + "Use Main Gate". `models.py` changed: delete `squadsync.db`.
+  - Frontend: `components/cart/SquadDeliverySpot.jsx` (lobby + squad cart page); the location picker has a
+    squad mode (`openSquadPicker({title, start, onSave})`) that saves the squad's spot, not my own location.
+- Demo reset (Phase 7 Step B, 18 Dec; `scripts/reset_demo.py`; tests in `tests/test_reset_demo.py`): mock/replay
+  only unless `--allow-live`; backs up to `squadsync.db.bak`; seeds via TestClient (all rules apply): Arjun hosts,
+  Riya + Kabir join with their gates, spot = Main Gate, preferences (Arjun ₹250 non-veg, Riya ₹180 veg, Kabir
+  ₹150 non-veg). `--stage cart` plans with the AI forced off (fallback) and "Use this". Suggested
+  `DEMO_CLOCK=20:20` (at 20:35 no mock restaurant reaches Main Gate by 9:00 PM). Status page: "Reset this
+  browser's demo settings" clears our `squadsync*` localStorage/sessionStorage keys in that window.
+- Plans update themselves (C1, decided 18 Dec; `squad_planner.refresh_options`, `cart_logic.refresh_lobby_plan`;
+  tests in `tests/test_lobby.py`): a stored plan keeps the squad `signature` (members, budget/diet/cravings, spot,
+  squad deadline) and each diner's `prefs_key`. When the cart view sees a different signature (any route, or the
+  next poll), every option keeps its restaurant and the dishes of people who didn't change; changed/new people get
+  dishes by `pick_dish` (the fallback rule); leavers drop out; `check_option` re-checks; if that fails, everyone is
+  re-picked once; else the option is dropped (`dropped` reasons, `message` "The plan doesn't work any more (…). Plan
+  again."). Never calls the AI. "Use this" refreshes first, then re-checks as before. `updated_note` on the card.
+- Pick food ourselves (C2, 18 Dec): `POST /api/carts/{code}/restaurant` (host, lobby, restaurant open) → an open squad
+  cart with no dishes; everyone adds their own. `CartView.my_budget` + `budget_note` (only to me): my share (bill
+  maths) over my lobby budget → "Your share is ₹X, ₹Y over your ₹Z budget." A warning, never a block
+  (`BudgetNote`, `PickOwnBanner` on home + menu). Budgets are set in the lobby (or by Apka AI) only.
+- Apka AI (C3, 18 Dec; asked as FREE CHAT; `services/apka_ai.py`, `routes/assistant.py`, `pages/ApkaAiPage.jsx`, nav
+  item below Orders; tests in `tests/test_apka_ai.py`):
+  - Chat: the page keeps the conversation (sessionStorage `squadsync_apka_ai`) and sends it + the "brief" (who me|squad,
+    food, mood, veg, budget ₹50–5000 incl. fees + GST, by "HH:MM" | no_deadline). One AI call per message
+    (`ai_mediator.chat`, `ChatTurn` schema, `<known>` + `<chat>` data blocks, ≤ 12 messages × 300 chars); the AI
+    sees NO restaurant/dish data and never promises prices or orders. `apka_ai.clean_brief` validates every field.
+    Complete brief → our own fixed reply. No key / AI error / > 40 AI messages per person per hour → simple rules
+    (`rules_turn`), labelled "without AI".
+  - Carts (me): `plan_order` for one diner (brief → budget/veg/cravings) at my location against my time,
+    `exclude_ids` for "Show other carts" (≤ 3 per brief). "Use this cart" re-checks (open, makes the time, menu,
+    stock, veg, total ≤ budget) → a normal solo cart (409 already_in_cart as usual) with the budget kept on the
+    member (C2 warning). Squad brief → the page starts a normal lobby (time = "Apka AI time") + my prefs → /squad.
+  - Nothing orders or pays: lock + confirm screen as always.
 - Phase 6 rules (decided 18 Dec; logic in `services/order_logic.py` + `services/delivery_sim.py`; tests in
   `tests/test_orders.py` + `tests/test_swiggy_provider.py`):
   - Placing: `POST /api/carts/{code}/order` runs the Phase 5 checks (host, locked, open, money received unless

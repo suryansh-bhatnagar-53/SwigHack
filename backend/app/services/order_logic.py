@@ -22,6 +22,7 @@ from .. import config
 from ..models import Cart, CartMember, Order, User
 from ..schemas import (
     DeadlineOwner,
+    EtaBreakdown,
     LiveOrder,
     OrderDish,
     OrderPerson,
@@ -111,6 +112,7 @@ def place(
         prep_minutes=delivery_sim.prep_for(card.prep_minutes, total_minutes),
         total_minutes=total_minutes,
         sim_speed=max(1, config.DEMO_SPEED),
+        eta_breakdown_json=card.eta_breakdown.model_dump_json() if card.eta_breakdown else None,
     )
     cart.status = "ordered"  # no longer ACTIVE: everyone is free to start or join a new cart
     cart.updated_at = now
@@ -210,6 +212,7 @@ def order_view(session: Session, order: Order, viewer: User, now: datetime) -> O
         progress=t.progress,
         minutes_left=t.minutes_left,
         eta_label="Delivered" if t.delivered else f"{t.minutes_left} min",
+        eta_breakdown=EtaBreakdown.model_validate_json(order.eta_breakdown_json) if order.eta_breakdown_json else None,
         arrive_label=format_time(delivery_sim.arrives_at(order.placed_at, order.prep_minutes, order.total_minutes)),
         delivered=t.delivered,
         deadline_note=note,

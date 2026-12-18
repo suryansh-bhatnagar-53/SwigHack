@@ -5,9 +5,20 @@ import { useAuth } from "../../context/AuthContext.jsx";
 import { useCart } from "../../context/CartContext.jsx";
 import { formatRupees } from "../../lib/format.js";
 import DeadlineBadge from "../discovery/DeadlineBadge.jsx";
+import BudgetNote from "./BudgetNote.jsx";
+import { AlertIcon, ClockIcon } from "../ui/Icons.jsx";
 
 const PANEL = "rounded-2xl bg-white p-4 text-sm shadow-sm ring-1 ring-stone-200";
 const PAY_LABEL = { pending: "to pay", marked_paid: "marked paid", received: "paid ✓" };
+
+/** Show the panel only while I'm logged in AND have a cart or squad with a restaurant. Otherwise
+ * ("Your cart is empty", "Log in", a lobby still planning) the page gives that width to the restaurants
+ * (asked 18 Dec); lobby news goes to the bell + the red count on "Squad" instead. */
+export function useShowCartPanel() {
+  const { user } = useAuth();
+  const { cart } = useCart();
+  return Boolean(user && cart && cart.status !== "lobby");
+}
 
 export default function CartSidebar() {
   const { user } = useAuth();
@@ -17,7 +28,7 @@ export default function CartSidebar() {
   if (!user) {
     return (
       <div className={PANEL}>
-        <p className="font-bold">👥 Your squad & cart</p>
+        <p className="font-bold">Your squad & cart</p>
         <p className="mt-1 text-stone-500">Log in to add dishes, start a group order or join your friends.</p>
         <Link
           to={`/login?next=${encodeURIComponent(pathname)}`}
@@ -32,7 +43,7 @@ export default function CartSidebar() {
   if (!cart) {
     return (
       <div className={PANEL}>
-        <p className="font-bold">🛒 Your cart is empty</p>
+        <p className="font-bold">Your cart is empty</p>
         <p className="mt-1 text-stone-500">Tap ADD on any dish, or join your squad with their code.</p>
         <Link to="/squad" className="mt-2 inline-block font-semibold text-brand-600 hover:underline">
           Join a squad →
@@ -45,7 +56,7 @@ export default function CartSidebar() {
     // Phase 6.7: a squad still planning has no restaurant or dishes yet.
     return (
       <div className={PANEL}>
-        <p className="font-bold">✨ Planning with {cart.host_name}'s squad</p>
+        <p className="font-bold">Planning with {cart.host_name}'s squad</p>
         <p className="mt-1 text-stone-500">
           {cart.lobby.ready_count} of {cart.members.length} ready · to {cart.delivery_label}
         </p>
@@ -77,20 +88,20 @@ export default function CartSidebar() {
           </Link>
           <p className="text-xs text-stone-500">
             {cart.members.length > 1 ? `${cart.host_name}'s squad · ${cart.members.length} people` : "Solo cart"}
-            {cart.status === "locked" && " · 🔒 locked"}
+            {cart.status === "locked" && " · locked"}
           </p>
         </div>
       </div>
 
       {owner && (
-        <p className="mt-3 text-xs text-stone-600">
-          ⏰ By {owner.deadline.due_label} · set by {owner.name} ({owner.deadline.label})
+        <p className="mt-3 flex items-center gap-1.5 text-xs text-stone-600">
+          <ClockIcon className="h-3.5 w-3.5 shrink-0 text-stone-500" /> By {owner.deadline.due_label} · set by {owner.name} ({owner.deadline.label})
         </p>
       )}
       {r.is_open && <DeadlineBadge badge={r.badge} label={r.badge_label} className="mt-1" />}
       {cart.warning && (
-        <p className="mt-2 rounded-lg bg-red-50 px-2 py-1.5 text-xs font-medium text-red-800" role="alert">
-          🔴 {cart.warning}
+        <p className="mt-2 flex items-start gap-1.5 rounded-lg bg-red-50 px-2 py-1.5 text-xs font-medium text-red-800" role="alert">
+          <AlertIcon className="mt-px h-3.5 w-3.5 shrink-0" /> {cart.warning}
         </p>
       )}
 
@@ -134,7 +145,8 @@ export default function CartSidebar() {
       <Link to="/cart" className="mt-3 block rounded-xl bg-brand-500 py-2 text-center font-semibold text-white hover:bg-brand-600">
         Open cart
       </Link>
-      {cart.planned_in_label && <p className="mt-2 text-center text-xs font-semibold text-brand-700">⏱️ {cart.planned_in_label}</p>}
+      <BudgetNote cart={cart} className="mt-2 text-xs" />
+      {cart.planned_in_label && <p className="mt-2 text-center text-xs font-semibold text-brand-700">{cart.planned_in_label}</p>}
       {cart.status === "open" && cart.mode === "group" && (
         <Link to="/squad" className="mt-2 block text-center text-xs font-semibold text-brand-600 hover:underline">
           Invite code {cart.code}

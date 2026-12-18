@@ -195,6 +195,28 @@ def test_swiggy_down_falls_back_to_the_recording_then_rests(setup):
     assert len(client.calls) == 1
 
 
+def test_refusals_in_a_row_rest_longer_and_one_answer_resets_it(setup, monkeypatch):
+    # Retrying a 429 every minute keeps Swiggy's limit from resetting: 60 s, 120 s, 240 s ... 10 min.
+    import app.providers.swiggy_mcp_provider as module
+
+    now = [1000.0]
+    monkeypatch.setattr(module.time, "monotonic", lambda: now[0])
+    provider, client = setup(error=McpError("Swiggy says too many requests (HTTP 429)"))
+    rests = []
+    for _ in range(6):
+        now[0] = max(now[0], provider._swiggy_down_until)  # wait out the rest, then try again
+        provider._cache.clear()
+        provider.get_menu("1001")
+        rests.append(round(provider._swiggy_down_until - now[0]))
+    assert rests == [60, 120, 240, 480, 600, 600]
+
+    client.error = None  # Swiggy answers again
+    now[0] = provider._swiggy_down_until
+    provider._cache.clear()
+    provider.get_menu("1001")
+    assert provider._failures_in_a_row == 0 and provider._rest_seconds() == 60
+
+
 def test_a_refused_request_falls_back_without_resting(setup):
     provider, client = setup(error=ToolError("unknown restaurant"))
     assert provider.get_menu("1001") == []  # nothing recorded either
@@ -256,6 +278,7 @@ def test_the_ai_prompt_never_gets_swiggys_text_fields(setup):
     provider, _ = setup()
     provider.list_restaurants(CENTRE.lat, CENTRE.lng)
     card = to_card(provider.get_restaurant("1001"), CENTRE.lat, CENTRE.lng, datetime(2026, 12, 18, 19, 0), None)
+    assert card.eta_breakdown is None  # UI Step 4: Swiggy's ETA is one number, never split
     menu = provider.get_menu("1001")
     diner = Diner(ref="m1", user_id=1, name="Riya", budget=300, veg=False, cravings="")
     prompt = plan_prompt([Candidate(card=card, menu=menu)], [diner], [])

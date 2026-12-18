@@ -6,6 +6,8 @@ import { Link, useParams } from "react-router";
 import { apiGet } from "../api/client.js";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import RouteMap from "../components/order/RouteMap.jsx";
+import EtaBreakdown from "../components/discovery/EtaBreakdown.jsx";
+import { StatusDot } from "../components/discovery/DeadlineBadge.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import VegDot from "../components/ui/VegDot.jsx";
@@ -69,10 +71,11 @@ export default function OrderPage() {
           {order.delivered ? `Delivered at ${order.arrive_label}` : `ETA ${order.eta_label} · arrives ${order.arrive_label}`}
         </p>
         {order.deadline_note && (
-          <p className={`mt-1 text-sm font-semibold ${order.deadline_late ? "text-red-700" : "text-green-800"}`}>
-            {order.deadline_late ? "🔴" : "🟢"} {order.delivered ? "Arrived" : "Arrives"} {order.deadline_note}
+          <p className={`mt-1 flex items-center gap-2 text-sm font-semibold ${order.deadline_late ? "text-red-700" : "text-green-800"}`}>
+            <StatusDot badge={order.deadline_late ? "late" : "ok"} /> {order.delivered ? "Arrived" : "Arrives"} {order.deadline_note}
           </p>
         )}
+        <EtaBreakdown breakdown={order.eta_breakdown} className="mt-1" />
         <div className="mt-3">
           <RouteMap progress={order.progress} stage={order.stage} restaurantEmoji={order.restaurant_emoji} />
         </div>
