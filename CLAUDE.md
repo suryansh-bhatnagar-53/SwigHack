@@ -177,14 +177,15 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
    passed in mock and live mode; approved after the team's manual check (18 Dec).
    Seen in real runs: the AI sometimes overshoots a member's budget; the checker drops those options
    (and retries once), so only valid ones are shown.
-6. 🔨 Order + tracking (built 18 Dec, waiting for the team's manual check): confirm screen, simulated
-   order (never sent to Swiggy), delivery sim at DEMO_SPEED, SVG rider, deadline line, every member
-   tracks it, "on the way" bar, history with my share + "Planned in", new cart/lobby while tracking, tests
+6. ✅ Order + tracking: confirm screen, simulated order (never sent to Swiggy), delivery sim at
+   DEMO_SPEED, SVG rider, deadline line, every member tracks it, "on the way" bar, history with my
+   share + "Planned in", new cart/lobby while tracking, tests. Approved after the team's manual check (18 Dec).
 7. Responsive polish + demo seed/reset script. Phase 7 list (agreed 18 Dec; don't build before Phase 7):
    - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
    - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
    - replace the browser's native confirm boxes with our own dialog
-   - one-command reset script + a seeded demo scenario
+   - one-command reset script + a seeded demo scenario. The scenario sets `DEMO_CLOCK` (around 20:15)
+     so the tracking line reads minutes before the gate ("13 min before Arjun's gate closes"), not hours
    - UI redesign (the design comes from the team)
 
 Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6.5 + 6.7 · Mon 21 → 6 + 7 · Tue 22 AM → record + submit.
