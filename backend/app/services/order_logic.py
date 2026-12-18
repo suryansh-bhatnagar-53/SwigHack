@@ -32,7 +32,7 @@ from ..schemas import (
     RestaurantCard,
 )
 from . import cart_logic as rules
-from . import delivery_sim, lobby
+from . import delivery_sim, lobby, road_route
 from .clock import format_time
 from .errors import api_error
 
@@ -80,7 +80,12 @@ def people_lines(session: Session, cart: Cart, snap: dict) -> list[dict]:
 
 
 def place(
-    session: Session, cart: Cart, card: RestaurantCard, owner: Optional[DeadlineOwner], now: datetime
+    session: Session,
+    cart: Cart,
+    card: RestaurantCard,
+    owner: Optional[DeadlineOwner],
+    now: datetime,
+    restaurant_point: Optional[tuple[float, float]] = None,  # mock only; None for Swiggy restaurants
 ) -> Order:
     """Save the order (the cart is locked, so its bill is frozen) and close the cart.
 
@@ -91,6 +96,8 @@ def place(
     snap = rules.current_snapshot(cart, members, items, rules.sharers_by_item(session, items))
     total_minutes = card.eta_high  # the slow end: what the badge raced against the deadline
     deadline = owner.deadline if owner and owner.deadline.due_at else None
+    r_lat, r_lng = restaurant_point or (None, None)
+    route, route_source = road_route.route_for_order(r_lat, r_lng, cart.delivery_lat, cart.delivery_lng)
     order = Order(
         cart_id=cart.id,
         host_id=cart.host_id,
@@ -113,6 +120,12 @@ def place(
         total_minutes=total_minutes,
         sim_speed=max(1, config.DEMO_SPEED),
         eta_breakdown_json=card.eta_breakdown.model_dump_json() if card.eta_breakdown else None,
+        restaurant_lat=r_lat,
+        restaurant_lng=r_lng,
+        delivery_lat=cart.delivery_lat,
+        delivery_lng=cart.delivery_lng,
+        route_json=json.dumps(route) if route else None,
+        route_source=route_source,
     )
     cart.status = "ordered"  # no longer ACTIVE: everyone is free to start or join a new cart
     cart.updated_at = now
@@ -233,6 +246,11 @@ def order_view(session: Session, order: Order, viewer: User, now: datetime) -> O
         ],
         bill_lines=rules.bill_lines(json.loads(order.bill_json)),
         planned_in_label=lobby.planned_in_label(cart) if cart else None,
+        restaurant_point=[order.restaurant_lat, order.restaurant_lng] if order.restaurant_lat is not None else None,
+        delivery_point=[order.delivery_lat, order.delivery_lng] if order.delivery_lat is not None else None,
+        route=json.loads(order.route_json) if order.route_json else None,
+        route_source=order.route_source,
+        rider_progress=t.progress,  # delivery_sim: 0 until picked up, then steady, 1 at the door
     )
 
 

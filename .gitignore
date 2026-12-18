@@ -28,3 +28,6 @@ Thumbs.db
 
 # Personal Claude Code settings (machine-specific paths)
 .claude/
+
+# DB backups from scripts/reset_demo.py (hold demo login tokens)
+*.db.bak

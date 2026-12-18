@@ -648,6 +648,12 @@ class OrderView(BaseModel):
     people: list[OrderPerson]  # host first
     bill_lines: list[BillLine]
     planned_in_label: Optional[str] = None  # "Planned in 3m 15s" (squads that started as a lobby)
+    # Tracking map (frozen on the order). Mock: both points + a route. Swiggy: delivery point only.
+    restaurant_point: Optional[list[float]] = None  # [lat, lng]
+    delivery_point: Optional[list[float]] = None
+    route: Optional[list[list[float]]] = None  # restaurant -> door
+    route_source: Optional[str] = None  # "tomtom" | "straight" ("Approximate route") | None
+    rider_progress: float = 0.0  # 0..1 along the RIDE: 0 until picked up, 1 delivered (= progress)
 
 
 class OrderSummary(BaseModel):

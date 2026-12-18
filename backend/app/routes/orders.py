@@ -51,7 +51,10 @@ def place_order(
     if group:
         owner_user = session.get(User, group[0])
         owner = DeadlineOwner(user_id=group[0], name=owner_user.name if owner_user else "Someone", deadline=group[1])
-    order = order_logic.place(session, cart, card, owner, now)
+    # Tracking map: the restaurant's point, mock only (Swiggy shares no restaurant coordinates).
+    restaurant = provider.get_restaurant(cart.restaurant_id, cart.delivery_lat, cart.delivery_lng)
+    point = (restaurant.lat, restaurant.lng) if restaurant and restaurant.swiggy is None and restaurant.lat is not None else None
+    order = order_logic.place(session, cart, card, owner, now, restaurant_point=point)
     return order_logic.order_view(session, order, user, now)
 
 

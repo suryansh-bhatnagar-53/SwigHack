@@ -350,6 +350,9 @@ def test_a_live_order_never_calls_swiggy_to_place_it(live_api, login):
     assert {name for name, _ in fake.calls} <= {"search_restaurants", "get_restaurant_menu", "fetch_food_coupons"}
     # Swiggy's delivery time (35-42 min): the slow end, half cooking and half riding.
     assert order["eta_label"] == "42 min"
+    # Tracking map: Swiggy shares no restaurant location, so no route and no invented point.
+    assert order["route"] is None and order["restaurant_point"] is None and order["route_source"] is None
+    assert order["delivery_point"] == [CENTRE.lat, CENTRE.lng]
 
 
 def test_a_replay_order_is_labelled_simulated_too(replay_api, login, monkeypatch):

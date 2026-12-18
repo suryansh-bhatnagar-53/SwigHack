@@ -87,14 +87,17 @@ backend/
                        first_locked_at; CartMember budget, diet, cravings
                        P6: Order = a simulated order: bill_json + people_json (who had what, who paid) frozen,
                        data_mode, squad deadline + whose it is frozen, prep/total minutes, sim_speed,
-                       eta_breakdown_json (UI Step 4: the ETA split as it was when placed; None for Swiggy)
+                       eta_breakdown_json (UI Step 4: the ETA split as it was when placed; None for Swiggy),
+                       Tracking map: restaurant_lat/lng (mock only), delivery_lat/lng, route_json (≤ 300 [lat,lng]),
+                       route_source "tomtom"|"straight" (frozen when placed; None for Swiggy). Changed: delete squadsync.db
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
                        Campus, CampusSpot, ResolvedLocation; login shapes;
                        cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
                        pay_notice, me = my rights); Bill/BillLine/BillShare (money in paise where shown to the paisa);
                        P6.7: CreateLobbyRequest, PrefsRequest, UsePlanRequest, CartView.lobby (LobbyView: my_prefs,
                        ready_count, can_plan, ai_available, plan = PlanView/PlanOption/PlanMemberLine), planned_in_label
-                       P6: OrderRequest, OrderView (+ OrderStage, OrderPerson, OrderDish), OrderSummary,
+                       P6: OrderRequest, OrderView (+ OrderStage, OrderPerson, OrderDish; + restaurant_point, delivery_point,
+                       route, route_source, rider_progress 0–1 for the map), OrderSummary,
                        LiveOrder (MyCart.live_order)
     routes/            geo.py (UI Step 2: address search + pin labels via TomTom; no key → fallbacks) ·
                        auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
@@ -126,7 +129,9 @@ backend/
                        metrics.py (METRICS log lines: plan made, planning finished) ·
                        tomtom.py (UI Step 2: the ONLY file that calls TomTom; key, cache, daily caps, 60 s rest) ·
                        traffic.py (UI Step 5: TomTom Routing traffic delay for mock rides, via tomtom.call; ≤ 20 per
-                       page, ≤ 3 s per page, in parallel)
+                       page, ≤ 3 s per page, in parallel) ·
+                       road_route.py (tracking map: TomTom road route ONCE per mock order via tomtom.call, ≤ 300
+                       points, ≤ 3 s, believable check; else a straight line)
     data/campus.json   real campus centre, spots, gate times, class slots
     data/categories.json  "What's on your mind?" food categories (cuisines + name keywords + one mock dish photo)
     data/live_fixtures/ recorded Swiggy answers (search/ menu/ coupons/), git-ignored, no address/GPS
@@ -151,7 +156,9 @@ backend/
                        cap, 20 per page, 3 s page limit, order freezes traffic, no coordinates in logs) ·
                        test_mcp_client.py (allowlist vs every tool in docs/swiggy_mcp_tools.md, fake Swiggy) ·
                        test_swiggy_provider.py (mapping, cache, fallback, replay, privacy, a live order calls
-                       only read-only tools; never the network)
+                       only read-only tools; never the network) ·
+                       test_road_route.py (TomTom faked: route frozen once, params, 300-point limit, detour/no key/
+                       error/slow → straight, Swiggy no route, no coordinates in logs, rider_progress per stage)
 docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) and our notes
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
@@ -170,6 +177,7 @@ frontend/
     lib/               geo.js (straight-line km + isNearCampus, display decisions only) · format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock) · photos.js (which photo
                        for a restaurant/dish: mock hand-matched, else our photo of the food type, emoji last) · mockPhotos.json ·
+                       route.js (route maths for the map: metres along, point + heading at a progress) ·
                        useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
                        filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
@@ -188,7 +196,8 @@ frontend/
     components/lobby/  P6.7: LobbyScreen ("Delivering to", invite, deadline, prefs, "How do we pick the food?" card
                        (✨ AI picks for each of us | Browse & pick ourselves; anyone asks the AI, the host picks; browsing: the host picks the restaurant), ready list, plan, leave/cancel),
                        PrefsForm (budget, veg/non-veg, cravings), PlanOptionCard (shares, my budget, "Use this")
-    components/order/  P6: RouteMap (SVG 🏪 — 🛵 — 🏠, rider at the server's progress, CSS glide between polls),
+    components/order/  TrackingMap (Leaflet, lazy: route line done grey / rest orange, 🏪 + 📍 spot label, our scooter
+                       rider glides with rAF + turns to its heading, fit once, Follow rider, reduced motion = jump),
                        LiveOrderBar ("🛵 Order on the way": phones above the bottom nav, md+ a strip under the top bar)
     pages/             one file per screen (Home, Category, Restaurant, Login, Squad, Join, Cart, ConfirmOrder, Order,
                        Orders, Status, NotFound); HomePage also exports useRestaurantList (Category reuses it); SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
@@ -510,6 +519,19 @@ cart, bill split, Phase 6.5.
   - Who sees it: members of that squad only (404 `order_not_found` for others). `/api/carts/mine` also sends
     `live_order` (newest undelivered order of my squads) for the "🛵 Order on the way" bar; members on the cart or
     squad page move to tracking when their squad's cart turns up as `live_order` (`useFollowOrder`).
+- Tracking map (decided 18 Dec; `services/road_route.py`, `components/order/TrackingMap.jsx`, `pages/OrderPage.jsx`;
+  tests in `tests/test_road_route.py`):
+  - Placing a MOCK order asks TomTom Routing once (`tomtom.call`, same key/cache/caps/rest): `calculateRoute/{from}:{to}/json`
+    with `routeRepresentation=polyline`, `travelMode=car`, `traffic=true`, `departAt=now` (docs.tomtom.com, checked Dec 2026);
+    points from `routes[0].legs[].points[]`. Simplified to ≤ 300 points (both ends kept) and frozen on the order.
+  - Straight line instead (`route_source` "straight", UI chip "Approximate route"): no key, cap, error, no answer within
+    3 s, or an unbelievable route (> 2.5 × straight + 1 km: our fictional mock places can sit off the road network).
+  - Swiggy orders: no route and no restaurant point (Swiggy gives no coordinates); the map shows only the pin + a note.
+  - The server sends `rider_progress` (0 until pickup, then steady, 1 delivered); the browser only places the rider by
+    distance along the route (no time maths). Route and coordinates are never logged.
+  - Layout: phones = map on top + a sheet (collapsed / half / full; drag or tap the handle); md = map | details (half
+    each), lg 380 px / xl 440 px details. Chips "Simulated rider" (+ "Approximate route"); rider card "Demo rider ·
+    Simulated", call button disabled ("Simulated for prototype"). OSM attribution stays on the map.
   - History: newest first, my share, status, "⏱️ Planned in" (lobby squads). Tracking polls every 2.5 s until delivered.
   - Switching DATA_MODE or changing `models.py`: delete `squadsync.db` (the Order table changed in Phase 6).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.

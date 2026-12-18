@@ -9,7 +9,7 @@ import pytest
 
 from app import config
 from app.providers.mock_provider import MockProvider
-from app.services import tomtom, traffic
+from app.services import clock, tomtom, traffic
 from app.services.campus import get_campus
 
 CENTRE = get_campus().centre
@@ -144,7 +144,8 @@ def test_a_slow_tomtom_never_holds_the_page(fake, monkeypatch):
     assert time.monotonic() - started < 0.8
 
 
-def test_the_order_freezes_the_traffic_eta(client, fake, login):
+def test_the_order_freezes_the_traffic_eta(client, fake, login, frozen_clock):
+    clock.start_demo_clock("19:00")  # The Momo Lab must be open, whatever the real time is
     headers = login("riya")
     where = {"delivery_label": "Main Gate", "delivery_lat": CENTRE.lat, "delivery_lng": CENTRE.lng}
     code = client.post("/api/carts", json={"restaurant_id": MOMO, "mode": "solo", **where}, headers=headers).json()["code"]

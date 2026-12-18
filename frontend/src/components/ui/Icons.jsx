@@ -182,3 +182,17 @@ export const SearchIcon = (props) => (
     <path d="M20 20l-4-4" />
   </Icon>
 );
+
+export const PhoneIcon = (props) => (
+  <Icon {...props}>
+    <path d="M5 4h3l2 5-2.5 1.5a11 11 0 005 5L14 13l5 2v3a2 2 0 01-2 2A15 15 0 013 6a2 2 0 012-2z" />
+  </Icon>
+);
+
+export const TargetIcon = (props) => (
+  <Icon {...props}>
+    <circle cx="12" cy="12" r="7" />
+    <circle cx="12" cy="12" r="2.5" />
+    <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+  </Icon>
+);

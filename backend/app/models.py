@@ -154,3 +154,11 @@ class Order(SQLModel, table=True):
     # UI Step 4: the ETA breakdown (schemas.EtaBreakdown as JSON) as it was when placed; None for
     # Swiggy restaurants (their ETA is one number). Its planned_min == total_minutes.
     eta_breakdown_json: Optional[str] = None
+    # Tracking map (frozen when placed; services/road_route.py). Mock restaurants only get a
+    # restaurant point and a route: Swiggy gives no restaurant coordinates, and we never guess one.
+    restaurant_lat: Optional[float] = None
+    restaurant_lng: Optional[float] = None
+    delivery_lat: Optional[float] = None
+    delivery_lng: Optional[float] = None
+    route_json: Optional[str] = None  # [[lat, lng], ...] restaurant -> door, ≤ 300 points; None = no route
+    route_source: Optional[str] = None  # "tomtom" (road route) | "straight" (fallback) | None
