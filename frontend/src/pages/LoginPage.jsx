@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { apiGet, apiPost } from "../api/client.js";
+import UpiField from "../components/cart/UpiField.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
@@ -86,6 +87,9 @@ export default function LoginPage() {
     return (
       <Card title={`👋 Hi, ${user.name}`}>
         <p className="text-sm text-stone-500">You're logged in on this browser.</p>
+        <div className="mt-4">
+          <UpiField hint="When you host a squad, your friends pay you their share here (from their own UPI app)." />
+        </div>
         <div className="mt-4 flex flex-wrap gap-2">
           <Link to={next} className="rounded-xl bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-600">
             Continue

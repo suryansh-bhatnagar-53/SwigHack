@@ -71,11 +71,19 @@ class RestaurantCard(Restaurant):
     badge_label: Optional[str] = None  # "🟢 Arrives by 8:45 PM · 15 min spare"
 
 
+class SquadDeadlineInfo(BaseModel):
+    """Set when the badges race my SQUAD's deadline (the earliest member's), not just mine."""
+
+    name: str  # whose deadline it is, e.g. "Kabir"
+    is_me: bool
+
+
 class RestaurantList(BaseModel):
     """GET /api/restaurants. The frontend refetches this every 60 s, so badges follow the clock."""
 
     now_label: str  # app time when this was worked out, e.g. "8:52 PM"
     deadline: Optional[Deadline] = None
+    squad_deadline: Optional[SquadDeadlineInfo] = None  # Phase 5: "Squad deadline · Kabir's"
     restaurants: list[RestaurantCard]
 
 
@@ -87,6 +95,7 @@ class MenuSection(BaseModel):
 class RestaurantDetail(BaseModel):
     now_label: str
     deadline: Optional[Deadline] = None
+    squad_deadline: Optional[SquadDeadlineInfo] = None
     restaurant: RestaurantCard
     sections: list[MenuSection]  # only non-empty sections, in menu order
 
@@ -225,9 +234,9 @@ class CartMemberView(BaseModel):
     name: str
     is_host: bool
     is_me: bool
-    pay_status: str
+    pay_status: str  # "pending" | "marked_paid" | "received"
     deadline: Optional[Deadline] = None
-    added_total: int  # rupees of items this person added (the fair split comes in Phase 5)
+    added_total: int  # rupees of items this person added (what they PAY is in CartView.bill)
     item_count: int
 
 
@@ -259,8 +268,46 @@ class MyCartRights(BaseModel):
     lock_blocked_reason: Optional[str] = None
     can_unlock: bool
     can_cancel: bool
-    can_order: bool
+    can_order: bool  # everything is ready, including everyone's money received
+    can_order_anyway: bool = False  # only the money is missing: the host may "Place anyway"
     order_blocked_reason: Optional[str] = None
+    can_mark_paid: bool = False  # member: the bill is frozen and I owe something I haven't marked
+    can_mark_received: bool = False  # host: the bill is frozen, so the checklist works
+
+
+# --- The bill (Phase 5) --------------------------------------------------------
+# Amounts in "paise" are hundredths of a rupee, so GST can show to the paisa (₹9.90 = 990).
+# What people actually pay ("pays", "total") is always whole rupees.
+
+
+class BillLine(BaseModel):
+    label: str  # "Item total", "Delivery fee", "Platform fee", "GST (5% on food)", "Rounding"
+    paise: int  # can be negative (Rounding)
+
+
+class BillShare(BaseModel):
+    user_id: int
+    name: str
+    is_host: bool
+    is_me: bool
+    food_paise: int  # their dishes + their part of shared dishes (to the paisa)
+    extras_paise: int  # their part of the fees + GST, in proportion to their food
+    rounding_paise: int  # pays − exact share: ≤ 0 for members (rounded down); the host absorbs the rest
+    pays: int  # whole rupees
+    pay_status: str  # "pending" | "marked_paid" | "received"
+    settled: bool  # nothing more to collect: the host, a ₹0 share, or received
+    marked_share: Optional[int] = None  # the share (₹) when they were last marked paid/received
+
+
+class Bill(BaseModel):
+    """Open cart: a live estimate. Locked cart: the frozen bill everyone pays against."""
+
+    frozen: bool
+    version: int  # 0 = never locked; +1 each time the host locks with a bill that changed
+    lines: list[BillLine]  # add up to exactly `total` (in paise)
+    total: int  # whole rupees
+    shares: list[BillShare]  # host first; add up to exactly `total`
+    everyone_settled: bool
 
 
 class CartView(BaseModel):
@@ -279,6 +326,9 @@ class CartView(BaseModel):
     item_total: int
     group_deadline: Optional[DeadlineOwner] = None
     warning: Optional[str] = None  # shown to everyone: closed restaurant, or whose deadline is at risk
+    bill: Optional[Bill] = None  # None while the cart is empty
+    host_upi_id: Optional[str] = None  # where members pay the host (manual pay, Phase 5)
+    pay_notice: Optional[str] = None  # to me: "the bill changed after you paid..."
     me: MyCartRights
 
 
@@ -301,7 +351,18 @@ class CartPreview(BaseModel):
     reason: Optional[str] = None  # why you can't join, in plain words
 
 
+class MarkReceived(BaseModel):
+    received: bool = True  # False = undo (back to "not received yet")
+
+
 # --- Orders (Phase 6) ------------------------------------------------------
+
+
+class OrderRequest(BaseModel):
+    """POST /api/carts/{code}/order (from the host's cart screen)."""
+
+    host_confirmed: bool = False  # Phase 6: set only by the final confirm screen
+    place_anyway: bool = False  # the host accepts that some members haven't been marked received
 
 
 class OrderLine(BaseModel):

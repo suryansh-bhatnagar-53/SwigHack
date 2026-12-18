@@ -59,14 +59,15 @@ Open **http://localhost:5173**. The API docs are at **http://127.0.0.1:8000/docs
 To reset all data: stop the backend, delete `backend/squadsync.db`, start it again.
 (Phase 7 adds `scripts/reset_demo.py`, which also seeds a demo squad.)
 
-### After pulling Phase 4 (do this once)
-Phase 4 added a column to the database (`CartMember.need_by_kind`), and we have no migrations.
-**Stop the backend, delete `backend/squadsync.db`, then start the backend again**; it creates the
-new tables and the three demo users by itself.
+### After pulling Phase 5 (do this once)
+Phase 5 added database columns (`Cart.bill_json`, `Cart.bill_version`, `CartMember.marked_share`),
+and we have no migrations. **Stop the backend, delete `backend/squadsync.db`, then start the
+backend again**; it creates the new tables and the three demo users by itself.
 ```powershell
 Remove-Item backend\squadsync.db    # from the repo folder, with the backend stopped
 ```
-Do the same whenever someone changes `backend/app/models.py`.
+Do the same whenever someone changes `backend/app/models.py` (Phase 4 needed it too).
+Without it, cart requests fail with an error like `no such column: cart.bill_json`.
 
 ### Trying a squad on one laptop
 Each browser address keeps its own login, so you can be three people at once:
@@ -95,7 +96,8 @@ cd backend
   │ routes/   auth · discovery · carts · orders                      │
   │    │            │                                                 │
   │    │            ├──► services/  clock · geo · time_filter ·       │
-  │    │            │               bill_split · delivery_sim ·       │
+  │    │            │               cart_logic · bill_split ·         │
+  │    │            │               delivery_sim (Phase 6) ·          │
   │    │            │               ai_mediator (Phase 6.7)           │
   │    │            │                                                 │
   │    │            └──► providers/  DataProvider (one interface)     │
@@ -125,8 +127,10 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 | Time-bound ordering ⭐ | ✅ Phase 3 | Tap **"Need it by a certain time?"** and pick a hostel gate, "before my next class" (class start − 10 min), or your own time. `services/time_filter.py` works out the deadline with the server clock and gives each restaurant a badge, using the *slow* end of its ETA window: 🟢 arrives with 10+ min spare · 🟠 tight (0–9 min spare) · 🔴 too late, closed, or closing before it can cook. 🔴 ones are hidden behind "Show". After a gate closes (until 6 AM) its deadline has *passed*; after the last class there's no class deadline. Pages refetch every 60 s, so a page left open counts down and badges change on their own. Group deadline = the earliest member's, with their name (`group_deadline()`, shown on the squad and cart screens). |
 | Login (mock OTP) | ✅ Phase 4 | Name + 10-digit mobile → "Send OTP". No SMS is sent: the prototype shows the OTP (`MOCK_OTP`, default 1234). The first login creates the account. The backend gives a random token, which the browser keeps in localStorage and sends with every request. **Mock mode only:** three one-tap demo logins (Riya, Arjun, Kabir), each living in a different hostel with a different gate time; logging in as one also sets their hostel and its gate as the deadline. Outside mock mode the buttons disappear and the API refuses demo logins. |
 | Solo + group cart ⭐ | ✅ Phase 4 | **ADD** on any dish starts a solo cart (one restaurant per cart). **Start Group Order** makes a squad with a 6-character code and an invite link (`/join/CODE`). Every item is tagged with who added it, and the cart is grouped by person. Each member joins with their *own* "need it by" deadline; the **squad deadline is the earliest one, and the screen says whose it is** ("Squad deadline: 9:00 PM · Riya's (Girls Hostel B gate)"). If that makes the restaurant 🔴, every member sees a red strip naming the person ("Food would arrive after Riya's deadline…"); adding items still works. Everyone's screen updates within 2.5 s (polling `GET /api/carts/mine`). |
-| Squad rules (server-side) | ✅ Phase 4 | Checked by the backend (`services/cart_logic.py`), not just hidden in the UI, and covered by tests: only the **host** can lock, unlock, cancel and (Phase 6) place the order; everyone, host included, can change or remove **only their own items**; nothing changes once the cart is **locked**; locking and ordering are refused while the **restaurant is closed**. **Shared dishes:** only the person who added a dish can mark it shared and choose who splits it; they are always included. **Leaving:** removes your items and takes you out of every split; not allowed once the cart is locked or after you've marked your share paid; the host cancels instead. **Already in another cart?** Starting or joining asks "You already have a cart from X. Discard it and join Riya's squad?" (a member *leaves* their squad instead of discarding it). |
-| Bill split + manual pay | Phase 5 | |
+| Squad rules (server-side) | ✅ Phase 4 | Checked by the backend (`services/cart_logic.py`), not just hidden in the UI, and covered by tests: only the **host** can lock, unlock, cancel and (Phase 6) place the order; everyone, host included, can change or remove **only their own items**; nothing changes once the cart is **locked**; locking and ordering are refused while the **restaurant is closed**. **Shared dishes:** only the person who added a dish can mark it shared and choose who splits it; they are always included. **Leaving:** removes your items and takes you out of every split; not allowed once the cart is locked or after you've paid the host; the host cancels instead (not allowed once anyone has paid). **Already in another cart?** Starting or joining asks "You already have a cart from X. Discard it and join Riya's squad?" (a member *leaves* their squad instead of discarding it). |
+| Squad deadline on home & menu | ✅ Phase 5 | While you're in a squad of 2+, the home list and the menu race the **squad's** earliest deadline, labelled "👥 Squad deadline · Riya's" (or "yours"). The page sends `&squad=CODE` with your login; the backend checks you're really in that squad, otherwise it quietly uses your own deadline. |
+| Bill split ⭐ | ✅ Phase 5 | The cart shows the bill: **Item total**, **Delivery fee** (₹30), **Platform fee** (₹6), **GST** = 5% of the food, *to the paisa* (5% of ₹198 = ₹9.90), and a **Rounding** line (−₹0.49 to +₹0.50) so the lines add up to a whole-rupee **Total**. Who pays what (`services/bill_split.py`): your own dishes are yours; a shared dish is split equally among the people sharing it; fees + GST are shared in proportion to each person's food. All exact fractions (`fractions.Fraction`), rounded **once**: members round *down* to whole rupees and the host pays the rest, so the shares always add up to the total. Example: Riya (host) shares Chole Kulche ₹109 three ways and Arjun has Aloo Paratha ₹89 → Item total ₹198 + ₹30 + ₹6 + GST ₹9.90 + Rounding ₹0.10 = **₹244**; Arjun pays ₹154, Kabir ₹44, Riya ₹46. Someone who added nothing pays ₹0. While the cart is open it's an *Estimate*; **locking freezes it** (🔒 Final). Fees come from `.env` (`DELIVERY_FEE`, `PLATFORM_FEE`, `GST_PERCENT`). |
+| Manual pay | ✅ Phase 5 | Squads only (a solo cart has no one to pay). The host adds a **UPI ID** (on the account page or in the cart; only its shape, `name@bank`, is checked). After the host locks, each member sees **"Pay ₹X to Riya"**, the UPI ID with **Copy UPI ID**, and **I've paid**; they pay from their own UPI app. No UPI links or QR codes: SquadSync never starts a real payment ("Payment simulated for prototype"). The host gets a checklist with **Received ✓** (and **Undo**), and can tick someone who paid in cash without waiting for their "I've paid". **Place order** is enabled once everyone is received; otherwise **Place anyway** asks for confirmation first. **If the host unlocks and changes the cart**, the next lock makes a new bill (v2): anyone whose share changed goes back to "not paid" with a notice ("Your share is now ₹170 (you'd paid ₹134): pay ₹36 more to Riya"); people whose share didn't change keep their tick. |
 | Order + delivery animation, history | Phase 6 | |
 | Live Swiggy data (read-only) | Phase 6.5 | |
 | AI Squad Mediator v1 | Phase 6.7 | |
@@ -139,12 +143,12 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 |---|---|
 | Health | `GET /api/health` ✅ |
 | Campus | `GET /api/campus` ✅ · `GET /api/location/resolve?lat=&lng=` ✅ |
-| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me` · `POST /api/auth/logout` · mock only: `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
-| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ |
+| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me {name?, upi_id?}` (UPI shape checked; `""` clears it) · `POST /api/auth/logout` · mock only: `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
+| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ · and `&squad=CODE` (with login): race the squad's earliest deadline, answer says whose in `squad_deadline` ✅ |
 | Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `GET …/preview` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` ✅ |
-| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `already_in_cart`) · 422 bad input. The UI shows `message`. |
-| Bill & pay | `GET …/bill` · `POST …/paid` · `POST …/members/{user_id}/received` |
-| Orders | `POST /api/carts/{code}/order` (rules checked ✅; answers 501 until Phase 6) · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
+| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`, `host_does_not_pay`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `already_in_cart`, `bill_not_final`, `nothing_to_pay`, `not_everyone_paid`) · 422 bad input (`bad_upi`, `bad_deadline`). The UI shows `message`. |
+| Bill & pay | The bill is **inside the cart view** (`bill`: lines, total, shares, frozen, version; plus `host_upi_id` and `pay_notice`) ✅ · `POST …/paid` (member: "I've paid") ✅ · `POST …/members/{user_id}/received {received: true\|false}` (host; false = Undo) ✅ |
+| Orders | `POST /api/carts/{code}/order {host_confirmed, place_anyway}` (rules checked ✅, including everyone's money received unless `place_anyway`; answers 501 until Phase 6) · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
 
 ## 7. Settings (`backend/.env`)
 See `backend/.env.example`. Each setting is explained there. Defaults are safe:

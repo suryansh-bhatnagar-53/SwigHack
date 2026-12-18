@@ -1,9 +1,12 @@
-// My cart (solo or squad): items grouped by who added them, the squad deadline, and the host's
-// lock / unlock / cancel buttons. Updates by itself every 2.5 s (CartContext polls).
+// My cart (solo or squad): items grouped by who added them, the squad deadline, the bill,
+// settling up (squads), and the host's lock / unlock / order / cancel buttons.
+// Updates by itself every 2.5 s (CartContext polls).
 // Buttons only show what cart.me says I may do; the server checks every rule again anyway.
 import { useState } from "react";
 import { Link } from "react-router";
+import BillCard from "../components/cart/BillCard.jsx";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
+import PayPanel from "../components/cart/PayPanel.jsx";
 import ShareSheet from "../components/cart/ShareSheet.jsx";
 import SquadDeadline from "../components/cart/SquadDeadline.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
@@ -70,13 +73,16 @@ export default function CartPage() {
         />
       ))}
 
-      <div className="flex items-center justify-between rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
-        <div>
-          <p className="font-bold">Item total</p>
-          <p className="text-xs text-stone-500">Fees, the bill split and paying each other come in Phase 5.</p>
-        </div>
-        <p className="text-lg font-extrabold">{formatRupees(cart.item_total)}</p>
-      </div>
+      {cart.bill ? (
+        <BillCard bill={cart.bill} isSquad={isSquad} />
+      ) : (
+        <p className="rounded-2xl bg-white p-4 text-sm text-stone-500 shadow-sm ring-1 ring-stone-200">
+          Add dishes to see the bill.
+        </p>
+      )}
+
+      {/* Solo carts have no one to pay; squads settle up with the host. */}
+      {isSquad && cart.bill && <PayPanel cart={cart} />}
 
       <CartActions cart={cart} />
 
@@ -237,25 +243,33 @@ function ItemLine({ item, canEdit, canShare, onShare }) {
   );
 }
 
-/** Host: lock / unlock / cancel (and, in Phase 6, place the order). Member: leave. */
+/** Host: lock / unlock / place order / cancel. Member: leave. */
 function CartActions({ cart }) {
-  const { lock, unlock, leave, cancel } = useCart();
+  const { lock, unlock, leave, cancel, placeOrder } = useCart();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
+  const [info, setInfo] = useState(""); // e.g. "Placing the order arrives in Phase 6."
   const me = cart.me;
 
   async function run(action, question) {
     if (question && !window.confirm(question)) return;
     setBusy(true);
     setError("");
+    setInfo("");
     try {
       await action();
     } catch (err) {
-      setError(err.message);
+      if (err.status === 501) setInfo(err.message); // not built yet: not the user's fault
+      else setError(err.message);
     } finally {
       setBusy(false);
     }
   }
+
+  const unpaid = cart.bill?.shares.filter((s) => !s.settled) ?? [];
+  const anywayQuestion =
+    `Not received yet: ${unpaid.map((s) => `${s.name} (${formatRupees(s.pays)})`).join(", ")}.\n\n` +
+    "Place the order anyway? You'll be covering their share until they pay you.";
 
   const primary = "w-full rounded-xl bg-brand-500 py-3 font-semibold text-white hover:bg-brand-600 disabled:cursor-not-allowed disabled:opacity-50";
   const secondary =
@@ -276,16 +290,23 @@ function CartActions({ cart }) {
             </>
           ) : (
             <>
-              <button
-                disabled
-                title="Placing the order arrives in Phase 6"
-                className={primary}
-              >
+              <button onClick={() => run(() => placeOrder(false))} disabled={busy || !me.can_order} className={primary}>
                 Place order
               </button>
               <p className="text-center text-xs text-stone-500">
-                {me.order_blocked_reason ?? "Placing the order arrives in Phase 6 (mock order, no real payment)."}
+                {me.order_blocked_reason ??
+                  (cart.members.length > 1 ? "Everyone has paid you. " : "") +
+                    "The order is a mock: nothing real is ordered or paid."}
               </p>
+              {me.can_order_anyway && (
+                <button
+                  onClick={() => run(() => placeOrder(true), anywayQuestion)}
+                  disabled={busy}
+                  className="w-full rounded-xl border-2 border-amber-400 bg-amber-50 py-2.5 text-sm font-semibold text-amber-900 hover:bg-amber-100 disabled:opacity-50"
+                >
+                  ⚠️ Place anyway (not everyone has paid)
+                </button>
+              )}
               <button onClick={() => run(unlock)} disabled={busy || !me.can_unlock} className={secondary}>
                 🔓 Unlock so people can change items
               </button>
@@ -322,6 +343,11 @@ function CartActions({ cart }) {
       {error && (
         <p className="rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
           {error}
+        </p>
+      )}
+      {info && (
+        <p className="rounded-xl bg-sky-50 px-3 py-2 text-sm text-sky-800" role="status">
+          ℹ️ {info}
         </p>
       )}
     </div>

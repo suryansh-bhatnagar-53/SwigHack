@@ -49,6 +49,10 @@ class Cart(SQLModel, table=True):
     delivery_spot_id: Optional[str] = None  # campus spot id, if picked from campus.json
     delivery_lat: float
     delivery_lng: float
+    # Phase 5: the bill everyone pays against, saved (as JSON text) when the host locks. It is
+    # kept after unlocking, so the next lock can tell whether anyone's share changed.
+    bill_json: Optional[str] = None
+    bill_version: int = 0  # 1 at the first lock; +1 each time a lock produces a different bill
     created_at: NaiveDatetime = Field(default_factory=now)
     updated_at: NaiveDatetime = Field(default_factory=now)
 
@@ -69,6 +73,9 @@ class CartMember(SQLModel, table=True):
     need_by_at: Optional[NaiveDatetime] = None
     need_by_label: Optional[str] = None  # e.g. "Girls Hostel B gate"
     pay_status: str = "pending"  # "pending" -> "marked_paid" (member) -> "received" (host)
+    # Their share (₹) when they were last marked paid or received. If a new bill changes their
+    # share, the mark is reset and this explains it: "you'd paid ₹120; it's now ₹130".
+    marked_share: Optional[int] = None
     joined_at: NaiveDatetime = Field(default_factory=now)
 
 

@@ -57,17 +57,21 @@ backend/
     db.py              SQLite engine, create tables, get_session()
     models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
                        (datetimes are pydantic NaiveDatetime: this SQLModel refuses plain naive `datetime`)
+                       Cart.bill_json = the bill frozen at the last lock (+ bill_version); CartMember.marked_share
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
                        Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result; login shapes;
-                       cart requests + CartView (members, items, group_deadline, warning, me = my rights)
-    routes/            auth.py (C: OTP, demo logins, get_current_user) · discovery.py (B: campus, location/resolve,
-                       restaurants) · carts.py (C) · orders.py (B: place order = rules checked, 501 until P6)
+                       cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
+                       pay_notice, me = my rights); Bill/BillLine/BillShare (money in paise where shown to the paisa)
+    routes/            auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
+                       discovery.py (B: campus, location/resolve, restaurants; &squad=CODE → squad deadline) ·
+                       carts.py (C: + paid / received) · orders.py (B: place order = rules checked, 501 until P6)
     providers/         base.py (interface) · mock_provider.py · swiggy_mcp_provider.py (stub) · __init__.py (picks by DATA_MODE)
     services/          clock.py · campus.py (loads campus.json, GPS → spot) · geo.py (distance, ETA) ·
                        time_filter.py (open hours, deadlines, 🟢🟠🔴 badges, group deadline) · cards.py (restaurant →
-                       card with distance/ETA/badge) · cart_logic.py (ALL cart rules + the cart view) ·
+                       card with distance/ETA/badge) · cart_logic.py (ALL cart rules, bill freeze, pay marks,
+                       squad deadline for discovery, the cart view) · bill_split.py (pure bill maths, Fractions) ·
                        errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir, mock only) ·
-                       bill_split.py (P5) · delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
+                       delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
     data/campus.json   campus centre (PLACEHOLDER for now), spots, gate times, class slots
     mock_data/         restaurants.json (15), menus.json (fictional)
   scripts/move_campus.py  moves campus + mock restaurants to the real centre (keeps distances)
@@ -84,15 +88,17 @@ frontend/
     context/           LocationContext (delivery location; opens its picker) ·
                        NeedByContext (deadline CHOICE only; the backend does the time maths). Both in localStorage.
                        AuthContext (who's logged in) · CartContext (my cart; polls /api/carts/mine every 2.5 s;
-                       all cart actions; askBeforeSwitching → "Discard it and join?" dialog)
-    lib/               format.js (₹, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
+                       all cart actions incl. markPaid/markReceived/placeOrder; askBeforeSwitching → "Discard it
+                       and join?" dialog; useSquadQuery → &squad=CODE for home/menu in a squad of 2+)
+    lib/               format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock)
     components/layout/ AppLayout (also hosts the app-wide sheets + mobile cart bar), TopNav, BottomNav, Footer, navItems
     components/ui/     Avatar, BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder
     components/discovery/ LocationPicker, NeedByPicker (also PATCHes my squad deadline), DeadlineBar,
                        DeadlineBadge, RestaurantCard, FilterPanel, MenuItemRow (ADD / − n +), RatingBadge
     components/cart/   CartSidebar (lg), ViewCartBar (phones), SquadDeadline (earliest + whose + 🔴 strip),
-                       ShareSheet (split a dish), SwitchCartDialog, LoginPrompt
+                       ShareSheet (split a dish), SwitchCartDialog, LoginPrompt, BillCard (lines + who pays what),
+                       PayPanel (member: Pay ₹X / Copy UPI / I've paid; host: Received ✓ checklist), UpiField
     pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, Status, NotFound, ComingSoon)
 ```
 
@@ -109,7 +115,8 @@ One branch per person, small PRs, `main` must always run.
    deadline, 60 s refresh, tests
 4. ✅ Login + carts: mock OTP, demo logins, solo cart, group order (code, link, tagging, shared items,
    lock/unlock, leave, switch carts), squad deadline + 🔴 warning, polling, server-side permission tests
-5. Bill split + manual pay (tests)
+5. ✅ Bill split + manual pay: real GST + Rounding line, exact split, I've paid / Received ✓ / Place anyway,
+   bill frozen on lock (re-lock resets only changed shares), squad deadline on home/menu badges, tests
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 6.5. Live Swiggy MCP, read-only (list real tools first; never invent names; mock fallback)
 6.7. AI Mediator v1: one LLM call → 2-3 suggested carts; host taps "Use this"
@@ -137,8 +144,9 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
   arjun.localhost:5173, kabir.localhost:5173 (separate localStorage each).
   Demo users' hostels are spot ids in `services/demo_users.py`: update them if campus.json's ids change.
 - Leaving a squad deletes the member's row (their items go too, and they drop out of shared items).
-  Leaving is **blocked** once the cart is locked, or once the member's pay_status is
-  `marked_paid`/`received`: the API answers 409 with a clear message, and the UI hides the Leave button.
+  Leaving is **blocked** once the cart is locked, or once the member has paid (`has_paid()`: pay_status
+  `marked_paid`/`received`, or a `marked_share` kept after a bill change reset them): the API answers
+  409 with a clear message, and the UI hides the Leave button. Cancelling is blocked the same way.
 - Phase 4 rules (all in `services/cart_logic.py`, tested in `tests/test_carts.py`):
   - Only the host locks / unlocks / cancels / orders. Everyone, host included, edits or deletes ONLY
     their own items. Nothing changes on a locked cart. No remove-member feature.
@@ -152,6 +160,23 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
     items and locking still work. A CLOSED restaurant blocks locking and ordering (items can still be added).
   - Shared dish: only its adder toggles sharing and picks who splits it; the adder is always included.
   - Errors: `api_error(status, code, message)` → `{"detail": {"code", "message", ...}}`.
+- Phase 5 rules (decided 18 Dec; maths in `services/bill_split.py`, rules in `cart_logic.py`;
+  tests in `tests/test_bill_split.py` + `tests/test_pay.py`):
+  - Bill lines: Item total, Delivery fee, Platform fee, GST = `GST_PERCENT`% of the FOOD, to the paisa
+    (never derived as total − food − fees), then a "Rounding" line (−₹0.49…+₹0.50, hidden if 0) so the
+    lines add up to the total. Total = exact total rounded once, half up.
+  - Split: own dishes to the adder; shared dish equally among its sharers; fees + GST in proportion to
+    each person's food. Members pay floor(exact share); the host pays total − the rest (absorbs rounding).
+  - The bill lives inside the cart view (no separate GET). Open = live estimate; lock = freeze into
+    `Cart.bill_json`. Re-lock with a different bill → `bill_version + 1`, and ONLY members whose
+    whole-rupee share changed go back to "pending" (marked_share kept → notice "pay ₹X more" / "host owes you ₹X").
+  - "I've paid": members only, locked cart, share > 0. "Received ✓"/Undo: host only, locked cart; the host
+    may tick someone who never tapped "I've paid". Solo carts (and the UI for squads of 1) have no pay step.
+  - Order: host, locked, restaurant open, and everyone settled (host, ₹0 shares and "received" count as
+    settled) unless `place_anyway=true` (UI asks to confirm). Still 501 after the checks until Phase 6.
+  - UPI ID: shape check only (`name@bank`), 422 `bad_upi`. No UPI deep links or QR codes, ever.
+  - Discovery `&squad=CODE` (+ login): badges race the squad's earliest deadline for a member of an
+    active squad of 2+; anything else silently falls back to the personal deadline.
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

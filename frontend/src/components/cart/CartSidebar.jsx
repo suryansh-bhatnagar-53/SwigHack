@@ -7,6 +7,7 @@ import { formatRupees } from "../../lib/format.js";
 import DeadlineBadge from "../discovery/DeadlineBadge.jsx";
 
 const PANEL = "rounded-2xl bg-white p-4 text-sm shadow-sm ring-1 ring-stone-200";
+const PAY_LABEL = { pending: "to pay", marked_paid: "marked paid", received: "paid ✓" };
 
 export default function CartSidebar() {
   const { user } = useAuth();
@@ -42,6 +43,7 @@ export default function CartSidebar() {
 
   const r = cart.restaurant;
   const owner = cart.group_deadline;
+  const myShare = cart.bill?.shares.find((s) => s.is_me);
 
   return (
     <div className={PANEL}>
@@ -94,6 +96,21 @@ export default function CartSidebar() {
         <span>Item total</span>
         <span>{formatRupees(cart.item_total)}</span>
       </div>
+      {cart.bill && (
+        <div className="mt-1 flex justify-between text-stone-600">
+          <span>Total with fees{cart.bill.frozen ? "" : " (estimate)"}</span>
+          <span className="font-semibold">{formatRupees(cart.bill.total)}</span>
+        </div>
+      )}
+      {myShare && cart.members.length > 1 && (
+        <div className="mt-1 flex justify-between font-semibold text-brand-700">
+          <span>
+            Your share
+            {!myShare.is_host && cart.status === "locked" && myShare.pays > 0 && ` · ${PAY_LABEL[myShare.pay_status]}`}
+          </span>
+          <span>{formatRupees(myShare.pays)}</span>
+        </div>
+      )}
       <Link to="/cart" className="mt-3 block rounded-xl bg-brand-500 py-2 text-center font-semibold text-white hover:bg-brand-600">
         Open cart
       </Link>
