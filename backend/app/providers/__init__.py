@@ -8,7 +8,8 @@ from .base import DataProvider
 from .mock_provider import MockProvider
 from .swiggy_mcp_provider import SwiggyMCPProvider
 
-_provider: DataProvider = MockProvider() if config.DATA_MODE == "mock" else SwiggyMCPProvider()
+# "live" and "replay" share one provider: replay just never calls Swiggy.
+_provider: DataProvider = MockProvider() if config.DATA_MODE == "mock" else SwiggyMCPProvider(mode=config.DATA_MODE)
 
 
 def get_provider() -> DataProvider:

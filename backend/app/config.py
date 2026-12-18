@@ -38,9 +38,20 @@ def _number(name: str, default: str, low: float, high: float) -> float:
 
 
 # --- Where Swiggy-type data comes from --------------------------------------
-DATA_MODE = _text("DATA_MODE", "mock").lower()  # "mock" = JSON files, "live" = Swiggy MCP
-if DATA_MODE not in ("mock", "live"):
-    raise ValueError(f"DATA_MODE must be 'mock' or 'live', got '{DATA_MODE}'. Check backend/.env")
+# "mock"   = our fictional JSON files
+# "live"   = Swiggy MCP, read-only (falls back to replay, then mock, if Swiggy can't answer)
+# "replay" = Swiggy answers recorded earlier in live mode (app/data/live_fixtures/), no network
+DATA_MODE = _text("DATA_MODE", "mock").lower()
+if DATA_MODE not in ("mock", "live", "replay"):
+    raise ValueError(f"DATA_MODE must be 'mock', 'live' or 'replay', got '{DATA_MODE}'. Check backend/.env")
+
+# --- Live Swiggy data (Phase 6.5; login tokens live in backend/.swiggy_tokens.json) ---
+# Swiggy needs one of YOUR saved addresses for menus and coupons. Find its id with
+# scripts/swiggy_addresses.py (it shows only ids + labels). Empty = live menus can't load.
+SWIGGY_ADDRESS_ID = _text("SWIGGY_ADDRESS_ID", "")
+# Swiggy's search needs a word to search for, so the home page runs these and merges the results.
+LIVE_SEARCH_QUERIES = [word.strip() for word in _text(
+    "LIVE_SEARCH_QUERIES", "biryani,thali,pizza,rolls,chinese,maggi,momos").split(",") if word.strip()]
 
 # --- Safety switch for real orders (see providers/swiggy_mcp_provider.py) ---
 # Default false. Even when true, the host must also confirm on the final screen.

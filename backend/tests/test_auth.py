@@ -1,4 +1,6 @@
-"""Login tests (routes/auth.py): mock OTP, tokens, and the mock-only demo logins."""
+"""Login tests (routes/auth.py): mock OTP, tokens, and the demo logins (mock, live and replay modes)."""
+import pytest
+
 from app import config
 
 
@@ -60,8 +62,16 @@ def test_demo_logins_work_in_mock_mode(client, login):
     assert me["name"] == "Kabir"
 
 
-def test_demo_logins_are_off_outside_mock_mode(client, monkeypatch):
-    monkeypatch.setattr(config, "DATA_MODE", "live")
+@pytest.mark.parametrize("mode", ["live", "replay"])
+def test_demo_logins_also_work_with_swiggy_data(client, monkeypatch, mode):
+    # Demo users are OUR fictional users, not Swiggy accounts, so live/replay data keeps them.
+    monkeypatch.setattr(config, "DATA_MODE", mode)
+    assert [u["key"] for u in client.get("/api/auth/demo-users").json()] == ["riya", "arjun", "kabir"]
+    assert client.post("/api/auth/demo-login", json={"key": "arjun"}).status_code == 200
+
+
+def test_demo_logins_are_off_in_any_other_mode(client, monkeypatch):
+    monkeypatch.setattr(config, "DATA_MODE", "something-else")
     assert client.get("/api/auth/demo-users").json() == []  # so the login page shows no demo buttons
     response = client.post("/api/auth/demo-login", json={"key": "riya"})
     assert response.status_code == 403

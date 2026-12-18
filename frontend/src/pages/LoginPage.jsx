@@ -1,5 +1,5 @@
-// Log in with a phone number + OTP (mock: no SMS, the OTP is shown on screen), or, in mock
-// mode, with one tap as a demo user. /login?next=/cart sends you back where you were.
+// Log in with a phone number + OTP (mock: no SMS, the OTP is shown on screen), or with one tap
+// as a fictional demo user. /login?next=/cart sends you back where you were.
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useSearchParams } from "react-router";
 import { apiGet, apiPost } from "../api/client.js";
@@ -33,7 +33,7 @@ export default function LoginPage() {
   const [busy, setBusy] = useState(false);
 
   useEffect(() => {
-    // Empty outside mock mode, so the demo buttons simply don't appear.
+    // Empty when the backend has demo logins off, so the demo buttons simply don't appear.
     apiGet("/api/auth/demo-users")
       .then(setDemoUsers)
       .catch(() => setDemoUsers([]));
@@ -168,7 +168,7 @@ export default function LoginPage() {
 
       {demoUsers.length > 0 && (
         <div className="mt-6 border-t border-stone-200 pt-4">
-          <h2 className="text-xs font-bold uppercase tracking-wide text-stone-500">Demo users (mock mode only)</h2>
+          <h2 className="text-xs font-bold uppercase tracking-wide text-stone-500">Demo users (fictional)</h2>
           <p className="mt-1 text-xs text-stone-500">One per browser window, to show a squad ordering together.</p>
           <div className="mt-3 grid gap-2">
             {demoUsers.map((demo) => (

@@ -7,7 +7,8 @@ closing or next class), and the bill is split fairly, with shared dishes divided
 people who share them.
 
 Student prototype for Swiggy's *Food for Thought 2.0* case competition.
-**Private repo: do not publish.** Mock data only: no real orders, no real payments.
+**Private repo: do not publish.** Fictional mock data by default; real Swiggy data only
+read-only (Phase 6.5). No real orders, no real payments.
 
 ---
 
@@ -102,37 +103,41 @@ cd backend
   │    │            │                                                 │
   │    │            └──► providers/  DataProvider (one interface)     │
   │    │                    ├── MockProvider ──► mock_data/*.json     │
-  │    │                    └── SwiggyMCPProvider ──► Swiggy MCP      │
-  │    │                         (Phase 6.5, read-only)               │
+  │    │                    └── SwiggyMCPProvider (read-only)         │
+  │    │                         live:   Swiggy MCP, saves a copy ──┐ │
+  │    │                         replay: only the saved copies ◄────┘ │
+  │    │                         (app/data/live_fixtures/)            │
   │    ▼                                                              │
   │ models.py ──► SQLite file (users, carts, items, orders)           │
   └──────────────────────────────────────────────────────────────────┘
-         DATA_MODE=mock|live in backend/.env picks the provider
+         DATA_MODE=mock|live|replay in backend/.env picks the provider
 ```
 
 **Why a provider layer?** The rest of the app asks one interface for restaurants and menus,
-and doesn't know or care where the data comes from. Today it's our fictional JSON. In Phase 6.5
-the same calls go to Swiggy's MCP server, and nothing else in the app changes.
+and doesn't know or care where the data comes from: our fictional JSON (mock), Swiggy's MCP
+server (live), or answers recorded from it earlier (replay). Switching changes nothing else.
+**If Swiggy can't answer** (network down, login expired, too many requests), live mode uses the
+recorded copy, then mock data, and the page badge says which one you are looking at.
 
 ## 5. How each feature works
 
 | Feature | Status | How it works (simple version) |
 |---|---|---|
-| Health check | ✅ Phase 1 | The home page calls `GET /api/health`. The backend answers with its data mode, the app's time, and how many restaurants the provider loaded. |
+| Health check | ✅ Phase 1 | The home page calls `GET /api/health`. The backend answers with its data mode, the app's time, and (mock mode) how many restaurants the provider loaded. |
 | Demo clock | ✅ Phase 1 | `DEMO_CLOCK=21:05` in `.env` makes the app act as if the server started at 9:05 PM; the clock keeps ticking. All time logic asks `services/clock.py`, so the whole app agrees on the time. |
 | Responsive layout | ✅ Phase 1 (frame) | Phones: bottom tab bar. 768px+: top nav and side columns. 1024px+: squad/cart sidebar too. Tailwind breakpoints `md` and `lg`. |
-| Location (GPS + campus spots) | ✅ Phase 2 | Tap the location button. **Use my current location** sends GPS to `GET /api/location/resolve`: within 250 m of a campus spot it snaps to that spot ("Looks like you're at Boys Hostel A"); more than 3 km from campus it uses the Main Gate and says so. Or pick a hostel/campus spot from the list (with gate times), or type an address. The choice is saved in the browser (localStorage). |
-| Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance × `ROAD_FACTOR` (1.35, because roads wind) = estimated road distance, shown as "~2.4 km". ETA = prep time + that road distance at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). |
-| Filters, sorting, ratings, menu | ✅ Phase 2 | Filters: Pure Veg, Non-Veg, Rating 4.0+, Under ₹300 (for two), Under 30 min, cuisines. Sort: Relevance (rating vs speed), Rating, Delivery time, Cost. Open places always come first. Menu: Recommended (bestsellers) then Starters, Mains, Combos, Desserts, Drinks; green/red veg dots; a Veg only switch. Phones get a Sort & filter bottom sheet; 768px+ gets a filter column. |
+| Location (GPS + campus spots) | ✅ Phase 2 | Tap the location button. **Use my current location** sends GPS to `GET /api/location/resolve`: within 250 m of a campus spot it snaps to that spot ("Looks like you're at Sai Hostel (Boys)"); more than 3 km from campus it uses the Main Gate and says so. Or pick a hostel/campus spot from the list (with gate times), or type an address. The choice is saved in the browser (localStorage). |
+| Nearby restaurants, distance, ETA | ✅ Phase 2 | `services/geo.py`: straight-line (haversine) distance × `ROAD_FACTOR` (1.35, because roads wind) = estimated road distance, shown as "~2.4 km". ETA = prep time + that road distance at 20 km/h + 5 min handover, shown as a 5-minute range like "25–30 min". Restaurants outside their opening hours are greyed out with "Closed now · opens 11:00 AM" (hours past midnight work too). This is for mock data; with Swiggy data the app shows Swiggy's own distance and delivery time (see Phase 6.5). |
+| Filters, sorting, ratings, menu | ✅ Phase 2 | Filters: Pure Veg, Non-Veg, Rating 4.0+, Under ₹300 (for two), Under 30 min, cuisines. Sort: Relevance (rating vs speed), Rating, Delivery time, Cost. Open places always come first. Menu: Recommended (bestsellers) then Starters, Mains, Combos, Desserts, Drinks (a Swiggy menu keeps Swiggy's own sections, in Swiggy's order); green/red veg dots; a Veg only switch. Phones get a Sort & filter bottom sheet; 768px+ gets a filter column. |
 | Time-bound ordering ⭐ | ✅ Phase 3 | Tap **"Need it by a certain time?"** and pick a hostel gate, "before my next class" (class start − 10 min), or your own time. `services/time_filter.py` works out the deadline with the server clock and gives each restaurant a badge, using the *slow* end of its ETA window: 🟢 arrives with 10+ min spare · 🟠 tight (0–9 min spare) · 🔴 too late, closed, or closing before it can cook. 🔴 ones are hidden behind "Show". After a gate closes (until 6 AM) its deadline has *passed*; after the last class there's no class deadline. Pages refetch every 60 s, so a page left open counts down and badges change on their own. Group deadline = the earliest member's, with their name (`group_deadline()`, shown on the squad and cart screens). |
-| Login (mock OTP) | ✅ Phase 4 | Name + 10-digit mobile → "Send OTP". No SMS is sent: the prototype shows the OTP (`MOCK_OTP`, default 1234). The first login creates the account. The backend gives a random token, which the browser keeps in localStorage and sends with every request. **Mock mode only:** three one-tap demo logins (Riya, Arjun, Kabir), each living in a different hostel with a different gate time; logging in as one also sets their hostel and its gate as the deadline. Outside mock mode the buttons disappear and the API refuses demo logins. |
-| Solo + group cart ⭐ | ✅ Phase 4 | **ADD** on any dish starts a solo cart (one restaurant per cart). **Start Group Order** makes a squad with a 6-character code and an invite link (`/join/CODE`). Every item is tagged with who added it, and the cart is grouped by person. Each member joins with their *own* "need it by" deadline; the **squad deadline is the earliest one, and the screen says whose it is** ("Squad deadline: 9:00 PM · Riya's (Girls Hostel B gate)"). If that makes the restaurant 🔴, every member sees a red strip naming the person ("Food would arrive after Riya's deadline…"); adding items still works. Everyone's screen updates within 2.5 s (polling `GET /api/carts/mine`). |
+| Login (mock OTP) | ✅ Phase 4 | Name + 10-digit mobile → "Send OTP". No SMS is sent: the prototype shows the OTP (`MOCK_OTP`, default 1234). The first login creates the account. The backend gives a random token, which the browser keeps in localStorage and sends with every request. Three one-tap **demo logins** (fictional people: Riya, Girls Hostel A, gate 9:30 PM · Arjun, Sai Hostel (Boys), 9:00 PM · Kabir, Boys Hostel B, 10:30 PM); logging in as one also sets their hostel and its gate as the deadline. They are our own users, not Swiggy accounts, so they work with mock, live and replay data; any other `DATA_MODE` hides the buttons and the API refuses them. |
+| Solo + group cart ⭐ | ✅ Phase 4 | **ADD** on any dish starts a solo cart (one restaurant per cart). **Start Group Order** makes a squad with a 6-character code and an invite link (`/join/CODE`). Every item is tagged with who added it, and the cart is grouped by person. Each member joins with their *own* "need it by" deadline; the **squad deadline is the earliest one, and the screen says whose it is** ("Squad deadline: 9:00 PM · Arjun's (Sai Hostel (Boys) gate)"). If that makes the restaurant 🔴, every member sees a red strip naming the person ("Food would arrive after Arjun's deadline…"); adding items still works. Everyone's screen updates within 2.5 s (polling `GET /api/carts/mine`). |
 | Squad rules (server-side) | ✅ Phase 4 | Checked by the backend (`services/cart_logic.py`), not just hidden in the UI, and covered by tests: only the **host** can lock, unlock, cancel and (Phase 6) place the order; everyone, host included, can change or remove **only their own items**; nothing changes once the cart is **locked**; locking and ordering are refused while the **restaurant is closed**. **Shared dishes:** only the person who added a dish can mark it shared and choose who splits it; they are always included. **Leaving:** removes your items and takes you out of every split; not allowed once the cart is locked or after you've paid the host; the host cancels instead (not allowed once anyone has paid). **Already in another cart?** Starting or joining asks "You already have a cart from X. Discard it and join Riya's squad?" (a member *leaves* their squad instead of discarding it). |
-| Squad deadline on home & menu | ✅ Phase 5 | While you're in a squad of 2+, the home list and the menu race the **squad's** earliest deadline, labelled "👥 Squad deadline · Riya's" (or "yours"). The page sends `&squad=CODE` with your login; the backend checks you're really in that squad, otherwise it quietly uses your own deadline. |
+| Squad deadline on home & menu | ✅ Phase 5 | While you're in a squad of 2+, the home list and the menu race the **squad's** earliest deadline, labelled "👥 Squad deadline · Arjun's" (or "yours"). The page sends `&squad=CODE` with your login; the backend checks you're really in that squad, otherwise it quietly uses your own deadline. |
 | Bill split ⭐ | ✅ Phase 5 | The cart shows the bill: **Item total**, **Delivery fee** (₹30), **Platform fee** (₹6), **GST** = 5% of the food, *to the paisa* (5% of ₹198 = ₹9.90), and a **Rounding** line (−₹0.49 to +₹0.50) so the lines add up to a whole-rupee **Total**. Who pays what (`services/bill_split.py`): your own dishes are yours; a shared dish is split equally among the people sharing it; fees + GST are shared in proportion to each person's food. All exact fractions (`fractions.Fraction`), rounded **once**: members round *down* to whole rupees and the host pays the rest, so the shares always add up to the total. Example: Riya (host) shares Chole Kulche ₹109 three ways and Arjun has Aloo Paratha ₹89 → Item total ₹198 + ₹30 + ₹6 + GST ₹9.90 + Rounding ₹0.10 = **₹244**; Arjun pays ₹154, Kabir ₹44, Riya ₹46. Someone who added nothing pays ₹0. While the cart is open it's an *Estimate*; **locking freezes it** (🔒 Final). Fees come from `.env` (`DELIVERY_FEE`, `PLATFORM_FEE`, `GST_PERCENT`). |
 | Manual pay | ✅ Phase 5 | Squads only (a solo cart has no one to pay). The host adds a **UPI ID** (on the account page or in the cart; only its shape, `name@bank`, is checked). After the host locks, each member sees **"Pay ₹X to Riya"**, the UPI ID with **Copy UPI ID**, and **I've paid**; they pay from their own UPI app. No UPI links or QR codes: SquadSync never starts a real payment ("Payment simulated for prototype"). The host gets a checklist with **Received ✓** (and **Undo**), and can tick someone who paid in cash without waiting for their "I've paid". **Place order** is enabled once everyone is received; otherwise **Place anyway** asks for confirmation first. **If the host unlocks and changes the cart**, the next lock makes a new bill (v2): anyone whose share changed goes back to "not paid" with a notice ("Your share is now ₹170 (you'd paid ₹134): pay ₹36 more to Riya"); people whose share didn't change keep their tick. |
 | Order + delivery animation, history | Phase 6 | |
-| Live Swiggy data (read-only) | Phase 6.5 | |
+| Live Swiggy data (read-only) | ✅ Phase 6.5 | `DATA_MODE=live`: the backend talks to Swiggy's MCP server (`providers/mcp_client.py`) with the team's own Swiggy login and may call only **4 read-only tools**: `search_restaurants`, `get_restaurant_menu`, `search_menu`, `fetch_food_coupons`. Any other tool (carts, orders, `apply_food_coupon`, …) is refused before any network call, and a test proves it for every tool Swiggy lists. Swiggy's search needs a word, so the home page searches `LIVE_SEARCH_QUERIES` (biryani, thali, pizza, …) at the same time and merges them (~50 restaurants). `providers/swiggy_mapping.py` turns Swiggy's JSON into our shapes, using **structured fields only** (Swiggy's text replies are never used): Swiggy's own distance and delivery time (no `ROAD_FACTOR`), prices rounded half up to whole ₹, a dish without an in-stock flag shows **Sold out** and can't be added, a place without ratings shows "New", emoji instead of Swiggy's photos. The menu keeps Swiggy's sections, says "+N more on Swiggy" where Swiggy shares only 10 dishes of a section, and shows a 🎟️ coupons count only when Swiggy has coupons (coupons are out of scope: Swiggy's cash-on-delivery list is always empty). Answers are cached for 5 min (searches on a ~1 km grid) and saved to `app/data/live_fixtures/` (git-ignored; no address or GPS in them). **If Swiggy fails**, the app leaves it alone for 60 s and shows the saved copy, then mock data. `DATA_MODE=replay` shows only the saved copies, with no network: the backup for recording the demo. A badge on the home and menu pages says **Live Swiggy data**, **Replay · recorded Swiggy data** or **Mock data**. |
 | AI Squad Mediator v1 | Phase 6.7 | |
 
 (Each phase fills in its row.)
@@ -143,31 +148,55 @@ the same calls go to Swiggy's MCP server, and nothing else in the app changes.
 |---|---|
 | Health | `GET /api/health` ✅ |
 | Campus | `GET /api/campus` ✅ · `GET /api/location/resolve?lat=&lng=` ✅ |
-| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me {name?, upi_id?}` (UPI shape checked; `""` clears it) · `POST /api/auth/logout` · mock only: `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
-| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ · and `&squad=CODE` (with login): race the squad's earliest deadline, answer says whose in `squad_deadline` ✅ |
+| Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me {name?, upi_id?}` (UPI shape checked; `""` clears it) · `POST /api/auth/logout` · demo logins (mock, live and replay modes): `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
+| Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ · and `&squad=CODE` (with login): race the squad's earliest deadline, answer says whose in `squad_deadline` ✅ · both answers say where the data came from in `data_source` (`live`, `replay` or `mock`: the least live one on the page); the menu answer also has `coupons` (`null` unless Swiggy has some) and, per section, `more_on_swiggy` ✅ |
 | Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `GET …/preview` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` ✅ |
-| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`, `host_does_not_pay`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `already_in_cart`, `bill_not_final`, `nothing_to_pay`, `not_everyone_paid`) · 422 bad input (`bad_upi`, `bad_deadline`). The UI shows `message`. |
+| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`, `host_does_not_pay`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `sold_out`, `already_in_cart`, `bill_not_final`, `nothing_to_pay`, `not_everyone_paid`) · 422 bad input (`bad_upi`, `bad_deadline`). The UI shows `message`. |
 | Bill & pay | The bill is **inside the cart view** (`bill`: lines, total, shares, frozen, version; plus `host_upi_id` and `pay_notice`) ✅ · `POST …/paid` (member: "I've paid") ✅ · `POST …/members/{user_id}/received {received: true\|false}` (host; false = Undo) ✅ |
 | Orders | `POST /api/carts/{code}/order {host_confirmed, place_anyway}` (rules checked ✅, including everyone's money received unless `place_anyway`; answers 501 until Phase 6) · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
 
 ## 7. Settings (`backend/.env`)
 See `backend/.env.example`. Each setting is explained there. Defaults are safe:
-mock data, real orders off, real clock.
+mock data, real orders off, real clock. `DATA_MODE` picks the data: `mock` (our fictional
+restaurants), `live` (Swiggy, read-only) or `replay` (Swiggy answers recorded earlier, no network).
 
 **Recording the demo at a set time:** put e.g. `DEMO_CLOCK=20:29` in `backend/.env` and restart
 the backend. The app clock starts at 8:29 PM and keeps ticking, so badges change live on screen
 as the hostel gate time gets closer. Empty `DEMO_CLOCK` = real time.
 
-### Setting the real campus location
-`backend/app/data/campus.json` uses a **placeholder** centre for now (the app shows a small
-warning). Once we have the real centre, run this once (from `backend/`):
+### Live Swiggy data (read-only, Phase 6.5)
+Uses **your own** Swiggy account; only read-only tools are ever called. From `backend/`:
+1. Log in once (opens Swiggy's sign-in page; *you* type your phone number and OTP there, the
+   script never sees them). The tokens go to `backend/.swiggy_tokens.json` (git-ignored; never
+   share or commit it). The app renews them by itself.
+   ```powershell
+   .venv\Scripts\python scripts/swiggy_login.py
+   ```
+2. List your saved Swiggy addresses (prints only ids and labels), and put the hostel's id in
+   `.env` as `SWIGGY_ADDRESS_ID=`. Swiggy needs it for menus and coupons.
+   ```powershell
+   .venv\Scripts\python scripts/swiggy_addresses.py
+   ```
+3. Set `DATA_MODE=live` in `.env`, **delete `squadsync.db`** (Swiggy's restaurant ids differ from
+   ours, so old carts would break), and restart the backend.
+4. **Before recording the demo**, save Swiggy's answers so the demo also works without the
+   network or if the login expires, then switch to `DATA_MODE=replay`:
+   ```powershell
+   .venv\Scripts\python scripts/record_live_fixtures.py sai-hostel-boys --menus 25
+   ```
+   Browsing the app in live mode saves what you see too. Swiggy refuses requests for a minute
+   after ~50 quick ones (HTTP 429), so the script waits between restaurants (`--pause`, 4 s).
+
+### Campus location
+`backend/app/data/campus.json` uses our real campus centre (30.2688452, 77.9931416). To move it,
+run this once (from `backend/`):
 ```powershell
 .venv\Scripts\python scripts/move_campus.py LAT LNG
 ```
-(replace `LAT LNG` with the real latitude and longitude in decimal degrees, e.g. from Google
+(replace `LAT LNG` with the latitude and longitude in decimal degrees, e.g. from Google
 Maps → right-click → copy coordinates). It moves the campus
-spots **and** the mock restaurants together, so every distance stays the same, and it turns
-the warning off. Then check the spot names in `campus.json` and fix any that are wrong.
+spots **and** the mock restaurants together, so every distance stays the same.
+Then check the spot names in `campus.json` and fix any that are wrong.
 
 ## 8. Team
 | Person | Owns |

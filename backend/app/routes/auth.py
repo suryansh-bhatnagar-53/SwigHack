@@ -2,15 +2,16 @@
 
     POST  /api/auth/request-otp   {name, phone}       -> "OTP sent" (+ the prototype hint: 1234)
     POST  /api/auth/verify-otp    {name, phone, otp}  -> {token, user}
-    GET   /api/auth/demo-users                        -> the 3 demo users (mock mode only; [] otherwise)
-    POST  /api/auth/demo-login    {key}               -> {token, user}  (mock mode only)
+    GET   /api/auth/demo-users                        -> the 3 demo users ([] if demo logins are off)
+    POST  /api/auth/demo-login    {key}               -> {token, user}  (mock, live and replay modes)
     GET   /api/me   ·   PATCH /api/me {name?, upi_id?}   ·   POST /api/auth/logout
 
 Every route that needs a user uses Depends(get_current_user), which reads the
 "Authorization: Bearer <token>" header that frontend/src/api/client.js adds.
 No SMS is ever sent: the OTP is always MOCK_OTP from .env.
 
-TODO (live mode): login becomes Swiggy's own OAuth (phone + OTP on Swiggy's side).
+Live mode (Phase 6.5) keeps this login: our users are not Swiggy accounts. Swiggy data comes
+from the one Swiggy login in backend/.swiggy_tokens.json (scripts/swiggy_login.py).
 """
 import re
 import secrets
@@ -24,7 +25,7 @@ from ..db import get_session
 from ..models import AuthToken, User
 from ..schemas import DemoLogin, DemoUserOut, LoginResult, OtpRequest, OtpVerify, ProfileUpdate, UserOut
 from ..services import campus, clock
-from ..services.demo_users import DEMO_USERS, find_demo_user, get_or_create_demo_user
+from ..services.demo_users import DEMO_USERS, demo_logins_allowed, find_demo_user, get_or_create_demo_user
 from ..services.errors import api_error
 
 router = APIRouter(prefix="/api", tags=["auth"])
@@ -85,8 +86,8 @@ def verify_otp(body: OtpVerify, session: Session = Depends(get_session)):
 
 @router.get("/auth/demo-users", response_model=list[DemoUserOut])
 def demo_users():
-    """The buttons on the login page. Empty outside mock mode, so the buttons disappear."""
-    if config.DATA_MODE != "mock":
+    """The buttons on the login page. Empty when demo logins are off, so the buttons disappear."""
+    if not demo_logins_allowed():
         return []
     result = []
     for demo in DEMO_USERS:
@@ -100,8 +101,8 @@ def demo_users():
 
 @router.post("/auth/demo-login", response_model=LoginResult)
 def demo_login(body: DemoLogin, session: Session = Depends(get_session)):
-    if config.DATA_MODE != "mock":
-        raise api_error(403, "demo_login_off", "Demo login only works in mock mode.")
+    if not demo_logins_allowed():
+        raise api_error(403, "demo_login_off", "Demo login is off in this data mode.")
     demo = find_demo_user(body.key)
     if demo is None:
         raise api_error(404, "unknown_demo_user", "There's no demo user with that name.")

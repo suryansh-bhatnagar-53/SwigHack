@@ -17,6 +17,9 @@ squad=CODE (with my login token). The badges then race the SQUAD's earliest dead
 answer says whose it is (squad_deadline: {name, is_me}) for the "Squad deadline · Kabir's" label.
 If the code is wrong or I'm not in that squad, it quietly falls back to my own deadline.
 
+Data source (Phase 6.5): every answer says data_source = "live" | "replay" | "mock", the least-live
+source among what's on the page, for the "Live Swiggy data" / "Replay" / "Mock data" badge.
+
 Rule: restaurant data comes only from the provider (Depends(get_provider)), never from JSON files.
 Filtering and sorting happen in the browser (frontend/src/lib/filters.js): the list is small,
 and chips should react instantly.
@@ -34,6 +37,7 @@ from ..providers.base import DataProvider
 from ..schemas import (
     Campus,
     Deadline,
+    MenuItem,
     MenuSection,
     ResolvedLocation,
     RestaurantDetail,
@@ -46,8 +50,10 @@ from .auth import optional_user
 
 router = APIRouter(prefix="/api", tags=["discovery"])
 
-# Menu sections in the order we show them. "Recommended" (bestsellers) always comes first.
+# Mock menu sections in the order we show them. Swiggy's own sections keep Swiggy's order.
 MENU_SECTION_ORDER = ["Starters", "Mains", "Combos", "Desserts", "Drinks"]
+# The badge shows the LEAST live source on a page: one replayed dish makes the page "Replay".
+SOURCES_BEST_FIRST = ["live", "replay", "mock"]
 
 # Reused query parameters, with limits so nonsense coordinates get a clear 422 error.
 LAT = Query(..., ge=-90, le=90, description="Delivery latitude")
@@ -63,6 +69,27 @@ def deadline_or_422(need_by: Optional[str], gate_spot: Optional[str], by: Option
         return time_filter.deadline_for(need_by, gate_spot, by, now, campus.get_campus())
     except ValueError as error:
         raise HTTPException(status_code=422, detail=str(error)) from None
+
+
+def page_source(sources: list[str], fallback: str) -> str:
+    return max(sources, key=SOURCES_BEST_FIRST.index) if sources else fallback
+
+
+def menu_sections(items: list[MenuItem], more_per_section: dict[str, int]) -> list[MenuSection]:
+    """Group dishes into sections.
+
+    Mock menus: MENU_SECTION_ORDER, with the bestsellers in a "Recommended" section on top.
+    Swiggy menus: Swiggy's own sections in Swiggy's order, including its own "Recommended".
+    """
+    names = list(dict.fromkeys(item.section for item in items))  # in the provider's order, once each
+    sections = []
+    if all(item.data_source == "mock" for item in items):
+        names.sort(key=lambda name: MENU_SECTION_ORDER.index(name) if name in MENU_SECTION_ORDER else len(MENU_SECTION_ORDER))
+        sections.append(MenuSection(name="Recommended", items=[item for item in items if item.bestseller]))
+    for name in names:
+        section_items = [item for item in items if item.section == name]
+        sections.append(MenuSection(name=name, items=section_items, more_on_swiggy=more_per_section.get(name, 0)))
+    return [section for section in sections if section.items]  # hide empty sections
 
 
 def pick_deadline(
@@ -99,11 +126,13 @@ def list_restaurants(
 ):
     now = clock.now()  # one timestamp for the whole list, so every card agrees
     deadline, squad_info = pick_deadline(session, user, squad, deadline_or_422(need_by, gate_spot, by, now), now)
+    restaurants = provider.list_restaurants(lat, lng)
     return RestaurantList(
         now_label=clock.format_time(now),
         deadline=deadline,
         squad_deadline=squad_info,
-        restaurants=[to_card(r, lat, lng, now, deadline) for r in provider.list_restaurants(lat, lng)],
+        restaurants=[to_card(r, lat, lng, now, deadline) for r in restaurants],
+        data_source=page_source([r.data_source for r in restaurants], provider.name),
     )
 
 
@@ -127,14 +156,13 @@ def restaurant_detail(
         raise HTTPException(status_code=404, detail="We couldn't find that restaurant.")
 
     items = provider.get_menu(restaurant_id)
-    sections = [MenuSection(name="Recommended", items=[item for item in items if item.bestseller])]
-    for section_name in MENU_SECTION_ORDER:
-        sections.append(MenuSection(name=section_name, items=[item for item in items if item.section == section_name]))
-
+    extras = provider.get_menu_extras(restaurant_id)
     return RestaurantDetail(
         now_label=clock.format_time(now),
         deadline=deadline,
         squad_deadline=squad_info,
         restaurant=to_card(restaurant, lat, lng, now, deadline),
-        sections=[section for section in sections if section.items],  # hide empty sections
+        sections=menu_sections(items, extras.more_per_section),
+        coupons=extras.coupons,
+        data_source=page_source([restaurant.data_source] + [item.data_source for item in items], provider.name),
     )

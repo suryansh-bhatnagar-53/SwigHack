@@ -170,6 +170,8 @@ def cancel_problem(session: Session, cart: Cart, member: CartMember) -> Optional
 
 
 def closed_message(card: RestaurantCard) -> str:
+    if card.opens_at_label is None:  # Swiggy data: we know "closed", not when it opens
+        return f"{card.name} is closed now."
     return f"{card.name} is closed now (opens {card.opens_at_label})."
 
 

@@ -24,9 +24,9 @@ export function formatCount(count) {
   return `${(count / 1000).toFixed(1).replace(/\.0$/, "")}k+`;
 }
 
-/** 2.4 -> "~2.4 km". The backend sends an estimated ROAD distance, so we say "about". */
+/** 2.4 -> "~2.4 km". Mock: our road estimate. Live: Swiggy's distance, which it rounds. So "about". */
 export function formatKm(km) {
-  return `~${km} km`;
+  return km == null ? "" : `~${km} km`; // null: unknown (a live restaurant we only know from its menu)
 }
 
 /** "22:00" -> "10:00 PM" (for fixed times like hostel gate closing) */

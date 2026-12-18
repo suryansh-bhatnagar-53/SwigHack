@@ -2,7 +2,8 @@
 
 This is the contract between "where data comes from" and the rest of the app:
 - MockProvider builds these from our JSON files.
-- SwiggyMCPProvider (Phase 6.5) will translate Swiggy's real responses into these SAME shapes.
+- SwiggyMCPProvider (Phase 6.5) translates Swiggy's real responses into these SAME shapes
+  (providers/swiggy_mapping.py).
 So routes, services and the frontend never care which provider is active.
 """
 from datetime import datetime
@@ -11,22 +12,35 @@ from typing import Literal, Optional
 from pydantic import BaseModel, Field
 
 
+class SwiggyFacts(BaseModel):
+    """What Swiggy tells us directly (live or replayed), so we don't estimate it (Phase 6.5)."""
+
+    is_open: bool  # availabilityStatus == "OPEN" (search) or isOpen (menu)
+    eta_minutes: int  # Swiggy's delivery time: cooking + ride
+    eta_low: int  # from "25-30 MINS"
+    eta_high: int  # the higher of the range's end and eta_minutes (Swiggy's minutes can exceed its range)
+    distance_km: Optional[float] = None  # Swiggy's distanceKm from where we searched, shown as-is; menus have none
+
+
 class Restaurant(BaseModel):
     id: str
     name: str
     emoji: str  # stands in for a photo (no copyrighted images)
     cuisines: list[str]  # e.g. ["North Indian", "Chinese"]
     pure_veg: bool  # True = serves only veg food
-    rating: float  # 3.2 - 4.8 in mock data
-    rating_count: int
+    rating: Optional[float] = None  # 3.2 - 4.8 in mock data; None = new on Swiggy, no rating yet
+    rating_count: int = 0
     cost_for_two: int  # whole rupees
-    prep_minutes: int  # average time to prepare an order
-    opens_at: str  # "11:00" (24h, campus local time)
-    closes_at: str  # "23:30"; may be past midnight, e.g. "02:00"
-    lat: float
-    lng: float
+    # Mock data has these; Swiggy doesn't send them (no coordinates, no opening hours).
+    prep_minutes: Optional[int] = None  # average time to prepare an order
+    opens_at: Optional[str] = None  # "11:00" (24h, campus local time)
+    closes_at: Optional[str] = None  # "23:30"; may be past midnight, e.g. "02:00"
+    lat: Optional[float] = None
+    lng: Optional[float] = None
     locality: str = ""  # area name shown under the restaurant name
     offer: Optional[str] = None  # e.g. "20% off up to ₹60"
+    swiggy: Optional[SwiggyFacts] = None  # None = mock: we estimate from coordinates and opening hours
+    data_source: str = "mock"  # "live" | "replay" | "mock": where this record came from (page badge)
 
 
 class MenuItem(BaseModel):
@@ -34,11 +48,29 @@ class MenuItem(BaseModel):
     restaurant_id: str
     name: str
     description: str = ""
-    price: int  # whole rupees
+    price: int  # whole rupees (Swiggy prices like 157.5 are rounded half up: see swiggy_mapping.py)
     is_veg: bool
-    section: str  # "Starters" | "Mains" | "Combos" | "Desserts" | "Drinks"
-    bestseller: bool = False  # bestsellers also appear in the "Recommended" section
+    section: str  # mock: "Starters" | "Mains" | "Combos" | "Desserts" | "Drinks"; live: Swiggy's category
+    bestseller: bool = False  # mock: bestsellers also appear in the "Recommended" section
     emoji: str = "🍽️"
+    in_stock: bool = True  # False = "Sold out": can't be added to a cart
+    data_source: str = "mock"  # "live" | "replay" | "mock"
+
+
+class CouponSummary(BaseModel):
+    """Swiggy coupons for one restaurant (fetch_food_coupons, read-only). Shown, never applied."""
+
+    total: int  # summary.total_coupons
+    applicable: int  # summary.applicable_coupons
+    filter_label: str = ""  # summary.filter_applied, e.g. "COD only"
+    message: str  # ready to show
+
+
+class MenuExtras(BaseModel):
+    """Optional extras a provider may know about a menu (mock knows none)."""
+
+    more_per_section: dict[str, int] = {}  # dishes Swiggy didn't send: "+12 more on Swiggy"
+    coupons: Optional[CouponSummary] = None
 
 
 # --- What the discovery API sends (Phase 2) ------------------------------------
@@ -59,14 +91,16 @@ class Deadline(BaseModel):
 class RestaurantCard(Restaurant):
     """A restaurant plus facts the backend works out for the user's location and the current time."""
 
-    distance_km: float  # estimated ROAD distance (straight line x ROAD_FACTOR); shown as "~2.4 km"
-    eta_minutes: int  # point estimate (prep + ride + buffer)
-    eta_low: int  # 5-minute window shown to users, e.g. 25-30
+    # Mock: estimated ROAD distance (straight line x ROAD_FACTOR). Live: Swiggy's distanceKm as-is.
+    # Shown as "~2.4 km"; None when unknown (a restaurant we only know from its menu).
+    distance_km: Optional[float] = None
+    eta_minutes: int  # mock: point estimate (prep + ride + buffer); live: Swiggy's minutes
+    eta_low: int  # window shown to users, e.g. 25-30
     eta_high: int
     eta_label: str  # "25–30 min"
-    is_open: bool  # open right now (app clock)
-    opens_at_label: str  # "6:30 AM"
-    closes_at_label: str  # "11:00 PM"
+    is_open: bool  # open right now (mock: opening hours + app clock; live: Swiggy says so)
+    opens_at_label: Optional[str] = None  # "6:30 AM"; None when the provider has no opening hours
+    closes_at_label: Optional[str] = None  # "11:00 PM"
     badge: Optional[str] = None  # "ok" | "tight" | "late"; None when no deadline is set
     badge_label: Optional[str] = None  # "🟢 Arrives by 8:45 PM · 15 min spare"
 
@@ -85,11 +119,13 @@ class RestaurantList(BaseModel):
     deadline: Optional[Deadline] = None
     squad_deadline: Optional[SquadDeadlineInfo] = None  # Phase 5: "Squad deadline · Kabir's"
     restaurants: list[RestaurantCard]
+    data_source: str  # "live" | "replay" | "mock": the least-live source on this page (badge)
 
 
 class MenuSection(BaseModel):
     name: str  # "Recommended", "Starters", ...
     items: list[MenuItem]
+    more_on_swiggy: int = 0  # dishes in this section that Swiggy didn't send (it sends up to 10)
 
 
 class RestaurantDetail(BaseModel):
@@ -98,6 +134,8 @@ class RestaurantDetail(BaseModel):
     squad_deadline: Optional[SquadDeadlineInfo] = None
     restaurant: RestaurantCard
     sections: list[MenuSection]  # only non-empty sections, in menu order
+    coupons: Optional[CouponSummary] = None  # live/replay only
+    data_source: str  # "live" | "replay" | "mock" (badge)
 
 
 # --- Our campus (app/data/campus.json): the same in mock and live mode -------
@@ -109,8 +147,8 @@ class LatLng(BaseModel):
 
 
 class CampusSpot(BaseModel):
-    id: str  # "boys-hostel-a"
-    name: str  # "Boys Hostel A"
+    id: str  # "sai-hostel-boys"
+    name: str  # "Sai Hostel (Boys)"
     type: str  # "boys_hostel" | "girls_hostel" | "academic" | "gate" | "other"
     lat: float
     lng: float

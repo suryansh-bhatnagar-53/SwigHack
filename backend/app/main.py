@@ -17,13 +17,13 @@ from .providers.base import DataProvider
 from .routes import auth, carts, discovery, orders
 from .services import clock
 from .services.campus import get_campus
-from .services.demo_users import seed_demo_users
+from .services.demo_users import demo_logins_allowed, seed_demo_users
 
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     create_db_and_tables()  # runs once when the server starts
-    if config.DATA_MODE == "mock":  # the 3 demo users for the login page's demo buttons
+    if demo_logins_allowed():  # the 3 demo users for the login page's demo buttons
         with Session(engine) as session:
             seed_demo_users(session)
     yield
@@ -32,7 +32,7 @@ async def lifespan(app: FastAPI):
 app = FastAPI(
     title="SquadSync API",
     version="0.1.0",
-    description="Group food ordering for hostellers, within gate times and budgets. Prototype: mock data, no real orders or payments.",
+    description="Group food ordering for hostellers, within gate times and budgets. Prototype: mock data or read-only Swiggy data, no real orders or payments.",
     lifespan=lifespan,
 )
 
@@ -59,10 +59,8 @@ def root():
 def health(provider: DataProvider = Depends(get_provider)):
     """Is the backend up, which data mode is it in, and what time does the app think it is?"""
     centre = get_campus().centre
-    try:
-        restaurants_available = len(provider.list_restaurants(centre.lat, centre.lng))
-    except NotImplementedError:
-        restaurants_available = None  # live provider not built yet; the server itself is fine
+    # Only counted for mock data: in live mode this would cost 7 Swiggy searches per health check.
+    restaurants_available = len(provider.list_restaurants(centre.lat, centre.lng)) if provider.name == "mock" else None
 
     current = clock.now()
     return {

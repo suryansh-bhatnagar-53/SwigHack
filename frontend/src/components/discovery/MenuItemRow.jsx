@@ -1,4 +1,4 @@
-// One dish on a restaurant menu, with ADD (or − 2 + once it's in my cart).
+// One dish on a restaurant menu, with ADD (or − 2 + once it's in my cart), or "Sold out".
 import { useState } from "react";
 import { useLocation, useNavigate } from "react-router";
 import { useAuth } from "../../context/AuthContext.jsx";
@@ -27,7 +27,10 @@ export default function MenuItemRow({ item, restaurant }) {
       </div>
 
       <div className="flex w-24 shrink-0 flex-col items-center">
-        <div className="grid h-20 w-24 place-items-center rounded-xl bg-brand-50 text-4xl" aria-hidden="true">
+        <div
+          className={`grid h-20 w-24 place-items-center rounded-xl bg-brand-50 text-4xl ${item.in_stock ? "" : "grayscale opacity-60"}`}
+          aria-hidden="true"
+        >
           {item.emoji}
         </div>
         <AddControl item={item} restaurant={restaurant} onError={setError} />
@@ -69,6 +72,11 @@ function AddControl({ item, restaurant, onError }) {
     );
   }
 
+  // Sold out (the server refuses it too). If it's already in my cart, I can still remove it below.
+  if (!item.in_stock && !mine) {
+    return <span className={`${BOX} border-stone-200 text-xs text-stone-400`}>Sold out</span>;
+  }
+
   if (mine) {
     return (
       <div className={`${BOX} justify-between border-brand-500 px-1 text-brand-600`}>
@@ -83,7 +91,7 @@ function AddControl({ item, restaurant, onError }) {
         <span aria-live="polite">{mine.quantity}</span>
         <button
           aria-label={`One more ${item.name}`}
-          disabled={busy || mine.quantity >= 20}
+          disabled={busy || mine.quantity >= 20 || !item.in_stock}
           onClick={() => run(() => addDish(restaurant, item.id))}
           className="h-full w-7 text-lg disabled:opacity-50"
         >

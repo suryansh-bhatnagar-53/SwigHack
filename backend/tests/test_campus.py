@@ -17,10 +17,10 @@ def test_far_from_campus_falls_back_to_default_spot_and_explains():
 
 
 def test_standing_at_a_hostel_snaps_to_that_hostel():
-    hostel = find_spot("boys-hostel-a")
+    hostel = find_spot("sai-hostel-boys")
     result = resolve_gps(hostel.lat + 0.0005, hostel.lng)  # ~55 m away
-    assert result.spot_id == "boys-hostel-a"
-    assert result.label == "Boys Hostel A"
+    assert result.spot_id == "sai-hostel-boys"
+    assert result.label == "Sai Hostel (Boys)"
     assert result.source == "gps"
 
 

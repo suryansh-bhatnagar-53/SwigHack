@@ -2,7 +2,8 @@
 
 Listed on 18 Dec 2026 from `https://mcp.swiggy.com/food` with `tools/list`, `resources/list` and
 `prompts/list` only (no tool was called). Generated from the server's own answer: every name,
-parameter and description below is copied verbatim. **Do not add anything by hand.**
+parameter and description below is copied verbatim. **Do not add anything by hand**, except in
+the last section, "Notes for SquadSync", which is ours and not from the server.
 
 - Server: `swiggy-food-mcp-server` version `0.1.0`, MCP protocol `2025-06-18`, capabilities: tools, prompts, resources
 - Auth: OAuth 2.1 (authorization code + PKCE S256), `https://mcp.swiggy.com/auth`; access token lasts
@@ -1284,3 +1285,33 @@ Output schema: none published
 | `ui://widget/food-payment.html` | food-payment-widget | text/html;profile=mcp-app |
 | `ui://widget/food-upi-picker.html` | food-upi-picker-widget | text/html;profile=mcp-app |
 | `ui://widget/food-payment-status.html` | food-payment-status-widget | text/html;profile=mcp-app |
+
+## Notes for SquadSync (ours, not from the server)
+
+- **Search needs a query.** `search_restaurants` requires `query` (at least 1 character): there is
+  no "list everything nearby" call. Until Phase 6.7 the home page runs the words in
+  `LIVE_SEARCH_QUERIES` (backend/.env, default `biryani,thali,pizza,rolls,chinese,maggi,momos`)
+  and merges the results without duplicates. **The AI Mediator (Phase 6.7) will generate the
+  queries from the squad's cravings** instead.
+- We call only `search_restaurants`, `get_restaurant_menu`, `search_menu` and `fetch_food_coupons`
+  from the app, and `get_addresses` from `scripts/swiggy_addresses.py` (prints id + label only).
+  `backend/app/providers/mcp_client.py` refuses every other tool before sending anything;
+  `backend/tests/test_mcp_client.py` checks that against the table above.
+- Every reply carries `structuredContent` (JSON). The `text` part repeats it for chat assistants
+  (search: the JSON plus advice for the assistant; menu: a readable summary), so we read
+  `structuredContent` only.
+- Response fields seen in real read-only calls on 18 Dec 2026 (fields whose value is false or 0
+  seem to be left out, e.g. `isBestseller` appears only when true):
+  - `search_restaurants`: `restaurants[]` with `id`, `name`, `cuisines[]`, `avgRating`*,
+    `totalRatings`* ("3.3K+"), `costForTwo` ("₹400 for two"), `areaName`, `distanceKm`,
+    `deliveryTimeMinutes`, `deliveryTimeRange` ("25-30 MINS"), `availabilityStatus`,
+    `freeDelivery`* ("FREE DELIVERY"), `veg`* (only when true), `imageUrl`, `oneLogo`*; plus
+    `dishes[]`, `total`, `totalRestaurants`, `totalDishes`, `query`, `hasMore`, `nextOffset`.
+    No restaurant coordinates and no opening hours. (* = not on every restaurant)
+  - `get_restaurant_menu`: `restaurant` {`id`, `name`, `city`, `areaName`, `cuisines[]`,
+    `avgRating`, `avgRatingString`, `totalRatingsString`, `costForTwoMessage`, `isOpen`,
+    `deliveryTime`, `slaString`, `address`, `imageUrl`}; `categories[]` {`title`, `categoryId`*,
+    `totalItems`, `hasMoreItems`, `items[]` (at most 10 per category)}; items {`id`, `name`,
+    `price` (sometimes not whole rupees, e.g. 157.5), `inStock`*, `isVeg`* (missing on egg dishes),
+    `isBestseller`*, `rating`*, `hasVariants`, `hasAddons`, `description`, `imageUrl`};
+    `totalCategories`, `page`, `pageSize`, `hasMore`. "Recommended" repeats items from other categories.
