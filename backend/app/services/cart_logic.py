@@ -475,7 +475,8 @@ def freeze_bill(session: Session, cart: Cart) -> None:
     session.add(cart)
 
 
-def bill_view(cart: Cart, members: list[CartMember], names: dict[int, str], snap: dict, viewer_id: int) -> Bill:
+def bill_lines(snap: dict) -> list[BillLine]:
+    """The bill's lines (they add up to the total). Also used for placed orders (order_logic.py)."""
     lines = [
         BillLine(label="Item total", paise=snap["item_total"] * 100),
         BillLine(label="Delivery fee", paise=snap["delivery_fee"] * 100),
@@ -484,7 +485,11 @@ def bill_view(cart: Cart, members: list[CartMember], names: dict[int, str], snap
     ]
     if snap["rounding_paise"]:
         lines.append(BillLine(label="Rounding", paise=snap["rounding_paise"]))
+    return lines
 
+
+def bill_view(cart: Cart, members: list[CartMember], names: dict[int, str], snap: dict, viewer_id: int) -> Bill:
+    lines = bill_lines(snap)
     shares = []
     for m in members:  # host first
         share = snap["shares"].get(str(m.user_id))

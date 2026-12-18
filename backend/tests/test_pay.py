@@ -194,11 +194,13 @@ def test_ordering_waits_for_everyones_money_unless_placed_anyway(client, squad):
     assert "Kabir" not in rights["order_blocked_reason"]  # ₹0 share: nothing to collect
     assert error_code(post(client, squad.riya, f"{squad.url}/order")) == "not_everyone_paid"
     assert error_code(post(client, squad.arjun, f"{squad.url}/order", place_anyway=True)) == "not_host"
-    assert post(client, squad.riya, f"{squad.url}/order", place_anyway=True).status_code == 501  # Phase 6
+    # "Anyway" gets past the money check; the last step is the host's final confirm screen.
+    assert error_code(post(client, squad.riya, f"{squad.url}/order", place_anyway=True)) == "not_confirmed"
 
     done = post(client, squad.riya, f"{squad.url}/members/{arjun_id}/received", received=True).json()
     assert done["bill"]["everyone_settled"] and done["me"]["can_order"] and not done["me"]["can_order_anyway"]
-    assert post(client, squad.riya, f"{squad.url}/order").status_code == 501  # Phase 6
+    placed = post(client, squad.riya, f"{squad.url}/order", host_confirmed=True)
+    assert placed.status_code == 201 and placed.json()["total"] == locked["bill"]["total"]
 
 
 # --- Freezing: unlock -> change -> lock again ---------------------------------------

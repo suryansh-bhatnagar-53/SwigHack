@@ -1,7 +1,10 @@
-"""The ONE interface the app uses to get restaurant data and place orders.
+"""The ONE interface the app uses to get restaurant data (READ-ONLY).
 
 Routes and services call these methods and never open JSON files or call Swiggy directly.
 Which class answers is decided once, by DATA_MODE in .env (see providers/__init__.py).
+
+There is deliberately no "place order" method (removed in Phase 6): orders are simulated in our
+own database (services/order_logic.py), so no code path can send an order to Swiggy.
 
     DataProvider (this file)
       ├── MockProvider        reads mock_data/*.json           DATA_MODE=mock
@@ -12,7 +15,7 @@ import re
 from abc import ABC, abstractmethod
 from typing import Optional
 
-from ..schemas import MenuExtras, MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from ..schemas import MenuExtras, MenuItem, Restaurant
 
 
 class DataProvider(ABC):
@@ -37,12 +40,6 @@ class DataProvider(ABC):
     def get_menu_extras(self, restaurant_id: str) -> MenuExtras:
         """Extras for the menu page (dishes the provider didn't send, coupons). Mock has none."""
         return MenuExtras()
-
-    @abstractmethod
-    def place_order(self, request: PlaceOrderRequest) -> PlaceOrderResult:
-        """Place an order. MockProvider only pretends; the live one is locked behind ALLOW_REAL_ORDERS."""
-
-    # Later: track_order(order_id) -> status, once we know what Swiggy's MCP offers.
 
 
 def text_matches(query: str, *texts: str) -> bool:

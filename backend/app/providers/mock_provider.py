@@ -4,11 +4,10 @@ All names, dishes and places in the JSON are invented (no real Swiggy listings o
 This is the only file in the app that reads mock_data/.
 """
 import json
-import uuid
 from pathlib import Path
 from typing import Optional
 
-from ..schemas import MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from ..schemas import MenuItem, Restaurant
 from ..services import geo
 from .base import DataProvider, text_matches
 
@@ -50,7 +49,3 @@ class MockProvider(DataProvider):
 
     def get_menu(self, restaurant_id: str) -> list[MenuItem]:
         return [item for item in self._menu_items if item.restaurant_id == restaurant_id]
-
-    def place_order(self, request: PlaceOrderRequest) -> PlaceOrderResult:
-        # Nothing is sent anywhere: we only make up an order id.
-        return PlaceOrderResult(provider_order_id=f"MOCK-{uuid.uuid4().hex[:8].upper()}", status="placed")

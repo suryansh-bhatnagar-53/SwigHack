@@ -10,7 +10,7 @@ import LobbyScreen from "../components/lobby/LobbyScreen.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
-import { useCart } from "../context/CartContext.jsx";
+import { useCart, useFollowOrder } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { describeNeedBy, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatRupees } from "../lib/format.js";
@@ -18,6 +18,7 @@ import { formatRupees } from "../lib/format.js";
 export default function SquadPage() {
   const { user, checking } = useAuth();
   const { cart, loaded } = useCart();
+  useFollowOrder(); // the host placed the order: go and watch it
 
   if (checking) return <SkeletonCards count={2} />;
   if (!user) return <LoginPrompt emoji="👥" text="Log in to start or join a squad." />;

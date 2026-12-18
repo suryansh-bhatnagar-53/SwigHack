@@ -16,7 +16,7 @@ Which Swiggy tool answers what (names and inputs from docs/swiggy_mcp_tools.md):
     get_menu           get_restaurant_menu, all pages, with SWIGGY_ADDRESS_ID (Swiggy needs it)
     get_restaurant     the menu's restaurant{} block, plus the distance from the latest search
     get_menu_extras    "+N more on Swiggy" per section, and fetch_food_coupons
-    place_order        blocked: no real orders in this prototype
+    (no place_order)   orders are simulated in our own database; nothing is ever sent to Swiggy
 
 Caching (real time, not the demo clock): every answer is kept 5 minutes. The cart screen polls
 every 2.5 s and asks for its restaurant each time; the cache means Swiggy hears from us at
@@ -28,7 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 from typing import Callable, Optional
 
 from .. import config
-from ..schemas import MenuExtras, MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from ..schemas import MenuExtras, MenuItem, Restaurant
 from . import swiggy_mapping as mapping
 from .base import DataProvider, text_matches
 from .live_fixtures import Fixtures
@@ -129,17 +129,6 @@ class SwiggyMCPProvider(DataProvider):
         more = mapping.menu_items(_categories(menu[0]), restaurant_id, menu[1])[1] if menu else {}
         coupons = self._coupons(restaurant_id)
         return MenuExtras(more_per_section=more, coupons=mapping.coupons_from(coupons[0]) if coupons else None)
-
-    def place_order(self, request: PlaceOrderRequest) -> PlaceOrderResult:
-        # Safety gate: BOTH must be true before a real order could ever be attempted.
-        # (The orders route checks host_confirmed too. Two checks on purpose.)
-        if not config.ALLOW_REAL_ORDERS:
-            raise PermissionError("Real orders are disabled (ALLOW_REAL_ORDERS=false).")
-        if not request.host_confirmed:
-            raise PermissionError("The host has not confirmed this order on the final screen.")
-        # Out of scope for this prototype, even with the flag on. (The client couldn't anyway:
-        # place_food_order is not on its read-only allowlist.)
-        raise NotImplementedError("Placing real Swiggy orders is not part of this prototype.")
 
     # --- One Swiggy call each -------------------------------------------------------------
     def _search(self, word: str, lat: float, lng: float) -> Answer:

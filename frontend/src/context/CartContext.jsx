@@ -7,6 +7,7 @@
 // All rules (who may lock, edit, leave...) are checked by the backend. The cart view says what
 // I'm allowed to do (cart.me.can_lock, ...), and pages only use that to show or hide buttons.
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
+import { useNavigate } from "react-router";
 import { apiDelete, apiGet, apiPatch, apiPost } from "../api/client.js";
 import { useAuth } from "./AuthContext.jsx";
 import { useDeliveryLocation } from "./LocationContext.jsx";
@@ -20,7 +21,8 @@ export function CartProvider({ children }) {
   const { location } = useDeliveryLocation();
   const { needBy } = useNeedBy();
   // Whose cart it is, so a different login never sees the previous person's cart for a moment.
-  const [state, setState] = useState({ userId: null, cart: null });
+  // liveOrder (Phase 6): my squad's order that is still on its way ({id, stage_label, minutes_left...}).
+  const [state, setState] = useState({ userId: null, cart: null, liveOrder: null });
   const [pollError, setPollError] = useState("");
   // The "You already have a cart... Discard it?" question, when one is open (see askBeforeSwitching).
   const [switchQuestion, setSwitchQuestion] = useState(null);
@@ -31,13 +33,14 @@ export function CartProvider({ children }) {
   const userId = user?.id ?? null;
   const loaded = userId !== null && state.userId === userId;
   const cart = loaded ? state.cart : null;
+  const liveOrder = loaded ? state.liveOrder : null;
 
   const refreshCart = useCallback(async () => {
     if (userId === null) return;
     const before = actionCount.current;
     try {
       const mine = await apiGet("/api/carts/mine");
-      if (actionCount.current === before) setState({ userId, cart: mine.cart });
+      if (actionCount.current === before) setState({ userId, cart: mine.cart, liveOrder: mine.live_order });
       setPollError("");
     } catch (err) {
       setPollError(err.message); // keep showing the last cart; the next poll may work
@@ -56,8 +59,8 @@ export function CartProvider({ children }) {
     async (send) => {
       const result = await send();
       actionCount.current += 1;
-      if (result?.code) setState({ userId, cart: result });
-      else await refreshCart();
+      if (result?.code) setState((prev) => ({ userId, cart: result, liveOrder: prev.userId === userId ? prev.liveOrder : null }));
+      else await refreshCart(); // e.g. {left: true}, or a placed order: ask for the fresh state
       return result;
     },
     [userId, refreshCart],
@@ -136,6 +139,7 @@ export function CartProvider({ children }) {
 
   const value = {
     cart,
+    liveOrder,
     loaded,
     pollError,
     refreshCart,
@@ -167,15 +171,31 @@ export function CartProvider({ children }) {
     savePrefs: (prefs) => cartRequest(() => apiPatch(`/api/carts/${cart.code}/prefs`, prefs)),
     planOrder: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan`)),
     choosePlan: (option) => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan/use`, { option })),
-    // Phase 6 builds the real (mock) order and its confirm screen; until then the server answers 501.
+    // Phase 6: ONLY the final confirm screen (/cart/confirm) calls this. The order is simulated
+    // in our database (never sent to Swiggy); the answer is the order's tracking view ({id, ...}).
     placeOrder: (placeAnyway) =>
-      cartRequest(() => apiPost(`/api/carts/${cart.code}/order`, { host_confirmed: false, place_anyway: placeAnyway })),
+      cartRequest(() => apiPost(`/api/carts/${cart.code}/order`, { host_confirmed: true, place_anyway: placeAnyway })),
   };
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }
 
 export function useCart() {
   return useContext(CartContext);
+}
+
+/**
+ * Phase 6: when the squad on this page gets ordered by the host, go to its tracking page.
+ * (An ordered cart is no longer "my cart", so the poll answers cart: null plus live_order;
+ * live_order.cart_code tells us it is the same squad, not an older order.)
+ */
+export function useFollowOrder() {
+  const { cart, liveOrder } = useCart();
+  const navigate = useNavigate();
+  const lastCode = useRef(null);
+  useEffect(() => {
+    if (cart) lastCode.current = cart.code;
+    else if (liveOrder && liveOrder.cart_code === lastCode.current) navigate(`/orders/${liveOrder.id}`, { replace: true });
+  }, [cart, liveOrder, navigate]);
 }
 
 /**

@@ -80,8 +80,10 @@ def ai_available() -> bool:
     return bool(ai_key())
 
 
-# --- Safety switch for real orders (see providers/swiggy_mcp_provider.py) ---
-# Default false. Even when true, the host must also confirm on the final screen.
+# --- Safety switch for real orders ---
+# Keep false. Since Phase 6 nothing can send an order anywhere, whatever this says: providers are
+# read-only (no "place order" method) and orders are simulated in our own database. The flag stays
+# so /api/health shows it, and so any future real-order code would have to pass it.
 ALLOW_REAL_ORDERS = _flag("ALLOW_REAL_ORDERS", "false")
 
 # --- Database ----------------------------------------------------------------

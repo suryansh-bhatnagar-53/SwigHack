@@ -34,9 +34,11 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
 - **Swiggy MCP:** never invent tool names or parameters. Phase 6.5 first connects to
   `https://mcp.swiggy.com/food`, lists the real tools + schemas, shows them to the team, then maps
   them into `schemas.py` shapes. Read-only. If live calls fail, fall back to mock with a "mock data" badge.
-- **No real orders:** `ALLOW_REAL_ORDERS=false` by default. A real order needs that flag AND
-  `host_confirmed=true` from the final confirm screen. No real payments: payment is simulated
-  and labelled "Payment simulated for prototype".
+- **No real orders (Phase 6):** orders are SIMULATED: a row in our database, never sent to Swiggy in
+  any DATA_MODE. Providers are read-only and have no "place order" method; `place_food_order` stays off
+  the allowlist; `ALLOW_REAL_ORDERS=false` stays (nothing reads it to send orders). The API places an
+  order only with `host_confirmed=true`, which only the final confirm screen sends. Live/replay screens
+  say "Simulated order — not sent to Swiggy". No real payments: "Payment simulated for prototype".
 - **One clock:** backend code uses `services/clock.now()`, never `datetime.now()`. Times are campus
   local time (IST), stored without timezone info. The frontend never does time maths with the
   browser clock (it is wrong when `DEMO_CLOCK` is set); the backend sends labels and minute counts.
@@ -67,17 +69,23 @@ backend/
                        Cart.bill_json = the bill frozen at the last lock (+ bill_version); CartMember.marked_share
                        P6.7: Cart status "lobby" (restaurant_id None), plan_json, planned_by, plan_shown_at,
                        first_locked_at; CartMember budget, diet, cravings
+                       P6: Order = a simulated order: bill_json + people_json (who had what, who paid) frozen,
+                       data_mode, squad deadline + whose it is frozen, prep/total minutes, sim_speed
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
-                       Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result; login shapes;
+                       Campus, CampusSpot, ResolvedLocation; login shapes;
                        cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
                        pay_notice, me = my rights); Bill/BillLine/BillShare (money in paise where shown to the paisa);
                        P6.7: CreateLobbyRequest, PrefsRequest, UsePlanRequest, CartView.lobby (LobbyView: my_prefs,
                        ready_count, can_plan, ai_available, plan = PlanView/PlanOption/PlanMemberLine), planned_in_label
+                       P6: OrderRequest, OrderView (+ OrderStage, OrderPerson, OrderDish), OrderSummary,
+                       LiveOrder (MyCart.live_order)
     routes/            auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
                        discovery.py (B: campus, location/resolve, restaurants; &squad=CODE → squad deadline) ·
-                       carts.py (C: + paid / received) · orders.py (B: place order = rules checked, 501 until P6) ·
+                       carts.py (C: + paid / received; /mine also sends live_order) ·
+                       orders.py (B, P6: place a simulated order, GET /api/orders, GET /api/orders/{id}) ·
                        lobby.py (P6.7: start lobby, my prefs, plan, "Use this")
-    providers/         base.py (interface + text_matches) · mock_provider.py · __init__.py (picks by DATA_MODE) ·
+    providers/         base.py (READ-ONLY interface, no place-order method + text_matches) · mock_provider.py ·
+                       __init__.py (picks by DATA_MODE) ·
                        mcp_client.py (JSON-RPC + OAuth token renewal; the read-only tool ALLOWLIST) ·
                        swiggy_mapping.py (pure: Swiggy JSON → our shapes; MISSING_IN_STOCK_MEANS_SOLD_OUT) ·
                        live_fixtures.py (save/load recorded answers) · swiggy_mcp_provider.py (live/replay:
@@ -87,7 +95,9 @@ backend/
                        card with distance/ETA/badge) · cart_logic.py (ALL cart rules, bill freeze, pay marks,
                        squad deadline for discovery, the cart view) · bill_split.py (pure bill maths, Fractions) ·
                        errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir; mock, live, replay) ·
-                       delivery_sim.py (P6) · lobby.py (P6.7 lobby rules + lobby/plan views, budget privacy) ·
+                       delivery_sim.py (P6, pure: stages, rider progress, ETA, deadline line) ·
+                       order_logic.py (P6: place = save Order + cart "ordered"; tracking/history/live-order views) ·
+                       lobby.py (P6.7 lobby rules + lobby/plan views, budget privacy) ·
                        squad_planner.py (P6.7: caps, candidates, the checker, non-AI fallback; no AI code) ·
                        ai_mediator.py (P6.7: the ONLY file that calls an LLM, Claude or Gemini; prompts,
                        <data> block, schemas) ·
@@ -104,24 +114,30 @@ backend/
                        test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
+                       test_orders.py (P6: confirm needed, frozen bill, live_order, new lobby after ordering,
+                       stages at frozen times, deadline line, history; delivery_sim maths) ·
                        test_mcp_client.py (allowlist vs every tool in docs/swiggy_mcp_tools.md, fake Swiggy) ·
-                       test_swiggy_provider.py (mapping, cache, fallback, replay, privacy; never the network)
+                       test_swiggy_provider.py (mapping, cache, fallback, replay, privacy, a live order calls
+                       only read-only tools; never the network)
 docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) and our notes
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
   src/
-    App.jsx            all routes (/, /restaurant/:id, /login, /squad, /join/:code, /cart, /orders, /status)
+    App.jsx            all routes (/, /restaurant/:id, /login, /squad, /join/:code, /cart, /cart/confirm, /orders,
+                       /orders/:id, /status)
     main.jsx           BrowserRouter > LocationProvider > NeedByProvider > AuthProvider > CartProvider > App
     index.css          Tailwind + design tokens
     api/client.js      the only place that calls fetch(); adds the token; errors carry .code/.data; 401 → logged out
     context/           LocationContext (delivery location; opens its picker) ·
                        NeedByContext (deadline CHOICE only; the backend does the time maths). Both in localStorage.
-                       AuthContext (who's logged in) · CartContext (my cart; polls /api/carts/mine every 2.5 s;
-                       all cart actions incl. markPaid/markReceived/placeOrder; askBeforeSwitching → "Discard it
-                       and join?" dialog; useSquadQuery → &squad=CODE for home/menu in a squad of 2+)
+                       AuthContext (who's logged in) · CartContext (my cart + liveOrder; polls /api/carts/mine every
+                       2.5 s; all cart actions incl. markPaid/markReceived/placeOrder (confirm page only);
+                       askBeforeSwitching → "Discard it and join?" dialog; useSquadQuery → &squad=CODE for
+                       home/menu in a squad of 2+; useFollowOrder → my squad got ordered: go to its tracking)
     lib/               format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock)
-    components/layout/ AppLayout (also hosts the app-wide sheets + mobile cart bar), TopNav, BottomNav, Footer, navItems
+    components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), TopNav, BottomNav,
+                       Footer, navItems
     components/ui/     Avatar, BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder,
                        DataSourceBadge (Live Swiggy data / Replay / Mock data)
     components/discovery/ LocationPicker, NeedByPicker (also PATCHes my squad deadline), DeadlineBar,
@@ -132,8 +148,10 @@ frontend/
                        InviteCard (code + link; squad page and lobby)
     components/lobby/  P6.7: LobbyScreen ("Delivering to", invite, deadline, ready list, plan, leave/cancel),
                        PrefsForm (budget, veg/non-veg, cravings), PlanOptionCard (shares, my budget, "Use this")
-    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, Status, NotFound, ComingSoon);
-                       SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
+    components/order/  P6: RouteMap (SVG 🏪 — 🛵 — 🏠, rider at the server's progress, CSS glide between polls),
+                       LiveOrderBar ("🛵 Order on the way": phones above the bottom nav, md+ a strip under the top bar)
+    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, ConfirmOrder, Order, Orders,
+                       Status, NotFound); SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
 ```
 
 ## Team ownership (to avoid merge conflicts)
@@ -159,7 +177,9 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
    passed in mock and live mode; approved after the team's manual check (18 Dec).
    Seen in real runs: the AI sometimes overshoots a member's budget; the checker drops those options
    (and retries once), so only valid ones are shown.
-6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
+6. 🔨 Order + tracking (built 18 Dec, waiting for the team's manual check): confirm screen, simulated
+   order (never sent to Swiggy), delivery sim at DEMO_SPEED, SVG rider, deadline line, every member
+   tracks it, "on the way" bar, history with my share + "Planned in", new cart/lobby while tracking, tests
 7. Responsive polish + demo seed/reset script. Phase 7 list (agreed 18 Dec; don't build before Phase 7):
    - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
    - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
@@ -169,8 +189,9 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
 
 Timeline: Fri 18 → 1-3 · Sat 19 → 4-5 · Sun 20 → 6.5 + 6.7 · Mon 21 → 6 + 7 · Tue 22 AM → record + submit.
 (Phases 4-5 were finished on Fri 18, a day early.)
-If we slip, cut in this order: typed-address fallback → unlock/remove-member → extra sort options →
-mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase 6.5.
+If we slip, cut in this order: typed-address fallback → unlock/remove-member → extra sort options.
+(The mid-delivery speed toggle was dropped in Phase 6: DEMO_SPEED only.) Never cut: time badges, group
+cart, bill split, Phase 6.5.
 
 ## Decisions so far
 - Campus: our real campus, centre 30.2688452, 77.9931416 (set 18 Dec with `scripts/move_campus.py LAT LNG`,
@@ -223,7 +244,7 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
   - "I've paid": members only, locked cart, share > 0. "Received ✓"/Undo: host only, locked cart; the host
     may tick someone who never tapped "I've paid". Solo carts (and the UI for squads of 1) have no pay step.
   - Order: host, locked, restaurant open, and everyone settled (host, ₹0 shares and "received" count as
-    settled) unless `place_anyway=true` (UI asks to confirm). Still 501 after the checks until Phase 6.
+    settled) unless `place_anyway=true` (the confirm screen lists who hasn't paid). Phase 6 places it.
   - UPI ID: shape check only (`name@bank`), 422 `bad_upi`. No UPI deep links or QR codes, ever.
   - Discovery `&squad=CODE` (+ login): badges race the squad's earliest deadline for a member of an
     active squad of 2+; anything else silently falls back to the personal deadline.
@@ -292,6 +313,27 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
     (`plan CODE by=ai|fallback … proposed= valid= retry= model= llm_calls= tokens_in= tokens_out= cost_usd=`);
     the cart shows "⏱️ Planned in Xm Ys" (only for squads that started as a lobby).
   - Not in 6.7: shared dishes in plans; recording LLM answers for replay (replay still calls the LLM if a key is set).
+- Phase 6 rules (decided 18 Dec; logic in `services/order_logic.py` + `services/delivery_sim.py`; tests in
+  `tests/test_orders.py` + `tests/test_swiggy_provider.py`):
+  - Placing: `POST /api/carts/{code}/order` runs the Phase 5 checks (host, locked, open, money received unless
+    `place_anyway`), then needs `host_confirmed=true` (409 `not_confirmed`). Only `/cart/confirm` sends it; the
+    cart page's button just opens that page. The order is saved with the frozen bill, who had what, and the
+    squad deadline + whose it is; the cart becomes "ordered". Placing reads the restaurant (cached, read-only)
+    only to check it is still open. No provider write call exists.
+  - "ordered" is not ACTIVE, so everyone in that squad can start or join a new cart/lobby straight away
+    while the order is still tracking.
+  - Delivery sim (no speed toggle): simulated minutes = real minutes since placing × `DEMO_SPEED` (frozen on the
+    order). Total = the slow end of the ETA (`eta_high`, what the badge raced). Cooking = the mock restaurant's
+    `prep_minutes`; Swiggy data gives none, so half cooking / half ride. Stages: placed 0-1 min → preparing →
+    picked up (2 min) → on the way → delivered; each at least 1 min. The rider waits at the restaurant until pickup.
+  - Arrival is story time: placed + total (rounded up). Deadline line = minutes left at ordering (rounded down)
+    − total, the same sum as the badge: "13 min before Arjun's gate closes (9:00 PM)" / "5 min late for …"
+    ("your" for its owner). No deadline → no line.
+  - Who sees it: members of that squad only (404 `order_not_found` for others). `/api/carts/mine` also sends
+    `live_order` (newest undelivered order of my squads) for the "🛵 Order on the way" bar; members on the cart or
+    squad page move to tracking when their squad's cart turns up as `live_order` (`useFollowOrder`).
+  - History: newest first, my share, status, "⏱️ Planned in" (lobby squads). Tracking polls every 2.5 s until delivered.
+  - Switching DATA_MODE or changing `models.py`: delete `squadsync.db` (the Order table changed in Phase 6).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

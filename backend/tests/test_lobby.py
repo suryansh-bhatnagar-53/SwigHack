@@ -236,4 +236,4 @@ def test_leaving_and_switching_work_like_any_squad(client, lobby):
     assert busy.json()["detail"]["current"]["is_lobby"] is True
     assert busy.json()["detail"]["message"] == "You're already planning an order with Riya's squad."
     assert client.post("/api/carts", json={**start, "replace_current": True}, headers=lobby.riya).status_code == 201
-    assert client.get("/api/carts/mine", headers=lobby.arjun).json() == {"cart": None}  # the lobby was discarded
+    assert client.get("/api/carts/mine", headers=lobby.arjun).json()["cart"] is None  # the lobby was discarded

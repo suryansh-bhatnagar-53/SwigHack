@@ -4,7 +4,7 @@ All need login. Every change answers with the fresh cart view, and the frontend 
 GET /api/carts/mine every 2.5 s, so everyone in the squad sees changes within seconds.
 
     POST   /api/carts                          start a cart at one restaurant (solo; becomes a group when someone joins)
-    GET    /api/carts/mine                     my open/locked cart, or {"cart": null}
+    GET    /api/carts/mine                     my lobby/open/locked cart (or null) + my squad's order on its way
     GET    /api/carts/{code}                   the cart view (members only)
     GET    /api/carts/{code}/preview           what the join screen shows
     POST   /api/carts/{code}/join              {need_by..., replace_current}
@@ -47,7 +47,7 @@ from ..schemas import (
     UpdateItemRequest,
 )
 from ..services import cart_logic as rules
-from ..services import clock, metrics
+from ..services import clock, metrics, order_logic
 from ..services.errors import api_error
 from .auth import get_current_user
 
@@ -94,7 +94,10 @@ def my_cart(
     provider: DataProvider = Depends(get_provider),
 ):
     current = rules.active_membership(session, user)
-    return MyCart(cart=rules.build_view(session, current[0], user, provider) if current else None)
+    return MyCart(
+        cart=rules.build_view(session, current[0], user, provider) if current else None,
+        live_order=order_logic.live_order(session, user, clock.now()),  # Phase 6: "🛵 Order on the way"
+    )
 
 
 @router.get("/carts/{code}", response_model=CartView)
