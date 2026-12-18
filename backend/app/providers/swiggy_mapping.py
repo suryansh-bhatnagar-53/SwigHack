@@ -174,16 +174,17 @@ def menu_items(categories: list[dict], restaurant_id: str, source: str) -> tuple
 
 def coupons_from(data: dict) -> Optional[CouponSummary]:
     """fetch_food_coupons. So far every reply had 0 coupons, so we only know the summary{} fields:
-    we show counts, not coupon details. Shown only: SquadSync never applies a coupon."""
+    we show counts, not coupon details. Shown only: SquadSync never applies a coupon.
+    Coupons are out of scope (decided 18 Dec: Swiggy's COD-only list is always empty), so 0 coupons
+    gives None and the menu page shows no coupons line at all."""
     summary = data.get("summary")
     if not isinstance(summary, dict):
         return None
     total = summary.get("total_coupons") or 0
+    if total == 0:
+        return None
     applicable = summary.get("applicable_coupons") or 0
     filter_label = summary.get("filter_applied") or ""
     note = f" ({filter_label})" if filter_label else ""
-    if total == 0:
-        message = f"No Swiggy coupons for this restaurant right now{note}."
-    else:
-        message = f"Swiggy has {total} coupon{'s' if total != 1 else ''} here, {applicable} applicable{note}. See them in the Swiggy app."
+    message = f"Swiggy has {total} coupon{'s' if total != 1 else ''} here, {applicable} applicable{note}. See them in the Swiggy app."
     return CouponSummary(total=total, applicable=applicable, filter_label=filter_label, message=message)

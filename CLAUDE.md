@@ -134,8 +134,8 @@ One branch per person, small PRs, `main` must always run.
 5. ✅ Bill split + manual pay: real GST + Rounding line, exact split, I've paid / Received ✓ / Place anyway,
    bill frozen on lock (re-lock resets only changed shares), squad deadline on home/menu badges, tests
 Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the numbers stay as they were).
-6.5. Live Swiggy MCP, read-only (list real tools first; never invent names; mock fallback).
-   Built 18 Dec (live + replay + mock fallback + data-source badge); waiting for the team's manual check.
+6.5. ✅ Live Swiggy MCP, read-only: real tool list, allowlist, mapping, 5-min cache, live → recording → mock
+   fallback, replay mode, data-source badge, tests
 6.7. AI Mediator v1: one LLM call → 2-3 suggested carts; host taps "Use this"
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 7. Responsive polish + demo seed/reset script
@@ -217,7 +217,8 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
     flip; the team is checking it in the Swiggy app); no rating → "New"; emoji by keyword (name first, then
     cuisines), never Swiggy images. Swiggy gives no opening hours or coordinates, so "closes too soon" is
     skipped and a closed place just says "closed now". Menu sections keep Swiggy's order; Swiggy shares ≤ 10
-    dishes per section, so the rest show as "+N more on Swiggy". Coupons: counts only (no entry seen yet).
+    dishes per section, so the rest show as "+N more on Swiggy". Coupons are OUT of scope (Swiggy's
+    COD-only list is always empty): the 🎟️ line shows a count only when Swiggy has > 0 coupons.
   - Adding a sold-out dish → 409 `sold_out`.
   - Caching + fallback: answers cached 5 min. Live answers are recorded to `data/live_fixtures/` (no address,
     address id or GPS in the files). A network/login/HTTP 429 error rests Swiggy for 60 s (breaker); a

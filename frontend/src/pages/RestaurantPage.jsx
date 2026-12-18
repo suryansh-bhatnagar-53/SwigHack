@@ -122,7 +122,8 @@ export default function RestaurantPage() {
               Closed now{r.opens_at_label ? ` · opens at ${r.opens_at_label}` : ""}. You can still browse the menu.
             </p>
           )}
-          {/* Swiggy coupons (live/replay): shown for information only, never applied by SquadSync. */}
+          {/* Swiggy coupons (live/replay): shown for information only, never applied by SquadSync.
+              The backend sends coupons only when Swiggy has at least one. */}
           {detail.coupons && <p className="mt-2 text-sm text-stone-600">🎟️ {detail.coupons.message}</p>}
           {/* Mock restaurants have opening hours; Swiggy only says open or closed right now. */}
           {r.opens_at_label && r.closes_at_label && (

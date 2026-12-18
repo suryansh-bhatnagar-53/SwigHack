@@ -139,10 +139,12 @@ def test_half_up_rounding_and_helpers():
     assert swiggy_mapping.emoji_for("Test House", "South Indian", "Biryani") == "🫓"  # first cuisine wins
 
 
-def test_coupons_summary_message():
-    summary = swiggy_mapping.coupons_from(COUPONS)
-    assert (summary.total, summary.applicable, summary.filter_label) == (0, 0, "COD only")
-    assert summary.message == "No Swiggy coupons for this restaurant right now (COD only)."
+def test_coupons_line_only_when_swiggy_has_coupons():
+    assert swiggy_mapping.coupons_from(COUPONS) is None  # 0 coupons → no 🎟️ line
+    some = {"summary": {"total_coupons": 2, "applicable_coupons": 1, "filter_applied": "COD only"}}
+    summary = swiggy_mapping.coupons_from(some)
+    assert (summary.total, summary.applicable, summary.filter_label) == (2, 1, "COD only")
+    assert summary.message == "Swiggy has 2 coupons here, 1 applicable (COD only). See them in the Swiggy app."
 
 
 # --- Provider: live, cache, recordings, fallback ------------------------------------------
@@ -256,11 +258,11 @@ def test_list_uses_swiggys_eta_and_distance_as_is(replay_api):
     assert card["opens_at_label"] is None and card["is_open"] is True
 
 
-def test_menu_page_keeps_swiggys_sections_and_shows_coupons(replay_api):
+def test_menu_page_keeps_swiggys_sections_and_hides_empty_coupons(replay_api):
     data = replay_api.get("/api/restaurants/1001", params={"lat": CENTRE.lat, "lng": CENTRE.lng}).json()
     assert [s["name"] for s in data["sections"]] == ["Recommended", "Biryanis", "Desserts", "Combos"]
     assert data["sections"][0]["more_on_swiggy"] == 11
-    assert data["coupons"]["message"] == "No Swiggy coupons for this restaurant right now (COD only)."
+    assert data["coupons"] is None  # Swiggy had 0 coupons
     assert data["data_source"] == "replay"
 
 
