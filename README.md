@@ -94,12 +94,14 @@ cd backend
                  ▼
   FastAPI  backend/app/main.py
   ┌──────────────────────────────────────────────────────────────────┐
-  │ routes/   auth · discovery · carts · orders                      │
+  │ routes/   auth · discovery · carts · lobby · orders              │
   │    │            │                                                 │
   │    │            ├──► services/  clock · geo · time_filter ·       │
   │    │            │               cart_logic · bill_split ·         │
   │    │            │               delivery_sim (Phase 6) ·          │
-  │    │            │               ai_mediator (Phase 6.7)           │
+  │    │            │               lobby · squad_planner ·           │
+  │    │            │               ai_mediator ──► Claude or Gemini  │
+  │    │            │                               (optional)        │
   │    │            │                                                 │
   │    │            └──► providers/  DataProvider (one interface)     │
   │    │                    ├── MockProvider ──► mock_data/*.json     │
@@ -138,7 +140,7 @@ recorded copy, then mock data, and the page badge says which one you are looking
 | Manual pay | ✅ Phase 5 | Squads only (a solo cart has no one to pay). The host adds a **UPI ID** (on the account page or in the cart; only its shape, `name@bank`, is checked). After the host locks, each member sees **"Pay ₹X to Riya"**, the UPI ID with **Copy UPI ID**, and **I've paid**; they pay from their own UPI app. No UPI links or QR codes: SquadSync never starts a real payment ("Payment simulated for prototype"). The host gets a checklist with **Received ✓** (and **Undo**), and can tick someone who paid in cash without waiting for their "I've paid". **Place order** is enabled once everyone is received; otherwise **Place anyway** asks for confirmation first. **If the host unlocks and changes the cart**, the next lock makes a new bill (v2): anyone whose share changed goes back to "not paid" with a notice ("Your share is now ₹170 (you'd paid ₹134): pay ₹36 more to Riya"); people whose share didn't change keep their tick. |
 | Order + delivery animation, history | Phase 6 | |
 | Live Swiggy data (read-only) | ✅ Phase 6.5 | `DATA_MODE=live`: the backend talks to Swiggy's MCP server (`providers/mcp_client.py`) with the team's own Swiggy login and may call only **4 read-only tools**: `search_restaurants`, `get_restaurant_menu`, `search_menu`, `fetch_food_coupons`. Any other tool (carts, orders, `apply_food_coupon`, …) is refused before any network call, and a test proves it for every tool Swiggy lists. Swiggy's search needs a word, so the home page searches `LIVE_SEARCH_QUERIES` (biryani, thali, pizza, …) at the same time and merges them (~50 restaurants). `providers/swiggy_mapping.py` turns Swiggy's JSON into our shapes, using **structured fields only** (Swiggy's text replies are never used): Swiggy's own distance and delivery time (no `ROAD_FACTOR`), prices rounded half up to whole ₹, a dish without an in-stock flag shows **Sold out** and can't be added, a place without ratings shows "New", emoji instead of Swiggy's photos. The menu keeps Swiggy's sections, says "+N more on Swiggy" where Swiggy shares only 10 dishes of a section, and shows a 🎟️ coupons count only when Swiggy has coupons (coupons are out of scope: Swiggy's cash-on-delivery list is always empty). Answers are cached for 5 min (searches on a ~1 km grid) and saved to `app/data/live_fixtures/` (git-ignored; no address or GPS in them). **If Swiggy fails**, the app leaves it alone for 60 s and shows the saved copy, then mock data. `DATA_MODE=replay` shows only the saved copies, with no network: the backup for recording the demo. A badge on the home and menu pages says **Live Swiggy data**, **Replay · recorded Swiggy data** or **Mock data**. |
-| AI Squad Mediator v1 | Phase 6.7 | |
+| Squad lobby + AI Squad Mediator ⭐ | 🔨 Phase 6.7 (built, being checked) | **Not sure where to order?** On the Squad tab, **✨ Plan with squad** starts a squad with no restaurant yet. The food goes to the host's spot for everyone, and the lobby says so ("📍 Delivering to Girls Hostel A"). Friends join with the code or link as usual. Each person fills in a **max budget** (their share, fees + GST included), **veg / non-veg** and a **craving** ("momos, something spicy"). Nobody sees anyone else's budget: the squad just sees "✓ ready". Once 2+ people are ready, the host taps **✨ Plan our order** (the button shows the stages: "Reading cravings… Finding restaurants… Checking budgets…"). (1) The AI (Claude or Gemini, `AI_PROVIDER`) turns the cravings into up to 3 search words. (2) The app searches (at most 3 searches), keeps open places that make the squad deadline (🟢/🟠), ranks them like the home page and reads at most 3 menus. (3) The AI proposes 2–3 carts as menu ids. (4) **The app checks every suggestion itself**: the dishes exist and are in stock, veg members get only veg, and each person's exact share (the real bill maths, fees, GST and rounding) fits their budget. Bad suggestions are dropped, with one retry. Each card shows the restaurant, its deadline badge, each person's dishes and exact share, your budget (on your line only), and why it fits. The host taps **Use this**: the app checks the option again (if the restaurant is now 🔴 for the squad deadline: "Deadline changed — plan again"; if a dish sold out or a budget changed: "plan again"), then the cart fills with everyone's dishes, tagged to them, and the normal edit → lock → bill → pay flow follows. **Without an AI key** (or if the AI fails) a simple rule-based plan is made and labelled "without AI". The cart shows **"⏱️ Planned in 2m 13s"** (lobby started → cart locked), and the backend logs a `METRICS` line per plan (model, calls, tokens, options proposed vs valid, AI or fallback). The AI never sees names (members are m1, m2…), dish descriptions or Swiggy's text, never does money maths, and never orders or pays. |
 
 (Each phase fills in its row.)
 
@@ -151,7 +153,8 @@ recorded copy, then mock data, and the page badge says which one you are looking
 | Auth | `POST /api/auth/request-otp` · `POST /api/auth/verify-otp` · `GET /api/me` · `PATCH /api/me {name?, upi_id?}` (UPI shape checked; `""` clears it) · `POST /api/auth/logout` · demo logins (mock, live and replay modes): `GET /api/auth/demo-users` · `POST /api/auth/demo-login` ✅ |
 | Discovery | `GET /api/restaurants?lat=&lng=` ✅ · `GET /api/restaurants/{id}?lat=&lng=` ✅ · both take an optional deadline: `&need_by=gate&gate_spot=girls-hostel-b` · `&need_by=class` · `&need_by=custom&by=21:30` ✅ · and `&squad=CODE` (with login): race the squad's earliest deadline, answer says whose in `squad_deadline` ✅ · both answers say where the data came from in `data_source` (`live`, `replay` or `mock`: the least live one on the page); the menu answer also has `coupons` (`null` unless Swiggy has some) and, per section, `more_on_swiggy` ✅ |
 | Carts | `POST /api/carts` · `GET /api/carts/mine` · `GET /api/carts/{code}` · `GET …/preview` · `POST …/join` · `POST …/leave` · `POST …/items` · `PATCH …/items/{id}` · `DELETE …/items/{id}` · `PATCH …/me` · `POST …/lock` · `POST …/unlock` · `POST …/cancel` ✅ |
-| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`, `host_does_not_pay`) · 404 not found · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `sold_out`, `already_in_cart`, `bill_not_final`, `nothing_to_pay`, `not_everyone_paid`) · 422 bad input (`bad_upi`, `bad_deadline`). The UI shows `message`. |
+| Squad lobby | `POST /api/carts/lobby` (start; the host's spot is everyone's) · `PATCH /api/carts/{code}/prefs {budget, diet, cravings}` · `POST …/plan` (host) · `POST …/plan/use {option}` (host) ✅ · the lobby is in the cart view as `lobby` (`my_prefs`, `ready_count`, `can_plan`, `ai_available`, `plan`); a locked cart that started as a lobby has `planned_in_label` |
+| Errors | Our errors look like `{"detail": {"code": "already_in_cart", "message": "You already have a cart from …"}}`: 401 not logged in · 403 not allowed (`not_host`, `not_your_item`, `host_does_not_pay`) · 404 not found (`no_such_option`) · 409 wrong state (`cart_locked`, `already_paid`, `restaurant_closed`, `sold_out`, `already_in_cart`, `bill_not_final`, `nothing_to_pay`, `not_everyone_paid`, `no_restaurant_yet`, `not_lobby`, `not_enough_prefs`, `plan_stale`, `deadline_changed`) · 422 bad input (`bad_upi`, `bad_deadline`). The UI shows `message`. |
 | Bill & pay | The bill is **inside the cart view** (`bill`: lines, total, shares, frozen, version; plus `host_upi_id` and `pay_notice`) ✅ · `POST …/paid` (member: "I've paid") ✅ · `POST …/members/{user_id}/received {received: true\|false}` (host; false = Undo) ✅ |
 | Orders | `POST /api/carts/{code}/order {host_confirmed, place_anyway}` (rules checked ✅, including everyone's money received unless `place_anyway`; answers 501 until Phase 6) · `GET /api/orders` · `GET /api/orders/{id}` · `PATCH /api/orders/{id}/speed` |
 
@@ -186,6 +189,27 @@ Uses **your own** Swiggy account; only read-only tools are ever called. From `ba
    ```
    Browsing the app in live mode saves what you see too. Swiggy refuses requests for a minute
    after ~50 quick ones (HTTP 429), so the script waits between restaurants (`--pause`, 4 s).
+
+### AI planning (Phase 6.7, optional)
+"Plan our order" works without any key (a rule-based plan, labelled "without AI"). To use an AI,
+set `AI_PROVIDER` in `backend/.env` and paste that provider's key there (never into `.env.example`,
+a chat or a commit), then restart the backend. Leave `AI_MODEL` empty for the default.
+
+| `AI_PROVIDER` | Key | Default `AI_MODEL` | Cost |
+|---|---|---|---|
+| `anthropic` (Claude) | `ANTHROPIC_API_KEY`, from console.anthropic.com | `claude-haiku-5-5` | about US$0.002 per plan (US$0.004 with the one retry) |
+| `gemini` (Google) | `GEMINI_API_KEY`, from aistudio.google.com | `gemini-3.5-flash-lite` | US$0 on Google's free tier (`cost_usd=0.0000` in the logs) |
+
+Each AI call has a 20 s timeout and 1 retry; after that the plan is made without AI, and says so.
+
+**Gemini free tier and privacy:** Google may use free-tier prompts and answers to improve its
+products. That's why SquadSync only ever sends anonymised members (m1, m2…, with their budget,
+veg/non-veg and cravings) and structured menu fields (ids, dish and restaurant names, cuisines,
+rating, delivery minutes, price, veg, section, bestseller): never people's names, phone numbers,
+hostels, addresses, dish descriptions or Swiggy's text replies. Don't type anything personal into
+"cravings". For anything sensitive, use a paid key (Google doesn't use paid-tier data that way).
+
+**After pulling Phase 6.7, delete `backend/squadsync.db`** (new columns; there are no migrations).
 
 ### Campus location
 `backend/app/data/campus.json` uses our real campus centre (30.2688452, 77.9931416). To move it,

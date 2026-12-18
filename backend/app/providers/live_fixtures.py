@@ -40,3 +40,10 @@ class Fixtures:
         if not path.exists():
             return None
         return json.loads(path.read_text(encoding="utf-8"))["data"]
+
+    def load_all(self, kind: str) -> list[Any]:
+        """Every recording of one kind, e.g. all searches (replay's own search, Phase 6.7)."""
+        folder = self.folder / kind
+        if not folder.exists():
+            return []
+        return [json.loads(path.read_text(encoding="utf-8"))["data"] for path in sorted(folder.glob("*.json"))]

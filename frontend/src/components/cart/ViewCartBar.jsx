@@ -6,7 +6,7 @@ import { formatRupees } from "../../lib/format.js";
 
 export default function ViewCartBar() {
   const { cart } = useCart();
-  if (!cart || cart.item_count === 0) return null;
+  if (!cart || cart.item_count === 0 || !cart.restaurant) return null; // a squad lobby has no restaurant yet
   const myShare = cart.members.length > 1 ? cart.bill?.shares.find((s) => s.is_me) : null;
 
   return (

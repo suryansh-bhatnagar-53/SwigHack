@@ -4,6 +4,7 @@ The samples below use Swiggy's REAL field names (seen 18 Dec 2026, see docs/swig
 with made-up restaurants and dishes. No test touches the network: a fake client stands in.
 """
 import json
+from datetime import datetime
 
 import pytest
 
@@ -13,7 +14,10 @@ from app.providers import get_provider, swiggy_mapping
 from app.providers.live_fixtures import Fixtures
 from app.providers.mcp_client import McpError, ToolError
 from app.providers.swiggy_mcp_provider import SwiggyMCPProvider
+from app.services.ai_mediator import plan_prompt
 from app.services.campus import get_campus
+from app.services.cards import to_card
+from app.services.squad_planner import Candidate, Diner
 
 CENTRE = get_campus().centre
 ADDRESS_ID = "test-address-id"
@@ -233,6 +237,31 @@ def test_mock_ids_still_work_in_live_mode(setup):
     provider, client = setup()
     assert provider.get_restaurant("r-momo-lab").name == "The Momo Lab"
     assert client.calls == []
+
+
+# --- Phase 6.7: search by word, and what the AI may see ----------------------------------
+def test_search_by_word_live_then_offline_from_the_recordings(setup):
+    live, _ = setup()
+    assert [r.name for r in live.search_restaurants("biryani", CENTRE.lat, CENTRE.lng)] == ["Test Biryani Point", "Test Veg Thali"]
+
+    replay, client = setup(mode="replay")
+    # A word nobody searched for while recording: matched against every recorded restaurant.
+    found = replay.search_restaurants("mughlai", CENTRE.lat, CENTRE.lng)
+    assert [(r.name, r.data_source) for r in found] == [("Test Biryani Point", "replay")]
+    assert client.calls == []
+
+
+def test_the_ai_prompt_never_gets_swiggys_text_fields(setup):
+    """Only structured fields go in: no descriptions, image links, addresses or offer texts."""
+    provider, _ = setup()
+    provider.list_restaurants(CENTRE.lat, CENTRE.lng)
+    card = to_card(provider.get_restaurant("1001"), CENTRE.lat, CENTRE.lng, datetime(2026, 12, 18, 19, 0), None)
+    menu = provider.get_menu("1001")
+    diner = Diner(ref="m1", user_id=1, name="Riya", budget=300, veg=False, cravings="")
+    prompt = plan_prompt([Candidate(card=card, menu=menu)], [diner], [])
+    assert "Masala Dosa" in prompt  # a dish name: structured data, inside the <data> block
+    for text in ("Crisp.", "example.invalid", "Test Nagar", "1 Test Road", "3.3K+", "for two", "Free delivery", "Riya"):
+        assert text not in prompt
 
 
 # --- Through the API (a recorded "replay" provider swapped in) ----------------------------

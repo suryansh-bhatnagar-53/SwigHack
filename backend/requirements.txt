@@ -4,6 +4,8 @@ fastapi==0.168.2        # web framework; auto-generates API docs at /docs
 uvicorn==0.58.0         # the server that runs FastAPI
 sqlmodel==0.0.51        # database tables as Python classes (SQLite)
 python-dotenv==1.2.4    # reads backend/.env into environment variables
+anthropic==2.22.0       # Phase 6.7 AI Mediator: official Claude SDK (only services/ai_mediator.py uses it)
+google-genai==3.11.1    # Phase 6.7 AI Mediator: Google's official Gemini SDK (only services/ai_mediator.py uses it)
 
 # Testing
 pytest==9.2.0

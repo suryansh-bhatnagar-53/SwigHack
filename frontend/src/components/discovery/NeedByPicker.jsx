@@ -1,6 +1,6 @@
 // "Need it by when?" sheet: a hostel gate, the next class, a time you pick, or no deadline.
 // We only save the choice; the backend works out the actual time and how long is left.
-// If I'm in an open cart, my deadline in that squad changes too (PATCH /api/carts/{code}/me).
+// If I'm in an open cart or a squad lobby, my deadline in that squad changes too (PATCH /api/carts/{code}/me).
 import { useState } from "react";
 import { useCart } from "../../context/CartContext.jsx";
 import { useDeliveryLocation } from "../../context/LocationContext.jsx";
@@ -17,7 +17,7 @@ export default function NeedByPicker() {
 
   if (!campus) return null;
 
-  const inOpenCart = cart?.status === "open";
+  const inOpenCart = cart?.status === "open" || cart?.status === "lobby"; // a lobby has deadlines too (Phase 6.7)
 
   async function choose(next) {
     setError("");

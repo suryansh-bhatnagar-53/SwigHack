@@ -203,7 +203,7 @@ function StartGroupButton({ restaurant }) {
       navigate(`/login?next=${encodeURIComponent(`/restaurant/${restaurant.id}`)}`);
       return;
     }
-    if (cart?.restaurant.id === restaurant.id) {
+    if (cart?.restaurant?.id === restaurant.id) {
       navigate("/squad"); // my cart here is already a squad (or becomes one when someone joins)
       return;
     }
@@ -221,7 +221,7 @@ function StartGroupButton({ restaurant }) {
     }
   }
 
-  const label = cart?.restaurant.id === restaurant.id ? "👥 Invite your squad" : "👥 Start Group Order";
+  const label = cart?.restaurant?.id === restaurant.id ? "👥 Invite your squad" : "👥 Start Group Order";
   return (
     <div>
       <button

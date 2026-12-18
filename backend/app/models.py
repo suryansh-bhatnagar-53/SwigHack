@@ -35,15 +35,20 @@ class AuthToken(SQLModel, table=True):
 
 
 class Cart(SQLModel, table=True):
-    """One cart = one restaurant. A solo cart is simply a group of one (mode="solo")."""
+    """One cart = one restaurant. A solo cart is simply a group of one (mode="solo").
+
+    Phase 6.7: a squad can also start as a LOBBY (status "lobby", no restaurant yet). Members
+    join with the same code and fill in their preferences; the host plans the order, and "Use
+    this" picks the restaurant, adds everyone's dishes, and turns the lobby into an open cart.
+    """
 
     id: Optional[int] = Field(default=None, primary_key=True)
     code: str = Field(index=True, unique=True)  # 6-char join code, e.g. "K7QX2M"
-    restaurant_id: str
-    restaurant_name: str  # copied so lists don't need a provider call
+    restaurant_id: Optional[str] = None  # None while the squad is still a lobby
+    restaurant_name: Optional[str] = None  # copied so lists don't need a provider call
     host_id: int = Field(foreign_key="user.id")
     mode: str = "solo"  # "solo" | "group"
-    status: str = "open"  # "open" -> "locked" -> "ordered"   (or "cancelled")
+    status: str = "open"  # ("lobby" ->) "open" -> "locked" -> "ordered"   (or "cancelled")
     # Where the food goes (the host's chosen location)
     delivery_label: str  # e.g. "Sai Hostel (Boys)"
     delivery_spot_id: Optional[str] = None  # campus spot id, if picked from campus.json
@@ -53,6 +58,12 @@ class Cart(SQLModel, table=True):
     # kept after unlocking, so the next lock can tell whether anyone's share changed.
     bill_json: Optional[str] = None
     bill_version: int = 0  # 1 at the first lock; +1 each time a lock produces a different bill
+    # Phase 6.7: the options "Plan our order" showed (JSON text, see services/squad_planner.py)
+    plan_json: Optional[str] = None
+    planned_by: Optional[str] = None  # "ai" | "fallback" (planned without AI)
+    # Measurement for the pitch: created_at (lobby started) -> plan_shown_at -> first_locked_at
+    plan_shown_at: Optional[NaiveDatetime] = None  # the FIRST time a plan was shown
+    first_locked_at: Optional[NaiveDatetime] = None
     created_at: NaiveDatetime = Field(default_factory=now)
     updated_at: NaiveDatetime = Field(default_factory=now)
 
@@ -76,6 +87,10 @@ class CartMember(SQLModel, table=True):
     # Their share (₹) when they were last marked paid or received. If a new bill changes their
     # share, the mark is reset and this explains it: "you'd paid ₹120; it's now ₹130".
     marked_share: Optional[int] = None
+    # Phase 6.7 lobby preferences. Only the member themself sees their budget; others see "ready".
+    budget: Optional[int] = None  # the most they want to pay, whole rupees (fees + GST included)
+    diet: Optional[str] = None  # "veg" | "nonveg"
+    cravings: Optional[str] = None  # free text, up to 100 characters
     joined_at: NaiveDatetime = Field(default_factory=now)
 
 

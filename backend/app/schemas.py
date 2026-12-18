@@ -246,6 +246,29 @@ class JoinCartRequest(NeedByChoice):
     replace_current: bool = False
 
 
+class CreateLobbyRequest(NeedByChoice):
+    """Phase 6.7: "Plan with squad" starts a squad with no restaurant yet. The host's delivery
+    spot is everyone's (the lobby screen says "Delivering to ...")."""
+
+    delivery_label: str = Field(min_length=1, max_length=80)
+    delivery_spot_id: Optional[str] = None
+    delivery_lat: float = Field(ge=-90, le=90)
+    delivery_lng: float = Field(ge=-180, le=180)
+    replace_current: bool = False
+
+
+class PrefsRequest(BaseModel):
+    """My lobby preferences. The budget includes my part of the fees and GST."""
+
+    budget: int = Field(ge=50, le=5000)
+    diet: Literal["veg", "nonveg"]
+    cravings: str = Field("", max_length=100)
+
+
+class UsePlanRequest(BaseModel):
+    option: int = Field(ge=0, le=2)  # which option card the host tapped
+
+
 class AddItemRequest(BaseModel):
     menu_item_id: str
     quantity: int = Field(1, ge=1, le=20)
@@ -276,6 +299,7 @@ class CartMemberView(BaseModel):
     deadline: Optional[Deadline] = None
     added_total: int  # rupees of items this person added (what they PAY is in CartView.bill)
     item_count: int
+    prefs_ready: bool = False  # lobby: has filled in budget + diet (their budget stays private)
 
 
 class CartItemView(BaseModel):
@@ -348,14 +372,65 @@ class Bill(BaseModel):
     everyone_settled: bool
 
 
+# --- Squad lobby + "Plan our order" (Phase 6.7) ----------------------------------
+
+
+class MyPrefs(BaseModel):
+    budget: int
+    diet: str  # "veg" | "nonveg"
+    cravings: str
+
+
+class PlanDish(BaseModel):
+    menu_item_id: str
+    name: str
+    price: int
+    qty: int
+    is_veg: bool
+
+
+class PlanMemberLine(BaseModel):
+    """One person in a plan option: their dishes and exactly what they'd pay (bill_split)."""
+
+    user_id: int
+    name: str
+    is_me: bool = False
+    dishes: list[PlanDish]
+    pays: int  # whole rupees, fees + GST included (the host also absorbs the rounding)
+    my_budget: Optional[int] = None  # only on MY line: budgets stay private
+
+
+class PlanOption(BaseModel):
+    restaurant: RestaurantCard  # as it was when the plan was made (badge vs the squad deadline)
+    people: list[PlanMemberLine]  # host first
+    total: int
+    why: str  # one line: AI-written, or our own sentence for the fallback
+
+
+class PlanView(BaseModel):
+    planned_by: str  # "ai" | "fallback"
+    note: Optional[str] = None  # why it was planned without AI, in plain words
+    message: Optional[str] = None  # when there are no options: why not
+    options: list[PlanOption]
+
+
+class LobbyView(BaseModel):
+    my_prefs: Optional[MyPrefs] = None
+    ready_count: int  # members who have filled in their preferences
+    can_plan: bool  # host only, 2+ ready
+    plan_blocked_reason: Optional[str] = None
+    ai_available: bool  # False = the button says "Plan our order (without AI)"
+    plan: Optional[PlanView] = None
+
+
 class CartView(BaseModel):
     """GET /api/carts/mine and /api/carts/{code}. The frontend polls it every 2.5 s."""
 
     code: str
-    status: str  # "open" | "locked" | "ordered" | "cancelled"
+    status: str  # "lobby" | "open" | "locked" | "ordered" | "cancelled"
     mode: str  # "solo" | "group"
     now_label: str
-    restaurant: RestaurantCard  # its badge races the squad's earliest deadline
+    restaurant: Optional[RestaurantCard] = None  # None in a lobby; its badge races the squad's earliest deadline
     delivery_label: str
     host_name: str
     members: list[CartMemberView]  # host first
@@ -368,6 +443,8 @@ class CartView(BaseModel):
     host_upi_id: Optional[str] = None  # where members pay the host (manual pay, Phase 5)
     pay_notice: Optional[str] = None  # to me: "the bill changed after you paid..."
     me: MyCartRights
+    lobby: Optional[LobbyView] = None  # only while status == "lobby"
+    planned_in_label: Optional[str] = None  # "Planned in 3m 15s": lobby started -> first lock
 
 
 class MyCart(BaseModel):
@@ -378,11 +455,12 @@ class CartPreview(BaseModel):
     """What the join screen shows before you join."""
 
     code: str
-    status: str
-    restaurant_id: str
-    restaurant_name: str
+    status: str  # "lobby" = no restaurant yet: the squad is planning together
+    restaurant_id: Optional[str] = None
+    restaurant_name: Optional[str] = None
     restaurant_emoji: str
     host_name: str
+    delivery_label: str = ""  # where the food goes: the host's spot, the same for everyone
     member_count: int
     is_member: bool
     joinable: bool

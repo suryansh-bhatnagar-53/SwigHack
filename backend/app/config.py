@@ -53,6 +53,33 @@ SWIGGY_ADDRESS_ID = _text("SWIGGY_ADDRESS_ID", "")
 LIVE_SEARCH_QUERIES = [word.strip() for word in _text(
     "LIVE_SEARCH_QUERIES", "biryani,thali,pizza,rolls,chinese,maggi,momos").split(",") if word.strip()]
 
+# --- AI Mediator (Phase 6.7, services/ai_mediator.py) -------------------------
+# "anthropic" (Claude) or "gemini" (Google). With no key for the chosen provider, "Plan our order"
+# still works: it uses the non-AI fallback and says so. Keys are read ONLY from here (backend/.env,
+# git-ignored). AI_MODEL is optional: empty = the provider's default below (fast and cheap).
+AI_PROVIDER = _text("AI_PROVIDER", "anthropic").lower()
+DEFAULT_AI_MODELS = {
+    "anthropic": "claude-haiku-5-5",
+    "gemini": "gemini-3.5-flash-lite",  # stable, has a free tier, supports JSON-schema output
+}
+if AI_PROVIDER not in DEFAULT_AI_MODELS:
+    raise ValueError(f"AI_PROVIDER must be 'anthropic' or 'gemini', got '{AI_PROVIDER}'. Check backend/.env")
+AI_MODEL = _text("AI_MODEL", "") or DEFAULT_AI_MODELS[AI_PROVIDER]
+ANTHROPIC_API_KEY = _text("ANTHROPIC_API_KEY", "")
+GEMINI_API_KEY = _text("GEMINI_API_KEY", "")
+AI_TIMEOUT_SECONDS = 20.0  # per call; after that (and one retry) the plan is made without AI
+AI_RETRIES = 1
+
+
+def ai_key() -> str:
+    """The key of the chosen provider ("" = none set)."""
+    return GEMINI_API_KEY if AI_PROVIDER == "gemini" else ANTHROPIC_API_KEY
+
+
+def ai_available() -> bool:
+    return bool(ai_key())
+
+
 # --- Safety switch for real orders (see providers/swiggy_mcp_provider.py) ---
 # Default false. Even when true, the host must also confirm on the final screen.
 ALLOW_REAL_ORDERS = _flag("ALLOW_REAL_ORDERS", "false")

@@ -14,7 +14,7 @@ from . import config
 from .db import create_db_and_tables, engine
 from .providers import get_provider
 from .providers.base import DataProvider
-from .routes import auth, carts, discovery, orders
+from .routes import auth, carts, discovery, lobby, orders
 from .services import clock
 from .services.campus import get_campus
 from .services.demo_users import demo_logins_allowed, seed_demo_users
@@ -39,6 +39,7 @@ app = FastAPI(
 # One router file per area. Each teammate owns different files, so this list rarely changes.
 app.include_router(auth.router)
 app.include_router(discovery.router)
+app.include_router(lobby.router)  # before carts: "/carts/lobby" must never be read as a cart code
 app.include_router(carts.router)
 app.include_router(orders.router)
 

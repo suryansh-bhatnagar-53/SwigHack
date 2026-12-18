@@ -15,6 +15,12 @@ os.environ["DEMO_CLOCK"] = ""  # tests that need a fixed time pass it in explici
 os.environ["ALLOW_REAL_ORDERS"] = "false"
 os.environ["ROAD_FACTOR"] = "1.35"  # tests expect the default, whatever your .env says
 os.environ["DB_FILE"] = str(Path(tempfile.gettempdir()) / "squadsync_test.db")
+# Tests never call a real LLM: no keys here (whatever your .env says), and tests that need
+# "AI" plug in a fake mediator or a fake SDK client.
+os.environ["AI_PROVIDER"] = "anthropic"
+os.environ["AI_MODEL"] = ""  # = the provider's default
+os.environ["ANTHROPIC_API_KEY"] = ""
+os.environ["GEMINI_API_KEY"] = ""
 
 
 @pytest.fixture
@@ -45,6 +51,48 @@ def login(client):
         return {"Authorization": f"Bearer {response.json()['token']}"}
 
     return log_in
+
+
+class FakeMediator:
+    """Stands in for services/ai_mediator's mediators, so no test calls a real LLM.
+
+    words:   what search_words() answers
+    answers: one per propose() call: a list of Ideas, or a function(candidates, diners) -> Ideas
+    fail:    "words" or "propose" -> that call raises MediatorError (like a network error)
+    """
+
+    def __init__(self, words=("maggi", "momos"), answers=(), fail=None):
+        self.words, self.answers, self.fail = list(words), list(answers), fail
+        self.model = "fake-llm"
+        self.calls = self.input_tokens = self.output_tokens = 0
+        self.problems_seen = []  # what each propose() call was told was wrong last time
+
+    def search_words(self, diners):
+        from app.services.squad_planner import MediatorError
+
+        self.calls += 1
+        if self.fail == "words":
+            raise MediatorError("couldn't reach the AI")
+        return self.words
+
+    def propose(self, candidates, diners, problems):
+        from app.services.squad_planner import MediatorError
+
+        self.calls += 1
+        self.problems_seen.append(list(problems))
+        if self.fail == "propose":
+            raise MediatorError("the AI declined")
+        answer = self.answers.pop(0) if self.answers else []
+        return answer(candidates, diners) if callable(answer) else answer
+
+    def cost_usd(self):
+        return 0.0
+
+
+@pytest.fixture
+def fake_ai():
+    """fake_ai(words=..., answers=..., fail=...) -> a FakeMediator."""
+    return FakeMediator
 
 
 @pytest.fixture
