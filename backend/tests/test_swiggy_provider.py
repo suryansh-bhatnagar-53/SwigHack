@@ -295,6 +295,46 @@ def test_menu_page_keeps_swiggys_sections_and_hides_empty_coupons(replay_api):
     assert data["data_source"] == "replay"
 
 
+@pytest.fixture
+def live_api(client, setup, monkeypatch):
+    """The app in live mode, talking to a fake Swiggy that remembers every call."""
+    monkeypatch.setattr(config, "DATA_MODE", "live")
+    provider, fake = setup(mode="live")
+    app.dependency_overrides[get_provider] = lambda: provider
+    yield client, fake
+    app.dependency_overrides.clear()
+
+
+def order_at_test_biryani_point(api, login) -> dict:
+    """Riya orders a Masala Dosa from the (fake) Swiggy restaurant 1001, via the confirm screen."""
+    riya = login("riya")
+    where = {"delivery_label": "Main Gate", "delivery_lat": CENTRE.lat, "delivery_lng": CENTRE.lng}
+    code = api.post("/api/carts", json={"restaurant_id": "1001", "mode": "solo", **where}, headers=riya).json()["code"]
+    assert api.post(f"/api/carts/{code}/items", json={"menu_item_id": "9001"}, headers=riya).status_code == 201
+    assert api.post(f"/api/carts/{code}/lock", headers=riya).status_code == 200
+    placed = api.post(f"/api/carts/{code}/order", json={"host_confirmed": True}, headers=riya)
+    assert placed.status_code == 201, placed.text
+    return placed.json()
+
+
+def test_a_live_order_never_calls_swiggy_to_place_it(live_api, login):
+    api, fake = live_api
+    api.get("/api/restaurants", params={"lat": CENTRE.lat, "lng": CENTRE.lng})
+    order = order_at_test_biryani_point(api, login)
+    assert order["simulated_label"] == "Simulated order — not sent to Swiggy"
+    assert order["restaurant_name"] == "Test Biryani Point"
+    # Only read-only tools were asked, ever (the allowlist would refuse anything else anyway).
+    assert {name for name, _ in fake.calls} <= {"search_restaurants", "get_restaurant_menu", "fetch_food_coupons"}
+    # Swiggy's delivery time (35-42 min): the slow end, half cooking and half riding.
+    assert order["eta_label"] == "42 min"
+
+
+def test_a_replay_order_is_labelled_simulated_too(replay_api, login, monkeypatch):
+    monkeypatch.setattr(config, "DATA_MODE", "replay")
+    order = order_at_test_biryani_point(replay_api, login)
+    assert order["simulated_label"] == "Simulated order — not sent to Swiggy"
+
+
 def test_a_sold_out_dish_cannot_be_added(replay_api, login):
     riya = login("riya")
     where = {"delivery_label": "Main Gate", "delivery_lat": CENTRE.lat, "delivery_lng": CENTRE.lng}

@@ -2,11 +2,13 @@
 import { Route, Routes } from "react-router";
 import AppLayout from "./components/layout/AppLayout.jsx";
 import CartPage from "./pages/CartPage.jsx";
-import ComingSoon from "./pages/ComingSoon.jsx";
+import ConfirmOrderPage from "./pages/ConfirmOrderPage.jsx";
 import HomePage from "./pages/HomePage.jsx";
 import JoinPage from "./pages/JoinPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 import NotFoundPage from "./pages/NotFoundPage.jsx";
+import OrderPage from "./pages/OrderPage.jsx";
+import OrdersPage from "./pages/OrdersPage.jsx";
 import RestaurantPage from "./pages/RestaurantPage.jsx";
 import SquadPage from "./pages/SquadPage.jsx";
 import StatusPage from "./pages/StatusPage.jsx";
@@ -22,11 +24,10 @@ export default function App() {
         <Route path="squad" element={<SquadPage />} />
         <Route path="join/:code" element={<JoinPage />} />
         <Route path="cart" element={<CartPage />} />
+        <Route path="cart/confirm" element={<ConfirmOrderPage />} />
+        <Route path="orders" element={<OrdersPage />} />
+        <Route path="orders/:id" element={<OrderPage />} />
         <Route path="status" element={<StatusPage />} />
-        <Route
-          path="orders"
-          element={<ComingSoon emoji="🧾" title="Your orders" phase={6} text="Track the rider live and see your past orders." />}
-        />
         <Route path="*" element={<NotFoundPage />} />
       </Route>
     </Routes>

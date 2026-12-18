@@ -137,10 +137,10 @@ def test_only_the_host_can_lock_unlock_cancel_and_order(client, squad):
     assert error_code(client.post(f"/api/carts/{squad.code}/order", headers=squad.arjun)) == "not_host"
     assert error_code(client.post(f"/api/carts/{squad.code}/cancel", headers=squad.arjun)) == "not_host"
 
-    # The host CAN order (here "anyway": Arjun hasn't paid; test_pay.py covers that).
-    # Placing it is Phase 6, so for now the server says "not built yet".
+    # The host may order (here "anyway": Arjun hasn't paid; test_pay.py covers that), but only
+    # from the final confirm screen, which sends host_confirmed (placing: tests/test_orders.py).
     order = client.post(f"/api/carts/{squad.code}/order", json={"place_anyway": True}, headers=squad.riya)
-    assert order.status_code == 501
+    assert error_code(order) == "not_confirmed"
 
     assert client.post(f"/api/carts/{squad.code}/unlock", headers=squad.riya).json()["status"] == "open"
     assert client.post(f"/api/carts/{squad.code}/cancel", headers=squad.riya).status_code == 200

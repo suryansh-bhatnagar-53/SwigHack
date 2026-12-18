@@ -12,6 +12,7 @@ import pytest
 
 os.environ["DATA_MODE"] = "mock"
 os.environ["DEMO_CLOCK"] = ""  # tests that need a fixed time pass it in explicitly
+os.environ["DEMO_SPEED"] = "60"  # delivery sim: one simulated minute per real second
 os.environ["ALLOW_REAL_ORDERS"] = "false"
 os.environ["ROAD_FACTOR"] = "1.35"  # tests expect the default, whatever your .env says
 os.environ["DB_FILE"] = str(Path(tempfile.gettempdir()) / "squadsync_test.db")

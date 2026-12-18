@@ -448,7 +448,10 @@ class CartView(BaseModel):
 
 
 class MyCart(BaseModel):
-    cart: Optional[CartView] = None  # None = not in an open or locked cart
+    cart: Optional[CartView] = None  # None = not in a lobby, open or locked cart
+    # Phase 6: my squad's newest order that hasn't been delivered yet (an ordered cart no longer
+    # counts as "my cart", so I can start a new one while this is still on its way).
+    live_order: Optional["LiveOrder"] = None
 
 
 class CartPreview(BaseModel):
@@ -475,29 +478,97 @@ class MarkReceived(BaseModel):
 
 
 class OrderRequest(BaseModel):
-    """POST /api/carts/{code}/order (from the host's cart screen)."""
+    """POST /api/carts/{code}/order (from the host's final confirm screen)."""
 
-    host_confirmed: bool = False  # Phase 6: set only by the final confirm screen
+    host_confirmed: bool = False  # must be True: only the "Place order" button on /cart/confirm sends it
     place_anyway: bool = False  # the host accepts that some members haven't been marked received
 
 
-class OrderLine(BaseModel):
-    menu_item_id: str
+class OrderDish(BaseModel):
+    name: str
     quantity: int
+    is_veg: bool
+    shared_with: int = 1  # how many people split it (1 = not shared)
 
 
-class PlaceOrderRequest(BaseModel):
-    """What the app hands a provider when the host places an order."""
+class OrderPerson(BaseModel):
+    """Who had what, and what they paid: frozen when the order was placed."""
 
+    user_id: int
+    name: str
+    is_host: bool
+    is_me: bool = False
+    dishes: list[OrderDish]
+    pays: int  # whole rupees (the host's share absorbs the rounding)
+    settled: bool  # money received by the host when the order was placed (the host is always settled)
+
+
+class OrderStage(BaseModel):
+    key: str  # "placed" | "preparing" | "picked_up" | "on_the_way" | "delivered"
+    label: str  # "Order placed", "Preparing your food", ...
+    state: str  # "done" | "now" | "next"
+
+
+class OrderView(BaseModel):
+    """GET /api/orders/{id}: the tracking screen. Polled every 2.5 s until delivered.
+
+    Every number is worked out on the server (services/delivery_sim.py), so the browser
+    never does time maths: it just draws the rider at `progress` and shows the labels.
+    """
+
+    id: int
+    cart_code: str
     restaurant_id: str
-    lines: list[OrderLine]
+    restaurant_name: str
+    restaurant_emoji: str
     delivery_label: str
-    delivery_lat: float
-    delivery_lng: float
+    mode: str  # "solo" | "group"
+    placed_label: str  # "8:12 PM"
+    placed_date_label: str  # "Fri 18 Dec"
     total: int
-    host_confirmed: bool  # must be True: set only by the final "Place order" screen
+    my_share: int
+    is_host: bool
+    stage: str  # the current stage key
+    stage_label: str
+    stages: list[OrderStage]
+    progress: float  # 0..1: where the rider is between the restaurant (0) and the door (1)
+    minutes_left: int  # simulated minutes to the door; 0 once delivered
+    eta_label: str  # "12 min" / "Delivered"
+    arrive_label: str  # "8:47 PM": when it reaches the door (or reached it)
+    delivered: bool
+    deadline_note: Optional[str] = None  # "13 min before Arjun's gate closes (9:00 PM)"; None = no deadline
+    deadline_late: bool = False
+    speed_label: str  # "Demo speed: 1 min = 1 s"
+    simulated_label: str  # "Simulated order — not sent to Swiggy" (live/replay) or "Simulated order (mock data)"
+    people: list[OrderPerson]  # host first
+    bill_lines: list[BillLine]
+    planned_in_label: Optional[str] = None  # "Planned in 3m 15s" (squads that started as a lobby)
 
 
-class PlaceOrderResult(BaseModel):
-    provider_order_id: str
-    status: str  # "placed"
+class OrderSummary(BaseModel):
+    """One row of GET /api/orders (history, newest first)."""
+
+    id: int
+    restaurant_name: str
+    restaurant_emoji: str
+    placed_label: str  # "Fri 18 Dec · 8:12 PM"
+    total: int
+    my_share: int
+    people_count: int
+    status_label: str  # "Delivered" / "On the way · 12 min"
+    delivered: bool
+    planned_in_label: Optional[str] = None
+
+
+class LiveOrder(BaseModel):
+    """My squad's order that is still on its way: the "🛵 Order on the way" bar on every page."""
+
+    id: int
+    cart_code: str
+    restaurant_name: str
+    restaurant_emoji: str
+    stage_label: str  # "Preparing your food"
+    minutes_left: int
+
+
+MyCart.model_rebuild()  # MyCart (above) names LiveOrder before it is defined

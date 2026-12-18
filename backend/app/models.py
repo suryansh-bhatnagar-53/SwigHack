@@ -116,7 +116,9 @@ class SharedItemMember(SQLModel, table=True):
 
 
 class Order(SQLModel, table=True):
-    """A placed order. The cart (and its members/items) stays in the DB with status "ordered"."""
+    """A placed order (Phase 6). It is SIMULATED: it exists only in this database and is never
+    sent to Swiggy, in any DATA_MODE. The cart (members, items) stays in the DB with status
+    "ordered"; this row freezes everything history and tracking show, so they never change."""
 
     __tablename__ = "orders"  # "order" is a reserved word in SQL
 
@@ -125,19 +127,24 @@ class Order(SQLModel, table=True):
     host_id: int = Field(foreign_key="user.id")
     restaurant_id: str
     restaurant_name: str
+    restaurant_emoji: str = "🍽️"
     mode: str  # "solo" | "group"
+    data_mode: str  # DATA_MODE when placed: "live"/"replay" -> "Simulated order — not sent to Swiggy"
     delivery_label: str
     total: int  # whole rupees
-    # The bill as it was when the order was placed (JSON text), so history never changes.
+    # The bill (JSON text, same shape as Cart.bill_json) and who had what (JSON list, see
+    # services/order_logic.py), as they were when the order was placed.
     bill_json: str
-    provider_order_id: Optional[str] = None  # "MOCK-..." in mock mode
+    people_json: str
     placed_at: NaiveDatetime = Field(default_factory=now)
-    # The group deadline at the moment of ordering, for "arrives X min before gate closes"
+    # The squad deadline at the moment of ordering (the earliest member's), for
+    # "arrives 13 min before Arjun's gate closes (9:00 PM)". None = nobody had a deadline.
     need_by_at: Optional[NaiveDatetime] = None
-    need_by_label: Optional[str] = None
-    # Delivery simulation inputs (used by services/delivery_sim.py in Phase 6)
-    prep_minutes: int
-    travel_minutes: int
-    sim_speed: int = 1  # 1 = real time, 60 = one minute per second
-    sim_elapsed_before: float = 0.0  # simulated seconds that passed before the last speed change
-    sim_rebased_at: NaiveDatetime = Field(default_factory=now)  # app time when the current speed started
+    need_by_kind: Optional[str] = None  # "gate" | "class" | "custom"
+    need_by_label: Optional[str] = None  # "Sai Hostel (Boys) gate", "11:00 AM class", "Own time"
+    need_by_owner_id: Optional[int] = None
+    need_by_owner_name: Optional[str] = None
+    # Delivery simulation (services/delivery_sim.py), in simulated minutes
+    prep_minutes: int  # cooking time
+    total_minutes: int  # placed -> at the door: the slow end of the ETA the badge used
+    sim_speed: int = 60  # simulated minutes per real minute (DEMO_SPEED when placed)
