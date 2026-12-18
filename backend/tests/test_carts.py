@@ -75,7 +75,7 @@ def user_id(client, headers) -> int:
 
 
 def set_pay_status(client, headers, status: str) -> None:
-    """Phase 5 adds the "I've paid" button; for now the tests set it in the database directly."""
+    """Sets a pay status straight in the database (the paid/received routes are tested in test_pay.py)."""
     with Session(engine) as session:
         member = session.exec(select(CartMember).where(CartMember.user_id == user_id(client, headers))).first()
         member.pay_status = status
@@ -137,8 +137,10 @@ def test_only_the_host_can_lock_unlock_cancel_and_order(client, squad):
     assert error_code(client.post(f"/api/carts/{squad.code}/order", headers=squad.arjun)) == "not_host"
     assert error_code(client.post(f"/api/carts/{squad.code}/cancel", headers=squad.arjun)) == "not_host"
 
-    # The host CAN order; placing it is Phase 6, so for now the server says "not built yet".
-    assert client.post(f"/api/carts/{squad.code}/order", headers=squad.riya).status_code == 501
+    # The host CAN order (here "anyway": Arjun hasn't paid; test_pay.py covers that).
+    # Placing it is Phase 6, so for now the server says "not built yet".
+    order = client.post(f"/api/carts/{squad.code}/order", json={"place_anyway": True}, headers=squad.riya)
+    assert order.status_code == 501
 
     assert client.post(f"/api/carts/{squad.code}/unlock", headers=squad.riya).json()["status"] == "open"
     assert client.post(f"/api/carts/{squad.code}/cancel", headers=squad.riya).status_code == 200

@@ -7,6 +7,7 @@ import { formatRupees } from "../../lib/format.js";
 export default function ViewCartBar() {
   const { cart } = useCart();
   if (!cart || cart.item_count === 0) return null;
+  const myShare = cart.members.length > 1 ? cart.bill?.shares.find((s) => s.is_me) : null;
 
   return (
     <Link
@@ -20,6 +21,7 @@ export default function ViewCartBar() {
         <span className="block truncate text-xs opacity-90">
           {cart.restaurant.name}
           {cart.members.length > 1 ? ` · ${cart.members.length} in squad` : ""}
+          {myShare ? ` · your share ${formatRupees(myShare.pays)}` : ""}
           {cart.warning ? " · 🔴 check deadline" : ""}
         </span>
       </span>

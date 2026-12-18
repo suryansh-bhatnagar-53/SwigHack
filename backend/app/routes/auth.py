@@ -30,13 +30,19 @@ from ..services.errors import api_error
 router = APIRouter(prefix="/api", tags=["auth"])
 
 PHONE_PATTERN = re.compile(r"^[6-9]\d{9}$")  # Indian mobile numbers: 10 digits starting 6-9
+# A UPI ID looks like name@bank. We only check the SHAPE: the app never sends money (Phase 5).
+UPI_PATTERN = re.compile(r"^[a-zA-Z0-9._-]{2,64}@[a-zA-Z][a-zA-Z0-9]{1,63}$")
 
 
-def get_current_user(authorization: Optional[str] = Header(None), session: Session = Depends(get_session)) -> User:
-    """FastAPI dependency: the logged-in user, or a 401 the frontend turns into "please log in"."""
+def optional_user(authorization: Optional[str] = Header(None), session: Session = Depends(get_session)) -> Optional[User]:
+    """FastAPI dependency: the logged-in user, or None (for pages that also work logged out)."""
     token = authorization.removeprefix("Bearer ").strip() if authorization else ""
     row = session.get(AuthToken, token) if token else None
-    user = session.get(User, row.user_id) if row else None
+    return session.get(User, row.user_id) if row else None
+
+
+def get_current_user(user: Optional[User] = Depends(optional_user)) -> User:
+    """FastAPI dependency: the logged-in user, or a 401 the frontend turns into "please log in"."""
     if user is None:
         raise api_error(401, "not_logged_in", "Please log in first.")
     return user
@@ -112,7 +118,10 @@ def update_me(body: ProfileUpdate, user: User = Depends(get_current_user), sessi
     if body.name is not None:
         user.name = body.name.strip()
     if body.upi_id is not None:
-        user.upi_id = body.upi_id.strip() or None
+        upi_id = body.upi_id.strip()
+        if upi_id and not UPI_PATTERN.match(upi_id):
+            raise api_error(422, "bad_upi", "A UPI ID looks like name@bank (for example riya@okaxis).")
+        user.upi_id = upi_id or None  # an empty box clears it
     session.add(user)
     session.commit()
     session.refresh(user)

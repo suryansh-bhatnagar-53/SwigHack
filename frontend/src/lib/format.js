@@ -6,6 +6,18 @@ export function formatRupees(amount) {
   return `₹${amount.toLocaleString("en-IN")}`;
 }
 
+/**
+ * Paise (hundredths of a rupee) -> "₹9.90". The bill shows GST to the paisa.
+ * -10 -> "−₹0.10"; with { sign: true }, 10 -> "+₹0.10" (for the Rounding line).
+ * Whole-number maths only, so there are no 0.1 + 0.2 floating-point surprises.
+ */
+export function formatPaise(paise, { sign = false } = {}) {
+  const abs = Math.abs(paise);
+  const text = `₹${Math.floor(abs / 100).toLocaleString("en-IN")}.${String(abs % 100).padStart(2, "0")}`;
+  if (paise < 0) return `−${text}`;
+  return sign ? `+${text}` : text;
+}
+
 /** 860 -> "860", 1240 -> "1.2k+", 3000 -> "3k+" */
 export function formatCount(count) {
   if (count < 1000) return String(count);

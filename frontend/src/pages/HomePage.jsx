@@ -11,6 +11,7 @@ import RestaurantCard from "../components/discovery/RestaurantCard.jsx";
 import BottomSheet from "../components/ui/BottomSheet.jsx";
 import Chip from "../components/ui/Chip.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
+import { useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { QUICK_FILTERS, SORT_OPTIONS, allCuisines, applyFilters, toggleQuickFilter } from "../lib/filters.js";
@@ -43,8 +44,9 @@ export default function HomePage() {
     sessionStorage.setItem(FILTERS_KEY, JSON.stringify(filters));
   }, [filters]);
 
-  // Fetch when the location or deadline changes, and again every minute.
-  const query = location ? `lat=${location.lat}&lng=${location.lng}${needByQuery(needBy)}` : null;
+  // Fetch when the location or deadline (mine or my squad's) changes, and again every minute.
+  const { squadQuery, squadKey } = useSquadQuery();
+  const query = location ? `lat=${location.lat}&lng=${location.lng}${needByQuery(needBy)}${squadQuery}` : null;
   useEffect(() => {
     if (!query) return;
     let ignore = false; // if the question changes mid-request, drop the old answer
@@ -55,7 +57,7 @@ export default function HomePage() {
     return () => {
       ignore = true;
     };
-  }, [query, reloadKey, tick]);
+  }, [query, reloadKey, tick, squadKey]);
 
   // Only use an answer to the CURRENT question. A minute-refresh keeps the old list on screen
   // (no skeleton flash); a new location or deadline shows the skeleton until its answer arrives.
@@ -178,7 +180,7 @@ export default function HomePage() {
           </p>
 
           <div className="mt-3">
-            <DeadlineBar deadline={current?.deadline} nowLabel={current?.now_label} />
+            <DeadlineBar deadline={current?.deadline} squad={current?.squad_deadline} nowLabel={current?.now_label} />
           </div>
           {/* A minute-refresh failed: keep showing the last list, but say it may be out of date. */}
           {current && error && (

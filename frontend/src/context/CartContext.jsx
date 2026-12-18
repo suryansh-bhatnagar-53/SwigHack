@@ -140,10 +140,32 @@ export function CartProvider({ children }) {
     unlock: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/unlock`)),
     leave: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/leave`)),
     cancel: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/cancel`)),
+    // Manual pay (Phase 5): the money itself moves outside the app; these only record it.
+    markPaid: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/paid`)),
+    markReceived: (userId, received) =>
+      cartRequest(() => apiPost(`/api/carts/${cart.code}/members/${userId}/received`, { received })),
+    // Phase 6 builds the real (mock) order and its confirm screen; until then the server answers 501.
+    placeOrder: (placeAnyway) =>
+      cartRequest(() => apiPost(`/api/carts/${cart.code}/order`, { host_confirmed: false, place_anyway: placeAnyway })),
   };
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>;
 }
 
 export function useCart() {
   return useContext(CartContext);
+}
+
+/**
+ * For the home and menu requests: "&squad=CODE" while I'm in a squad of 2+, so their badges race
+ * the SQUAD's earliest deadline (the backend checks I'm really in it). Plus a key that changes
+ * when that deadline changes (someone joins, leaves or picks an earlier time), to refetch then.
+ */
+export function useSquadQuery() {
+  const { cart } = useCart();
+  if (!cart || cart.members.length < 2) return { squadQuery: "", squadKey: "" };
+  const owner = cart.group_deadline;
+  return {
+    squadQuery: `&squad=${encodeURIComponent(cart.code)}`,
+    squadKey: owner ? `${owner.user_id}|${owner.deadline.due_label}` : "none",
+  };
 }

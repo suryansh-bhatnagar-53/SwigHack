@@ -13,8 +13,12 @@ GET /api/carts/mine every 2.5 s, so everyone in the squad sees changes within se
     POST   /api/carts/{code}/items             add an item (tagged with who added it)
     PATCH  /api/carts/{code}/items/{item_id}   quantity, shared on/off, who splits it (adder only)
     DELETE /api/carts/{code}/items/{item_id}   (adder only)
-    POST   /api/carts/{code}/lock | /unlock | /cancel      host only
+    POST   /api/carts/{code}/lock | /unlock | /cancel      host only (locking freezes the bill)
+    POST   /api/carts/{code}/paid                          member: "I've paid" my share to the host
+    POST   /api/carts/{code}/members/{user_id}/received    host: {received: true|false} (false = undo)
     (placing the order: routes/orders.py)
+
+The bill is part of the cart view (CartView.bill): a live estimate while open, frozen once locked.
 
 The rules are in services/cart_logic.py. In short: only the host locks, unlocks, cancels and
 orders; everyone (host included) changes only their OWN items; nothing changes on a locked cart.
@@ -37,6 +41,7 @@ from ..schemas import (
     CartView,
     CreateCartRequest,
     JoinCartRequest,
+    MarkReceived,
     MyCart,
     NeedByChoice,
     UpdateItemRequest,
@@ -268,6 +273,7 @@ def lock_cart(
     if problem:
         raise problem
     cart.status = "locked"
+    rules.freeze_bill(session, cart)  # members now pay against this exact bill
     session.add(cart)
     session.commit()
     return rules.build_view(session, cart, user, provider)
@@ -302,3 +308,55 @@ def cancel_cart(code: str, user: User = Depends(get_current_user), session: Sess
     session.add(cart)
     session.commit()
     return {"cancelled": True}
+
+
+# --- Manual pay (Phase 5): money moves OUTSIDE the app (e.g. the member's own UPI app). ---
+# We only record who says they paid and whom the host has ticked off. No real payments.
+
+
+@router.post("/carts/{code}/paid", response_model=CartView)
+def mark_paid(
+    code: str,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    member = rules.require_member(session, cart, user)
+    pays = rules.share_of(session, cart, user.id)
+    problem = rules.mark_paid_problem(cart, member, pays)
+    if problem:
+        raise problem
+    if member.pay_status == "pending":  # tapping twice, or after "Received", changes nothing
+        member.pay_status = "marked_paid"
+        member.marked_share = pays
+        session.add(member)
+        session.commit()
+    return rules.build_view(session, cart, user, provider)
+
+
+@router.post("/carts/{code}/members/{user_id}/received", response_model=CartView)
+def mark_received(
+    code: str,
+    user_id: int,
+    body: MarkReceived,
+    user: User = Depends(get_current_user),
+    session: Session = Depends(get_session),
+    provider: DataProvider = Depends(get_provider),
+):
+    cart = rules.get_cart(session, code)
+    me = rules.require_member(session, cart, user)
+    target = next((m for m in rules.members_of(session, cart) if m.user_id == user_id), None)
+    pays = rules.share_of(session, cart, user_id)
+    problem = rules.received_problem(cart, me, target, pays, body.received)
+    if problem:
+        raise problem
+    if body.received:
+        target.pay_status = "received"  # the host can tick this even before the member taps "I've paid"
+        target.marked_share = pays
+    else:  # Undo: back to "not paid yet"
+        target.pay_status = "pending"
+        target.marked_share = None
+    session.add(target)
+    session.commit()
+    return rules.build_view(session, cart, user, provider)

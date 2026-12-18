@@ -1,6 +1,7 @@
 // The strip above the list (and the menu): what deadline we're racing and how long is left.
 // Every word and time here comes from the backend (`deadline`, `nowLabel`), worked out with
 // the server clock; the page refetches every minute, so "min left" counts down by itself.
+// In a squad, `squad` ({name, is_me}) says the deadline is the squad's earliest, and whose it is.
 import { useNeedBy } from "../../context/NeedByContext.jsx";
 
 const KIND_EMOJI = { gate: "🏠", class: "🎓", custom: "⏰" };
@@ -11,10 +12,10 @@ const STATUS_STYLE = {
   none: "bg-amber-50 ring-amber-200 text-amber-900",
 };
 
-export default function DeadlineBar({ deadline, nowLabel }) {
+export default function DeadlineBar({ deadline, squad, nowLabel }) {
   const { needBy, openNeedByPicker } = useNeedBy();
 
-  if (needBy.kind === "none") {
+  if (needBy.kind === "none" && !squad) {
     return (
       <button
         onClick={openNeedByPicker}
@@ -52,6 +53,11 @@ export default function DeadlineBar({ deadline, nowLabel }) {
         {KIND_EMOJI[deadline.kind]}
       </span>
       <div className="min-w-0 flex-1 text-sm" aria-live="polite">
+        {squad && (
+          <p className="text-xs font-bold text-brand-700">
+            👥 Squad deadline · {squad.is_me ? "yours" : `${squad.name}'s`}
+          </p>
+        )}
         <p className="font-semibold">{title}</p>
         <p className="text-xs opacity-80">{detail}</p>
       </div>

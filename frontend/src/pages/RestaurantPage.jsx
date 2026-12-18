@@ -12,7 +12,7 @@ import RatingBadge from "../components/discovery/RatingBadge.jsx";
 import Chip from "../components/ui/Chip.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
-import { useCart } from "../context/CartContext.jsx";
+import { useCart, useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatCount, formatKm, formatRupees } from "../lib/format.js";
@@ -30,7 +30,8 @@ export default function RestaurantPage() {
   const [vegOnly, setVegOnly] = useState(false);
   const tick = useTick(); // +1 every minute -> refetch
 
-  const query = location ? `lat=${location.lat}&lng=${location.lng}${needByQuery(needBy)}` : null;
+  const { squadQuery, squadKey } = useSquadQuery(); // in a squad: race the squad's earliest deadline
+  const query = location ? `lat=${location.lat}&lng=${location.lng}${needByQuery(needBy)}${squadQuery}` : null;
   useEffect(() => {
     if (!query) return;
     let ignore = false;
@@ -41,7 +42,7 @@ export default function RestaurantPage() {
     return () => {
       ignore = true;
     };
-  }, [id, query, reloadKey, tick]);
+  }, [id, query, reloadKey, tick, squadKey]);
 
   // "Veg only" hides non-veg dishes, then drops any section left empty.
   const sections = useMemo(() => {
@@ -72,7 +73,7 @@ export default function RestaurantPage() {
         <BackLink />
 
         <div className="mt-3">
-          <DeadlineBar deadline={detail.deadline} nowLabel={detail.now_label} />
+          <DeadlineBar deadline={detail.deadline} squad={detail.squad_deadline} nowLabel={detail.now_label} />
         </div>
         {error && (
           <p className="mt-2 rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800" role="alert">

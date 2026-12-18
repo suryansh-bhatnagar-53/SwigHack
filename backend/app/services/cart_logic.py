@@ -1,4 +1,5 @@
-"""Cart rules and the cart view (Phase 4). Used by routes/carts.py and routes/orders.py. Owner: Person C.
+"""Cart rules, the bill + manual pay, and the cart view (Phases 4-5). Used by routes/carts.py,
+routes/orders.py and routes/discovery.py. Owner: Person C.
 
 The rules live here, on the server. The UI only hides buttons; someone using the browser's
 dev tools still can't lock another person's cart or edit another person's items.
@@ -9,7 +10,13 @@ Life of a cart:   open --(host locks)--> locked --(host places the order, Phase 
                     ^----(host unlocks)----/          (or the host cancels it: cancelled)
 A user is in at most ONE active (open or locked) cart at a time. A solo cart is a squad of one;
 it becomes a group order when someone joins with its code.
+
+The bill (Phase 5): while the cart is open everyone sees a live estimate. Locking FREEZES it:
+members then pay the host their share (outside the app) and tap "I've paid"; the host ticks
+"Received". If the host unlocks, changes happen, and the next lock gives someone a different
+share, that person's paid/received mark is reset and they're told why.
 """
+import json
 import secrets
 from datetime import datetime
 from typing import Optional
@@ -17,9 +24,13 @@ from typing import Optional
 from fastapi import HTTPException
 from sqlmodel import Session, col, select
 
+from .. import config
 from ..models import Cart, CartItem, CartMember, SharedItemMember, User
 from ..providers.base import DataProvider
 from ..schemas import (
+    Bill,
+    BillLine,
+    BillShare,
     CartItemView,
     CartMemberView,
     CartPreview,
@@ -31,6 +42,7 @@ from ..schemas import (
     RestaurantCard,
 )
 from . import campus, clock, time_filter
+from .bill_split import BillMaths, Dish, split_bill, to_paise
 from .cards import to_card
 from .errors import api_error
 
@@ -129,13 +141,19 @@ def require_own_item(item: CartItem, user: User) -> None:
         raise api_error(403, "not_your_item", "Only the person who added this item can change it.")
 
 
+def has_paid(member: CartMember) -> bool:
+    """Marked paid/received now, OR paid before the bill changed (their mark was reset, but the
+    host still has their money). Either way, they can't just leave and the cart can't be cancelled."""
+    return member.pay_status in PAID or member.marked_share is not None
+
+
 def leave_problem(cart: Cart, member: CartMember) -> Optional[HTTPException]:
     if member.is_host:
         return api_error(409, "host_cannot_leave", "You're the host, so you can't leave. Cancel the cart instead.")
     if cart.status == "locked":
         return api_error(409, "cart_locked", "The host has locked the cart, so you can't leave now.")
-    if member.pay_status in PAID:
-        return api_error(409, "already_paid", "You've already marked your share as paid, so you can't leave.")
+    if has_paid(member):
+        return api_error(409, "already_paid", "You've already paid the host, so you can't leave.")
     if cart.status != "open":
         return api_error(409, "cart_closed", "This cart is closed.")
     return None
@@ -146,7 +164,7 @@ def cancel_problem(session: Session, cart: Cart, member: CartMember) -> Optional
         return api_error(403, "not_host", "Only the host can cancel the cart.")
     if cart.status not in ACTIVE:
         return api_error(409, "cart_closed", "This cart is already closed.")
-    if any(m.pay_status in PAID for m in members_of(session, cart)):
+    if any(has_paid(m) for m in members_of(session, cart)):
         return api_error(409, "already_paid", "Someone has already paid, so the cart can't be cancelled.")
     return None
 
@@ -175,13 +193,20 @@ def unlock_problem(cart: Cart, member: CartMember) -> Optional[HTTPException]:
     return None
 
 
-def order_problem(cart: Cart, member: CartMember, card: RestaurantCard) -> Optional[HTTPException]:
+def order_problem(
+    cart: Cart, member: CartMember, card: RestaurantCard, bill: Optional[Bill], place_anyway: bool
+) -> Optional[HTTPException]:
     if not member.is_host:
         return api_error(403, "not_host", "Only the host can place the order.")
     if cart.status != "locked":
         return api_error(409, "cart_not_locked", "Lock the cart first, so nobody changes it while you order.")
     if not card.is_open:
         return api_error(409, "restaurant_closed", closed_message(card))
+    if bill and not bill.everyone_settled and not place_anyway:
+        unpaid = ", ".join(f"{s.name} (₹{s.pays})" for s in bill.shares if not s.settled)
+        return api_error(
+            409, "not_everyone_paid", f"Not received yet: {unpaid}. Collect it first, or place the order anyway."
+        )
     return None
 
 
@@ -331,6 +356,221 @@ def squad_warning(card: RestaurantCard, owner: Optional[DeadlineOwner], viewer_i
     return f"Food would arrive after {whose} deadline {deadline}. You can still add items, or pick a faster restaurant."
 
 
+def squad_deadline_for(session: Session, code: Optional[str], user: Optional[User], now: datetime) -> Optional[DeadlineOwner]:
+    """Home/restaurant badges for someone in a squad race the SQUAD's earliest deadline.
+
+    Only for a logged-in member of an active cart of 2+ people. Anything else (no code, wrong
+    code, not logged in, not a member, nobody set a deadline) returns None, and the page
+    quietly uses the person's own deadline instead.
+    """
+    if user is None or not code:
+        return None
+    cart = session.exec(select(Cart).where(Cart.code == code.strip().upper())).first()
+    if cart is None or cart.status not in ACTIVE:
+        return None
+    members = members_of(session, cart)
+    if len(members) < 2 or all(m.user_id != user.id for m in members):
+        return None
+    group = time_filter.group_deadline([(m.user_id, member_deadline(m, now)) for m in members])
+    if group is None:
+        return None
+    owner = session.get(User, group[0])
+    return DeadlineOwner(user_id=group[0], name=owner.name if owner else "Someone", deadline=group[1])
+
+
+# --- The bill and manual pay (Phase 5) -----------------------------------------------
+# A bill "snapshot" is plain numbers, saved as JSON in cart.bill_json when the host locks:
+#   {item_total, delivery_fee, platform_fee, gst_percent, gst_paise, rounding_paise, total,
+#    shares: {"<user id>": {food_paise, exact_paise, pays}}}
+# The live estimate (open cart) has the same shape, so both are shown by the same code.
+
+
+def sharers_by_item(session: Session, items: list[CartItem]) -> dict[int, list[int]]:
+    """item id -> user ids splitting it."""
+    item_ids = [item.id for item in items]
+    sharers: dict[int, list[int]] = {}
+    for share in session.exec(select(SharedItemMember).where(col(SharedItemMember.cart_item_id).in_(item_ids))).all():
+        sharers.setdefault(share.cart_item_id, []).append(share.user_id)
+    return sharers
+
+
+def make_snapshot(cart: Cart, members: list[CartMember], items: list[CartItem], sharers: dict[int, list[int]]) -> dict:
+    """The bill as the cart stands right now (bill_split.py does the maths)."""
+    dishes = [
+        Dish(item.price * item.quantity, item.added_by, sharers.get(item.id, []) if item.is_shared else [])
+        for item in items
+    ]
+    maths: BillMaths = split_bill(
+        dishes, [m.user_id for m in members], cart.host_id, config.DELIVERY_FEE, config.PLATFORM_FEE, config.GST_PERCENT
+    )
+    return {
+        "item_total": maths.item_total,
+        "delivery_fee": maths.delivery_fee,
+        "platform_fee": maths.platform_fee,
+        "gst_percent": maths.gst_percent,
+        "gst_paise": maths.gst_paise,
+        "rounding_paise": maths.rounding_paise,
+        "total": maths.total,
+        "shares": {
+            str(user_id): {"food_paise": to_paise(s.food), "exact_paise": to_paise(s.exact), "pays": s.pays}
+            for user_id, s in maths.shares.items()
+        },
+    }
+
+
+def current_snapshot(cart: Cart, members: list[CartMember], items: list[CartItem], sharers: dict[int, list[int]]) -> Optional[dict]:
+    """Locked: the frozen bill. Open: a live estimate. None: nothing in the cart yet."""
+    if cart.status != "open" and cart.bill_json:
+        return json.loads(cart.bill_json)
+    if not items:
+        return None
+    return make_snapshot(cart, members, items, sharers)
+
+
+def freeze_bill(session: Session, cart: Cart) -> None:
+    """Called when the host locks. If the bill differs from the last frozen one, it becomes a new
+    version, and anyone already marked paid/received whose share CHANGED goes back to "pending"
+    (their marked_share stays, so we can tell them how much more to pay, or get back).
+    People whose share didn't change keep their mark."""
+    members = members_of(session, cart)
+    items = items_of(session, cart)
+    new = make_snapshot(cart, members, items, sharers_by_item(session, items))
+    old = json.loads(cart.bill_json) if cart.bill_json else None
+    if new != old:
+        cart.bill_version += 1
+        old_shares = old["shares"] if old else {}
+        for m in members:
+            old_pays = old_shares.get(str(m.user_id), {}).get("pays")
+            if m.pay_status in PAID and old_pays != new["shares"][str(m.user_id)]["pays"]:
+                m.pay_status = "pending"
+                session.add(m)
+    cart.bill_json = json.dumps(new)
+    session.add(cart)
+
+
+def bill_view(cart: Cart, members: list[CartMember], names: dict[int, str], snap: dict, viewer_id: int) -> Bill:
+    lines = [
+        BillLine(label="Item total", paise=snap["item_total"] * 100),
+        BillLine(label="Delivery fee", paise=snap["delivery_fee"] * 100),
+        BillLine(label="Platform fee", paise=snap["platform_fee"] * 100),
+        BillLine(label=f"GST ({snap['gst_percent']}% on food)", paise=snap["gst_paise"]),
+    ]
+    if snap["rounding_paise"]:
+        lines.append(BillLine(label="Rounding", paise=snap["rounding_paise"]))
+
+    shares = []
+    for m in members:  # host first
+        share = snap["shares"].get(str(m.user_id))
+        if share is None:  # can't happen: nobody joins or leaves a locked cart (just in case)
+            continue
+        pays = share["pays"]
+        shares.append(
+            BillShare(
+                user_id=m.user_id,
+                name=names.get(m.user_id, "Someone"),
+                is_host=m.is_host,
+                is_me=m.user_id == viewer_id,
+                food_paise=share["food_paise"],
+                extras_paise=share["exact_paise"] - share["food_paise"],
+                rounding_paise=pays * 100 - share["exact_paise"],  # so food + extras + rounding = pays
+                pays=pays,
+                pay_status=m.pay_status,
+                settled=m.is_host or pays == 0 or m.pay_status == "received",
+                marked_share=m.marked_share,
+            )
+        )
+    return Bill(
+        frozen=cart.status != "open",
+        version=cart.bill_version,
+        lines=lines,
+        total=snap["total"],
+        shares=shares,
+        everyone_settled=all(s.settled for s in shares),
+    )
+
+
+def pay_notice(cart: Cart, me: CartMember, my_pays: int, host_name: str, members: list[CartMember]) -> Optional[str]:
+    """A sentence for ME when my payment and the bill don't match any more."""
+    if me.is_host:
+        if cart.status == "open" and any(m.pay_status in PAID for m in members if not m.is_host):
+            return (
+                "Some people have already paid you. If a change alters their share, "
+                "their paid mark is cleared when you lock the cart again."
+            )
+        return None
+    if cart.status == "open" and me.pay_status in PAID:
+        return (
+            f"You've paid ₹{me.marked_share}. {host_name} unlocked the cart: "
+            "if your share changes, your mark is cleared when they lock it again."
+        )
+    if cart.status == "locked" and me.pay_status == "pending" and me.marked_share is not None:
+        paid = me.marked_share
+        if my_pays > paid:
+            return (
+                f"The cart changed after you paid, so the bill changed. Your share is now ₹{my_pays} "
+                f"(you'd paid ₹{paid}): pay ₹{my_pays - paid} more to {host_name}, then tap I've paid again."
+            )
+        if my_pays == 0:
+            return f"The cart changed after you paid. Your share is now ₹0 (you'd paid ₹{paid}): {host_name} owes you ₹{paid} back."
+        if my_pays < paid:
+            return (
+                f"The cart changed after you paid. Your share is now ₹{my_pays} (you'd paid ₹{paid}): "
+                f"{host_name} owes you ₹{paid - my_pays} back. Tap I've paid again."
+            )
+        return f"Your share is back to ₹{my_pays}, which you'd already paid. Tap I've paid again so {host_name} can tick it."
+    return None
+
+
+def mark_paid_problem(cart: Cart, member: CartMember, pays: int) -> Optional[HTTPException]:
+    if member.is_host:
+        return api_error(403, "host_does_not_pay", "You're the host: the others pay you.")
+    if cart.status == "open":
+        return api_error(409, "bill_not_final", "Wait until the host locks the cart: until then the bill can still change.")
+    if cart.status != "locked":
+        return api_error(409, "cart_closed", "This cart is closed.")
+    if pays <= 0:
+        return api_error(409, "nothing_to_pay", "Your share is ₹0, so there's nothing to pay.")
+    return None
+
+
+def received_problem(cart: Cart, me: CartMember, target: Optional[CartMember], pays: int, received: bool) -> Optional[HTTPException]:
+    if not me.is_host:
+        return api_error(403, "not_host", "Only the host ticks off who has paid.")
+    if target is None:
+        return api_error(404, "not_member", "That person isn't in this squad.")
+    if target.is_host:
+        return api_error(409, "host_does_not_pay", "You're the host, so you don't pay yourself.")
+    if cart.status == "open":
+        return api_error(409, "bill_not_final", "Lock the cart first: until then the bill can still change.")
+    if cart.status != "locked":
+        return api_error(409, "cart_closed", "This cart is closed.")
+    if received and pays <= 0:
+        return api_error(409, "nothing_to_pay", "Their share is ₹0, so there's nothing to collect.")
+    return None
+
+
+def share_of(session: Session, cart: Cart, user_id: int) -> int:
+    """What this person pays on the cart's current bill (frozen if locked), in whole rupees."""
+    members = members_of(session, cart)
+    items = items_of(session, cart)
+    snap = current_snapshot(cart, members, items, sharers_by_item(session, items))
+    if snap is None:
+        return 0
+    return snap["shares"].get(str(user_id), {}).get("pays", 0)
+
+
+def current_bill(session: Session, cart: Cart, viewer_id: int) -> Optional[Bill]:
+    """The bill as build_view shows it (used by the order route)."""
+    members = members_of(session, cart)
+    items = items_of(session, cart)
+    snap = current_snapshot(cart, members, items, sharers_by_item(session, items))
+    if snap is None:
+        return None
+    ids = [m.user_id for m in members]
+    names = {u.id: u.name for u in session.exec(select(User).where(col(User.id).in_(ids))).all()}
+    return bill_view(cart, members, names, snap, viewer_id)
+
+
 # --- Views ------------------------------------------------------------------------
 
 
@@ -341,11 +581,9 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
     me = next(m for m in members if m.user_id == viewer.id)
 
     user_ids = {m.user_id for m in members} | {item.added_by for item in items} | {cart.host_id}
-    names = {u.id: u.name for u in session.exec(select(User).where(col(User.id).in_(user_ids))).all()}
-    shares: dict[int, list[int]] = {}
-    item_ids = [item.id for item in items]
-    for share in session.exec(select(SharedItemMember).where(col(SharedItemMember.cart_item_id).in_(item_ids))).all():
-        shares.setdefault(share.cart_item_id, []).append(share.user_id)
+    users = {u.id: u for u in session.exec(select(User).where(col(User.id).in_(user_ids))).all()}
+    names = {uid: u.name for uid, u in users.items()}
+    shares = sharers_by_item(session, items)
 
     item_views = []
     for item in items:
@@ -384,11 +622,19 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
             )
         )
 
+    snap = current_snapshot(cart, members, items, shares)
+    bill = bill_view(cart, members, names, snap, viewer.id) if snap else None
+    my_pays = next((s.pays for s in bill.shares if s.is_me), 0) if bill else 0
+    host_name = names.get(cart.host_id, "Host")
+    host = users.get(cart.host_id)
+
     owner = DeadlineOwner(user_id=group[0], name=names.get(group[0], "Someone"), deadline=group[1]) if group else None
     leave = leave_problem(cart, me)
     cancel = cancel_problem(session, cart, me)
     lock = lock_problem(cart, me, items, card)
-    order = order_problem(cart, me, card)
+    order = order_problem(cart, me, card, bill, place_anyway=False)
+    # "Place anyway" is offered only when the money is the ONLY thing missing.
+    order_anyway = order_problem(cart, me, card, bill, place_anyway=True) if order else None
     rights = MyCartRights(
         is_host=me.is_host,
         can_edit_items=edit_problem(cart) is None,
@@ -399,7 +645,10 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         can_unlock=unlock_problem(cart, me) is None,
         can_cancel=cancel is None,
         can_order=order is None,
+        can_order_anyway=order is not None and order_anyway is None,
         order_blocked_reason=order.detail["message"] if order else None,
+        can_mark_paid=me.pay_status == "pending" and mark_paid_problem(cart, me, my_pays) is None,
+        can_mark_received=me.is_host and cart.status == "locked",
     )
 
     return CartView(
@@ -409,13 +658,16 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         now_label=clock.format_time(now),
         restaurant=card,
         delivery_label=cart.delivery_label,
-        host_name=names.get(cart.host_id, "Host"),
+        host_name=host_name,
         members=member_views,
         items=item_views,
         item_count=sum(v.quantity for v in item_views),
         item_total=sum(v.line_total for v in item_views),
         group_deadline=owner,
         warning=squad_warning(card, owner, viewer.id, now),
+        bill=bill,
+        host_upi_id=host.upi_id if host else None,
+        pay_notice=pay_notice(cart, me, my_pays, host_name, members),
         me=rights,
     )
 
