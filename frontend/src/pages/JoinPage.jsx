@@ -47,6 +47,7 @@ export default function JoinPage() {
   }
 
   const p = result.preview;
+  const isLobby = p.status === "lobby"; // planning together: no restaurant picked yet (Phase 6.7)
 
   async function join() {
     setBusy(true);
@@ -55,7 +56,7 @@ export default function JoinPage() {
       // goes to the cart once joined (straight away, or after "Discard it and join?")
       await askBeforeSwitching(async (replace) => {
         await joinSquad(p.code, replace);
-        navigate("/cart");
+        navigate(isLobby ? "/squad" : "/cart"); // a lobby: fill in my preferences next
       }, `join ${p.host_name}'s squad`);
     } catch (err) {
       setJoinError(err.message);
@@ -71,14 +72,21 @@ export default function JoinPage() {
       </div>
       <h1 className="mt-3 text-xl font-extrabold">{p.host_name}'s squad</h1>
       <p className="text-stone-500">
-        {p.restaurant_name} · {p.member_count} {p.member_count === 1 ? "person" : "people"} in it
+        {isLobby ? "Planning together, no restaurant yet" : p.restaurant_name} · {p.member_count}{" "}
+        {p.member_count === 1 ? "person" : "people"} in it
       </p>
+      {p.delivery_label && (
+        <p className="mt-2 text-sm font-semibold text-stone-700">📍 Delivering to {p.delivery_label}</p>
+      )}
 
       {p.is_member ? (
         <>
           <p className="mt-4 rounded-xl bg-green-50 px-3 py-2 text-sm text-green-800">You're already in this squad.</p>
-          <Link to="/cart" className="mt-4 block rounded-xl bg-brand-500 py-3 font-semibold text-white hover:bg-brand-600">
-            Open cart
+          <Link
+            to={isLobby ? "/squad" : "/cart"}
+            className="mt-4 block rounded-xl bg-brand-500 py-3 font-semibold text-white hover:bg-brand-600"
+          >
+            {isLobby ? "Open the squad" : "Open cart"}
           </Link>
         </>
       ) : p.joinable ? (
@@ -92,7 +100,10 @@ export default function JoinPage() {
               Change
             </button>
           </div>
-          <p className="mt-2 text-xs text-stone-500">The squad orders in time for whoever needs it earliest.</p>
+          <p className="mt-2 text-xs text-stone-500">
+            The squad orders in time for whoever needs it earliest.
+            {isLobby && " After joining, add your budget and cravings."}
+          </p>
           {joinError && (
             <p className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
               {joinError}

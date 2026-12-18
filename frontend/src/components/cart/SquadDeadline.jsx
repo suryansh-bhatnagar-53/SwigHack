@@ -10,7 +10,8 @@ export default function SquadDeadline({ cart }) {
   const owner = cart.group_deadline;
   const myId = cart.members.find((m) => m.is_me)?.user_id;
   const isSquad = cart.members.length > 1;
-  const restaurant = cart.restaurant;
+  const restaurant = cart.restaurant; // null in a squad lobby (no restaurant picked yet)
+  const canChange = cart.me.can_edit_items || cart.status === "lobby";
 
   let title;
   if (!owner) title = isSquad ? "No one in the squad has set a deadline" : "No deadline set";
@@ -39,13 +40,13 @@ export default function SquadDeadline({ cart }) {
               {isSquad ? "the earliest deadline in the squad counts · " : ""}updated {cart.now_label}
             </p>
           </div>
-          {cart.me.can_edit_items && (
+          {canChange && (
             <button onClick={openNeedByPicker} className="shrink-0 text-sm font-semibold text-brand-600 hover:underline">
               Change mine
             </button>
           )}
         </div>
-        {restaurant.is_open && restaurant.badge && (
+        {restaurant?.is_open && restaurant.badge && (
           <DeadlineBadge badge={restaurant.badge} label={restaurant.badge_label} className="mt-2" />
         )}
       </div>

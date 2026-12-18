@@ -41,6 +41,26 @@ export default function CartSidebar() {
     );
   }
 
+  if (cart.status === "lobby") {
+    // Phase 6.7: a squad still planning has no restaurant or dishes yet.
+    return (
+      <div className={PANEL}>
+        <p className="font-bold">✨ Planning with {cart.host_name}'s squad</p>
+        <p className="mt-1 text-stone-500">
+          {cart.lobby.ready_count} of {cart.members.length} ready · to {cart.delivery_label}
+        </p>
+        {cart.lobby.plan?.options.length > 0 && (
+          <p className="mt-1 font-semibold text-brand-700">
+            Plan ready: {cart.lobby.plan.options.length} {cart.lobby.plan.options.length === 1 ? "option" : "options"}
+          </p>
+        )}
+        <Link to="/squad" className="mt-3 block rounded-xl bg-brand-500 py-2 text-center font-semibold text-white hover:bg-brand-600">
+          Open the squad
+        </Link>
+      </div>
+    );
+  }
+
   const r = cart.restaurant;
   const owner = cart.group_deadline;
   const myShare = cart.bill?.shares.find((s) => s.is_me);
@@ -114,6 +134,7 @@ export default function CartSidebar() {
       <Link to="/cart" className="mt-3 block rounded-xl bg-brand-500 py-2 text-center font-semibold text-white hover:bg-brand-600">
         Open cart
       </Link>
+      {cart.planned_in_label && <p className="mt-2 text-center text-xs font-semibold text-brand-700">⏱️ {cart.planned_in_label}</p>}
       {cart.status === "open" && cart.mode === "group" && (
         <Link to="/squad" className="mt-2 block text-center text-xs font-semibold text-brand-600 hover:underline">
           Invite code {cart.code}

@@ -1,13 +1,18 @@
 // The squad screen: invite code + link, who's in, each person's deadline, and the squad
-// deadline (the earliest one, and whose it is). Without a cart: join one with a code.
+// deadline (the earliest one, and whose it is). A squad still planning (no restaurant yet)
+// shows the lobby instead (Phase 6.7). Without a cart: plan with your squad, or join with a code.
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
+import InviteCard from "../components/cart/InviteCard.jsx";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import SquadDeadline from "../components/cart/SquadDeadline.jsx";
+import LobbyScreen from "../components/lobby/LobbyScreen.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useCart } from "../context/CartContext.jsx";
+import { useDeliveryLocation } from "../context/LocationContext.jsx";
+import { describeNeedBy, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatRupees } from "../lib/format.js";
 
 export default function SquadPage() {
@@ -21,9 +26,10 @@ export default function SquadPage() {
   if (!cart) {
     return (
       <div className="mx-auto max-w-md space-y-3">
+        <PlanWithSquad />
         <JoinByCode title="Join your squad" />
         <div className="rounded-2xl bg-white p-4 text-sm text-stone-600 shadow-sm ring-1 ring-stone-200">
-          <p className="font-bold text-stone-800">Or start one</p>
+          <p className="font-bold text-stone-800">Already know where to order?</p>
           <p className="mt-1">
             Open a restaurant and tap <strong>👥 Start Group Order</strong>. You'll get a code to send your friends.
           </p>
@@ -34,6 +40,8 @@ export default function SquadPage() {
       </div>
     );
   }
+
+  if (cart.status === "lobby") return <LobbyScreen cart={cart} />;
 
   const owner = cart.group_deadline;
 
@@ -88,54 +96,66 @@ export default function SquadPage() {
   );
 }
 
-function InviteCard({ cart }) {
-  const [copied, setCopied] = useState("");
-  const link = `${window.location.origin}/join/${cart.code}`;
+/** "✨ Plan with squad" (Phase 6.7): start a lobby. My delivery spot becomes the squad's. */
+function PlanWithSquad() {
+  const { startLobby, askBeforeSwitching } = useCart();
+  const { campus, location, openPicker } = useDeliveryLocation();
+  const { needBy, openNeedByPicker } = useNeedBy();
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
 
-  async function copy(text, what) {
+  async function start() {
+    setBusy(true);
+    setError("");
     try {
-      await navigator.clipboard.writeText(text);
-      setCopied(what);
-    } catch {
-      setCopied("Copy failed: select the text instead");
+      await askBeforeSwitching((replace) => startLobby(replace), "plan with a new squad");
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setBusy(false);
     }
   }
 
+  const row = "flex items-center justify-between gap-3 rounded-xl bg-stone-50 px-3 py-2 text-left text-sm";
   return (
     <section className="rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
-      <p className="text-sm text-stone-500">
-        {cart.restaurant.emoji} {cart.restaurant.name} · {cart.host_name}'s squad · to {cart.delivery_label}
+      <h1 className="text-lg font-extrabold">✨ Plan with your squad</h1>
+      <p className="mt-1 text-sm text-stone-600">
+        Not sure what to order? Everyone adds a budget, veg / non-veg and a craving. SquadSync suggests carts that fit
+        every budget and the squad's deadline.
       </p>
-      {cart.status === "open" ? (
-        <>
-          <p className="mt-3 text-xs font-bold uppercase tracking-wide text-stone-500">Invite code</p>
-          <p className="font-mono text-4xl font-extrabold tracking-[0.25em] text-brand-600 select-all">{cart.code}</p>
-          <p className="mt-1 break-all text-xs text-stone-500 select-all">{link}</p>
-          <div className="mt-3 flex flex-wrap gap-2">
-            <button
-              onClick={() => copy(cart.code, "Code copied")}
-              className="rounded-xl bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-600"
-            >
-              Copy code
-            </button>
-            <button
-              onClick={() => copy(link, "Link copied")}
-              className="rounded-xl border border-stone-300 px-4 py-2 text-sm font-semibold text-stone-700 hover:bg-stone-50"
-            >
-              Copy invite link
-            </button>
-            {copied && (
-              <span className="self-center text-sm font-semibold text-ok-500" role="status">
-                ✓ {copied}
-              </span>
-            )}
-          </div>
-        </>
-      ) : (
-        <p className="mt-3 rounded-xl bg-stone-100 px-3 py-2 text-sm text-stone-700">
-          🔒 The cart is locked, so nobody new can join (code {cart.code}).
+      <div className="mt-3 space-y-2">
+        <div className={row}>
+          <span className="min-w-0">
+            <span className="block text-xs text-stone-500">Delivering to (for the whole squad)</span>
+            <span className="block truncate font-semibold">📍 {location?.label ?? "…"}</span>
+          </span>
+          <button onClick={openPicker} className="shrink-0 font-semibold text-brand-600 hover:underline">
+            Change
+          </button>
+        </div>
+        <div className={row}>
+          <span className="min-w-0">
+            <span className="block text-xs text-stone-500">My deadline</span>
+            <span className="block truncate font-semibold">⏰ {describeNeedBy(needBy, campus)}</span>
+          </span>
+          <button onClick={openNeedByPicker} className="shrink-0 font-semibold text-brand-600 hover:underline">
+            Change
+          </button>
+        </div>
+      </div>
+      {error && (
+        <p className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
+          {error}
         </p>
       )}
+      <button
+        onClick={start}
+        disabled={busy || !location}
+        className="mt-3 w-full rounded-xl bg-brand-500 py-3 font-semibold text-white hover:bg-brand-600 disabled:opacity-50"
+      >
+        {busy ? "Starting…" : "✨ Plan with squad"}
+      </button>
     </section>
   );
 }

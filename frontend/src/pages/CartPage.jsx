@@ -25,6 +25,7 @@ export default function CartPage() {
   if (!user) return <LoginPrompt emoji="🛒" text="Log in to see your cart." />;
   if (!loaded) return <SkeletonCards count={2} />;
   if (!cart) return <EmptyCart />;
+  if (cart.status === "lobby") return <StillPlanning cart={cart} />;
 
   const r = cart.restaurant;
   const isSquad = cart.members.length > 1;
@@ -53,6 +54,13 @@ export default function CartPage() {
         </div>
         <StatusPill status={cart.status} />
       </header>
+
+      {cart.planned_in_label && (
+        // Phase 6.7 measurement: squad lobby started -> cart first locked
+        <p className="rounded-xl bg-brand-50 px-3 py-2 text-center text-sm font-semibold text-brand-700">
+          ⏱️ {cart.planned_in_label}
+        </p>
+      )}
 
       {pollError && (
         <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800" role="alert">
@@ -113,6 +121,24 @@ function EmptyCart() {
           Join a squad
         </Link>
       </div>
+    </div>
+  );
+}
+
+/** A squad lobby has no restaurant or dishes yet: the planning happens on /squad. */
+function StillPlanning({ cart }) {
+  return (
+    <div className="mx-auto max-w-md py-12 text-center">
+      <div className="text-5xl" aria-hidden="true">
+        ✨
+      </div>
+      <h1 className="mt-3 text-xl font-bold">Your squad is still planning</h1>
+      <p className="mt-1 text-stone-500">
+        {cart.host_name}'s squad hasn't picked a restaurant yet. Dishes appear here once the host picks a plan.
+      </p>
+      <Link to="/squad" className="mt-4 inline-block rounded-xl bg-brand-500 px-4 py-2 font-semibold text-white hover:bg-brand-600">
+        Open the squad
+      </Link>
     </div>
   );
 }

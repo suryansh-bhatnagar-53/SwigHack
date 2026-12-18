@@ -82,6 +82,23 @@ export function CartProvider({ children }) {
     [cartRequest, location, needBy],
   );
 
+  /** "Plan with squad" (Phase 6.7): a squad with no restaurant yet. MY delivery spot becomes
+   * everyone's, and my "need by" choice is my deadline. */
+  const startLobby = useCallback(
+    (replaceCurrent = false) =>
+      cartRequest(() =>
+        apiPost("/api/carts/lobby", {
+          delivery_label: location.label.slice(0, 80),
+          delivery_spot_id: location.spotId ?? null,
+          delivery_lat: location.lat,
+          delivery_lng: location.lng,
+          ...needByBody(needBy),
+          replace_current: replaceCurrent,
+        }),
+      ),
+    [cartRequest, location, needBy],
+  );
+
   const joinSquad = useCallback(
     (code, replaceCurrent = false) =>
       cartRequest(() =>
@@ -93,7 +110,7 @@ export function CartProvider({ children }) {
   /** ADD on a menu: into my cart if it's from this restaurant, else start a solo cart first. */
   const addDish = useCallback(
     async (restaurant, menuItemId, replaceCurrent = false) => {
-      let code = cart?.restaurant.id === restaurant.id ? cart.code : null;
+      let code = cart?.restaurant?.id === restaurant.id ? cart.code : null; // a lobby has no restaurant yet
       if (!code) code = (await startCart(restaurant, "solo", replaceCurrent)).code;
       return cartRequest(() => apiPost(`/api/carts/${code}/items`, { menu_item_id: menuItemId, quantity: 1 }));
     },
@@ -123,6 +140,7 @@ export function CartProvider({ children }) {
     pollError,
     refreshCart,
     startCart,
+    startLobby,
     joinSquad,
     addDish,
     askBeforeSwitching,
@@ -144,6 +162,11 @@ export function CartProvider({ children }) {
     markPaid: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/paid`)),
     markReceived: (userId, received) =>
       cartRequest(() => apiPost(`/api/carts/${cart.code}/members/${userId}/received`, { received })),
+    // Squad lobby (Phase 6.7). The AI only suggests; "Use this" fills the cart, and the usual
+    // lock -> bill -> pay flow follows.
+    savePrefs: (prefs) => cartRequest(() => apiPatch(`/api/carts/${cart.code}/prefs`, prefs)),
+    planOrder: () => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan`)),
+    choosePlan: (option) => cartRequest(() => apiPost(`/api/carts/${cart.code}/plan/use`, { option })),
     // Phase 6 builds the real (mock) order and its confirm screen; until then the server answers 501.
     placeOrder: (placeAnyway) =>
       cartRequest(() => apiPost(`/api/carts/${cart.code}/order`, { host_confirmed: false, place_anyway: placeAnyway })),

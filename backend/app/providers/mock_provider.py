@@ -10,7 +10,7 @@ from typing import Optional
 
 from ..schemas import MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
 from ..services import geo
-from .base import DataProvider
+from .base import DataProvider, text_matches
 
 MOCK_DIR = Path(__file__).resolve().parent.parent / "mock_data"
 
@@ -34,6 +34,13 @@ class MockProvider(DataProvider):
 
     def list_restaurants(self, lat: float, lng: float) -> list[Restaurant]:
         return [r for r in self._restaurants if geo.haversine_km(lat, lng, r.lat, r.lng) <= DELIVERY_RADIUS_KM]
+
+    def search_restaurants(self, query: str, lat: float, lng: float) -> list[Restaurant]:
+        """A word matches a restaurant's name, a cuisine, or one of its dishes ("momos")."""
+        return [
+            r for r in self.list_restaurants(lat, lng)
+            if text_matches(query, r.name, *r.cuisines, *(i.name for i in self._menu_items if i.restaurant_id == r.id))
+        ]
 
     def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
         for restaurant in self._restaurants:

@@ -47,7 +47,7 @@ from ..schemas import (
     UpdateItemRequest,
 )
 from ..services import cart_logic as rules
-from ..services import clock
+from ..services import clock, metrics
 from ..services.errors import api_error
 from .auth import get_current_user
 
@@ -132,7 +132,7 @@ def join_cart(
         return rules.build_view(session, cart, user, provider)
     if cart.status == "locked":
         raise api_error(409, "cart_locked", "The host has locked this cart, so nobody new can join.")
-    if cart.status != "open":
+    if cart.status not in ("open", "lobby"):  # a lobby (Phase 6.7) is joined the same way
         raise api_error(409, "cart_closed", "This squad has closed (ordered or cancelled).")
     deadline = rules.resolve_choice(body, clock.now())
     rules.make_room_for_new_cart(session, user, body.replace_current)
@@ -168,7 +168,7 @@ def set_my_deadline(
 ):
     cart = rules.get_cart(session, code)
     member = rules.require_member(session, cart, user)
-    rules.require_open(cart)
+    rules.require_deadline_editable(cart)
     rules.apply_deadline(member, rules.resolve_choice(body, clock.now()))
     session.add(member)
     session.commit()
@@ -276,6 +276,9 @@ def lock_cart(
         raise problem
     cart.status = "locked"
     rules.freeze_bill(session, cart)  # members now pay against this exact bill
+    if cart.first_locked_at is None:  # Phase 6.7 measurement: "Planned in Xm Ys"
+        cart.first_locked_at = clock.now()
+        metrics.planning_finished(cart)
     session.add(cart)
     session.commit()
     return rules.build_view(session, cart, user, provider)

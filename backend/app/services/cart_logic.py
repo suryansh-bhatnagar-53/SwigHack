@@ -8,8 +8,10 @@ uses the SAME functions to explain greyed-out buttons, so the UI and the server 
 
 Life of a cart:   open --(host locks)--> locked --(host places the order, Phase 6)--> ordered
                     ^----(host unlocks)----/          (or the host cancels it: cancelled)
-A user is in at most ONE active (open or locked) cart at a time. A solo cart is a squad of one;
-it becomes a group order when someone joins with its code.
+Phase 6.7 adds a step before "open": a LOBBY (no restaurant yet). Members join, fill in their
+preferences, the host plans the order, and "Use this" turns the lobby into an open cart.
+A user is in at most ONE active (lobby, open or locked) cart at a time. A solo cart is a squad of
+one; it becomes a group order when someone joins with its code.
 
 The bill (Phase 5): while the cart is open everyone sees a live estimate. Locking FREEZES it:
 members then pay the host their share (outside the app) and tap "I've paid"; the host ticks
@@ -41,12 +43,12 @@ from ..schemas import (
     NeedByChoice,
     RestaurantCard,
 )
-from . import campus, clock, time_filter
+from . import campus, clock, lobby, time_filter
 from .bill_split import BillMaths, Dish, split_bill, to_paise
 from .cards import to_card
 from .errors import api_error
 
-ACTIVE = ("open", "locked")
+ACTIVE = ("lobby", "open", "locked")
 PAID = ("marked_paid", "received")
 CODE_LETTERS = "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"  # no 0/O or 1/I: easy to read out to a friend
 
@@ -122,7 +124,9 @@ def require_host(member: CartMember) -> None:
 
 
 def edit_problem(cart: Cart) -> Optional[HTTPException]:
-    """Items and deadlines can only change while the cart is open."""
+    """Items can only change while the cart is open."""
+    if cart.status == "lobby":
+        return api_error(409, "no_restaurant_yet", "This squad hasn't picked a restaurant yet: plan the order first.")
     if cart.status == "locked":
         return api_error(409, "cart_locked", "The host has locked the cart, so nothing can change. Ask them to unlock it.")
     if cart.status != "open":
@@ -134,6 +138,12 @@ def require_open(cart: Cart) -> None:
     problem = edit_problem(cart)
     if problem:
         raise problem
+
+
+def require_deadline_editable(cart: Cart) -> None:
+    """A member's "need by" can change in a lobby too (the planner races the squad deadline)."""
+    if cart.status != "lobby":
+        require_open(cart)
 
 
 def require_own_item(item: CartItem, user: User) -> None:
@@ -154,7 +164,7 @@ def leave_problem(cart: Cart, member: CartMember) -> Optional[HTTPException]:
         return api_error(409, "cart_locked", "The host has locked the cart, so you can't leave now.")
     if has_paid(member):
         return api_error(409, "already_paid", "You've already paid the host, so you can't leave.")
-    if cart.status != "open":
+    if cart.status not in ("open", "lobby"):
         return api_error(409, "cart_closed", "This cart is closed.")
     return None
 
@@ -259,13 +269,20 @@ def already_in_cart_error(session: Session, cart: Cart, member: CartMember) -> H
     """409 with what the "Discard it and join?" dialog needs to ask the right question."""
     host = session.get(User, cart.host_id)
     blocked = cancel_problem(session, cart, member) if member.is_host else leave_problem(cart, member)
+    is_lobby = cart.status == "lobby"
+    message = (
+        f"You're already planning an order with {host.name if host else 'a'}'s squad."
+        if is_lobby
+        else f"You already have a cart from {cart.restaurant_name}."
+    )
     return api_error(
         409,
         "already_in_cart",
-        f"You already have a cart from {cart.restaurant_name}.",
+        message,
         current={
             "code": cart.code,
             "restaurant_name": cart.restaurant_name,
+            "is_lobby": is_lobby,
             "is_host": member.is_host,
             "host_name": host.name if host else "",
             "other_members": len(members_of(session, cart)) - 1,
@@ -334,13 +351,21 @@ def squad_card(
     Worked out fresh on every request, so joins, leaves and deadline changes show up for
     everyone at their next poll (2.5 s).
     """
-    members = members_of(session, cart)
-    group = time_filter.group_deadline([(m.user_id, member_deadline(m, now)) for m in members])
+    group, members = squad_group(session, cart, now)
+    if cart.restaurant_id is None:  # a lobby: lock/order/add-item routes end up here
+        raise api_error(409, "no_restaurant_yet", "This squad hasn't picked a restaurant yet: plan the order first.")
     restaurant = provider.get_restaurant(cart.restaurant_id)
     if restaurant is None:
         raise api_error(404, "restaurant_gone", "This cart's restaurant isn't available any more.")
     card = to_card(restaurant, cart.delivery_lat, cart.delivery_lng, now, group[1] if group else None)
     return card, group, members
+
+
+def squad_group(session: Session, cart: Cart, now: datetime) -> tuple[Optional[tuple[int, Deadline]], list[CartMember]]:
+    """The squad's earliest deadline (user id, deadline), and its members (host first)."""
+    members = members_of(session, cart)
+    group = time_filter.group_deadline([(m.user_id, member_deadline(m, now)) for m in members])
+    return group, members
 
 
 def squad_warning(card: RestaurantCard, owner: Optional[DeadlineOwner], viewer_id: int, now: datetime) -> Optional[str]:
@@ -576,7 +601,68 @@ def current_bill(session: Session, cart: Cart, viewer_id: int) -> Optional[Bill]
 # --- Views ------------------------------------------------------------------------
 
 
+def names_of(session: Session, user_ids: set[int]) -> dict[int, str]:
+    return {u.id: u.name for u in session.exec(select(User).where(col(User.id).in_(user_ids))).all()}
+
+
+def build_lobby_view(session: Session, cart: Cart, viewer: User) -> CartView:
+    """A squad that hasn't picked a restaurant yet (Phase 6.7): members, deadlines, preferences
+    and the plan. No items, no bill: those start when the host taps "Use this"."""
+    now = clock.now()
+    group, members = squad_group(session, cart, now)
+    me = next(m for m in members if m.user_id == viewer.id)
+    names = names_of(session, {m.user_id for m in members} | {cart.host_id})
+    member_views = [
+        CartMemberView(
+            user_id=m.user_id,
+            name=names.get(m.user_id, "Someone"),
+            is_host=m.is_host,
+            is_me=m.user_id == viewer.id,
+            pay_status=m.pay_status,
+            deadline=member_deadline(m, now),
+            added_total=0,
+            item_count=0,
+            prefs_ready=lobby.prefs_ready(m),
+        )
+        for m in members
+    ]
+    owner = DeadlineOwner(user_id=group[0], name=names.get(group[0], "Someone"), deadline=group[1]) if group else None
+    leave = leave_problem(cart, me)
+    cancel = cancel_problem(session, cart, me)
+    no_restaurant = "Plan the order first: the squad hasn't picked a restaurant yet."
+    rights = MyCartRights(
+        is_host=me.is_host,
+        can_edit_items=False,
+        can_leave=leave is None,
+        leave_blocked_reason=leave.detail["message"] if leave else None,
+        can_lock=False,
+        lock_blocked_reason=no_restaurant,
+        can_unlock=False,
+        can_cancel=cancel is None,
+        can_order=False,
+        order_blocked_reason=no_restaurant,
+    )
+    return CartView(
+        code=cart.code,
+        status=cart.status,
+        mode=cart.mode,
+        now_label=clock.format_time(now),
+        restaurant=None,
+        delivery_label=cart.delivery_label,
+        host_name=names.get(cart.host_id, "Host"),
+        members=member_views,
+        items=[],
+        item_count=0,
+        item_total=0,
+        group_deadline=owner,
+        me=rights,
+        lobby=lobby.lobby_view(cart, me, members),
+    )
+
+
 def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvider) -> CartView:
+    if cart.status == "lobby":
+        return build_lobby_view(session, cart, viewer)
     now = clock.now()
     card, group, members = squad_card(session, cart, provider, now)
     items = items_of(session, cart)
@@ -671,26 +757,28 @@ def build_view(session: Session, cart: Cart, viewer: User, provider: DataProvide
         host_upi_id=host.upi_id if host else None,
         pay_notice=pay_notice(cart, me, my_pays, host_name, members),
         me=rights,
+        planned_in_label=lobby.planned_in_label(cart),
     )
 
 
 def build_preview(session: Session, cart: Cart, viewer: User, provider: DataProvider) -> CartPreview:
     members = members_of(session, cart)
     host = session.get(User, cart.host_id)
-    restaurant = provider.get_restaurant(cart.restaurant_id)
+    restaurant = provider.get_restaurant(cart.restaurant_id) if cart.restaurant_id else None  # None: a lobby
     is_member = any(m.user_id == viewer.id for m in members)
     reason = None
     if cart.status == "locked":
         reason = "The host has locked this cart, so nobody new can join."
-    elif cart.status != "open":
+    elif cart.status not in ("open", "lobby"):
         reason = "This squad has closed (ordered or cancelled)."
     return CartPreview(
         code=cart.code,
         status=cart.status,
         restaurant_id=cart.restaurant_id,
         restaurant_name=cart.restaurant_name,
-        restaurant_emoji=restaurant.emoji if restaurant else "🍽️",
+        restaurant_emoji=restaurant.emoji if restaurant else ("✨" if cart.status == "lobby" else "🍽️"),
         host_name=host.name if host else "Someone",
+        delivery_label=cart.delivery_label,
         member_count=len(members),
         is_member=is_member,
         joinable=not is_member and reason is None,

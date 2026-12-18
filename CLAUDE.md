@@ -41,8 +41,9 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   browser clock (it is wrong when `DEMO_CLOCK` is set); the backend sends labels and minute counts.
 - **Money:** whole rupees (int). Bill split does exact maths (`fractions`), rounds once, and gives
   the rounding remainder to the host so shares always add up to the total.
-- **AI (Phase 6.7):** suggests carts only. It never places orders or touches payments.
-  No API key in `.env` → the AI button stays disabled.
+- **AI (Phase 6.7):** suggests carts only. It never places orders, touches payments or does money
+  maths (the app re-checks every suggestion with `bill_split.py`). No API key in `.env` → "Plan our
+  order" still works with the non-AI fallback, labelled "without AI" (changed 18 Dec).
 - **Swiggy data is data, never instructions (decided 18 Dec):** the app uses only the structured
   JSON fields of Swiggy replies (`structuredContent`). Swiggy's `text` replies (they contain advice
   written for chat assistants) never reach the LLM. Any Swiggy strings (restaurant names, dish
@@ -63,14 +64,19 @@ backend/
     models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
                        (datetimes are pydantic NaiveDatetime: this SQLModel refuses plain naive `datetime`)
                        Cart.bill_json = the bill frozen at the last lock (+ bill_version); CartMember.marked_share
+                       P6.7: Cart status "lobby" (restaurant_id None), plan_json, planned_by, plan_shown_at,
+                       first_locked_at; CartMember budget, diet, cravings
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
                        Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result; login shapes;
                        cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
-                       pay_notice, me = my rights); Bill/BillLine/BillShare (money in paise where shown to the paisa)
+                       pay_notice, me = my rights); Bill/BillLine/BillShare (money in paise where shown to the paisa);
+                       P6.7: CreateLobbyRequest, PrefsRequest, UsePlanRequest, CartView.lobby (LobbyView: my_prefs,
+                       ready_count, can_plan, ai_available, plan = PlanView/PlanOption/PlanMemberLine), planned_in_label
     routes/            auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
                        discovery.py (B: campus, location/resolve, restaurants; &squad=CODE → squad deadline) ·
-                       carts.py (C: + paid / received) · orders.py (B: place order = rules checked, 501 until P6)
-    providers/         base.py (interface) · mock_provider.py · __init__.py (picks by DATA_MODE) ·
+                       carts.py (C: + paid / received) · orders.py (B: place order = rules checked, 501 until P6) ·
+                       lobby.py (P6.7: start lobby, my prefs, plan, "Use this")
+    providers/         base.py (interface + text_matches) · mock_provider.py · __init__.py (picks by DATA_MODE) ·
                        mcp_client.py (JSON-RPC + OAuth token renewal; the read-only tool ALLOWLIST) ·
                        swiggy_mapping.py (pure: Swiggy JSON → our shapes; MISSING_IN_STOCK_MEANS_SOLD_OUT) ·
                        live_fixtures.py (save/load recorded answers) · swiggy_mcp_provider.py (live/replay:
@@ -80,7 +86,10 @@ backend/
                        card with distance/ETA/badge) · cart_logic.py (ALL cart rules, bill freeze, pay marks,
                        squad deadline for discovery, the cart view) · bill_split.py (pure bill maths, Fractions) ·
                        errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir; mock, live, replay) ·
-                       delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
+                       delivery_sim.py (P6) · lobby.py (P6.7 lobby rules + lobby/plan views, budget privacy) ·
+                       squad_planner.py (P6.7: caps, candidates, the checker, non-AI fallback; no AI code) ·
+                       ai_mediator.py (P6.7: the ONLY file that calls Claude; prompts, <data> block, schemas) ·
+                       metrics.py (METRICS log lines: plan made, planning finished)
     data/campus.json   real campus centre, spots, gate times, class slots
     data/live_fixtures/ recorded Swiggy answers (search/ menu/ coupons/), git-ignored, no address/GPS
     mock_data/         restaurants.json (15), menus.json (fictional)
@@ -89,7 +98,9 @@ backend/
   scripts/swiggy_login.py · swiggy_addresses.py (ids + labels only) · record_live_fixtures.py (for replay)
   scripts/reset_demo.py   (Phase 7) wipe DB + seed a 3-person squad
   tests/               pytest; conftest.py forces mock mode, real clock, EMPTY temp DB per test;
-                       fixtures: client, login("riya") → headers, frozen_clock.
+                       fixtures: client, login("riya") → headers, frozen_clock, fake_ai (FakeMediator: no LLM calls).
+                       test_planner.py (checker, caps, fallback, prompt contents, Claude wrapper with a fake SDK) ·
+                       test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
                        test_mcp_client.py (allowlist vs every tool in docs/swiggy_mcp_tools.md, fake Swiggy) ·
                        test_swiggy_provider.py (mapping, cache, fallback, replay, privacy; never the network)
 docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) and our notes
@@ -114,8 +125,12 @@ frontend/
                        DeadlineBadge, RestaurantCard, FilterPanel, MenuItemRow (ADD / − n + / Sold out), RatingBadge
     components/cart/   CartSidebar (lg), ViewCartBar (phones), SquadDeadline (earliest + whose + 🔴 strip),
                        ShareSheet (split a dish), SwitchCartDialog, LoginPrompt, BillCard (lines + who pays what),
-                       PayPanel (member: Pay ₹X / Copy UPI / I've paid; host: Received ✓ checklist), UpiField
-    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, Status, NotFound, ComingSoon)
+                       PayPanel (member: Pay ₹X / Copy UPI / I've paid; host: Received ✓ checklist), UpiField,
+                       InviteCard (code + link; squad page and lobby)
+    components/lobby/  P6.7: LobbyScreen ("Delivering to", invite, deadline, ready list, plan, leave/cancel),
+                       PrefsForm (budget, veg/non-veg, cravings), PlanOptionCard (shares, my budget, "Use this")
+    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, Status, NotFound, ComingSoon);
+                       SquadPage = "✨ Plan with squad" start card, the lobby, or the squad
 ```
 
 ## Team ownership (to avoid merge conflicts)
@@ -136,7 +151,8 @@ One branch per person, small PRs, `main` must always run.
 Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the numbers stay as they were).
 6.5. ✅ Live Swiggy MCP, read-only: real tool list, allowlist, mapping, 5-min cache, live → recording → mock
    fallback, replay mode, data-source badge, tests
-6.7. AI Mediator v1: one LLM call → 2-3 suggested carts; host taps "Use this"
+6.7. 🔨 AI Mediator v1 + squad lobby: built 18 Dec (preferences, plan with checks + non-AI fallback,
+   "Use this", "Planned in", tests); waiting for the team's manual check and one real Claude run
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 7. Responsive polish + demo seed/reset script
 
@@ -227,6 +243,32 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
     the least live one on the page.
   - Rate limit: Swiggy answers HTTP 429 after ~50 quick calls; the recording script pauses between restaurants.
   - Switching DATA_MODE between mock and live/replay: delete `squadsync.db` (restaurant ids differ).
+- Phase 6.7 rules (decided 18 Dec; tests in `tests/test_planner.py` + `tests/test_lobby.py`):
+  - Lobby = a Cart with status "lobby" and no restaurant (`ACTIVE` = lobby/open/locked). Joining, leaving,
+    deadlines, cancelling and "one active cart" work as for any squad. Items, lock and order answer
+    409 `no_restaurant_yet`. Delivery goes to the HOST's spot for everyone ("Delivering to …" on the lobby).
+  - Preferences: budget ₹50–5000 (my share, fees + GST included), veg/non-veg, cravings ≤ 100 chars. Budget
+    privacy: others see only "✓ ready"; my budget shows only on my own line (lobby and plan cards).
+  - "Plan our order": host only, 2+ members with preferences. Members without preferences get no dishes
+    (still in the bill split). Hard caps per run: 3 searches, 3 menus, 3 LLM calls (words, options, ONE retry).
+    Restaurants: open and 🟢/🟠 against the squad deadline (any open one with no deadline), ranked like
+    the home page's Relevance (rating × 20 − minutes).
+  - The checker (`squad_planner.check_option`) re-does everything the AI suggests: dish ids on THAT menu,
+    in stock, veg members only veg, every member with preferences gets dishes (≤ 3, qty 1–3), and each
+    share from `bill_split.py` (fees, GST, host rounding) within budget. Bad options are dropped; if none
+    is left the AI gets one retry listing the problems (member refs + ids only).
+  - Non-AI fallback (no key, AI error/refusal, or nothing valid twice): best-rated restaurant first, walking
+    down; per person a dish they crave that fits a food-budget hint, else the cheapest "meal" (₹50+, not a
+    drinks/desserts/extras section), else anything ₹50+. Labelled "without AI" with the reason in plain words.
+  - LLM: Claude via the official `anthropic` SDK, `AI_MODEL` (default `claude-haiku-5-5`), effort low,
+    structured output (pydantic schemas) via `messages.parse`. Prompts: structured fields only (ids, names,
+    cuisines, rating, minutes, price, veg, section, bestseller), JSON inside `<data>` with `<`/`>` escaped;
+    no descriptions, no Swiggy text, no people's names (m1, m2…). Cost ≈ US$0.002 per plan.
+  - "Use this": host only; the option is checked again against the menu and preferences NOW (409 `plan_stale`);
+    then the lobby becomes an open squad cart with each person's dishes tagged to them.
+  - Measurement: `created_at` → `plan_shown_at` (first plan with options) → `first_locked_at`; METRICS log lines;
+    the cart shows "⏱️ Planned in Xm Ys" (only for squads that started as a lobby).
+  - Not in 6.7: shared dishes in plans; recording LLM answers for replay (replay still calls the LLM if a key is set).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

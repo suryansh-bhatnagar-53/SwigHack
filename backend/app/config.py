@@ -53,6 +53,21 @@ SWIGGY_ADDRESS_ID = _text("SWIGGY_ADDRESS_ID", "")
 LIVE_SEARCH_QUERIES = [word.strip() for word in _text(
     "LIVE_SEARCH_QUERIES", "biryani,thali,pizza,rolls,chinese,maggi,momos").split(",") if word.strip()]
 
+# --- AI Mediator (Phase 6.7, services/ai_mediator.py) -------------------------
+# Only "anthropic" (Claude) is supported. With no key, "Plan our order" still works: it uses
+# the non-AI fallback and says so. The key is read ONLY from here (backend/.env, git-ignored).
+AI_PROVIDER = _text("AI_PROVIDER", "anthropic").lower()
+if AI_PROVIDER != "anthropic":
+    raise ValueError(f"AI_PROVIDER must be 'anthropic', got '{AI_PROVIDER}'. Check backend/.env")
+AI_MODEL = _text("AI_MODEL", "claude-haiku-5-5")
+ANTHROPIC_API_KEY = _text("ANTHROPIC_API_KEY", "")
+AI_TIMEOUT_SECONDS = 20.0  # per call; after that the plan is made without AI
+
+
+def ai_available() -> bool:
+    return bool(ANTHROPIC_API_KEY)
+
+
 # --- Safety switch for real orders (see providers/swiggy_mcp_provider.py) ---
 # Default false. Even when true, the host must also confirm on the final screen.
 ALLOW_REAL_ORDERS = _flag("ALLOW_REAL_ORDERS", "false")

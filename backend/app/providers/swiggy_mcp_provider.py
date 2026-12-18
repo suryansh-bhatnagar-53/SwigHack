@@ -11,6 +11,8 @@ Every restaurant and dish says where it came from (data_source), so the page bad
 Which Swiggy tool answers what (names and inputs from docs/swiggy_mcp_tools.md):
     list_restaurants   search_restaurants, once per word in LIVE_SEARCH_QUERIES (Swiggy's search
                        needs a word), at the delivery spot's coordinates; results merged
+    search_restaurants search_restaurants for one word ("Plan our order", Phase 6.7); a word that
+                       was never recorded is looked up in all recorded searches (replay offline)
     get_menu           get_restaurant_menu, all pages, with SWIGGY_ADDRESS_ID (Swiggy needs it)
     get_restaurant     the menu's restaurant{} block, plus the distance from the latest search
     get_menu_extras    "+N more on Swiggy" per section, and fetch_food_coupons
@@ -28,7 +30,7 @@ from typing import Callable, Optional
 from .. import config
 from ..schemas import MenuExtras, MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
 from . import swiggy_mapping as mapping
-from .base import DataProvider
+from .base import DataProvider, text_matches
 from .live_fixtures import Fixtures
 from .mcp_client import McpClient, McpError, ToolError
 from .mock_provider import MockProvider
@@ -77,6 +79,22 @@ class SwiggyMCPProvider(DataProvider):
             return self._mock.list_restaurants(lat, lng)
         self._seen.update(found)
         return list(found.values())
+
+    def search_restaurants(self, query: str, lat: float, lng: float) -> list[Restaurant]:
+        """One Swiggy search (cached, and recorded in live mode). A word nobody searched for while
+        recording (e.g. replay offline) is looked up in everything recorded earlier instead."""
+        answer = self._search(query, lat, lng)
+        if answer is not None:
+            data, source = answer
+            found = [r for r in (mapping.restaurant_from_search(raw, source) for raw in data.get("restaurants", [])) if r]
+        else:
+            recorded = self._recorded_restaurants()
+            if not recorded:
+                log.warning("No Swiggy data or recordings for '%s': searching mock restaurants.", query)
+                return self._mock.search_restaurants(query, lat, lng)
+            found = [r for r in recorded if text_matches(query, r.name, *r.cuisines)]
+        self._seen.update({r.id: r for r in found})  # so the cart can show its distance later
+        return found
 
     def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
         if self._is_mock_id(restaurant_id):
@@ -179,6 +197,16 @@ class SwiggyMCPProvider(DataProvider):
         answer = (recorded, "replay") if recorded is not None else None
         # A fallback is kept only a minute in live mode, so live data comes back soon.
         return answer, (CACHE_SECONDS if self.mode == "replay" else SWIGGY_DOWN_SECONDS)
+
+    def _recorded_restaurants(self) -> list[Restaurant]:
+        """Every restaurant in every recorded search (no network), each once."""
+        found: dict[str, Restaurant] = {}
+        for data in self._fixtures.load_all("search"):
+            for raw in data.get("restaurants", []):
+                restaurant = mapping.restaurant_from_search(raw, "replay")
+                if restaurant and restaurant.id not in found:
+                    found[restaurant.id] = restaurant
+        return list(found.values())
 
     def _is_mock_id(self, restaurant_id: str) -> bool:
         """Mock ids look like "r-momo-lab"; Swiggy's are numbers. A mock id here is a cart left over

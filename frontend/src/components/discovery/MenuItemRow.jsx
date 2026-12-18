@@ -48,7 +48,7 @@ function AddControl({ item, restaurant, onError }) {
   const { pathname } = useLocation();
   const [busy, setBusy] = useState(false);
 
-  const inThisCart = cart?.restaurant.id === restaurant.id;
+  const inThisCart = cart?.restaurant?.id === restaurant.id;
   // My own, unshared line of this dish (a shared line is changed from the cart page instead).
   const mine = inThisCart ? cart.items.find((i) => i.is_mine && i.menu_item_id === item.id && !i.is_shared) : null;
 

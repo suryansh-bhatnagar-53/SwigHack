@@ -43,7 +43,14 @@ export default function SwitchCartDialog() {
   return (
     <BottomSheet open onClose={close} title="Switch carts?">
       <p className="text-stone-700">
-        You already have a cart from <strong>{current.restaurant_name}</strong>.{detail}
+        {current.is_lobby ? (
+          <>You're already planning an order with a squad (no restaurant picked yet).</>
+        ) : (
+          <>
+            You already have a cart from <strong>{current.restaurant_name}</strong>.
+          </>
+        )}
+        {detail}
       </p>
 
       {current.can_switch ? (
