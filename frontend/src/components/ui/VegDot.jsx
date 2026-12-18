@@ -1,10 +1,10 @@
 // The standard Indian food label: green square with a dot = veg,
 // red square with a triangle = non-veg.
-export default function VegDot({ isVeg }) {
+export default function VegDot({ isVeg, className = "" }) {
   if (isVeg) {
     return (
       <span
-        className="inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-ok-500"
+        className={`inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-ok-500 ${className}`}
         role="img"
         aria-label="Veg"
         title="Veg"
@@ -15,7 +15,7 @@ export default function VegDot({ isVeg }) {
   }
   return (
     <span
-      className="inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-late-500"
+      className={`inline-grid h-4 w-4 shrink-0 place-items-center rounded-sm border-2 border-late-500 ${className}`}
       role="img"
       aria-label="Non-veg"
       title="Non-veg"

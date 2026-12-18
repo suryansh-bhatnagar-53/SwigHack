@@ -20,7 +20,7 @@ Badges, using the HIGH end of the ETA window so we never over-promise:
 """
 import math
 from datetime import datetime, timedelta
-from typing import Optional
+from typing import Any, Optional
 
 from ..schemas import Campus, Deadline
 from .clock import format_hhmm, format_minutes, format_time, parse_hhmm
@@ -126,6 +126,18 @@ def custom_deadline(hhmm: str, now: datetime) -> Deadline:
     return _upcoming("custom", "Your time", next_occurrence(hhmm, now), now)
 
 
+def fixed_deadline(kind: str, label: str, due_at: datetime, now: datetime) -> Deadline:
+    """A deadline already pinned to a time (what a squad member stores when they join).
+
+    Unlike the choices above, it never moves: once its time has gone, it has PASSED.
+    """
+    if due_at > now:
+        return _upcoming(kind, label, due_at, now)
+    due = format_time(due_at)
+    message = f"{label} closed at {due}" if kind == "gate" else f"{label} ({due}) has passed"
+    return Deadline(kind=kind, label=label, status="passed", due_at=due_at, due_label=due, message=message)
+
+
 def deadline_for(
     need_by: Optional[str], gate_spot_id: Optional[str], by: Optional[str], now: datetime, campus: Campus
 ) -> Optional[Deadline]:
@@ -151,8 +163,10 @@ def deadline_for(
     raise ValueError(f"need_by must be one of {', '.join(NEED_BY_KINDS)}.")
 
 
-def group_deadline(member_deadlines: list[tuple[str, Optional[Deadline]]]) -> Optional[tuple[str, Deadline]]:
+def group_deadline(member_deadlines: list[tuple[Any, Optional[Deadline]]]) -> Optional[tuple[Any, Deadline]]:
     """A squad must beat its EARLIEST deadline. Returns (whose it is, the deadline), or None.
+
+    "Whose" is whatever the caller uses to name a member (a name in tests, a user id in carts).
 
     Members with no deadline (or "no more classes today") don't constrain the group.
     A deadline that has already passed is the earliest of all, so it wins: the UI shows it.

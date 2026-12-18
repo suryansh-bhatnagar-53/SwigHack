@@ -2,6 +2,7 @@
 // pick, or none. Only the choice lives here. The backend turns it into real times, minutes
 // left and badges using ITS clock (the browser clock is wrong when DEMO_CLOCK is set).
 import { createContext, useCallback, useContext, useState } from "react";
+import { formatHhmm } from "../lib/format.js";
 import { useDeliveryLocation } from "./LocationContext.jsx";
 
 const STORAGE_KEY = "squadsync_need_by"; // remembered across visits
@@ -25,6 +26,22 @@ export function needByQuery(needBy) {
   if (needBy.kind === "class") return "&need_by=class";
   if (needBy.kind === "custom") return `&need_by=custom&by=${encodeURIComponent(needBy.time)}`;
   return "";
+}
+
+/** The choice as JSON fields for the cart API (starting, joining, or changing my deadline). */
+export function needByBody(needBy) {
+  if (needBy.kind === "gate") return { need_by: "gate", gate_spot: needBy.spotId };
+  if (needBy.kind === "class") return { need_by: "class" };
+  if (needBy.kind === "custom") return { need_by: "custom", by: needBy.time };
+  return { need_by: null };
+}
+
+/** Short words for the choice, e.g. on the join screen: "Girls Hostel B gate". */
+export function describeNeedBy(needBy, campus) {
+  if (needBy.kind === "gate") return `${campus?.spots.find((s) => s.id === needBy.spotId)?.name ?? "Hostel"} gate`;
+  if (needBy.kind === "class") return "Before my next class";
+  if (needBy.kind === "custom") return `By ${formatHhmm(needBy.time)}`;
+  return "No deadline";
 }
 
 export function NeedByProvider({ children }) {

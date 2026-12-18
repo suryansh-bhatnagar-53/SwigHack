@@ -56,34 +56,44 @@ backend/
     config.py          ALL settings from backend/.env (with safe defaults)
     db.py              SQLite engine, create tables, get_session()
     models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
+                       (datetimes are pydantic NaiveDatetime: this SQLModel refuses plain naive `datetime`)
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
-                       Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result
-    routes/            auth.py (C) · discovery.py (B: campus, location/resolve, restaurants) · carts.py (C) · orders.py (B)
+                       Campus, CampusSpot, ResolvedLocation, PlaceOrderRequest/Result; login shapes;
+                       cart requests + CartView (members, items, group_deadline, warning, me = my rights)
+    routes/            auth.py (C: OTP, demo logins, get_current_user) · discovery.py (B: campus, location/resolve,
+                       restaurants) · carts.py (C) · orders.py (B: place order = rules checked, 501 until P6)
     providers/         base.py (interface) · mock_provider.py · swiggy_mcp_provider.py (stub) · __init__.py (picks by DATA_MODE)
     services/          clock.py · campus.py (loads campus.json, GPS → spot) · geo.py (distance, ETA) ·
-                       time_filter.py (open hours, deadlines, 🟢🟠🔴 badges, group deadline) · bill_split.py (P5) ·
-                       delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
+                       time_filter.py (open hours, deadlines, 🟢🟠🔴 badges, group deadline) · cards.py (restaurant →
+                       card with distance/ETA/badge) · cart_logic.py (ALL cart rules + the cart view) ·
+                       errors.py (api_error: {code, message}) · demo_users.py (Riya/Arjun/Kabir, mock only) ·
+                       bill_split.py (P5) · delivery_sim.py (P6) · ai_mediator.py (placeholder → P6.7)
     data/campus.json   campus centre (PLACEHOLDER for now), spots, gate times, class slots
     mock_data/         restaurants.json (15), menus.json (fictional)
   scripts/move_campus.py  moves campus + mock restaurants to the real centre (keeps distances)
   scripts/reset_demo.py   (Phase 7) wipe DB + seed a 3-person squad
-  tests/               pytest; conftest.py forces mock mode, real clock, temp DB
+  tests/               pytest; conftest.py forces mock mode, real clock, EMPTY temp DB per test;
+                       fixtures: client, login("riya") → headers, frozen_clock
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
   src/
-    App.jsx            all routes
-    main.jsx           BrowserRouter > LocationProvider > NeedByProvider > App
+    App.jsx            all routes (/, /restaurant/:id, /login, /squad, /join/:code, /cart, /orders, /status)
+    main.jsx           BrowserRouter > LocationProvider > NeedByProvider > AuthProvider > CartProvider > App
     index.css          Tailwind + design tokens
-    api/client.js      the only place that calls fetch(); adds the token
+    api/client.js      the only place that calls fetch(); adds the token; errors carry .code/.data; 401 → logged out
     context/           LocationContext (delivery location; opens its picker) ·
                        NeedByContext (deadline CHOICE only; the backend does the time maths). Both in localStorage.
+                       AuthContext (who's logged in) · CartContext (my cart; polls /api/carts/mine every 2.5 s;
+                       all cart actions; askBeforeSwitching → "Discard it and join?" dialog)
     lib/               format.js (₹, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock)
-    components/layout/ AppLayout, TopNav, BottomNav, Footer, navItems
-    components/ui/     BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder
-    components/discovery/ LocationPicker, NeedByPicker, DeadlineBar, DeadlineBadge, RestaurantCard,
-                       FilterPanel, MenuItemRow, RatingBadge
-    pages/             one file per screen (Home, Restaurant, Status, NotFound, ComingSoon)
+    components/layout/ AppLayout (also hosts the app-wide sheets + mobile cart bar), TopNav, BottomNav, Footer, navItems
+    components/ui/     Avatar, BottomSheet, Chip, VegDot, LoadState (error box, skeletons), PhasePlaceholder
+    components/discovery/ LocationPicker, NeedByPicker (also PATCHes my squad deadline), DeadlineBar,
+                       DeadlineBadge, RestaurantCard, FilterPanel, MenuItemRow (ADD / − n +), RatingBadge
+    components/cart/   CartSidebar (lg), ViewCartBar (phones), SquadDeadline (earliest + whose + 🔴 strip),
+                       ShareSheet (split a dish), SwitchCartDialog, LoginPrompt
+    pages/             one file per screen (Home, Restaurant, Login, Squad, Join, Cart, Status, NotFound, ComingSoon)
 ```
 
 ## Team ownership (to avoid merge conflicts)
@@ -96,8 +106,9 @@ One branch per person, small PRs, `main` must always run.
 1. ✅ Skeleton: folders, FastAPI + React, Tailwind, docs, health check
 2. ✅ Data & discovery: campus.json, 15 restaurants, location (auto + manual), distance/ETA, filters, sort, menu
 3. ✅ Time-bound ordering: need-by (gate / class / custom), badges, group = earliest
-   deadline (service + tests; UI in Phase 4), 60 s refresh, tests
-4. Login + carts: mock OTP, solo cart, group order (code, link, tagging, shared items, lock, polling)
+   deadline, 60 s refresh, tests
+4. ✅ Login + carts: mock OTP, demo logins, solo cart, group order (code, link, tagging, shared items,
+   lock/unlock, leave, switch carts), squad deadline + 🔴 warning, polling, server-side permission tests
 5. Bill split + manual pay (tests)
 6. Order + tracking: mock placement, delivery sim, SVG rider animation, history
 6.5. Live Swiggy MCP, read-only (list real tools first; never invent names; mock fallback)
@@ -122,10 +133,25 @@ mid-delivery speed toggle. Never cut: time badges, group cart, bill split, Phase
   Pages refetch every 60 s (`useTick`); the browser never computes times.
 - `DEMO_CLOCK` in `.env` shifts app time for recording (shown as "🕘 Demo time").
 - Multi-user demo: three browser windows (e.g. Chrome, Chrome Incognito, Edge) + mock-only
-  demo-login buttons. Token stays in localStorage.
+  demo-login buttons. Token stays in localStorage. On one laptop: localhost:5173,
+  arjun.localhost:5173, kabir.localhost:5173 (separate localStorage each).
+  Demo users' hostels are spot ids in `services/demo_users.py`: update them if campus.json's ids change.
 - Leaving a squad deletes the member's row (their items go too, and they drop out of shared items).
   Leaving is **blocked** once the cart is locked, or once the member's pay_status is
   `marked_paid`/`received`: the API answers 409 with a clear message, and the UI hides the Leave button.
+- Phase 4 rules (all in `services/cart_logic.py`, tested in `tests/test_carts.py`):
+  - Only the host locks / unlocks / cancels / orders. Everyone, host included, edits or deletes ONLY
+    their own items. Nothing changes on a locked cart. No remove-member feature.
+  - One active (open/locked) cart per user. Starting/joining while in one → 409 `already_in_cart`
+    with `current` details; the UI asks "You already have a cart from X. Discard it and join Y's
+    squad?" and retries with `replace_current=true` (host → cart cancelled; member → leaves).
+    If leaving/cancelling isn't allowed → 409 `cannot_switch`.
+  - Each member's deadline is pinned to a real time when they join or change it (`need_by_kind/at/label`);
+    a custom time is labelled "Own time". Group deadline = earliest, worked out on every request.
+  - 🔴 for the squad deadline only WARNS (strip naming whose deadline, for every member); adding
+    items and locking still work. A CLOSED restaurant blocks locking and ordering (items can still be added).
+  - Shared dish: only its adder toggles sharing and picks who splits it; the adder is always included.
+  - Errors: `api_error(status, code, message)` → `{"detail": {"code", "message", ...}}`.
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

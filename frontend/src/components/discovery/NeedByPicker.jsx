@@ -1,6 +1,8 @@
 // "Need it by when?" sheet: a hostel gate, the next class, a time you pick, or no deadline.
 // We only save the choice; the backend works out the actual time and how long is left.
+// If I'm in an open cart, my deadline in that squad changes too (PATCH /api/carts/{code}/me).
 import { useState } from "react";
+import { useCart } from "../../context/CartContext.jsx";
 import { useDeliveryLocation } from "../../context/LocationContext.jsx";
 import { useNeedBy } from "../../context/NeedByContext.jsx";
 import { formatHhmm } from "../../lib/format.js";
@@ -9,12 +11,30 @@ import BottomSheet from "../ui/BottomSheet.jsx";
 export default function NeedByPicker() {
   const { campus, location } = useDeliveryLocation();
   const { needBy, setNeedBy, needByPickerOpen, closeNeedByPicker } = useNeedBy();
+  const { cart, updateMyDeadline } = useCart();
   const [customTime, setCustomTime] = useState(needBy.kind === "custom" ? needBy.time : "");
+  const [error, setError] = useState("");
 
   if (!campus) return null;
 
-  function choose(next) {
+  const inOpenCart = cart?.status === "open";
+
+  async function choose(next) {
+    setError("");
+    if (inOpenCart) {
+      try {
+        await updateMyDeadline(next); // the squad deadline (earliest) is worked out again on the server
+      } catch (err) {
+        setError(err.message);
+        return; // keep the sheet open so the message is seen
+      }
+    }
     setNeedBy(next);
+    closeNeedByPicker();
+  }
+
+  function close() {
+    setError("");
     closeNeedByPicker();
   }
 
@@ -26,8 +46,16 @@ export default function NeedByPicker() {
   const hostels = campus.spots.filter((s) => s.gate_closes);
 
   return (
-    <BottomSheet open={needByPickerOpen} onClose={closeNeedByPicker} title="Need it by when?">
-      <p className="text-sm text-stone-500">We'll mark which restaurants can deliver in time.</p>
+    <BottomSheet open={needByPickerOpen} onClose={close} title="Need it by when?">
+      <p className="text-sm text-stone-500">
+        We'll mark which restaurants can deliver in time.
+        {inOpenCart && cart.members.length > 1 && ` This also updates your deadline in ${cart.host_name}'s squad.`}
+      </p>
+      {error && (
+        <p className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm text-red-700" role="alert">
+          {error}
+        </p>
+      )}
 
       <h3 className="mt-4 text-xs font-bold uppercase tracking-wide text-stone-500">🏠 Before my hostel gate closes</h3>
       <ul className="mt-2 divide-y divide-stone-100 overflow-hidden rounded-2xl ring-1 ring-stone-200">

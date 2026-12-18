@@ -6,9 +6,9 @@ This is the contract between "where data comes from" and the rest of the app:
 So routes, services and the frontend never care which provider is active.
 """
 from datetime import datetime
-from typing import Optional
+from typing import Literal, Optional
 
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 
 class Restaurant(BaseModel):
@@ -132,6 +132,173 @@ class ResolvedLocation(BaseModel):
     spot_id: Optional[str] = None  # set when the GPS point is at (or defaulted to) a campus spot
     source: str  # "gps" | "campus_default"
     note: Optional[str] = None  # friendly explanation, e.g. why we used the default spot
+
+
+# --- Login (Phase 4) ---------------------------------------------------------
+
+
+class UserOut(BaseModel):
+    id: int
+    name: str
+    phone: str
+    upi_id: Optional[str] = None
+
+
+class LoginResult(BaseModel):
+    token: str  # the frontend keeps it in localStorage and sends "Authorization: Bearer <token>"
+    user: UserOut
+
+
+class OtpRequest(BaseModel):
+    name: str = Field(min_length=1, max_length=40)
+    phone: str = Field(max_length=20, description="10-digit mobile number (checked in routes/auth.py)")
+
+
+class OtpVerify(OtpRequest):
+    otp: str
+
+
+class DemoUserOut(BaseModel):
+    key: str  # "riya"
+    name: str
+    hostel_spot_id: Optional[str] = None  # their hostel in campus.json, if it exists
+    hostel_label: str = ""  # "Girls Hostel B · gate 9:00 PM"
+
+
+class DemoLogin(BaseModel):
+    key: str
+
+
+class ProfileUpdate(BaseModel):
+    name: Optional[str] = Field(None, min_length=1, max_length=40)
+    upi_id: Optional[str] = Field(None, max_length=60)
+
+
+# --- Carts (Phase 4) -----------------------------------------------------------
+
+
+class NeedByChoice(BaseModel):
+    """A member's "need by" choice, as the frontend saves it (resolved to a real time on the server)."""
+
+    need_by: Optional[Literal["gate", "class", "custom"]] = None  # None = no deadline
+    gate_spot: Optional[str] = None  # hostel spot id, for "gate"
+    by: Optional[str] = None  # "21:30", for "custom"
+
+
+class CreateCartRequest(NeedByChoice):
+    restaurant_id: str
+    mode: Literal["solo", "group"] = "solo"
+    delivery_label: str = Field(min_length=1, max_length=80)
+    delivery_spot_id: Optional[str] = None
+    delivery_lat: float = Field(ge=-90, le=90)
+    delivery_lng: float = Field(ge=-180, le=180)
+    replace_current: bool = False  # True = the user confirmed "discard / leave my current cart first"
+
+
+class JoinCartRequest(NeedByChoice):
+    replace_current: bool = False
+
+
+class AddItemRequest(BaseModel):
+    menu_item_id: str
+    quantity: int = Field(1, ge=1, le=20)
+
+
+class UpdateItemRequest(BaseModel):
+    """Only the person who added the item may change it. Leave a field out to keep it."""
+
+    quantity: Optional[int] = Field(None, ge=1, le=20)
+    is_shared: Optional[bool] = None
+    shared_with: Optional[list[int]] = None  # user ids; the adder is always included
+
+
+class DeadlineOwner(BaseModel):
+    """The squad's deadline: the earliest member deadline, and whose it is."""
+
+    user_id: int
+    name: str
+    deadline: Deadline
+
+
+class CartMemberView(BaseModel):
+    user_id: int
+    name: str
+    is_host: bool
+    is_me: bool
+    pay_status: str
+    deadline: Optional[Deadline] = None
+    added_total: int  # rupees of items this person added (the fair split comes in Phase 5)
+    item_count: int
+
+
+class CartItemView(BaseModel):
+    id: int
+    menu_item_id: str
+    name: str
+    price: int
+    is_veg: bool
+    quantity: int
+    line_total: int
+    added_by_id: int
+    added_by_name: str
+    is_mine: bool
+    is_shared: bool
+    shared_with: list[int]  # user ids splitting it (always includes the adder)
+    shared_with_names: list[str]
+
+
+class MyCartRights(BaseModel):
+    """What the person asking may do right now, and why not. The UI hides or explains buttons
+    with this; the server checks the same rules again on every request."""
+
+    is_host: bool
+    can_edit_items: bool
+    can_leave: bool
+    leave_blocked_reason: Optional[str] = None
+    can_lock: bool
+    lock_blocked_reason: Optional[str] = None
+    can_unlock: bool
+    can_cancel: bool
+    can_order: bool
+    order_blocked_reason: Optional[str] = None
+
+
+class CartView(BaseModel):
+    """GET /api/carts/mine and /api/carts/{code}. The frontend polls it every 2.5 s."""
+
+    code: str
+    status: str  # "open" | "locked" | "ordered" | "cancelled"
+    mode: str  # "solo" | "group"
+    now_label: str
+    restaurant: RestaurantCard  # its badge races the squad's earliest deadline
+    delivery_label: str
+    host_name: str
+    members: list[CartMemberView]  # host first
+    items: list[CartItemView]
+    item_count: int
+    item_total: int
+    group_deadline: Optional[DeadlineOwner] = None
+    warning: Optional[str] = None  # shown to everyone: closed restaurant, or whose deadline is at risk
+    me: MyCartRights
+
+
+class MyCart(BaseModel):
+    cart: Optional[CartView] = None  # None = not in an open or locked cart
+
+
+class CartPreview(BaseModel):
+    """What the join screen shows before you join."""
+
+    code: str
+    status: str
+    restaurant_id: str
+    restaurant_name: str
+    restaurant_emoji: str
+    host_name: str
+    member_count: int
+    is_member: bool
+    joinable: bool
+    reason: Optional[str] = None  # why you can't join, in plain words
 
 
 # --- Orders (Phase 6) ------------------------------------------------------
