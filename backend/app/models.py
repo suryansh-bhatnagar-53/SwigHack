@@ -45,7 +45,7 @@ class Cart(SQLModel, table=True):
     mode: str = "solo"  # "solo" | "group"
     status: str = "open"  # "open" -> "locked" -> "ordered"   (or "cancelled")
     # Where the food goes (the host's chosen location)
-    delivery_label: str  # e.g. "Boys Hostel A"
+    delivery_label: str  # e.g. "Sai Hostel (Boys)"
     delivery_spot_id: Optional[str] = None  # campus spot id, if picked from campus.json
     delivery_lat: float
     delivery_lng: float

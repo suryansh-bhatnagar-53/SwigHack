@@ -1,11 +1,14 @@
 // Filters and sorting for the restaurant list.
-// They run in the browser because the list is small (~15) and chips should react instantly.
+// They run in the browser because the list is small (15 mock, ~50 live) and chips should react instantly.
 // The backend has already worked out distance, ETA and open/closed for each restaurant.
+
+// Live restaurants new on Swiggy have no rating (null): they count as 0 for filters and sorting.
+const ratingOf = (r) => r.rating ?? 0;
 
 export const QUICK_FILTERS = [
   { id: "pure_veg", label: "Pure Veg", emoji: "🌱", test: (r) => r.pure_veg },
   { id: "non_veg", label: "Non-Veg", emoji: "🍗", test: (r) => !r.pure_veg },
-  { id: "rating_4", label: "Rating 4.0+", emoji: "⭐", test: (r) => r.rating >= 4.0 },
+  { id: "rating_4", label: "Rating 4.0+", emoji: "⭐", test: (r) => ratingOf(r) >= 4.0 },
   { id: "under_300", label: "Under ₹300", emoji: "💸", test: (r) => r.cost_for_two < 300 },
   { id: "fast", label: "Under 30 min", emoji: "⚡", test: (r) => r.eta_minutes < 30 },
 ];
@@ -28,12 +31,12 @@ export const SORT_OPTIONS = [
 // Relevance = a good rating, nudged by speed: rating × 20 − minutes.
 // e.g. 4.6★ in 25 min -> 67, 4.5★ in 48 min -> 42. (Phase 3 will also favour "arrives in time".)
 function relevance(r) {
-  return r.rating * 20 - r.eta_minutes;
+  return ratingOf(r) * 20 - r.eta_minutes;
 }
 
 const COMPARE = {
   relevance: (a, b) => relevance(b) - relevance(a),
-  rating: (a, b) => b.rating - a.rating || b.rating_count - a.rating_count,
+  rating: (a, b) => ratingOf(b) - ratingOf(a) || b.rating_count - a.rating_count,
   delivery_time: (a, b) => a.eta_minutes - b.eta_minutes,
   cost: (a, b) => a.cost_for_two - b.cost_for_two,
 };

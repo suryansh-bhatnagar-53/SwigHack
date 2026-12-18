@@ -114,7 +114,7 @@ export default function LocationPicker() {
             id="typed-address"
             value={typedAddress}
             onChange={(e) => setTypedAddress(e.target.value)}
-            placeholder="e.g. Room 214, Boys Hostel A"
+            placeholder="e.g. Room 214, Sai Hostel (Boys)"
             className="min-w-0 flex-1 rounded-xl border border-stone-300 px-3 py-2 text-sm focus:border-brand-500 focus:outline-none"
           />
           <button

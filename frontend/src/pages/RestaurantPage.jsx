@@ -1,5 +1,5 @@
-// One restaurant: header (rating, ETA, cost, deadline badge), "Start Group Order", "Veg only",
-// and the menu by section with ADD buttons. Refetched every minute, like the home page, so the
+// One restaurant: header (rating, ETA, cost, deadline badge, coupons), "Start Group Order",
+// "Veg only", and the menu by section with ADD buttons. A badge says where the data comes from. Refetched every minute, like the home page, so the
 // badge follows the clock. lg (1024px+): the cart sidebar on the right.
 import { useEffect, useMemo, useState } from "react";
 import { Link, useNavigate, useParams } from "react-router";
@@ -10,6 +10,7 @@ import DeadlineBar from "../components/discovery/DeadlineBar.jsx";
 import MenuItemRow from "../components/discovery/MenuItemRow.jsx";
 import RatingBadge from "../components/discovery/RatingBadge.jsx";
 import Chip from "../components/ui/Chip.jsx";
+import DataSourceBadge from "../components/ui/DataSourceBadge.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useCart, useSquadQuery } from "../context/CartContext.jsx";
@@ -18,7 +19,8 @@ import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatCount, formatKm, formatRupees } from "../lib/format.js";
 import { useTick } from "../lib/useTick.js";
 
-const sectionId = (name) => `section-${name.toLowerCase()}`;
+// Swiggy section names have spaces and symbols ("Rice Bowl", "Must Try Combos"): keep ids simple.
+const sectionId = (name) => `section-${name.toLowerCase().replace(/[^a-z0-9]+/g, "-")}`;
 
 export default function RestaurantPage() {
   const { id } = useParams();
@@ -70,7 +72,10 @@ export default function RestaurantPage() {
   return (
     <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_260px] lg:gap-6">
       <div className="min-w-0">
-        <BackLink />
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <BackLink />
+          <DataSourceBadge source={detail.data_source} />
+        </div>
 
         <div className="mt-3">
           <DeadlineBar deadline={detail.deadline} squad={detail.squad_deadline} nowLabel={detail.now_label} />
@@ -92,9 +97,7 @@ export default function RestaurantPage() {
             <div className="min-w-0">
               <h1 className="text-xl font-extrabold md:text-2xl">{r.name}</h1>
               <p className="text-sm text-stone-500">{r.cuisines.join(", ")}</p>
-              <p className="text-sm text-stone-500">
-                {r.locality} · {formatKm(r.distance_km)}
-              </p>
+              <p className="text-sm text-stone-500">{[r.locality, formatKm(r.distance_km)].filter(Boolean).join(" · ")}</p>
               {r.pure_veg && (
                 <span className="mt-1 inline-block rounded-md bg-green-50 px-1.5 py-0.5 text-xs font-bold text-ok-500 ring-1 ring-green-200">
                   🌱 Pure veg
@@ -104,7 +107,7 @@ export default function RestaurantPage() {
           </div>
 
           <div className="mt-4 grid grid-cols-3 divide-x divide-stone-200 rounded-xl bg-stone-50 py-2 text-center">
-            <Stat label={`${formatCount(r.rating_count)} ratings`}>
+            <Stat label={r.rating == null ? "no ratings yet" : `${formatCount(r.rating_count)} ratings`}>
               <RatingBadge rating={r.rating} />
             </Stat>
             <Stat label="delivery">{r.eta_label}</Stat>
@@ -116,12 +119,17 @@ export default function RestaurantPage() {
             r.offer && <p className="mt-3 text-sm font-semibold text-brand-600">🏷️ {r.offer}</p>
           ) : (
             <p className="mt-3 rounded-xl bg-red-50 px-3 py-2 text-sm font-semibold text-late-500">
-              Closed now · opens at {r.opens_at_label}. You can still browse the menu.
+              Closed now{r.opens_at_label ? ` · opens at ${r.opens_at_label}` : ""}. You can still browse the menu.
             </p>
           )}
-          <p className="mt-2 text-xs text-stone-500">
-            Open {r.opens_at_label} – {r.closes_at_label}
-          </p>
+          {/* Swiggy coupons (live/replay): shown for information only, never applied by SquadSync. */}
+          {detail.coupons && <p className="mt-2 text-sm text-stone-600">🎟️ {detail.coupons.message}</p>}
+          {/* Mock restaurants have opening hours; Swiggy only says open or closed right now. */}
+          {r.opens_at_label && r.closes_at_label && (
+            <p className="mt-2 text-xs text-stone-500">
+              Open {r.opens_at_label} – {r.closes_at_label}
+            </p>
+          )}
 
           <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
             <StartGroupButton restaurant={r} />
@@ -156,8 +164,20 @@ export default function RestaurantPage() {
             {section.items.map((item) => (
               <MenuItemRow key={item.id} item={item} restaurant={r} />
             ))}
+            {section.more_on_swiggy > 0 && (
+              <p className="border-t border-stone-100 py-3 text-sm text-stone-500">
+                +{section.more_on_swiggy} more on Swiggy (it shares up to 10 dishes per section)
+              </p>
+            )}
           </section>
         ))}
+        {detail.sections.length === 0 && (
+          <p className="mt-3 rounded-2xl bg-white px-4 py-8 text-center text-sm text-stone-500 shadow-sm ring-1 ring-stone-200">
+            {detail.data_source === "mock"
+              ? "No dishes to show for this restaurant."
+              : "Swiggy's menu for this restaurant isn't available right now (replay mode has only the menus recorded earlier)."}
+          </p>
+        )}
       </div>
 
       <aside className="hidden lg:block">

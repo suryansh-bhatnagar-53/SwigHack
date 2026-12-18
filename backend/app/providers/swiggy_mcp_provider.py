@@ -1,38 +1,116 @@
-"""SwiggyMCPProvider: STUB ONLY. Real implementation comes in Phase 6.5 (read-only).
+"""SwiggyMCPProvider: real restaurants and menus from Swiggy's MCP server, READ-ONLY (Phase 6.5).
 
-Rules for when we build it:
-1. First connect to https://mcp.swiggy.com/food, list the REAL tools and their
-   input/output schemas, and show them to the team before mapping anything.
-2. Never invent tool names or parameters. Every call must match a tool we listed.
-3. Translate Swiggy's responses into our Restaurant / MenuItem shapes (schemas.py),
-   so nothing outside this file changes.
-4. Read-only: restaurant discovery and menus only. place_order stays blocked.
-5. Login in live mode will be Swiggy's own OAuth (phone + OTP on Swiggy's side).
-   TODO (Phase 6.5): decide how the user's Swiggy session reaches this provider.
+    DATA_MODE=live    Ask Swiggy (mcp_client.py: only read-only tools are allowed). Every answer
+                      is recorded to app/data/live_fixtures/. If Swiggy can't answer, use the
+                      recording; if there is none, use mock data.
+    DATA_MODE=replay  Only the recordings: no network at all (e.g. the login expired mid-demo).
+
+Every restaurant and dish says where it came from (data_source), so the page badge can say
+"Live Swiggy data", "Replay" or "Mock data".
+
+Which Swiggy tool answers what (names and inputs from docs/swiggy_mcp_tools.md):
+    list_restaurants   search_restaurants, once per word in LIVE_SEARCH_QUERIES (Swiggy's search
+                       needs a word), at the delivery spot's coordinates; results merged
+    get_menu           get_restaurant_menu, all pages, with SWIGGY_ADDRESS_ID (Swiggy needs it)
+    get_restaurant     the menu's restaurant{} block, plus the distance from the latest search
+    get_menu_extras    "+N more on Swiggy" per section, and fetch_food_coupons
+    place_order        blocked: no real orders in this prototype
+
+Caching (real time, not the demo clock): every answer is kept 5 minutes. The cart screen polls
+every 2.5 s and asks for its restaurant each time; the cache means Swiggy hears from us at
+most once per 5 minutes per search word, menu and coupon list.
 """
-from typing import Optional
+import logging
+import time
+from concurrent.futures import ThreadPoolExecutor
+from typing import Callable, Optional
 
 from .. import config
-from ..schemas import MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from ..schemas import MenuExtras, MenuItem, PlaceOrderRequest, PlaceOrderResult, Restaurant
+from . import swiggy_mapping as mapping
 from .base import DataProvider
+from .live_fixtures import Fixtures
+from .mcp_client import McpClient, McpError, ToolError
+from .mock_provider import MockProvider
 
-_NOT_YET = "Live Swiggy MCP mode is not built yet (Phase 6.5). Set DATA_MODE=mock in backend/.env."
+log = logging.getLogger("squadsync.swiggy")
+
+CACHE_SECONDS = 5 * 60
+# After a network or login failure, use recordings for a minute instead of making every page
+# wait for Swiggy to time out again.
+SWIGGY_DOWN_SECONDS = 60
+MENU_PAGE_SIZE = 8  # categories per page: the most get_restaurant_menu allows
+MAX_MENU_PAGES = 4  # 32 categories is plenty for one restaurant
+
+Answer = Optional[tuple[object, str]]  # (Swiggy's data, "live" | "replay"), or None = nothing
 
 
 class SwiggyMCPProvider(DataProvider):
-    name = "live"
+    def __init__(self, mode: str = "live", client: Optional[McpClient] = None, fixtures: Optional[Fixtures] = None):
+        self.name = mode  # "live" or "replay": shown in /api/health
+        self.mode = mode
+        self._client = client or McpClient()
+        self._fixtures = fixtures or Fixtures()
+        self._mock = MockProvider()  # the last fallback, and carts left over from mock mode
+        self._cache: dict[tuple, tuple[float, Answer]] = {}
+        self._seen: dict[str, Restaurant] = {}  # id -> restaurant from the latest search (it has the distance)
+        self._swiggy_down_until = 0.0
 
+    # --- DataProvider -------------------------------------------------------------------
     def list_restaurants(self, lat: float, lng: float) -> list[Restaurant]:
-        # TODO (Phase 6.5): map to the real discovery tool, once listed from the server.
-        raise NotImplementedError(_NOT_YET)
+        words = config.LIVE_SEARCH_QUERIES
+        # The searches run at the same time, so the home page waits for the slowest, not the sum.
+        with ThreadPoolExecutor(max_workers=max(1, len(words))) as pool:
+            answers = list(pool.map(lambda word: self._search(word, lat, lng), words))
+
+        found: dict[str, Restaurant] = {}
+        for answer in answers:
+            if answer is None:
+                continue
+            data, source = answer
+            for raw in data.get("restaurants", []):
+                restaurant = mapping.restaurant_from_search(raw, source)
+                if restaurant and restaurant.id not in found:  # the same place turns up for several words
+                    found[restaurant.id] = restaurant
+        if not found:
+            log.warning("No Swiggy data or recordings for the home searches: showing mock restaurants.")
+            return self._mock.list_restaurants(lat, lng)
+        self._seen.update(found)
+        return list(found.values())
 
     def get_restaurant(self, restaurant_id: str) -> Optional[Restaurant]:
-        # TODO (Phase 6.5): map to the real tool, once listed from the server.
-        raise NotImplementedError(_NOT_YET)
+        if self._is_mock_id(restaurant_id):
+            return self._mock.get_restaurant(restaurant_id)
+        seen = self._seen.get(restaurant_id)
+        menu = self._menu(restaurant_id)
+        if menu is None:
+            return seen
+        data, source = menu
+        from_menu = mapping.restaurant_from_menu(data["pages"][0].get("restaurant") or {}, source)
+        if from_menu is None:
+            return seen
+        if seen is None:
+            return from_menu
+        # The search knows the distance from the user's spot; the menu has the fresher open/closed.
+        return seen.model_copy(update={"swiggy": seen.swiggy.model_copy(update={"is_open": from_menu.swiggy.is_open})})
 
     def get_menu(self, restaurant_id: str) -> list[MenuItem]:
-        # TODO (Phase 6.5): map to the real menu tool, once listed from the server.
-        raise NotImplementedError(_NOT_YET)
+        if self._is_mock_id(restaurant_id):
+            return self._mock.get_menu(restaurant_id)
+        menu = self._menu(restaurant_id)
+        if menu is None:
+            return []
+        data, source = menu
+        items, _ = mapping.menu_items(_categories(data), restaurant_id, source)
+        return items
+
+    def get_menu_extras(self, restaurant_id: str) -> MenuExtras:
+        if self._is_mock_id(restaurant_id):
+            return MenuExtras()
+        menu = self._menu(restaurant_id)
+        more = mapping.menu_items(_categories(menu[0]), restaurant_id, menu[1])[1] if menu else {}
+        coupons = self._coupons(restaurant_id)
+        return MenuExtras(more_per_section=more, coupons=mapping.coupons_from(coupons[0]) if coupons else None)
 
     def place_order(self, request: PlaceOrderRequest) -> PlaceOrderResult:
         # Safety gate: BOTH must be true before a real order could ever be attempted.
@@ -41,5 +119,78 @@ class SwiggyMCPProvider(DataProvider):
             raise PermissionError("Real orders are disabled (ALLOW_REAL_ORDERS=false).")
         if not request.host_confirmed:
             raise PermissionError("The host has not confirmed this order on the final screen.")
-        # Out of scope for this prototype, even with the flag on.
+        # Out of scope for this prototype, even with the flag on. (The client couldn't anyway:
+        # place_food_order is not on its read-only allowlist.)
         raise NotImplementedError("Placing real Swiggy orders is not part of this prototype.")
+
+    # --- One Swiggy call each -------------------------------------------------------------
+    def _search(self, word: str, lat: float, lng: float) -> Answer:
+        # Swiggy rate-limits us (HTTP 429), so we search from a ~1 km grid point: every spot on
+        # campus near it shares one cached search. Distances may be off by up to ~0.7 km, about
+        # Swiggy's own rounding (it often says "3 km" or "5 km").
+        lat, lng = round(lat, 2), round(lng, 2)
+        arguments = {"query": word, "latitude": lat, "longitude": lng}
+        # Cached per word AND grid point, but recorded per word only: never a location.
+        return self._answer("search", word, lambda: self._client.call_tool("search_restaurants", arguments), (lat, lng))
+
+    def _menu(self, restaurant_id: str) -> Answer:
+        def all_pages():
+            pages = []
+            for page in range(1, MAX_MENU_PAGES + 1):
+                data = self._client.call_tool(
+                    "get_restaurant_menu",
+                    {"restaurantId": restaurant_id, "addressId": _address_id(), "page": page, "pageSize": MENU_PAGE_SIZE},
+                )
+                pages.append(data)
+                if not data.get("hasMore"):
+                    break
+            return {"pages": pages}
+
+        return self._answer("menu", restaurant_id, all_pages)
+
+    def _coupons(self, restaurant_id: str) -> Answer:
+        def ask():  # _address_id() inside, so a missing id counts as a failed call (falls back)
+            return self._client.call_tool("fetch_food_coupons", {"restaurantId": restaurant_id, "addressId": _address_id()})
+
+        return self._answer("coupons", restaurant_id, ask)
+
+    # --- Cache -> Swiggy (and record) -> recording ----------------------------------------
+    def _answer(self, kind: str, key: str, ask_swiggy: Callable[[], object], place: tuple = ()) -> Answer:
+        cache_key = (kind, key, *place)
+        hit = self._cache.get(cache_key)
+        if hit and time.monotonic() < hit[0]:
+            return hit[1]
+        answer, keep_seconds = self._fetch(kind, key, ask_swiggy)
+        self._cache[cache_key] = (time.monotonic() + keep_seconds, answer)
+        return answer
+
+    def _fetch(self, kind: str, key: str, ask_swiggy: Callable[[], object]) -> tuple[Answer, float]:
+        if self.mode == "live" and time.monotonic() >= self._swiggy_down_until:
+            try:
+                data = ask_swiggy()
+                self._fixtures.save(kind, key, data)
+                return (data, "live"), CACHE_SECONDS
+            except ToolError as error:  # Swiggy answered, but not this request: others may still work
+                log.warning("Swiggy %s '%s': %s. Trying the recording.", kind, key, error)
+            except McpError as error:  # network or login trouble: rest Swiggy for a minute
+                self._swiggy_down_until = time.monotonic() + SWIGGY_DOWN_SECONDS
+                log.warning("Swiggy unavailable (%s). Using recordings for %d s.", error, SWIGGY_DOWN_SECONDS)
+        recorded = self._fixtures.load(kind, key)
+        answer = (recorded, "replay") if recorded is not None else None
+        # A fallback is kept only a minute in live mode, so live data comes back soon.
+        return answer, (CACHE_SECONDS if self.mode == "replay" else SWIGGY_DOWN_SECONDS)
+
+    def _is_mock_id(self, restaurant_id: str) -> bool:
+        """Mock ids look like "r-momo-lab"; Swiggy's are numbers. A mock id here is a cart left over
+        from mock mode, or a mock restaurant shown because Swiggy and the recordings had nothing."""
+        return self._mock.get_restaurant(restaurant_id) is not None
+
+
+def _categories(menu_data: dict) -> list[dict]:
+    return [category for page in menu_data["pages"] for category in page.get("categories") or []]
+
+
+def _address_id() -> str:
+    if not config.SWIGGY_ADDRESS_ID:
+        raise ToolError("SWIGGY_ADDRESS_ID is empty in backend/.env (find it with scripts/swiggy_addresses.py)")
+    return config.SWIGGY_ADDRESS_ID

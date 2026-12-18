@@ -39,13 +39,16 @@ export default function RestaurantCard({ restaurant: r }) {
 
         <p className="mt-1 truncate text-sm text-stone-500">{r.cuisines.join(", ")}</p>
         <p className="truncate text-sm text-stone-500">
-          {formatKm(r.distance_km)} · {formatRupees(r.cost_for_two)} for two · {r.locality}
+          {[formatKm(r.distance_km), `${formatRupees(r.cost_for_two)} for two`, r.locality].filter(Boolean).join(" · ")}
         </p>
 
         {r.is_open ? (
           r.offer && <p className="mt-1 truncate text-sm font-semibold text-brand-600">🏷️ {r.offer}</p>
         ) : (
-          <p className="mt-1 text-sm font-semibold text-late-500">Closed now · opens {r.opens_at_label}</p>
+          // Swiggy data says "closed" but not when it opens, so opens_at_label may be missing.
+          <p className="mt-1 text-sm font-semibold text-late-500">
+            Closed now{r.opens_at_label ? ` · opens ${r.opens_at_label}` : ""}
+          </p>
         )}
         {/* Closed restaurants already say so above, so their "🔴 Closed now" badge would repeat it. */}
         {r.is_open && <DeadlineBadge badge={r.badge} label={r.badge_label} className="mt-1.5" />}

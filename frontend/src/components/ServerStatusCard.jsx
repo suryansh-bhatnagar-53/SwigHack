@@ -30,9 +30,14 @@ export default function ServerStatusCard({ health, error, onRetry }) {
   }
 
   const rows = [
-    ["Data mode", health.data_mode === "mock" ? "Mock (fictional restaurants)" : "Live (Swiggy MCP)"],
+    [
+      "Data mode",
+      { mock: "Mock (fictional restaurants)", live: "Live (Swiggy MCP, read-only)", replay: "Replay (recorded Swiggy data)" }[
+        health.data_mode
+      ] ?? health.data_mode,
+    ],
     ["App time", `${health.server_time} · ${health.server_date}${health.demo_clock ? " (demo clock)" : ""}`],
-    ["Restaurants loaded", health.restaurants_available ?? "n/a (live mode not built yet)"],
+    ["Restaurants loaded", health.restaurants_available ?? "n/a (counted in mock mode only)"],
     ["Real orders", health.allow_real_orders ? "⚠️ Allowed" : "Off 🔒"],
   ];
 

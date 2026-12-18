@@ -3,8 +3,11 @@ import { Link } from "react-router";
 
 export default function Footer({ dataMode }) {
   // Mock mode uses our own fictional restaurants, so we must not call it "Swiggy data".
-  const dataLabel =
-    dataMode === "live" ? "Data: Swiggy (live, read-only)" : "Data: fictional mock restaurants";
+  // (Each page's badge says what it actually shows: live mode falls back if Swiggy can't answer.)
+  const dataLabel = {
+    live: "Data: Swiggy (live, read-only)",
+    replay: "Data: Swiggy, recorded earlier (replay)",
+  }[dataMode] ?? "Data: fictional mock restaurants";
   return (
     <footer className="border-t border-stone-200 bg-white">
       <div className="mx-auto max-w-6xl px-4 py-4 text-center text-xs text-stone-500 md:text-left">

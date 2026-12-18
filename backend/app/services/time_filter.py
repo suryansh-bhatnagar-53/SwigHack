@@ -181,8 +181,13 @@ def group_deadline(member_deadlines: list[tuple[Any, Optional[Deadline]]]) -> Op
 # --- Badges ---------------------------------------------------------------------
 
 
-def closes_too_soon(opens_at: str, closes_at: str, prep_minutes: int, now: datetime) -> bool:
-    """An open restaurant that closes before it could finish cooking can't take the order."""
+def closes_too_soon(opens_at: Optional[str], closes_at: Optional[str], prep_minutes: Optional[int], now: datetime) -> bool:
+    """An open restaurant that closes before it could finish cooking can't take the order.
+
+    Swiggy sends no opening hours (only "open now"), so for live data we can't tell: False.
+    """
+    if not closes_at or prep_minutes is None:
+        return False
     if opens_at == closes_at:  # open all day
         return False
     return minutes_between(now, next_occurrence(closes_at, now)) < prep_minutes
@@ -191,9 +196,9 @@ def closes_too_soon(opens_at: str, closes_at: str, prep_minutes: int, now: datet
 def deadline_badge(
     *,
     is_open: bool,
-    opens_at: str,
-    closes_at: str,
-    prep_minutes: int,
+    opens_at: Optional[str],
+    closes_at: Optional[str],
+    prep_minutes: Optional[int],
     eta_high: int,
     deadline: Optional[Deadline],
     now: datetime,

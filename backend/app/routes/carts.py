@@ -189,6 +189,8 @@ def add_item(
     menu_item = next((m for m in provider.get_menu(cart.restaurant_id) if m.id == body.menu_item_id), None)
     if menu_item is None:
         raise api_error(404, "menu_item_not_found", "That dish isn't on this restaurant's menu.")
+    if not menu_item.in_stock:
+        raise api_error(409, "sold_out", f"{menu_item.name} is sold out right now.")
 
     # Pressing ADD again on a dish you already have (not shared) just adds one more.
     mine = next(

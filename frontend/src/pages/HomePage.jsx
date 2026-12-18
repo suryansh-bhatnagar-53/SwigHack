@@ -10,6 +10,7 @@ import FilterPanel from "../components/discovery/FilterPanel.jsx";
 import RestaurantCard from "../components/discovery/RestaurantCard.jsx";
 import BottomSheet from "../components/ui/BottomSheet.jsx";
 import Chip from "../components/ui/Chip.jsx";
+import DataSourceBadge from "../components/ui/DataSourceBadge.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
@@ -165,7 +166,10 @@ export default function HomePage() {
             </div>
           )}
 
-          <h1 className="text-xl font-extrabold md:text-2xl">What's the squad craving? 😋</h1>
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+            <h1 className="text-xl font-extrabold md:text-2xl">What's the squad craving? 😋</h1>
+            {current && <DataSourceBadge source={current.data_source} />}
+          </div>
           <p className="mt-0.5 text-sm text-stone-500">
             Delivering to{" "}
             <button onClick={openPicker} className="font-semibold text-stone-700 underline decoration-dotted">
