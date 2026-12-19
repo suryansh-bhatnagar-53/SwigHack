@@ -45,7 +45,8 @@ export default function NotificationBell() {
       </button>
 
       {open && (
-        <div className="fixed inset-x-3 top-16 z-40 rounded-2xl bg-white p-2 shadow-xl ring-1 ring-stone-200 md:absolute md:inset-x-auto md:top-full md:right-0 md:mt-2 md:w-80">
+        // Phones: full width, right under the top bar (whatever its height: --topbar-h, see TopNav).
+        <div className="fixed inset-x-3 top-(--topbar-h) z-40 rounded-2xl bg-white p-2 shadow-xl ring-1 ring-stone-200 md:absolute md:inset-x-auto md:top-full md:right-0 md:mt-2 md:w-80">
           <p className="px-2 pt-1 pb-2 text-sm font-bold">Notifications</p>
           {notes.length === 0 && <p className="px-2 pb-3 text-sm text-stone-500">Nothing new. Squad and order updates show up here.</p>}
           <ul className="space-y-1">

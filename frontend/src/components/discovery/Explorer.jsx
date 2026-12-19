@@ -8,6 +8,8 @@ import { FilterIcon } from "../ui/Icons.jsx";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { useVegOnly } from "../../lib/useVegOnly.js";
 import { QUICK_FILTERS, SORT_OPTIONS, allCuisines, applyFilters, toggleQuickFilter } from "../../lib/filters.js";
+import { restaurantPhotosInOrder } from "../../lib/photos.js";
+import { useCategories } from "../../lib/useCategories.js";
 import BottomSheet from "../ui/BottomSheet.jsx";
 import { Chevron } from "../ui/Icons.jsx";
 import { ErrorBox } from "../ui/LoadState.jsx";
@@ -69,6 +71,8 @@ export function RestaurantExplorer({
   const onTime = shown.filter((r) => r.badge !== "late");
   const late = shown.filter((r) => r.badge === "late");
   const visible = showLate ? [...onTime, ...late] : onTime; // on-time first, 🔴 at the end
+  const categories = useCategories();
+  const photos = restaurantPhotosInOrder(visible, categories); // neighbouring cards get different photos where we can
   const clearFilters = () => changeFilters({ ...filters, quick: [], cuisines: [] });
 
   let content;
@@ -108,7 +112,7 @@ export function RestaurantExplorer({
       <div className="@container">
         <div className={GRID}>
           {visible.map((r) => (
-            <RestaurantCard key={r.id} restaurant={r} />
+            <RestaurantCard key={r.id} restaurant={r} photo={photos.get(r.id)} />
           ))}
         </div>
         {late.length > 0 && (

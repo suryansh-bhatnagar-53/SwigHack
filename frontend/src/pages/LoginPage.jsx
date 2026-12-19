@@ -9,6 +9,7 @@ import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { spotToLocation, useDeliveryLocation } from "../context/LocationContext.jsx";
 import { useNeedBy } from "../context/NeedByContext.jsx";
+import { askWhileStarting } from "../lib/whileStarting.js";
 
 /** Only go back to a page of OUR app ("/cart"), never to another website ("//evil.com"). */
 function safeNext(next) {
@@ -32,12 +33,9 @@ export default function LoginPage() {
   const [error, setError] = useState("");
   const [busy, setBusy] = useState(false);
 
-  useEffect(() => {
-    // Empty when the backend has demo logins off, so the demo buttons simply don't appear.
-    apiGet("/api/auth/demo-users")
-      .then(setDemoUsers)
-      .catch(() => setDemoUsers([]));
-  }, []);
+  // Empty when the backend has demo logins off, so the demo buttons simply don't appear.
+  // If this page loaded before the backend was up, ask again every 2 s for up to 30 s (whileStarting.js).
+  useEffect(() => askWhileStarting(() => apiGet("/api/auth/demo-users"), setDemoUsers), []);
 
   async function run(action) {
     setBusy(true);

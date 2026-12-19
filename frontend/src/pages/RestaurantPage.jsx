@@ -22,7 +22,7 @@ import BudgetNote from "../components/cart/BudgetNote.jsx";
 import EtaBreakdown from "../components/discovery/EtaBreakdown.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
-import { useCart, useSquadQuery } from "../context/CartContext.jsx";
+import { useCart, useDeliveryTarget, useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatKm, formatRupees } from "../lib/format.js";
@@ -35,7 +35,8 @@ const sectionId = (name) => `section-${name.toLowerCase().replace(/[^a-z0-9]+/g,
 
 export default function RestaurantPage() {
   const { id } = useParams();
-  const { location, campusError, reloadCampus } = useDeliveryLocation();
+  const { campusError, reloadCampus } = useDeliveryLocation();
+  const { location } = useDeliveryTarget(); // in a squad: the squad's spot, like the top bar says
   const { needBy } = useNeedBy();
   const [detail, setDetail] = useState(null);
   const [error, setError] = useState("");
@@ -171,7 +172,7 @@ export default function RestaurantPage() {
 
         {/* Section shortcuts stick just under the top bar while you scroll */}
         <nav
-          className="no-scrollbar sticky top-16 z-10 -mx-4 mt-2 flex gap-2 overflow-x-auto bg-stone-50/95 px-4 py-2 backdrop-blur md:top-20 md:mx-0 md:px-0"
+          className="no-scrollbar sticky top-(--topbar-h) z-10 -mx-4 mt-2 flex gap-2 overflow-x-auto bg-stone-50/95 px-4 py-2 backdrop-blur md:mx-0 md:px-0"
           aria-label="Menu sections"
         >
           {sections.map((section) => (

@@ -215,6 +215,32 @@ export function useFollowOrder() {
 }
 
 /**
+ * Where the food goes (19 Dec). While I'm in a squad (a lobby or a group cart), the SQUAD's spot: the
+ * order arrives once, at the spot the host set. Otherwise my own delivery location. The top bar's
+ * "Delivering to" shows it and the home, category and menu pages race it, so the label, distances and
+ * badges always agree. squad = my squad's cart (null when it is my own location).
+ */
+export function useDeliveryTarget() {
+  const { cart } = useCart();
+  const { location } = useDeliveryLocation();
+  if (cart?.mode !== "group" || cart.delivery_lat == null || cart.delivery_lng == null) {
+    return { location, squad: null };
+  }
+  const squadSpot = {
+    label: cart.delivery_label,
+    lat: cart.delivery_lat,
+    lng: cart.delivery_lng,
+    spotId: cart.delivery_spot_id ?? null,
+    source: cart.delivery_spot_id ? "spot" : "map",
+    note: "",
+  };
+  return { location: squadSpot, squad: cart };
+}
+
+/** The page where my squad's delivery spot is shown and the host changes it. */
+export const squadSpotPage = (cart) => (cart.status === "lobby" ? "/squad" : "/cart");
+
+/**
  * For the home and menu requests: "&squad=CODE" while I'm in a squad of 2+, so their badges race
  * the SQUAD's earliest deadline (the backend checks I'm really in it). Plus a key that changes
  * when that deadline changes (someone joins, leaves or picks an earlier time), to refetch then.

@@ -31,3 +31,6 @@ Thumbs.db
 
 # DB backups from scripts/reset_demo.py (hold demo login tokens)
 *.db.bak
+
+# Office lock files (Word/Excel create "~$name.docx" while a file is open; they hold the user's name)
+~$*

@@ -1,75 +1,48 @@
-// Which photo to show for a restaurant or a dish.
+// Which photo to show for a restaurant, a dish or a category tile.
 //
-// Rule (CLAUDE.md "Design", changed 18 Dec): every photo is one of OUR Wikimedia Commons files, credited
-// in IMAGE_CREDITS.md and labelled "Illustrative photos". We never show Swiggy's images.
+// Rule (CLAUDE.md "Design", changed 18 Dec; veg rule + fallback order 19 Dec): every photo is one of OUR
+// Wikimedia Commons files, credited in IMAGE_CREDITS.md and labelled "Illustrative photos". We never show
+// Swiggy's images. The rules themselves are in photoPick.js (tested by backend/tests/test_photos.py):
 //   - Mock restaurants/dishes (ids "r-…"/"m-…"): the hand-matched photo from mockPhotos.json first.
-//   - Anything else (mock dishes without a match, every Swiggy dish): the photo of the food TYPE the
-//     dish name says ("… Biryani" -> our biryani photo, "Gulab Jamun" -> our dessert photo), else the
-//     restaurant's food category photo. An emoji only if nothing matches at all.
-//   - Swiggy restaurants: their food category's photo (the backend sends category_id).
+//   - Else a photo of the food TYPE the dish name says ("… Biryani" -> one of our biryani photos), else
+//     its menu section's type, else the restaurant's food category (Swiggy places: category_id).
+//   - Else the restaurant's own place photo (no meat in it), else a neutral veg meal photo.
+//   - Veg food (a veg dish, or anything of a place with veg_photos_only) only ever gets veg photos.
+//   - Restaurant cards in a list avoid their neighbours' photos where the category has more than one.
+//   - With "VEG" on, meat-only category tiles (Seafood) are hidden; the others show a veg photo.
 import MOCK_PHOTOS from "./mockPhotos.json";
+import { categoryTiles, chooseCategoryTile, chooseDishPhoto, chooseRestaurantPhoto, photosInOrder } from "./photoPick.js";
 
 const isMock = (thing) => thing?.data_source === "mock";
 
-// Words in a dish name (or its menu section) -> one of our food categories (categories.json ids, whose
-// photo we show). Checked IN ORDER, so "Chicken Tikka Kathi Roll" is a roll before it is a tikka.
-const FOOD_WORDS = [
-  ["biryani", ["biryani", "pulao"]],
-  ["pizza", ["pizza", "garlic bread"]],
-  ["burgers", ["burger"]],
-  ["rolls", ["roll", "wrap", "frankie", "shawarma"]],
-  ["momos", ["momo", "dumpling", "dimsum"]],
-  ["paratha", ["paratha"]],
-  ["thali", ["thali"]],
-  ["south-indian", ["dosa", "idli", "vada", "uttapam", "sambar"]],
-  ["noodles", ["noodle", "chowmein", "maggi", "hakka", "fried rice", "manchurian", "pasta", "thukpa"]],
-  ["chaat", ["chaat", "pani puri", "golgappa", "pav bhaji", "samosa", "tikki", "bhel"]],
-  ["desserts", ["dessert", "sweet", "cake", "mousse", "halwa", "jamun", "kheer", "brownie", "ice cream", "kulfi",
-    "rasmalai", "pastry", "tres leches", "mithai", "rabri", "gulab"]],
-  ["shakes", ["shake", "coffee", "smoothie", "juice", "lassi", "lemonade", "cola", "coke", "pepsi", "drink",
-    "buttermilk", "ayran", "mojito", "beverage", "soda", "water", "campa"]],
-  ["chai-snacks", ["chai", "tea", "poha", "snack", "sandwich", "fries", "nugget", "popcorn", "wings", "pakora",
-    "lollipop", "toast"]],
-  ["seafood", ["fish", "prawn", "seafood", "crab"]],
-  ["north-indian", ["paneer", "chicken", "chickn", "murgh", "mutton", "gosht", "kebab", "kabab", "tikka", "curry",
-    "masala", "dal", "makhani", "naan", "kulcha", "roti", "rice", "raita", "gravy", "lababdar", "korma", "egg",
-    "tandoor", "indian", "meal", "combo"]],
-];
-
-function categoryForText(text) {
-  const words = ` ${text.toLowerCase().replace(/[^a-z]+/g, " ")} `;
-  for (const [categoryId, keys] of FOOD_WORDS) {
-    if (keys.some((key) => words.includes(` ${key}`))) return categoryId; // a word that STARTS with the key
-  }
-  return null;
+/** Big photo for a restaurant card / header. `recent`: see photoPick.pickPhoto. */
+export function restaurantPhoto(restaurant, categories = [], recent = []) {
+  const cover = isMock(restaurant) ? MOCK_PHOTOS.restaurants[restaurant.id]?.cover : null;
+  return chooseRestaurantPhoto(restaurant, categories, cover, recent);
 }
 
-const imageOf = (categories, id) => categories.find((c) => c.id === id)?.image ?? null;
-
-/** Big photo for a restaurant card / header, or null (show the emoji). */
-export function restaurantPhoto(restaurant, categories = []) {
-  if (isMock(restaurant)) return MOCK_PHOTOS.restaurants[restaurant.id]?.cover ?? null;
-  return (
-    imageOf(categories, restaurant.category_id) ??
-    imageOf(categories, categoryForText(`${restaurant.name} ${restaurant.cuisines.join(" ")}`))
-  );
+/** Photos for restaurant cards in the order they are shown: Map id -> src (neighbours differ where possible). */
+export function restaurantPhotosInOrder(restaurants, categories) {
+  return photosInOrder(restaurants, (r, recent) => restaurantPhoto(r, categories, recent));
 }
 
-/** [{src, label}] photos of the place itself ("Inside the outlet", "Kitchen"); mock only. */
+/** [{src, label, veg}] photos of the place itself ("Inside the outlet", "Kitchen"); mock only. */
 export function placePhotos(restaurant) {
   if (!isMock(restaurant)) return [];
   return MOCK_PHOTOS.restaurants[restaurant.id]?.places ?? [];
 }
 
-/** A dish's photo (see the rule at the top), or null (show its emoji). */
+/** A dish's photo (always the FIRST allowed photo of its type, so a dish looks like itself). */
 export function dishPhoto(item, restaurant = null, categories = []) {
-  if (isMock(item) && MOCK_PHOTOS.dishes[item.id]) return MOCK_PHOTOS.dishes[item.id];
-  return (
-    imageOf(categories, categoryForText(item.name)) ??
-    imageOf(categories, categoryForText(item.section ?? "")) ??
-    (restaurant ? restaurantPhoto({ ...restaurant, data_source: "live" }, categories) : null)
-  );
+  const handMatched = isMock(item) ? MOCK_PHOTOS.dishes[item.id] : null;
+  return chooseDishPhoto(item, restaurant, categories, handMatched, placePhotos(restaurant));
 }
+
+/** A category's tile photo: its usual one, or a veg photo while "VEG" is on. */
+export const categoryPhoto = chooseCategoryTile;
+
+/** The category tiles to show: with "VEG" on, meat-only foods (Seafood) are left out. */
+export const visibleCategories = categoryTiles;
 
 /** True when the dish's photo is a stand-in for its food type, not a photo of that very dish. */
 export function isTypePhoto(item) {

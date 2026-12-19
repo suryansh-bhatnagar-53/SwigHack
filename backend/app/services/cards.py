@@ -91,4 +91,5 @@ def to_card(
         badge=badge,
         badge_label=badge_label,
         category_id=categories.first_match(restaurant),
+        veg_photos_only=categories.veg_photos_only(restaurant),
     )

@@ -1,4 +1,3 @@
-
 {
   "restaurants": {
     "r-tawa-tales": {
@@ -6,11 +5,13 @@
       "places": [
         {
           "src": "/images/places/r-tawa-tales-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-tawa-tales-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -19,11 +20,13 @@
       "places": [
         {
           "src": "/images/places/r-butter-and-bones-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-butter-and-bones-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": false
         }
       ]
     },
@@ -32,11 +35,13 @@
       "places": [
         {
           "src": "/images/places/r-dosa-dynamics-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-dosa-dynamics-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -45,20 +50,23 @@
       "places": [
         {
           "src": "/images/places/r-momo-lab-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": false
         },
         {
           "src": "/images/places/r-momo-lab-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
     "r-midnight-maggi": {
-      "cover": "/images/restaurants/r-midnight-maggi.jpg",
+      "cover": null,
       "places": [
         {
           "src": "/images/places/r-midnight-maggi-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },
@@ -67,11 +75,13 @@
       "places": [
         {
           "src": "/images/places/r-crust-and-crumbs-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-crust-and-crumbs-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -80,7 +90,8 @@
       "places": [
         {
           "src": "/images/places/r-biryani-bandits-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },
@@ -89,7 +100,8 @@
       "places": [
         {
           "src": "/images/places/r-kathi-kahani-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },
@@ -124,7 +136,6 @@
   },
   "dishes": {
     "m-mm-4": "/images/dishes/m-mm-4.jpg",
-    "m-mm-5": "/images/dishes/m-mm-5.jpg",
     "m-mm-8": "/images/dishes/m-mm-8.jpg",
     "m-bb-1": "/images/dishes/m-bb-1.jpg",
     "m-bb-2": "/images/dishes/m-bb-2.jpg",
@@ -151,7 +162,6 @@
     "m-ml-3": "/images/dishes/m-ml-3.jpg",
     "m-ml-4": "/images/dishes/m-ml-4.jpg",
     "m-ml-6": "/images/dishes/m-ml-6.jpg",
-    "m-ml-7": "/images/dishes/m-ml-7.jpg",
     "m-ml-8": "/images/dishes/m-ml-8.jpg",
     "m-ml-9": "/images/dishes/m-ml-9.jpg",
     "m-cc-1": "/images/dishes/m-cc-1.jpg",
@@ -200,7 +210,6 @@
     "m-cx-2": "/images/dishes/m-cx-2.jpg",
     "m-cy-1": "/images/dishes/m-cy-1.jpg",
     "m-cy-2": "/images/dishes/m-cy-2.jpg",
-    "m-cy-3": "/images/dishes/m-cy-3.jpg",
     "m-cy-7": "/images/dishes/m-cy-7.jpg",
     "m-cy-8": "/images/dishes/m-cy-8.jpg",
     "m-st-1": "/images/dishes/m-st-1.jpg",

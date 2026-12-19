@@ -2,6 +2,7 @@
 // and every page that lists restaurants. Also holds the campus data (spots, gate times).
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { apiGet } from "../api/client.js";
+import { askWhileStarting } from "../lib/whileStarting.js";
 import { isNearCampus } from "../lib/geo.js";
 
 const STORAGE_KEY = "squadsync_location"; // remembered across visits
@@ -37,16 +38,14 @@ export function LocationProvider({ children }) {
     setPickerTarget(null);
   }, []);
 
+  // While the backend is still starting, ask again every 2 s for up to 30 s before showing the error
+  // (lib/whileStarting.js). Returns stop(), used by the effect below.
   const reloadCampus = useCallback(() => {
     setCampusError("");
-    apiGet("/api/campus")
-      .then(setCampus)
-      .catch((err) => setCampusError(err.message));
+    return askWhileStarting(() => apiGet("/api/campus"), setCampus, (err) => setCampusError(err.message));
   }, []);
 
-  useEffect(() => {
-    reloadCampus();
-  }, [reloadCampus]);
+  useEffect(() => reloadCampus(), [reloadCampus]);
 
   function setLocation(next) {
     setSavedLocation(next);

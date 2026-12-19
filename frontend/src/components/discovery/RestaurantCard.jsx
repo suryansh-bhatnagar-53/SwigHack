@@ -12,9 +12,10 @@ import DeadlineBadge from "./DeadlineBadge.jsx";
 import { StarIcon } from "./RatingBadge.jsx";
 import { ClockIcon } from "../ui/Icons.jsx";
 
-export default function RestaurantCard({ restaurant: r, className = "" }) {
+// photo: the list's pick (lib/photos.js restaurantPhotosInOrder, so neighbours differ); else worked out here.
+export default function RestaurantCard({ restaurant: r, photo, className = "" }) {
   const categories = useCategories();
-  const dishPhoto = restaurantPhoto(r, categories);
+  const dishPhoto = photo !== undefined ? photo : restaurantPhoto(r, categories);
   const outletPhoto = placePhotos(r)[0]?.src;
   const faded = !r.is_open || r.badge === "late";
 

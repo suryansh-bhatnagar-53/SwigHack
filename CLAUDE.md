@@ -58,19 +58,35 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   from Wikimedia Commons, every file credited in `IMAGE_CREDITS.md` (+ `public/images/credits.json`), shown
   with the line "Illustrative photos". Mock restaurants/dishes (ids `r-…` / `m-…`): the hand-matched files in
   `lib/mockPhotos.json` (place photos are mock only). Every other dish (changed 18 Dec: no emoji by default):
-  the photo of its food TYPE read from its name, then its section (`photos.js` FOOD_WORDS: "… Biryani" → our
-  biryani photo), else the restaurant's category photo; the emoji only if nothing matches. Swiggy restaurants:
-  their food category's photo (`category_id`). The menu says "Dish photos are illustrative … not this
-  restaurant's dishes". Never download or show Swiggy's images, logo, icons or colours.
-- **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets); `md` 768px+
+  the photo of its food TYPE read from its name, then its section (`photoPick.js` FOOD_WORDS: "… Biryani" → our
+  biryani photo), else the restaurant's category photo. Swiggy restaurants: their food category's photo
+  (`category_id`). The menu says "Dish photos are illustrative … not this restaurant's dishes". Never download
+  or show Swiggy's images, logo, icons or colours.
+  **Veg rule (19 Dec):** veg food never shows meat. Every photo in `credits.json` has `shows_meat` (checked by
+  eye; unclear = meat); each category in `categories.json` lists `photos: [{src, veg}]`, each place photo in
+  `mockPhotos.json` has `veg`. A veg dish, a pure-veg place or a veg-only cuisine (`categories.VEG_ONLY_CUISINES`:
+  Jain, Satvik…; `RestaurantCard.veg_photos_only`) gets only veg photos. **Fallback order (19 Dec, team's
+  request):** the food's own allowed photo (hand-matched, its type; a dish whose name has a type never gets
+  another food's photo) → the restaurant's place photo with no meat in it → `NEUTRAL_PHOTO` (a veg thali) → the
+  emoji only if a file fails to load. Tiles with VEG on (changed 19 Dec): meat-only categories (`meat_only` in
+  `categories.json`: Seafood) are HIDDEN (`categoryTiles`; their category page shows a note, no photo); every other
+  category has a veg photo (tested), so no tile needs `NEUTRAL_PHOTO`.
+  Neighbouring restaurant cards avoid repeating a photo (`photosInOrder`, last 4 cards); dishes always get their
+  type's first allowed photo. The rules live in `lib/photoPick.js` (no imports) so `tests/test_photos.py` runs
+  them with Node, on every mock card, dish and tile.
+- **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets; below `sm` 640px the top
+  bar has two lines, logo + buttons, then the delivery spot's FULL name (wraps if long), changed 19 Dec; TopNav
+  measures the bar into the CSS variable `--topbar-h`, which sticky things under it use: `top-(--topbar-h)`); `md` 768px+
   (left sidebar with « Collapse, remembered in localStorage `squadsync_nav_collapsed`; top bar with
-  "Delivering to" + the deadline picker); `lg` 1024px+ adds the squad/cart sidebar on home and menu pages, ONLY while I'm logged in with a
+  "Delivering to" + the deadline picker); in a squad (lobby or group cart) "Delivering to" shows the SQUAD's
+  spot with a squad chip and opens the squad page (`useDeliveryTarget`, 19 Dec; home/category/menu lists use the
+  same spot); `lg` 1024px+ adds the squad/cart sidebar on home and menu pages, ONLY while I'm logged in with a
   cart/squad that has a restaurant (`useShowCartPanel`; not for a lobby); otherwise the content takes the full width
   (changed 18 Dec). Squad/order news: the bell in the top bar + a red count on "Squad" (`NotificationsContext`:
   built from the polled cart, read ids in localStorage `squadsync_seen_notes`). No deadline set → no prompt on
   the page; the top bar's "Need it by…" button sets it.
-  Small print hidden (18 Dec, team's request): the footer and the "Illustrative photos" lines are off via
-  `lib/smallPrint.js` `SHOW_SMALL_PRINT = false`; flip it to true if they're needed (e.g. for the submission). The card grid counts columns from its own width (Tailwind container queries `@lg/@3xl/@6xl`).
+  Small print back on (19 Dec, for the submission): the footer (CC BY-SA credits + "Not an official Swiggy
+  product") and the "Illustrative photos" lines show via `lib/smallPrint.js` `SHOW_SMALL_PRINT = true`. The card grid counts columns from its own width (Tailwind container queries `@lg/@3xl/@6xl`).
   Check 360, 768 and 1440 px wide.
 
 ## Folder map
@@ -146,6 +162,9 @@ backend/
                        test_any_city.py (no snapping, mock follows a far pin, area notes, campus deadlines
                        ignored far away) · test_geo_api.py (TomTom faked: search, reverse, spot pins, no key, errors + rest, caps,
                        cache, no addresses/coords in logs) · test_categories.py (categories API, matching, every category photo exists + credited) ·
+                       test_photos.py (veg rule: shows_meat flags on category + place photos, veg dishes/places/Jain
+                       never get meat, runs lib/photoPick.js with Node (skipped without node): fallback order, every
+                       mock card/dish/tile has a photo, neighbouring cards differ, VEG on hides meat-only tiles) ·
                        test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
@@ -173,15 +192,21 @@ frontend/
                        AuthContext (who's logged in) · CartContext (my cart + liveOrder; polls /api/carts/mine every
                        2.5 s; all cart actions incl. markPaid/markReceived/placeOrder (confirm page only);
                        askBeforeSwitching → "Discard it and join?" dialog; useSquadQuery → &squad=CODE for
-                       home/menu in a squad of 2+; useFollowOrder → my squad got ordered: go to its tracking)
+                       home/menu in a squad of 2+; useFollowOrder → my squad got ordered: go to its tracking;
+                       useDeliveryTarget → the squad's spot while in a squad, else my own location)
     lib/               geo.js (straight-line km + isNearCampus, display decisions only) · format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock) · photos.js (which photo
                        for a restaurant/dish: mock hand-matched, else our photo of the food type, emoji last) · mockPhotos.json ·
+                       photoPick.js (pure, no imports: FOOD_WORDS, the choice + fallback order for cards, dishes and tiles,
+                       veg-only photos, NEUTRAL_PHOTO, no repeats on neighbouring cards) ·
                        route.js (route maths for the map: metres along, point + heading at a progress) ·
                        useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
-                       filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`)
+                       filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`) ·
+                       whileStarting.js (askWhileStarting: the calls made on page load (demo users, campus, saved
+                       login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
-                       TopNav (Delivering to, VEG switch, deadline picker, demo time), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
+                       TopNav (Delivering to: mine, or the squad's spot + squad chip, on its own line below 640px; VEG switch,
+                       deadline picker, demo time; sets --topbar-h), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
     components/ui/     Avatar, BottomSheet (footer, wide), Chip, VegDot (FSSAI marks), LoadState (error box, skeletons),
                        Logo, Icons (our own line icons: nav, clock, gate, cap, alert, pin, chef, scooter, filter…; no emoji in status UI), FoodImage (photo or emoji tile), PhasePlaceholder,
                        DataSourceBadge (Live Swiggy data / Replay / Mock data)
@@ -231,7 +256,8 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
    tracks it, "on the way" bar, history with my share + "Planned in", new cart/lobby while tracking, tests
 7. Responsive polish + demo seed/reset script. Phase 7 list (agreed 18 Dec; don't build before Phase 7):
    - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
-   - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
+   - ✅ frontend retries the demo-users call while the backend is starting (it takes ~10 s): built 19 Dec,
+     every 2 s for up to 30 s, also for the campus data and the saved-login check (`lib/whileStarting.js`)
    - replace the browser's native confirm boxes with our own dialog
    - ✅ one-command reset script + a seeded demo scenario (`scripts/reset_demo.py`, built 18 Dec, waiting
      for the team's check) + squad delivery spot (host changes it; "Use Main Gate" hint)

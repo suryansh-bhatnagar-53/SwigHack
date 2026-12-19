@@ -29,6 +29,12 @@ body {
   @apply bg-stone-50 text-stone-800 antialiased;
 }
 
+/* The top bar's height. TopNav sets the real value in px as soon as it is on screen (on phones it is
+   two lines, and a long spot name can wrap); things that stick under the bar use top-(--topbar-h). */
+:root {
+  --topbar-h: 4rem;
+}
+
 /* Space for the iPhone home bar under the mobile bottom nav */
 .pb-safe {
   padding-bottom: env(safe-area-inset-bottom);

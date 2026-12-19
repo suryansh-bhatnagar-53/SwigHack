@@ -37,6 +37,16 @@ def matches(category: Category, restaurant: Restaurant) -> bool:
     return any(c.lower() in cuisines for c in category.cuisines) or any(k in name for k in category.keywords)
 
 
+# Cuisines that only ever mean vegetarian food. Swiggy sometimes leaves "veg" unset for such places, and
+# a meat photo on a Jain restaurant would be a real offence, so photos treat them as pure veg.
+VEG_ONLY_CUISINES = {"jain", "pure veg", "vegetarian", "vegan", "satvik", "sattvik"}
+
+
+def veg_photos_only(restaurant: Restaurant) -> bool:
+    """True = this place may only show veg photos (pure veg, or a veg-only cuisine)."""
+    return restaurant.pure_veg or any(c.strip().lower() in VEG_ONLY_CUISINES for c in restaurant.cuisines)
+
+
 def first_match(restaurant: Restaurant) -> Optional[str]:
     """The restaurant's main category id (its photo stands in for a Swiggy restaurant's)."""
     # Name keywords first ("Biryani Bandits" -> biryani, not its "Hyderabadi" cuisine), then cuisines.

@@ -10,6 +10,7 @@ import AreaNote from "../components/discovery/AreaNote.jsx";
 import FoodImage from "../components/ui/FoodImage.jsx";
 import { useNeedBy } from "../context/NeedByContext.jsx";
 import { useCategories } from "../lib/useCategories.js";
+import { categoryPhoto } from "../lib/photos.js";
 import { useVegOnly } from "../lib/useVegOnly.js";
 import { useRestaurantList } from "./HomePage.jsx";
 
@@ -25,6 +26,8 @@ export default function CategoryPage() {
     () => countBadges((data?.restaurants ?? []).filter((r) => !vegOnly || r.pure_veg)),
     [data, vegOnly],
   );
+  // Seafood with VEG on: its tile is hidden on the home page, so here no fish photo either; say why.
+  const meatOnlyWithVeg = vegOnly && category?.meat_only;
 
   return (
     <div>
@@ -32,9 +35,9 @@ export default function CategoryPage() {
         ← Home
       </Link>
       <div className="mt-3 flex items-center gap-4">
-        {category && (
+        {category && !meatOnlyWithVeg && (
           <FoodImage
-            src={category.image}
+            src={categoryPhoto(category, vegOnly)}
             emoji="🍽️"
             alt={category.name}
             seed={category.id}
@@ -50,6 +53,11 @@ export default function CategoryPage() {
       </div>
 
       <div className="mt-5">
+        {meatOnlyWithVeg && (
+          <p className="mb-3 rounded-xl bg-green-50 px-3 py-2 text-sm text-green-800">
+            VEG is on and {category.name} is never veg, so only pure-veg places are listed here.
+          </p>
+        )}
         <AreaNote note={data?.area_note} />
         <DeadlineBar
           deadline={data?.deadline}
