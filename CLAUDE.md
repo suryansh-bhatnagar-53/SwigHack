@@ -361,7 +361,9 @@ cart, bill split, Phase 6.5.
   - Mock restaurants only (Swiggy's ETA is Swiggy's own). Same key, cache (5 min, both ends rounded to ~100 m =
     one call per restaurant + pin per 5 min), daily caps (Routing ≤ 666/day) and 60 s rest as Step 2; an
     HTTP 400 (e.g. no route) doesn't rest TomTom. Per page: the 20 nearest restaurants at most, in parallel,
-    and the page waits ≤ 3 s in total; whatever isn't back (or failed) → "Estimate (no live traffic)".
+    and the page waits ≤ 3 s in total; whatever isn't back (or failed) → "Estimate (no live traffic)". Paced by
+    `tomtom.py` (4 at once, then 2/s), so a fresh page gets ~8–10 live; the rest finish in the background and
+    come from the cache on the next refresh (real-key check, 19 Dec: 8 of 15 live, then 15 of 15).
   - Every card that races a deadline comes from `cards.make_cards`/`make_card` (pages, cart view, planner,
     "Use this", ordering), so the badge, the deadline and the delivery sim use the same traffic-aware eta_high;
     the order freezes it. `to_card` stays pure (traffic passed in).
@@ -412,8 +414,14 @@ cart, bill split, Phase 6.5.
     daily caps = `TOMTOM_DAILY_CAP` (all APIs) AND per API its free MONTHLY amount / 30 (TomTom's free tier is
     monthly per API: Search 2,500 → ~83/day; Reverse + Routing 20,000 → 666/day), counted in
     `backend/.tomtom_usage.json` (git-ignored); any error (timeout 3 s, network, HTTP 403 = bad key/over quota,
-    429 = too fast) → 60 s rest. Fallbacks: "Address search unavailable: …" and "Pinned location (lat, lng)".
+    429 = too fast or free quota used up) → 60 s rest, or TomTom's `Retry-After` when it sends one (1 s for
+    "too fast"). Fallbacks: "Address search unavailable: …" and "Pinned location (lat, lng)".
     Real time for cache/day, like the Swiggy token code.
+  - Pacing (19 Dec, `tomtom.wait_for_slot`, inside the real `fetch_json`, all APIs together): 4 requests at once
+    (`BURST`), then 2 per second (`PER_SECOND`). TomTom's docs say 5 per second per API, but measured with our
+    key: 4 at once pass, a steady 4/s gets 429 "TooManyRequests" + `Retry-After: 1`, 2/s passes. Before this, a
+    page's 8 parallel traffic lookups got 429s and the 60 s rest turned live traffic and road routes off for a
+    minute. Tests replace `fetch_json`, so only the pacing tests in `tests/test_traffic.py` wait.
   - Privacy: addresses and coordinates are never logged (`HideQueryStrings` strips query strings from the
     uvicorn access log; TomTom log lines name only the API and the error) and never go into live fixtures.
 - Phase 6.5 rules (decided 18 Dec; tests in `tests/test_mcp_client.py` + `tests/test_swiggy_provider.py`):
