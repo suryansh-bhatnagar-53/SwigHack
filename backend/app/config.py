@@ -123,3 +123,33 @@ TOMTOM_DAILY_CAP = int(_number("TOMTOM_DAILY_CAP", "2000", 0, 100000))
 # --- Demo helpers --------------------------------------------------------------
 DEMO_CLOCK = _text("DEMO_CLOCK", "")        # e.g. "21:05" = pretend the server started at 9:05 PM
 DEMO_SPEED = int(_text("DEMO_SPEED", "60"))  # delivery simulation speed (60 = 1 minute per second)
+
+# --- Hosting: Docker image / Render (README "Deploy to Render") ------------------
+# The built React app (frontend/dist) for FastAPI to serve at the same address as the API.
+# Empty = don't serve it (local development uses Vite on :5173). The Dockerfile sets it.
+# Like DB_FILE, a relative path is relative to backend/ (e.g. ..\frontend\dist).
+_frontend_dist = _text("FRONTEND_DIST", "")
+FRONTEND_DIST = str(BACKEND_DIR / _frontend_dist) if _frontend_dist and not Path(_frontend_dist).is_absolute() else _frontend_dist
+# Passcode for the WHOLE site: every page and every /api call except /api/health (Render's health
+# check). Empty = no passcode (local development). Competition rules forbid showing the prototype
+# publicly, so on Render it is required (see check_render_safety below).
+SITE_PASSCODE = _text("SITE_PASSCODE", "")
+# Signs the "passcode entered" cookie. Empty = a new random secret on each start, so everyone types
+# the passcode again after a restart. render.yaml lets Render generate a lasting one.
+SITE_SECRET = _text("SITE_SECRET", "")
+# Render sets RENDER=true in every service it runs.
+ON_RENDER = "RENDER" in os.environ
+
+
+def check_render_safety(on_render: bool, data_mode: str, site_passcode: str) -> None:
+    """On Render: fictional mock data only (the image has no Swiggy login or recordings, and nothing
+    from Swiggy may be shown publicly), and never without a passcode. Stops the server otherwise."""
+    if not on_render:
+        return
+    if data_mode != "mock":
+        raise ValueError(f"DATA_MODE={data_mode} is not allowed on Render: only DATA_MODE=mock. Check the service's environment.")
+    if not site_passcode:
+        raise ValueError("SITE_PASSCODE is empty: on Render the site must have a passcode. Set it in the service's environment.")
+
+
+check_render_safety(ON_RENDER, DATA_MODE, SITE_PASSCODE)

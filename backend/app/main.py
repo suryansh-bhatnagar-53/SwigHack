@@ -2,16 +2,19 @@
 
 Run (from backend/):   .venv\\Scripts\\python -m uvicorn app.main:app --reload --port 8000
 API docs:              http://127.0.0.1:8000/docs
+Docker / Render:       scripts/render_start.py runs this app and also serves the built React app
+                       (app/frontend.py) behind the site passcode (app/site_gate.py).
 """
 import logging
 from contextlib import asynccontextmanager
 
 from fastapi import Depends, FastAPI, Request
+from fastapi.exception_handlers import http_exception_handler
 from fastapi.responses import JSONResponse, RedirectResponse
-
 from sqlmodel import Session
+from starlette.exceptions import HTTPException as StarletteHTTPException
 
-from . import config
+from . import config, frontend, site_gate
 from .db import create_db_and_tables, engine
 from .providers import get_provider
 from .providers.base import DataProvider
@@ -36,6 +39,7 @@ logging.getLogger("uvicorn.access").addFilter(HideQueryStrings())
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
+    frontend.check_build()  # Docker/Render: the built React app must be there
     create_db_and_tables()  # runs once when the server starts
     if demo_logins_allowed():  # the 3 demo users for the login page's demo buttons
         with Session(engine) as session:
@@ -49,6 +53,10 @@ app = FastAPI(
     description="Group food ordering for hostellers, within gate times and budgets. Prototype: mock data or read-only Swiggy data, no real orders or payments.",
     lifespan=lifespan,
 )
+
+# Site passcode (Render): checked before every request; does nothing when SITE_PASSCODE is empty.
+app.middleware("http")(site_gate.gate)
+app.include_router(site_gate.router)
 
 # One router file per area. Each teammate owns different files, so this list rarely changes.
 app.include_router(auth.router)
@@ -66,9 +74,22 @@ async def not_implemented_handler(request: Request, exc: NotImplementedError):
     return JSONResponse(status_code=501, content={"detail": str(exc)})
 
 
+@app.exception_handler(StarletteHTTPException)
+async def page_or_http_error(request: Request, exc: StarletteHTTPException):
+    """No route matched a GET for a page path (/squad, /assets/x.js) and the built React app is
+    served here (Docker/Render): answer with the app (app/frontend.py). Everything else, and every
+    /api path, keeps FastAPI's normal error answer."""
+    is_page = request.method in ("GET", "HEAD") and not (request.url.path == "/api" or request.url.path.startswith("/api/"))
+    if exc.status_code == 404 and is_page and frontend.enabled():
+        return frontend.page(request.url.path)
+    return await http_exception_handler(request, exc)
+
+
 @app.get("/", include_in_schema=False)
 def root():
-    """Opening the backend address in a browser shows the API docs instead of a 404."""
+    """The React app when it is served from here (Docker/Render); otherwise the API docs, not a 404."""
+    if frontend.enabled():
+        return frontend.page("/")
     return RedirectResponse("/docs")
 
 

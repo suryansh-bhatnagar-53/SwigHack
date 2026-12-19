@@ -83,6 +83,7 @@ def seed(stage: str) -> dict:
     # Imported only now, AFTER the old database file is gone: importing the app opens it.
     from fastapi.testclient import TestClient
 
+    from app import site_gate
     from app.main import app
     from app.services.ai_mediator import get_mediator
     from app.services.campus import find_spot
@@ -93,6 +94,8 @@ def seed(stage: str) -> dict:
         stop("campus.json has no 'main-gate' or 'sai-hostel-boys' spot.")
 
     with TestClient(app) as client:  # "with" runs the app's startup: tables + demo users
+        if site_gate.gate_on():  # SITE_PASSCODE set (Render): our own calls carry the passcode cookie
+            client.cookies.set(site_gate.COOKIE_NAME, site_gate.cookie_value())
         headers = {}
         for key in ("arjun", "riya", "kabir"):
             token = expect(client.post("/api/auth/demo-login", json={"key": key}), f"Demo login for {key}")["token"]

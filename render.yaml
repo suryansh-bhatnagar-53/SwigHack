@@ -1,0 +1,38 @@
+# Render Blueprint: ONE free web service that serves the SquadSync API and the React app.
+# Dashboard: New > Blueprint > this repo, branch deploy/render (README "Deploy to Render").
+# No secret values live in this file: Render asks for the `sync: false` ones when the Blueprint is
+# first created (only then; add or change them later under the service's Environment tab).
+services:
+  - type: web
+    name: squadsync
+    runtime: docker
+    plan: free
+    region: singapore           # closest to India; can't be changed after creation
+    branch: deploy/render
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health  # stays open without the passcode (app/site_gate.py)
+    envVars:
+      # Fictional mock restaurants only. The app refuses to start on Render with live or replay.
+      - key: DATA_MODE
+        value: mock
+      - key: AI_PROVIDER
+        value: gemini
+      - key: GEMINI_API_KEY       # optional: empty = "Plan our order" works "without AI"
+        sync: false
+      - key: TOMTOM_API_KEY       # off on Render: "Pinned location" labels, no live traffic, straight route
+        value: ""
+      - key: ALLOW_REAL_ORDERS    # orders are always simulated; this stays false
+        value: "false"
+      # Every start (deploy, restart, wake-up) begins at 8:20 PM with a fresh demo squad:
+      # 40 min before Arjun's 9:00 PM gate. Empty = real time (IST).
+      - key: DEMO_CLOCK
+        value: "20:20"
+      - key: DEMO_SPEED           # 60 = a 35-minute delivery plays out in 35 seconds
+        value: "60"
+      # The whole site needs this passcode (required on Render). Share it only with the team.
+      - key: SITE_PASSCODE
+        sync: false
+      # Signs the "passcode entered" cookie, so it survives restarts. Render makes a random one.
+      - key: SITE_SECRET
+        generateValue: true

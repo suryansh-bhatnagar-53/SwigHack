@@ -94,6 +94,9 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
 backend/
   app/
     main.py            app, router list, /api/health, 501 handler for unbuilt features
+                       (+ deploy/render: passcode middleware, built React app for "/" and unmatched GETs)
+    site_gate.py       deploy/render: SITE_PASSCODE gate (signed HttpOnly cookie, /site-login page, /api → 403 site_locked)
+    frontend.py        deploy/render: serves frontend/dist when FRONTEND_DIST is set (file, else index.html)
     config.py          ALL settings from backend/.env (with safe defaults)
     db.py              SQLite engine, create tables, get_session()
     models.py          DB tables: User, AuthToken, Cart, CartMember, CartItem, SharedItemMember, Order
@@ -157,6 +160,8 @@ backend/
   scripts/swiggy_login.py · swiggy_addresses.py (ids + labels only) · record_live_fixtures.py (for replay)
   scripts/reset_demo.py   (Phase 7) back up + wipe DB, seed the demo squad through our API (TestClient);
                           --stage lobby|cart, --allow-live; refuses live by default
+  scripts/render_start.py (deploy/render) the Docker image's start: seed the lobby-stage demo squad if the DB is
+                          empty (reset_demo.seed), then uvicorn on 0.0.0.0:$PORT
   tests/               pytest; conftest.py forces mock mode, real clock, EMPTY temp DB per test;
                        fixtures: client, login("riya") → headers, frozen_clock, fake_ai (FakeMediator: no LLM calls).
                        test_any_city.py (no snapping, mock follows a far pin, area notes, campus deadlines
@@ -575,6 +580,13 @@ cart, bill split, Phase 6.5.
     Simulated", call button disabled ("Simulated for prototype"). OSM attribution stays on the map.
   - History: newest first, my share, status, "⏱️ Planned in" (lobby squads). Tracking polls every 2.5 s until delivered.
   - Switching DATA_MODE or changing `models.py`: delete `squadsync.db` (the Order table changed in Phase 6).
+- Hosting for private team testing (branch deploy/render, 19 Dec; README "Deploy to Render"; tests in
+  `tests/test_render_deploy.py`): ONE free Render web service from `render.yaml` (Docker: root `Dockerfile`, Node
+  builds the app, Python serves it + the API; `.dockerignore` keeps out .env, tokens, live_fixtures, *.db,
+  node_modules). On Render (`RENDER` env var present) `config.check_render_safety` refuses DATA_MODE live/replay and
+  an empty SITE_PASSCODE, and `mcp_client._post` refuses every Swiggy connection. Every page and /api call needs the
+  passcode except `/api/health` (Render's health check). The free tier has no lasting disk, so every start seeds the
+  demo squad again (`render_start.py`); DEMO_CLOCK=20:20 there.
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

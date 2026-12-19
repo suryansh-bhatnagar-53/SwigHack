@@ -44,6 +44,11 @@ async function request(method, path, body) {
   const data = await response.json().catch(() => null);
   if (!response.ok) {
     const detail = data?.detail;
+    // The hosted test site's passcode is missing or changed (backend app/site_gate.py):
+    // open the passcode page, which brings us back here afterwards.
+    if (detail?.code === "site_locked") {
+      window.location.assign(`/site-login?next=${encodeURIComponent(window.location.pathname)}`);
+    }
     // Our token is no longer valid (e.g. someone deleted squadsync.db): forget it, everywhere.
     if (response.status === 401 && token) {
       setToken(null);
