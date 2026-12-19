@@ -22,7 +22,7 @@ import BudgetNote from "../components/cart/BudgetNote.jsx";
 import EtaBreakdown from "../components/discovery/EtaBreakdown.jsx";
 import { ErrorBox, SkeletonCards } from "../components/ui/LoadState.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
-import { useCart, useSquadQuery } from "../context/CartContext.jsx";
+import { useCart, useDeliveryTarget, useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { formatKm, formatRupees } from "../lib/format.js";
@@ -35,7 +35,8 @@ const sectionId = (name) => `section-${name.toLowerCase().replace(/[^a-z0-9]+/g,
 
 export default function RestaurantPage() {
   const { id } = useParams();
-  const { location, campusError, reloadCampus } = useDeliveryLocation();
+  const { campusError, reloadCampus } = useDeliveryLocation();
+  const { location } = useDeliveryTarget(); // in a squad: the squad's spot, like the top bar says
   const { needBy } = useNeedBy();
   const [detail, setDetail] = useState(null);
   const [error, setError] = useState("");

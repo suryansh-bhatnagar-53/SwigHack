@@ -1,10 +1,16 @@
 # Image credits
 
-Photos are shown for the **mock data only** (our fictional restaurants and dishes), from Wikimedia Commons,
-and the app labels them "Illustrative photos". `place:` photos show real (unnamed) restaurant interiors and
-kitchens, used only to illustrate our fictional restaurants. Each file is public domain / CC0 / CC BY / CC BY-SA;
-author and licence below. Files were picked by hand (a photo is used only where it shows that kind of dish);
-dishes without a matching photo keep their emoji. Live / replayed Swiggy restaurants never get photos.
+All photos are our own picks from Wikimedia Commons, and the app labels them "Illustrative photos".
+Mock (fictional) restaurants and dishes use the hand-matched files below. `place:` photos show real
+(unnamed) restaurant interiors and kitchens, used only to illustrate our fictional restaurants. Swiggy
+restaurants and dishes (live / replay) get the photo of their FOOD TYPE from these same files (the
+categories in `backend/app/data/categories.json`), never Swiggy's own images. Each file is public domain /
+CC0 / CC BY / CC BY-SA; author and licence below.
+
+Veg rule (19 Dec): `shows_meat` in `frontend/public/images/credits.json` says whether a photo shows meat,
+fish or egg (checked by eye; unclear photos count as meat). Veg dishes and pure-veg / Jain-type
+restaurants only ever get photos with `shows_meat: false`; if there is none for that food, the app shows
+the emoji instead. `backend/tests/test_photos.py` checks this.
 
 | Used for | Author | Licence | Source |
 |---|---|---|---|
@@ -20,7 +26,6 @@ dishes without a matching photo keep their emoji. Live / replayed Swiggy restaur
 | restaurant:r-momo-lab | Kushal Goyal | CC BY-SA 3.0 | [Momo nepal.jpg](https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg) |
 | place:r-momo-lab-1 | KQuhen | CC BY-SA 4.0 | [Khuushuur Ulaanbaatar restaurant.jpg](https://commons.wikimedia.org/wiki/File:Khuushuur_Ulaanbaatar_restaurant.jpg) |
 | place:r-momo-lab-2 | 湖の国の王子 | CC BY-SA 3.0 | [Standard-Kitchen.jpg](https://commons.wikimedia.org/wiki/File:Standard-Kitchen.jpg) |
-| restaurant:r-midnight-maggi | Peachyeung316 | CC BY-SA 4.0 | [Homemade Chow mein with shrimps and meat with a choy and Choung.jpg](https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg) |
 | place:r-midnight-maggi-1 | Anandha abirami Govindan | CC BY 3.0 | [Restaurant image.jpg](https://commons.wikimedia.org/wiki/File:Restaurant_image.jpg) |
 | restaurant:r-crust-and-crumbs | Bex Walton from London, England | CC BY 2.0 | [Neapolitan pizza at Trappica (48701940197).jpg](https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg) |
 | place:r-crust-and-crumbs-1 | Vyacheslav Argenberg | CC BY 4.0 | [Pondicherry, Cafe, India.jpg](https://commons.wikimedia.org/wiki/File:Pondicherry,_Cafe,_India.jpg) |

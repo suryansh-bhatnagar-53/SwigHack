@@ -17,10 +17,11 @@ import PickOwnBanner from "../components/lobby/PickOwnBanner.jsx";
 import AreaNote from "../components/discovery/AreaNote.jsx";
 import FoodImage from "../components/ui/FoodImage.jsx";
 import { ErrorBox } from "../components/ui/LoadState.jsx";
-import { useSquadQuery } from "../context/CartContext.jsx";
+import { squadSpotPage, useDeliveryTarget, useSquadQuery } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { useCategories } from "../lib/useCategories.js";
+import { categoryPhoto, restaurantPhotosInOrder } from "../lib/photos.js";
 import { useTick } from "../lib/useTick.js";
 import { useVegOnly } from "../lib/useVegOnly.js";
 
@@ -30,7 +31,7 @@ import { useVegOnly } from "../lib/useVegOnly.js";
  * Returns { data, error, retry }: data is only the answer to the CURRENT question.
  */
 export function useRestaurantList(extra = "") {
-  const { location } = useDeliveryLocation();
+  const { location } = useDeliveryTarget(); // in a squad: the squad's spot, like the top bar says
   const { needBy } = useNeedBy();
   const { squadQuery, squadKey } = useSquadQuery();
   const [result, setResult] = useState(null); // { query, data }: the last answer and what we asked
@@ -59,6 +60,7 @@ export function useRestaurantList(extra = "") {
 
 export default function HomePage() {
   const { location, setLocation, campusError, reloadCampus, openPicker } = useDeliveryLocation();
+  const { location: target, squad } = useDeliveryTarget(); // where the list is for (the squad's spot in a squad)
   const { openNeedByPicker } = useNeedBy();
   const { data, error, retry } = useRestaurantList();
   const categories = useCategories();
@@ -81,6 +83,7 @@ export default function HomePage() {
         .slice(0, 8),
     [restaurants, vegOnly],
   );
+  const topPhotos = restaurantPhotosInOrder(top, categories); // neighbours in the row look different
 
   if (campusError) return <ErrorBox message={campusError} onRetry={reloadCampus} />;
 
@@ -124,7 +127,7 @@ export default function HomePage() {
             {categories.map((c) => (
               <Link key={c.id} to={`/category/${c.id}`} className="group flex w-28 shrink-0 flex-col items-center md:w-36">
                 <FoodImage
-                  src={c.image}
+                  src={categoryPhoto(c, vegOnly)}
                   emoji="🍽️"
                   alt={c.name}
                   seed={c.id}
@@ -140,7 +143,7 @@ export default function HomePage() {
         {top.length > 0 && (
           <Carousel title={data.deadline ? "Top picks that make your deadline" : "Top restaurants near you"}>
             {top.map((r) => (
-              <RestaurantCard key={r.id} restaurant={r} className="w-[280px] shrink-0 md:w-[320px]" />
+              <RestaurantCard key={r.id} restaurant={r} photo={topPhotos.get(r.id)} className="w-[280px] shrink-0 md:w-[320px]" />
             ))}
           </Carousel>
         )}
@@ -155,10 +158,16 @@ export default function HomePage() {
             setShowLate={setShowLate}
             onChangeDeadline={openNeedByPicker}
             emptyState={
-              <EmptyState emoji="🗺️" title={`No restaurants deliver to ${location?.label} yet`}>
-                <button onClick={openPicker} className="font-semibold text-brand-600 hover:underline">
-                  Try another spot
-                </button>
+              <EmptyState emoji="🗺️" title={`No restaurants deliver to ${target?.label} yet`}>
+                {squad ? (
+                  <Link to={squadSpotPage(squad)} className="font-semibold text-brand-600 hover:underline">
+                    See the squad's delivery spot
+                  </Link>
+                ) : (
+                  <button onClick={openPicker} className="font-semibold text-brand-600 hover:underline">
+                    Try another spot
+                  </button>
+                )}
               </EmptyState>
             }
           />

@@ -10,6 +10,7 @@ import AreaNote from "../components/discovery/AreaNote.jsx";
 import FoodImage from "../components/ui/FoodImage.jsx";
 import { useNeedBy } from "../context/NeedByContext.jsx";
 import { useCategories } from "../lib/useCategories.js";
+import { categoryPhoto } from "../lib/photos.js";
 import { useVegOnly } from "../lib/useVegOnly.js";
 import { useRestaurantList } from "./HomePage.jsx";
 
@@ -34,7 +35,7 @@ export default function CategoryPage() {
       <div className="mt-3 flex items-center gap-4">
         {category && (
           <FoodImage
-            src={category.image}
+            src={categoryPhoto(category, vegOnly)}
             emoji="🍽️"
             alt={category.name}
             seed={category.id}

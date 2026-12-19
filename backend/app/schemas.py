@@ -122,6 +122,14 @@ class RestaurantCard(Restaurant):
     badge: Optional[str] = None  # "ok" | "tight" | "late"; None when no deadline is set
     badge_label: Optional[str] = None  # "Arrives by 8:45 PM · 15 min spare"
     category_id: Optional[str] = None  # its main food category (services/categories.py), for photos
+    # True = show only veg photos for this place: pure veg, or a veg-only cuisine like "Jain" that Swiggy
+    # didn't mark veg (categories.veg_photos_only). Photos only; the "Pure Veg" filter still uses pure_veg.
+    veg_photos_only: bool = False
+
+
+class CategoryPhoto(BaseModel):
+    src: str  # one of our mock dish photos, e.g. "/images/dishes/m-bz-3.jpg"
+    veg: bool  # True = no meat, fish or egg in the photo (= shows_meat false in credits.json)
 
 
 class Category(BaseModel):
@@ -130,7 +138,10 @@ class Category(BaseModel):
     id: str
     name: str
     tagline: str
-    image: str  # one of our mock dish photos, e.g. "/images/dishes/m-cc-1.jpg"
+    image: str  # the tile photo (= photos[0]), e.g. "/images/dishes/m-cc-1.jpg"
+    # Every photo that may stand for this food type, one per source file. Swiggy restaurants and dishes
+    # get one of these; veg food only the veg ones (lib/photoPick.js).
+    photos: list[CategoryPhoto]
     cuisines: list[str]  # a restaurant with any of these cuisines belongs here
     keywords: list[str]  # ... or with any of these words in its name (lower case)
 

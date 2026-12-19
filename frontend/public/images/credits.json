@@ -4,28 +4,32 @@
     "page": "https://commons.wikimedia.org/wiki/File:Triangle_paratha_(cropped).JPG",
     "author": "Nithyasrm",
     "licence": "CC BY-SA 4.0",
-    "file": "Triangle paratha (cropped).JPG"
+    "file": "Triangle paratha (cropped).JPG",
+    "shows_meat": false
   },
   "place:r-tawa-tales-1": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Indiandhaba-interior.jpg",
     "author": "Barun",
     "licence": "CC BY-SA 3.0",
-    "file": "Indiandhaba-interior.jpg"
+    "file": "Indiandhaba-interior.jpg",
+    "shows_meat": false
   },
   "place:r-tawa-tales-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Mise_en_place_for_hot_station.jpg",
     "author": "Charles Haynes",
     "licence": "CC BY-SA 2.0",
-    "file": "Mise en place for hot station.jpg"
+    "file": "Mise en place for hot station.jpg",
+    "shows_meat": false
   },
   "restaurant:r-butter-and-bones": {
     "article": "Tandoori chicken",
     "page": "https://commons.wikimedia.org/wiki/File:Chickentandoori.jpg",
     "author": "kspoddar",
     "licence": "CC BY-SA 2.0",
-    "file": "Chickentandoori.jpg"
+    "file": "Chickentandoori.jpg",
+    "shows_meat": true
   },
   "place:r-butter-and-bones-1": {
     "article": null,
@@ -46,28 +50,32 @@
     "page": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
     "author": "Yakshitha",
     "licence": "CC BY-SA 4.0",
-    "file": "Masala Dosa 2023.jpg"
+    "file": "Masala Dosa 2023.jpg",
+    "shows_meat": false
   },
   "place:r-dosa-dynamics-1": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Chennai_(8748083866).jpg",
     "author": "Aleksandr Zykov from Russia",
     "licence": "CC BY-SA 2.0",
-    "file": "Chennai (8748083866).jpg"
+    "file": "Chennai (8748083866).jpg",
+    "shows_meat": false
   },
   "place:r-dosa-dynamics-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:N%C3%A1%C5%99ad%C3%AD_a_n%C3%A1dob%C3%AD_pro_velkokapacitn%C3%AD_kuchyn%C4%9B.jpg",
     "author": "Pohled 111",
     "licence": "CC BY-SA 4.0",
-    "file": "Nářadí a nádobí pro velkokapacitní kuchyně.jpg"
+    "file": "Nářadí a nádobí pro velkokapacitní kuchyně.jpg",
+    "shows_meat": false
   },
   "restaurant:r-momo-lab": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "place:r-momo-lab-1": {
     "article": null,
@@ -83,26 +91,21 @@
     "licence": "CC BY-SA 3.0",
     "file": "Standard-Kitchen.jpg"
   },
-  "restaurant:r-midnight-maggi": {
-    "article": "Chow mein",
-    "page": "https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg",
-    "author": "Peachyeung316",
-    "licence": "CC BY-SA 4.0",
-    "file": "Homemade Chow mein with shrimps and meat with a choy and Choung.jpg"
-  },
   "place:r-midnight-maggi-1": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Restaurant_image.jpg",
     "author": "Anandha abirami Govindan",
     "licence": "CC BY 3.0",
-    "file": "Restaurant image.jpg"
+    "file": "Restaurant image.jpg",
+    "shows_meat": false
   },
   "restaurant:r-crust-and-crumbs": {
     "article": "Pizza Margherita",
     "page": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
     "author": "Bex Walton from London, England",
     "licence": "CC BY 2.0",
-    "file": "Neapolitan pizza at Trappica (48701940197).jpg"
+    "file": "Neapolitan pizza at Trappica (48701940197).jpg",
+    "shows_meat": false
   },
   "place:r-crust-and-crumbs-1": {
     "article": null,
@@ -123,7 +126,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Hyderabadi_Chicken_Biryani.jpg",
     "author": "Garrett Ziegler from New York, United States",
     "licence": "CC BY 2.0",
-    "file": "Hyderabadi Chicken Biryani.jpg"
+    "file": "Hyderabadi Chicken Biryani.jpg",
+    "shows_meat": true
   },
   "place:r-biryani-bandits-1": {
     "article": null,
@@ -137,7 +141,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "place:r-kathi-kahani-1": {
     "article": null,
@@ -151,671 +156,767 @@
     "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
     "author": "GracinhaMarco Abundo",
     "licence": "CC BY 2.0",
-    "file": "Vegetarian Curry.jpeg"
+    "file": "Vegetarian Curry.jpeg",
+    "shows_meat": false
   },
   "restaurant:r-thick-and-frosty": {
     "article": "Sundae",
     "page": "https://commons.wikimedia.org/wiki/File:StrawberrySundae.jpg",
     "author": "USDA photo by: Ken Hammond",
     "licence": "Public domain",
-    "file": "StrawberrySundae.jpg"
+    "file": "StrawberrySundae.jpg",
+    "shows_meat": false
   },
   "restaurant:r-burger-bureau": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "restaurant:r-chaat-chowk": {
     "article": "Chaat",
     "page": "https://commons.wikimedia.org/wiki/File:Dahi_puri,_Doi_phuchka.jpg",
     "author": "Rupamdas75",
     "licence": "CC BY-SA 4.0",
-    "file": "Dahi puri, Doi phuchka.jpg"
+    "file": "Dahi puri, Doi phuchka.jpg",
+    "shows_meat": false
   },
   "restaurant:r-coastal-curry": {
     "article": "Fish curry",
     "page": "https://commons.wikimedia.org/wiki/File:Ilish_fish_curry_in_Bangladesh_.jpg",
     "author": "Ferdous",
     "licence": "CC BY-SA 4.0",
-    "file": "Ilish fish curry in Bangladesh .jpg"
+    "file": "Ilish fish curry in Bangladesh .jpg",
+    "shows_meat": true
   },
   "restaurant:r-sweet-tooth": {
     "article": "Gulab jamun",
     "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
     "author": "Sapra5379",
     "licence": "CC BY-SA 4.0",
-    "file": "Gulab-jamun-wallpaper-1.jpg"
+    "file": "Gulab-jamun-wallpaper-1.jpg",
+    "shows_meat": false
   },
   "restaurant:r-early-bird": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Poha_and_Chai.jpg",
     "author": "Dhaval Surana",
     "licence": "CC BY-SA 4.0",
-    "file": "Poha and Chai.jpg"
+    "file": "Poha and Chai.jpg",
+    "shows_meat": false
   },
   "dish:m-mm-4": {
     "article": "Masala chai",
     "page": "https://commons.wikimedia.org/wiki/File:Chai_In_Sakora.jpg",
     "author": "Dadhichbittu007",
     "licence": "CC BY-SA 4.0",
-    "file": "Chai In Sakora.jpg"
+    "file": "Chai In Sakora.jpg",
+    "shows_meat": false
   },
   "dish:m-mm-5": {
     "article": "Chow mein",
     "page": "https://commons.wikimedia.org/wiki/File:Homemade_Chow_mein_with_shrimps_and_meat_with_a_choy_and_Choung.jpg",
     "author": "Peachyeung316",
     "licence": "CC BY-SA 4.0",
-    "file": "Homemade Chow mein with shrimps and meat with a choy and Choung.jpg"
+    "file": "Homemade Chow mein with shrimps and meat with a choy and Choung.jpg",
+    "shows_meat": true
   },
   "dish:m-mm-8": {
     "article": "Lava cake",
     "page": "https://commons.wikimedia.org/wiki/File:Chocolate_Fondant.jpg",
     "author": "FotoosVanRobin from Netherlands",
     "licence": "CC BY-SA 2.0",
-    "file": "Chocolate Fondant.jpg"
+    "file": "Chocolate Fondant.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-1": {
     "article": "Butter chicken",
     "page": "https://commons.wikimedia.org/wiki/File:Butter_Chicken_%26_Butter_Naan_-_Home_-_Chandigarh_-_India_-_0006.jpg",
     "author": "Yuvraj Singh 97",
     "licence": "CC BY-SA 4.0",
-    "file": "Butter Chicken & Butter Naan - Home - Chandigarh - India - 0006.jpg"
+    "file": "Butter Chicken & Butter Naan - Home - Chandigarh - India - 0006.jpg",
+    "shows_meat": true
   },
   "dish:m-bb-2": {
     "article": "Paneer tikka",
     "page": "https://commons.wikimedia.org/wiki/File:Paneer_tikka.jpg",
     "author": "Meghana Mohanty",
     "licence": "CC BY-SA 4.0",
-    "file": "Paneer tikka.jpg"
+    "file": "Paneer tikka.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-3": {
     "article": "Dal makhani",
     "page": "https://commons.wikimedia.org/wiki/File:Punjabi_style_Dal_Makhani.jpg",
     "author": "Radhikamprabhu82",
     "licence": "CC BY-SA 4.0",
-    "file": "Punjabi style Dal Makhani.jpg"
+    "file": "Punjabi style Dal Makhani.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-4": {
     "article": "Gulab jamun",
     "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
     "author": "Sapra5379",
     "licence": "CC BY-SA 4.0",
-    "file": "Gulab-jamun-wallpaper-1.jpg"
+    "file": "Gulab-jamun-wallpaper-1.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-5": {
     "article": "Chicken tikka",
     "page": "https://commons.wikimedia.org/wiki/File:Tandoorimumbai.jpg",
     "author": "kspoddar",
     "licence": "CC BY-SA 2.0",
-    "file": "Tandoorimumbai.jpg"
+    "file": "Tandoorimumbai.jpg",
+    "shows_meat": true
   },
   "dish:m-bb-7": {
     "article": "Naan",
     "page": "https://commons.wikimedia.org/wiki/File:Annapurna_Naan.jpg",
     "author": "snowpea&amp;bokchoi",
     "licence": "CC BY 2.0",
-    "file": "Annapurna Naan.jpg"
+    "file": "Annapurna Naan.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-8": {
     "article": "Lassi",
     "page": "https://commons.wikimedia.org/wiki/File:Salt_lassi.jpg",
     "author": "Raksanand",
     "licence": "CC BY-SA 4.0",
-    "file": "Salt lassi.jpg"
+    "file": "Salt lassi.jpg",
+    "shows_meat": false
   },
   "dish:m-bb-9": {
     "article": "Biryani",
     "page": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
     "author": "Mahi Tatavarty",
     "licence": "CC BY-SA 4.0",
-    "file": "\"Hyderabadi Dum Biryani\".jpg"
+    "file": "\"Hyderabadi Dum Biryani\".jpg",
+    "shows_meat": true
   },
   "dish:m-dd-1": {
     "article": "Masala dosa",
     "page": "https://commons.wikimedia.org/wiki/File:Masala_Dosa_2023.jpg",
     "author": "Yakshitha",
     "licence": "CC BY-SA 4.0",
-    "file": "Masala Dosa 2023.jpg"
+    "file": "Masala Dosa 2023.jpg",
+    "shows_meat": false
   },
   "dish:m-dd-2": {
     "article": "Idli",
     "page": "https://commons.wikimedia.org/wiki/File:Idli_Sambar.JPG",
     "author": "Soumya dey at English Wikipedia",
     "licence": "CC BY-SA 3.0",
-    "file": "Idli Sambar.JPG"
+    "file": "Idli Sambar.JPG",
+    "shows_meat": false
   },
   "dish:m-dd-3": {
     "article": "Medu vada",
     "page": "https://commons.wikimedia.org/wiki/File:Medu_Vada.JPG",
     "author": "Lubnakarim06",
     "licence": "CC BY-SA 4.0",
-    "file": "Medu Vada.JPG"
+    "file": "Medu Vada.JPG",
+    "shows_meat": false
   },
   "dish:m-dd-4": {
     "article": "Dosa (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Dosa_at_Sri_Ganesha_Restauran,_Bangkok_(44570742744).jpg",
     "author": "Vee Satayamas from Bangkok, Thailand",
     "licence": "CC BY 2.0",
-    "file": "Dosa at Sri Ganesha Restauran, Bangkok (44570742744).jpg"
+    "file": "Dosa at Sri Ganesha Restauran, Bangkok (44570742744).jpg",
+    "shows_meat": false
   },
   "dish:m-dd-7": {
     "article": "Indian filter coffee",
     "page": "https://commons.wikimedia.org/wiki/File:Filter_kaapi.JPG",
     "author": "Vallari.a",
     "licence": "CC BY-SA 4.0",
-    "file": "Filter kaapi.JPG"
+    "file": "Filter kaapi.JPG",
+    "shows_meat": false
   },
   "dish:m-dd-8": {
     "article": "Kesari bath",
     "page": "https://commons.wikimedia.org/wiki/File:KEsari_baat.jpg",
     "author": "Xamtra",
     "licence": "CC BY-SA 4.0",
-    "file": "KEsari baat.jpg"
+    "file": "KEsari baat.jpg",
+    "shows_meat": false
   },
   "dish:m-tt-1": {
     "article": "Aloo paratha",
     "page": "https://commons.wikimedia.org/wiki/File:Triangle_paratha_(cropped).JPG",
     "author": "Nithyasrm",
     "licence": "CC BY-SA 4.0",
-    "file": "Triangle paratha (cropped).JPG"
+    "file": "Triangle paratha (cropped).JPG",
+    "shows_meat": false
   },
   "dish:m-tt-2": {
     "article": "Paratha",
     "page": "https://commons.wikimedia.org/wiki/File:Triangle_paratha_(cropped).JPG",
     "author": "Nithyasrm",
     "licence": "CC BY-SA 4.0",
-    "file": "Triangle paratha (cropped).JPG"
+    "file": "Triangle paratha (cropped).JPG",
+    "shows_meat": false
   },
   "dish:m-tt-3": {
     "article": "Gobi paratha",
     "page": "https://commons.wikimedia.org/wiki/File:Triangle_paratha_(cropped).JPG",
     "author": "Nithyasrm",
     "licence": "CC BY-SA 4.0",
-    "file": "Triangle paratha (cropped).JPG"
+    "file": "Triangle paratha (cropped).JPG",
+    "shows_meat": false
   },
   "dish:m-tt-5": {
     "article": "Thali",
     "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
     "author": "GracinhaMarco Abundo",
     "licence": "CC BY 2.0",
-    "file": "Vegetarian Curry.jpeg"
+    "file": "Vegetarian Curry.jpeg",
+    "shows_meat": false
   },
   "dish:m-tt-6": {
     "article": "Chaas",
     "page": "https://commons.wikimedia.org/wiki/File:Mint_lassi.jpg",
     "author": "Nitin",
     "licence": "CC BY-SA 2.0",
-    "file": "Mint lassi.jpg"
+    "file": "Mint lassi.jpg",
+    "shows_meat": false
   },
   "dish:m-tt-7": {
     "article": "Payasam",
     "page": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
     "author": "stu spivack",
     "licence": "CC BY-SA 2.0",
-    "file": "Kheer.jpg"
+    "file": "Kheer.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-1": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-2": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-3": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-4": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-6": {
     "article": "Thukpa",
     "page": "https://commons.wikimedia.org/wiki/File:Thukpa,_Tibetan_noodle_in_Osaka,_Japan.jpg",
     "author": "m-louis from Osaka",
     "licence": "CC BY-SA 2.0",
-    "file": "Thukpa, Tibetan noodle in Osaka, Japan.jpg"
+    "file": "Thukpa, Tibetan noodle in Osaka, Japan.jpg",
+    "shows_meat": true
   },
   "dish:m-ml-7": {
     "article": "Fried rice",
     "page": "https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Fried_rice_with_seafood,_Thai_fried_rice.jpg",
     "author": "Vyacheslav Argenberg",
     "licence": "CC BY 4.0",
-    "file": "Koh Mak, Thailand, Fried rice with seafood, Thai fried rice.jpg"
+    "file": "Koh Mak, Thailand, Fried rice with seafood, Thai fried rice.jpg",
+    "shows_meat": true
   },
   "dish:m-ml-8": {
     "article": "Momo (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Momo_nepal.jpg",
     "author": "Kushal Goyal",
     "licence": "CC BY-SA 3.0",
-    "file": "Momo nepal.jpg"
+    "file": "Momo nepal.jpg",
+    "shows_meat": false
   },
   "dish:m-ml-9": {
     "article": "Iced tea",
     "page": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg",
     "author": "Melissa Doroquez",
     "licence": "CC BY-SA 2.0",
-    "file": "Iced Tea from flickr.jpg"
+    "file": "Iced Tea from flickr.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-1": {
     "article": "Pizza Margherita",
     "page": "https://commons.wikimedia.org/wiki/File:Neapolitan_pizza_at_Trappica_(48701940197).jpg",
     "author": "Bex Walton from London, England",
     "licence": "CC BY 2.0",
-    "file": "Neapolitan pizza at Trappica (48701940197).jpg"
+    "file": "Neapolitan pizza at Trappica (48701940197).jpg",
+    "shows_meat": false
   },
   "dish:m-cc-2": {
     "article": "Pizza",
     "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
     "author": "igorovsyannykov",
     "licence": "CC0",
-    "file": "Pizza-3007395.jpg"
+    "file": "Pizza-3007395.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-3": {
     "article": "Pizza",
     "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
     "author": "igorovsyannykov",
     "licence": "CC0",
-    "file": "Pizza-3007395.jpg"
+    "file": "Pizza-3007395.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-4": {
     "article": "Pizza",
     "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
     "author": "igorovsyannykov",
     "licence": "CC0",
-    "file": "Pizza-3007395.jpg"
+    "file": "Pizza-3007395.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-5": {
     "article": "Garlic bread",
     "page": "https://commons.wikimedia.org/wiki/File:Garlicbread.jpg",
     "author": "Popo le Chien",
     "licence": "CC BY-SA 3.0",
-    "file": "Garlicbread.jpg"
+    "file": "Garlicbread.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-6": {
     "article": "French fries",
     "page": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
     "author": "StockSnap",
     "licence": "CC0",
-    "file": "French Fries.JPG"
+    "file": "French Fries.JPG",
+    "shows_meat": false
   },
   "dish:m-cc-7": {
     "article": "Pizza",
     "page": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg",
     "author": "igorovsyannykov",
     "licence": "CC0",
-    "file": "Pizza-3007395.jpg"
+    "file": "Pizza-3007395.jpg",
+    "shows_meat": false
   },
   "dish:m-cc-8": {
     "article": "Chocolate brownie",
     "page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
     "author": "Ɱ",
     "licence": "CC BY-SA 3.0",
-    "file": "Chocolatebrownie.JPG"
+    "file": "Chocolatebrownie.JPG",
+    "shows_meat": false
   },
   "dish:m-cc-9": {
     "article": "Soft drink",
     "page": "https://commons.wikimedia.org/wiki/File:Tumbler_of_cola_with_ice.jpg",
     "author": "Simon Cousins from High Wycombe, England",
     "licence": "CC BY 2.0",
-    "file": "Tumbler of cola with ice.jpg"
+    "file": "Tumbler of cola with ice.jpg",
+    "shows_meat": false
   },
   "dish:m-bz-1": {
     "article": "Biryani",
     "page": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
     "author": "Mahi Tatavarty",
     "licence": "CC BY-SA 4.0",
-    "file": "\"Hyderabadi Dum Biryani\".jpg"
+    "file": "\"Hyderabadi Dum Biryani\".jpg",
+    "shows_meat": true
   },
   "dish:m-bz-2": {
     "article": "Hyderabadi biryani",
     "page": "https://commons.wikimedia.org/wiki/File:Hyderabadi_Chicken_Biryani.jpg",
     "author": "Garrett Ziegler from New York, United States",
     "licence": "CC BY 2.0",
-    "file": "Hyderabadi Chicken Biryani.jpg"
+    "file": "Hyderabadi Chicken Biryani.jpg",
+    "shows_meat": true
   },
   "dish:m-bz-3": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Vegetable_Biryani_IMG_001.jpg",
     "author": "Phadke09",
     "licence": "CC BY-SA 4.0",
-    "file": "Vegetable Biryani IMG 001.jpg"
+    "file": "Vegetable Biryani IMG 001.jpg",
+    "shows_meat": false
   },
   "dish:m-bz-5": {
     "article": "Chicken 65",
     "page": "https://commons.wikimedia.org/wiki/File:Chicken_65.jpg",
     "author": "Charles Haynes",
     "licence": "CC BY-SA 2.0",
-    "file": "Chicken 65.jpg"
+    "file": "Chicken 65.jpg",
+    "shows_meat": true
   },
   "dish:m-bz-6": {
     "article": "Biryani",
     "page": "https://commons.wikimedia.org/wiki/File:%22Hyderabadi_Dum_Biryani%22.jpg",
     "author": "Mahi Tatavarty",
     "licence": "CC BY-SA 4.0",
-    "file": "\"Hyderabadi Dum Biryani\".jpg"
+    "file": "\"Hyderabadi Dum Biryani\".jpg",
+    "shows_meat": true
   },
   "dish:m-bz-7": {
     "article": "Double ka meetha",
     "page": "https://commons.wikimedia.org/wiki/File:Double_ka_meetha_with_a_big_spoon.jpg",
     "author": "Muzammil",
     "licence": "CC BY-SA 4.0",
-    "file": "Double ka meetha with a big spoon.jpg"
+    "file": "Double ka meetha with a big spoon.jpg",
+    "shows_meat": false
   },
   "dish:m-bz-8": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Masala_soda.jpg",
     "author": "Swathi sri srinivasa raghavan",
     "licence": "CC0",
-    "file": "Masala soda.jpg"
+    "file": "Masala soda.jpg",
+    "shows_meat": false
   },
   "dish:m-gl-1": {
     "article": "Thali",
     "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
     "author": "GracinhaMarco Abundo",
     "licence": "CC BY 2.0",
-    "file": "Vegetarian Curry.jpeg"
+    "file": "Vegetarian Curry.jpeg",
+    "shows_meat": false
   },
   "dish:m-gl-2": {
     "article": "Thali",
     "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
     "author": "GracinhaMarco Abundo",
     "licence": "CC BY 2.0",
-    "file": "Vegetarian Curry.jpeg"
+    "file": "Vegetarian Curry.jpeg",
+    "shows_meat": false
   },
   "dish:m-gl-3": {
     "article": "Thali",
     "page": "https://commons.wikimedia.org/wiki/File:Vegetarian_Curry.jpeg",
     "author": "GracinhaMarco Abundo",
     "licence": "CC BY 2.0",
-    "file": "Vegetarian Curry.jpeg"
+    "file": "Vegetarian Curry.jpeg",
+    "shows_meat": false
   },
   "dish:m-gl-9": {
     "article": "Chaas",
     "page": "https://commons.wikimedia.org/wiki/File:Mint_lassi.jpg",
     "author": "Nitin",
     "licence": "CC BY-SA 2.0",
-    "file": "Mint lassi.jpg"
+    "file": "Mint lassi.jpg",
+    "shows_meat": false
   },
   "dish:m-tf-1": {
     "article": "Milkshake",
     "page": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg",
     "author": "Renee Comet (Photographer)",
     "licence": "Public domain",
-    "file": "Strawberry milk shake (cropped).jpg"
+    "file": "Strawberry milk shake (cropped).jpg",
+    "shows_meat": false
   },
   "dish:m-tf-2": {
     "article": "Iced coffee",
     "page": "https://commons.wikimedia.org/wiki/File:Affogato_al_Caffe.jpg",
     "author": "Richard Huber",
     "licence": "CC BY-SA 3.0",
-    "file": "Affogato al Caffe.jpg"
+    "file": "Affogato al Caffe.jpg",
+    "shows_meat": false
   },
   "dish:m-tf-4": {
     "article": "Milkshake",
     "page": "https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake_(cropped).jpg",
     "author": "Renee Comet (Photographer)",
     "licence": "Public domain",
-    "file": "Strawberry milk shake (cropped).jpg"
+    "file": "Strawberry milk shake (cropped).jpg",
+    "shows_meat": false
   },
   "dish:m-tf-5": {
     "article": "Chocolate brownie",
     "page": "https://commons.wikimedia.org/wiki/File:Chocolatebrownie.JPG",
     "author": "Ɱ",
     "licence": "CC BY-SA 3.0",
-    "file": "Chocolatebrownie.JPG"
+    "file": "Chocolatebrownie.JPG",
+    "shows_meat": false
   },
   "dish:m-tf-6": {
     "article": "Waffle",
     "page": "https://commons.wikimedia.org/wiki/File:Waffles_with_Strawberries.jpg",
     "author": "Parkerman &amp; Christie from San Diego, USA",
     "licence": "CC BY 2.0",
-    "file": "Waffles with Strawberries.jpg"
+    "file": "Waffles with Strawberries.jpg",
+    "shows_meat": false
   },
   "dish:m-tf-8": {
     "article": "Garlic bread",
     "page": "https://commons.wikimedia.org/wiki/File:Garlicbread.jpg",
     "author": "Popo le Chien",
     "licence": "CC BY-SA 3.0",
-    "file": "Garlicbread.jpg"
+    "file": "Garlicbread.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-1": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-2": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-3": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-4": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-5": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-7": {
     "article": "Kati roll",
     "page": "https://commons.wikimedia.org/wiki/File:Kolkata_Rolls.jpg",
     "author": "Satyajit Dhawale (Satyajit888)",
     "licence": "CC BY-SA 4.0",
-    "file": "Kolkata Rolls.jpg"
+    "file": "Kolkata Rolls.jpg",
+    "shows_meat": false
   },
   "dish:m-kk-8": {
     "article": "Nimbu pani",
     "page": "https://commons.wikimedia.org/wiki/File:Shikanji-_served_with_pomegranate,grated_apple_and_mint.jpg",
     "author": "Kanikatwl",
     "licence": "CC BY-SA 4.0",
-    "file": "Shikanji- served with pomegranate,grated apple and mint.jpg"
+    "file": "Shikanji- served with pomegranate,grated apple and mint.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-1": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-2": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-3": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-4": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-5": {
     "article": "French fries",
     "page": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
     "author": "StockSnap",
     "licence": "CC0",
-    "file": "French Fries.JPG"
+    "file": "French Fries.JPG",
+    "shows_meat": false
   },
   "dish:m-bu-6": {
     "article": "Chicken nugget",
     "page": "https://commons.wikimedia.org/wiki/File:Chicken_Nuggets.jpg",
     "author": "James Palinsad",
     "licence": "CC BY-SA 2.0",
-    "file": "Chicken Nuggets.jpg"
+    "file": "Chicken Nuggets.jpg",
+    "shows_meat": true
   },
   "dish:m-bu-7": {
     "article": "Veggie burger",
     "page": "https://commons.wikimedia.org/wiki/File:%D7%94%D7%9E%D7%91%D7%95%D7%A8%D7%92%D7%A8_%D7%98%D7%91%D7%A2%D7%95%D7%A0%D7%99.jpg",
     "author": "Roee Shpernik",
     "licence": "CC BY-SA 4.0",
-    "file": "המבורגר טבעוני.jpg"
+    "file": "המבורגר טבעוני.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-8": {
     "article": "Soft serve",
     "page": "https://commons.wikimedia.org/wiki/File:Soft_Ice_cream.jpg",
     "author": "Acidburn24m at English Wikipedia",
     "licence": "Public domain",
-    "file": "Soft Ice cream.jpg"
+    "file": "Soft Ice cream.jpg",
+    "shows_meat": false
   },
   "dish:m-bu-9": {
     "article": "Iced tea",
     "page": "https://commons.wikimedia.org/wiki/File:Iced_Tea_from_flickr.jpg",
     "author": "Melissa Doroquez",
     "licence": "CC BY-SA 2.0",
-    "file": "Iced Tea from flickr.jpg"
+    "file": "Iced Tea from flickr.jpg",
+    "shows_meat": false
   },
   "dish:m-cx-1": {
     "article": "Chaat",
     "page": "https://commons.wikimedia.org/wiki/File:Dahi_puri,_Doi_phuchka.jpg",
     "author": "Rupamdas75",
     "licence": "CC BY-SA 4.0",
-    "file": "Dahi puri, Doi phuchka.jpg"
+    "file": "Dahi puri, Doi phuchka.jpg",
+    "shows_meat": false
   },
   "dish:m-cx-2": {
     "article": "Chaat",
     "page": "https://commons.wikimedia.org/wiki/File:Dahi_puri,_Doi_phuchka.jpg",
     "author": "Rupamdas75",
     "licence": "CC BY-SA 4.0",
-    "file": "Dahi puri, Doi phuchka.jpg"
+    "file": "Dahi puri, Doi phuchka.jpg",
+    "shows_meat": false
   },
   "dish:m-cy-1": {
     "article": "Fish curry",
     "page": "https://commons.wikimedia.org/wiki/File:Ilish_fish_curry_in_Bangladesh_.jpg",
     "author": "Ferdous",
     "licence": "CC BY-SA 4.0",
-    "file": "Ilish fish curry in Bangladesh .jpg"
+    "file": "Ilish fish curry in Bangladesh .jpg",
+    "shows_meat": true
   },
   "dish:m-cy-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Prawns_roast_from_Kerala.jpg",
     "author": "Vis M",
     "licence": "CC BY-SA 4.0",
-    "file": "Prawns roast from Kerala.jpg"
+    "file": "Prawns roast from Kerala.jpg",
+    "shows_meat": true
   },
   "dish:m-cy-3": {
     "article": "Appam",
     "page": "https://commons.wikimedia.org/wiki/File:Appam_-_%E0%AE%85%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AE%AE%E0%AF%8D.jpg",
     "author": "VinPrasad",
     "licence": "CC BY-SA 4.0",
-    "file": "Appam - அப்பம்.jpg"
+    "file": "Appam - அப்பம்.jpg",
+    "shows_meat": true
   },
   "dish:m-cy-7": {
     "article": "Fish curry",
     "page": "https://commons.wikimedia.org/wiki/File:Ilish_fish_curry_in_Bangladesh_.jpg",
     "author": "Ferdous",
     "licence": "CC BY-SA 4.0",
-    "file": "Ilish fish curry in Bangladesh .jpg"
+    "file": "Ilish fish curry in Bangladesh .jpg",
+    "shows_meat": true
   },
   "dish:m-cy-8": {
     "article": "Payasam",
     "page": "https://commons.wikimedia.org/wiki/File:Kheer.jpg",
     "author": "stu spivack",
     "licence": "CC BY-SA 2.0",
-    "file": "Kheer.jpg"
+    "file": "Kheer.jpg",
+    "shows_meat": false
   },
   "dish:m-st-1": {
     "article": "Gulab jamun",
     "page": "https://commons.wikimedia.org/wiki/File:Gulab-jamun-wallpaper-1.jpg",
     "author": "Sapra5379",
     "licence": "CC BY-SA 4.0",
-    "file": "Gulab-jamun-wallpaper-1.jpg"
+    "file": "Gulab-jamun-wallpaper-1.jpg",
+    "shows_meat": false
   },
   "dish:m-st-2": {
     "article": "Ras malai",
     "page": "https://commons.wikimedia.org/wiki/File:Ras_Malai_2.JPG",
     "author": "Shaharbano",
     "licence": "CC BY-SA 4.0",
-    "file": "Ras Malai 2.JPG"
+    "file": "Ras Malai 2.JPG",
+    "shows_meat": false
   },
   "dish:m-eb-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Poha_4.jpg",
     "author": "Gannu03",
     "licence": "CC BY-SA 4.0",
-    "file": "Poha 4.jpg"
+    "file": "Poha 4.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-3": {
     "article": "Upma",
     "page": "https://commons.wikimedia.org/wiki/File:A_photo_of_Upma.jpg",
     "author": "Thamizhpparithi Maari",
     "licence": "CC BY-SA 4.0",
-    "file": "A photo of Upma.jpg"
+    "file": "A photo of Upma.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-5": {
     "article": "Toast (food)",
     "page": "https://commons.wikimedia.org/wiki/File:Toast-3.jpg",
     "author": "Rainer Z ...",
     "licence": "CC BY-SA 3.0",
-    "file": "Toast-3.jpg"
+    "file": "Toast-3.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-6": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Poha_and_Chai.jpg",
     "author": "Dhaval Surana",
     "licence": "CC BY-SA 4.0",
-    "file": "Poha and Chai.jpg"
+    "file": "Poha and Chai.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-7": {
     "article": "Pancake",
     "page": "https://commons.wikimedia.org/wiki/File:Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg",
     "author": "Mae Mu",
     "licence": "CC0",
-    "file": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg"
+    "file": "Foodiesfeed.com pouring-honey-on-pancakes-with-walnuts.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-8": {
     "article": "Masala chai",
     "page": "https://commons.wikimedia.org/wiki/File:Chai_In_Sakora.jpg",
     "author": "Dadhichbittu007",
     "licence": "CC BY-SA 4.0",
-    "file": "Chai In Sakora.jpg"
+    "file": "Chai In Sakora.jpg",
+    "shows_meat": false
   },
   "dish:m-eb-9": {
     "article": "Orange juice",
     "page": "https://commons.wikimedia.org/wiki/File:Orangejuice.jpg",
     "author": "rawpixel.com",
     "licence": "CC0",
-    "file": "Orangejuice.jpg"
+    "file": "Orangejuice.jpg",
+    "shows_meat": false
   }
 }

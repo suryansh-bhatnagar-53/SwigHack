@@ -1,20 +1,26 @@
-// Top bar on every page: "Delivering to <place> ▾" (opens the location picker), the VEG switch,
+// Top bar on every page: "Delivering to <place> ▾" (opens the location picker; in a squad it shows the
+// squad's spot instead, marked "Squad", and opens the squad screen), the VEG switch,
 // the deadline picker ("Gate 9:00 PM ▾" with a clock icon), and the demo-time chip. Phones also get the logo and a Log in
 // button here, because the sidebar (with the nav and the account link) is hidden below 768px.
-import { Link } from "react-router";
+import { Link, useNavigate } from "react-router";
 import { useAuth } from "../../context/AuthContext.jsx";
+import { squadSpotPage, useDeliveryTarget } from "../../context/CartContext.jsx";
 import { useDeliveryLocation } from "../../context/LocationContext.jsx";
 import { describeNeedBy, useNeedBy } from "../../context/NeedByContext.jsx";
 import Avatar from "../ui/Avatar.jsx";
-import { Chevron, ClockIcon } from "../ui/Icons.jsx";
+import { Chevron, ClockIcon, SquadIcon } from "../ui/Icons.jsx";
 import Logo from "../ui/Logo.jsx";
 import NotificationBell from "./NotificationBell.jsx";
 import VegToggle from "./VegToggle.jsx";
 
 export default function TopNav({ demoClock }) {
-  const { location, campus, openPicker } = useDeliveryLocation();
+  const { campus, openPicker } = useDeliveryLocation();
+  // In a squad this is the squad's spot (the host sets it on the squad/cart screen), else my own location.
+  const { location, squad } = useDeliveryTarget();
   const { needBy, openNeedByPicker } = useNeedBy();
   const { user } = useAuth();
+  const navigate = useNavigate();
+  const changeSpot = () => (squad ? navigate(squadSpotPage(squad)) : openPicker());
 
   return (
     <header className="sticky top-0 z-20 bg-white shadow-[0_8px_24px_-16px_rgba(0,0,0,0.25)]">
@@ -23,11 +29,23 @@ export default function TopNav({ demoClock }) {
           <Logo compact size={34} />
         </Link>
 
-        {/* Opens the location picker (components/discovery/LocationPicker.jsx) */}
-        <button onClick={openPicker} className="group flex min-w-0 flex-1 items-center gap-2 text-left md:flex-initial" title="Change delivery location">
+        {/* My location: opens the location picker (components/discovery/LocationPicker.jsx).
+            In a squad: the squad's spot; opens the squad screen, where the host can change it. */}
+        <button
+          onClick={changeSpot}
+          className="group flex min-w-0 flex-1 items-center gap-2 text-left md:flex-initial"
+          title={squad ? "Your squad's delivery spot (the host can change it)" : "Change delivery location"}
+        >
           <span className="hidden shrink-0 border-b-2 border-stone-900 font-bold group-hover:border-brand-500 group-hover:text-brand-600 sm:inline md:hidden lg:inline">
             Delivering to
           </span>
+          {squad && (
+            // Below lg (1024px) the bar is tight: just the squad icon, so the spot's name still fits next to it.
+            <span className="inline-flex shrink-0 items-center gap-1 rounded-full bg-brand-50 p-1 text-xs font-bold text-brand-700 lg:px-2 lg:py-0.5">
+              <SquadIcon className="h-3.5 w-3.5" aria-hidden="true" />
+              <span className="sr-only lg:not-sr-only">Squad</span>
+            </span>
+          )}
           <span className="truncate font-semibold text-stone-800 sm:font-normal sm:text-stone-500 md:max-w-[320px]">
             {location?.label ?? "Choose spot"}
           </span>
