@@ -51,8 +51,8 @@ def chat(
     messages = [{"role": m.role, "text": m.text[: apka_ai.MAX_TEXT]} for m in body.messages][-apka_ai.MAX_MESSAGES :]
     last = next((m["text"] for m in reversed(messages) if m["role"] == "user"), "")
     known = apka_ai.clean_brief(body.brief)
-    if not last.strip():  # the page opening the chat: ask the first question
-        return ChatReply(reply=apka_ai.rules_reply(known), brief=known, ready=False, by_ai=False)
+    if not last.strip():  # the page opening the chat: the greeting + the first question (said once)
+        return ChatReply(reply=apka_ai.rules_reply(known), brief=known, ready=False, by_ai=False, lang=body.lang or "en")
 
     note = None
     if mediator is None:
@@ -62,24 +62,33 @@ def chat(
     else:
         try:
             turn = mediator.chat(messages, known.model_dump())
-            brief = apka_ai.clean_brief(brief_from(turn, known))
+            typed = apka_ai.typed_numbers(messages, known)
+            # The AI's budget/time only if the user typed those numbers (no AI money maths).
+            brief = apka_ai.clean_brief(apka_ai.keep_typed_numbers(brief_from(turn, known), known, typed))
             metrics.log.info(
                 "assistant chat by=ai model=%s tokens_in=%s tokens_out=%s",
                 mediator.model,
                 mediator.input_tokens,
                 mediator.output_tokens,
             )
-            ready = apka_ai.missing(brief) is None
-            # Once everything is known our own words say what happens next (the AI sometimes asks
-            # again for something it already filled in).
-            reply = apka_ai.rules_reply(brief) if ready else (apka_ai.one_line(turn.reply, 400) or apka_ai.rules_reply(brief))
-            return ChatReply(reply=reply, brief=brief, ready=ready, by_ai=True)
+            lang = apka_ai.pick_lang(last, body.lang, turn.lang)
+            # The AI acknowledges in the user's style; the APP asks the one next question (or says
+            # "ready") in their language, so nothing answered is asked again.
+            ack = apka_ai.clean_ack(turn.reply, typed, lang)
+            reply = apka_ai.turn_reply(brief, lang, ack=ack, sorry=brief == known)
+            return ChatReply(reply=reply, brief=brief, ready=apka_ai.missing(brief) is None, by_ai=True, lang=lang)
         except MediatorError as error:
             note = f"The AI couldn't answer ({error}), so I'm using simple rules."
 
+    lang = apka_ai.pick_lang(last, body.lang)
     brief = apka_ai.rules_turn(last, known)
     return ChatReply(
-        reply=apka_ai.rules_reply(brief), brief=brief, ready=apka_ai.missing(brief) is None, by_ai=False, note=note
+        reply=apka_ai.turn_reply(brief, lang, sorry=brief == known),
+        brief=brief,
+        ready=apka_ai.missing(brief) is None,
+        by_ai=False,
+        note=note,
+        lang=lang,
     )
 
 
@@ -146,6 +155,8 @@ def carts(
         shown = PlanOption(**option)
         for line in shown.people:
             line.is_me, line.my_budget = True, brief.budget
+        if shown.why == squad_planner.FALLBACK_WHY:  # worded for a squad ("Each person's...")
+            shown.why = apka_ai.SOLO_FALLBACK_WHY
         options.append(shown)
     message = result.message
     if not options and body.exclude and message:

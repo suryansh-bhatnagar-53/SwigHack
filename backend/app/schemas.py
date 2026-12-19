@@ -722,6 +722,7 @@ class ChatMessage(BaseModel):
 class ChatRequest(BaseModel):
     messages: list[ChatMessage] = Field(max_length=40)  # the page keeps the chat; newest last
     brief: AssistantBrief = AssistantBrief()
+    lang: Optional[Literal["en", "hinglish", "hi"]] = None  # the chat's language so far (the page keeps it)
 
 
 class ChatReply(BaseModel):
@@ -730,6 +731,7 @@ class ChatReply(BaseModel):
     ready: bool  # the brief is complete: the page asks for carts (me) or starts a squad (squad)
     by_ai: bool
     note: Optional[str] = None  # why this answer came without AI
+    lang: str = "en"  # the language this reply is in: "en" | "hinglish" | "hi"
 
 
 class AssistantCartsRequest(BaseModel):

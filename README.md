@@ -106,7 +106,9 @@ Main Gate, each with their own hostel gate as the deadline (Arjun 9:00 PM, Riya 
   spicy with chicken, under ₹250, by 10 pm"). It fills in a brief (who, food, mood, veg, budget, time), asks
   for what's missing, then shows 1–3 carts the app has checked against your budget and time. **Show other
   carts** looks again without the places already shown (3 times). **Use this cart** makes a normal cart;
-  you still lock and confirm it yourself. Say you're with friends and it starts a squad with your preferences.
+  you still lock and confirm it yourself. Say you're with friends and **Make the squad** starts a squad with
+  your preferences, then shows the code, the link and a message to copy or share with your friends.
+  Write in English, Hinglish ("bhai 4 log, 200-200, 9 baje tak") or Hindi: it answers in the same language.
   Without an AI key it answers with simple rules (labelled "without AI").
 - **Plans update themselves:** in a squad lobby, if someone changes their preferences, joins or leaves after
   "Plan our order", each option is updated at once (only that person's dishes change; no AI call). An option
