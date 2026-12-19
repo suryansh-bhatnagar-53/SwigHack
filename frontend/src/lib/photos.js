@@ -9,8 +9,9 @@
 //   - Else the restaurant's own place photo (no meat in it), else a neutral veg meal photo.
 //   - Veg food (a veg dish, or anything of a place with veg_photos_only) only ever gets veg photos.
 //   - Restaurant cards in a list avoid their neighbours' photos where the category has more than one.
+//   - With "VEG" on, meat-only category tiles (Seafood) are hidden; the others show a veg photo.
 import MOCK_PHOTOS from "./mockPhotos.json";
-import { chooseCategoryTile, chooseDishPhoto, chooseRestaurantPhoto, photosInOrder } from "./photoPick.js";
+import { categoryTiles, chooseCategoryTile, chooseDishPhoto, chooseRestaurantPhoto, photosInOrder } from "./photoPick.js";
 
 const isMock = (thing) => thing?.data_source === "mock";
 
@@ -39,6 +40,9 @@ export function dishPhoto(item, restaurant = null, categories = []) {
 
 /** A category's tile photo: its usual one, or a veg photo while "VEG" is on. */
 export const categoryPhoto = chooseCategoryTile;
+
+/** The category tiles to show: with "VEG" on, meat-only foods (Seafood) are left out. */
+export const visibleCategories = categoryTiles;
 
 /** True when the dish's photo is a stand-in for its food type, not a photo of that very dish. */
 export function isTypePhoto(item) {

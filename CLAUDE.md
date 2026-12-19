@@ -68,7 +68,9 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   Jain, Satvik…; `RestaurantCard.veg_photos_only`) gets only veg photos. **Fallback order (19 Dec, team's
   request):** the food's own allowed photo (hand-matched, its type; a dish whose name has a type never gets
   another food's photo) → the restaurant's place photo with no meat in it → `NEUTRAL_PHOTO` (a veg thali) → the
-  emoji only if a file fails to load. Tiles with VEG on: first veg photo, else `NEUTRAL_PHOTO` (Seafood).
+  emoji only if a file fails to load. Tiles with VEG on (changed 19 Dec): meat-only categories (`meat_only` in
+  `categories.json`: Seafood) are HIDDEN (`categoryTiles`; their category page shows a note, no photo); every other
+  category has a veg photo (tested), so no tile needs `NEUTRAL_PHOTO`.
   Neighbouring restaurant cards avoid repeating a photo (`photosInOrder`, last 4 cards); dishes always get their
   type's first allowed photo. The rules live in `lib/photoPick.js` (no imports) so `tests/test_photos.py` runs
   them with Node, on every mock card, dish and tile.
@@ -160,7 +162,7 @@ backend/
                        cache, no addresses/coords in logs) · test_categories.py (categories API, matching, every category photo exists + credited) ·
                        test_photos.py (veg rule: shows_meat flags on category + place photos, veg dishes/places/Jain
                        never get meat, runs lib/photoPick.js with Node (skipped without node): fallback order, every
-                       mock card/dish/tile has a photo, neighbouring cards differ) ·
+                       mock card/dish/tile has a photo, neighbouring cards differ, VEG on hides meat-only tiles) ·
                        test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
@@ -197,7 +199,9 @@ frontend/
                        veg-only photos, NEUTRAL_PHOTO, no repeats on neighbouring cards) ·
                        route.js (route maths for the map: metres along, point + heading at a progress) ·
                        useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
-                       filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`)
+                       filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`) ·
+                       whileStarting.js (askWhileStarting: the calls made on page load (demo users, campus, saved
+                       login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
                        TopNav (Delivering to: mine, or the squad's spot + squad chip; VEG switch, deadline picker, demo time), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
     components/ui/     Avatar, BottomSheet (footer, wide), Chip, VegDot (FSSAI marks), LoadState (error box, skeletons),
@@ -249,7 +253,8 @@ Order changed on 18 Dec: after Phase 5 comes 6.5, then 6.7, then 6, then 7 (the 
    tracks it, "on the way" bar, history with my share + "Planned in", new cart/lobby while tracking, tests
 7. Responsive polish + demo seed/reset script. Phase 7 list (agreed 18 Dec; don't build before Phase 7):
    - prompt tweak to reduce budget overshoots (give each member's food cap explicitly, prefer cheaper items)
-   - frontend retries the demo-users call while the backend is starting (it takes ~10 s)
+   - ✅ frontend retries the demo-users call while the backend is starting (it takes ~10 s): built 19 Dec,
+     every 2 s for up to 30 s, also for the campus data and the saved-login check (`lib/whileStarting.js`)
    - replace the browser's native confirm boxes with our own dialog
    - ✅ one-command reset script + a seeded demo scenario (`scripts/reset_demo.py`, built 18 Dec, waiting
      for the team's check) + squad delivery spot (host changes it; "Use Main Gate" hint)

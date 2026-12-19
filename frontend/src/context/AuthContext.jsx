@@ -2,6 +2,7 @@
 // (Chrome, Incognito, Edge) can be a different person for the 3-person demo.
 import { createContext, useCallback, useContext, useEffect, useState } from "react";
 import { apiGet, apiPost, getToken, LOGGED_OUT_EVENT, setToken } from "../api/client.js";
+import { askWhileStarting } from "../lib/whileStarting.js";
 
 const AuthContext = createContext(null);
 
@@ -10,12 +11,21 @@ export function AuthProvider({ children }) {
   // True until we know whether the saved token still works (so pages don't flash "Log in").
   const [checking, setChecking] = useState(() => Boolean(getToken()));
 
+  // While the backend is still starting, ask again every 2 s for up to 30 s (lib/whileStarting.js), so a
+  // saved login isn't shown as logged out. A 401 is a real answer: client.js already cleared the token.
   useEffect(() => {
     if (!getToken()) return;
-    apiGet("/api/me")
-      .then(setUser)
-      .catch(() => setUser(null)) // a 401 already cleared the token in client.js
-      .finally(() => setChecking(false));
+    return askWhileStarting(
+      () => apiGet("/api/me"),
+      (me) => {
+        setUser(me);
+        setChecking(false);
+      },
+      () => {
+        setUser(null);
+        setChecking(false);
+      },
+    );
   }, []);
 
   // client.js fires this when the server says our token is no longer valid.

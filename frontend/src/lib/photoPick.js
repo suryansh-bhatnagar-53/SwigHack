@@ -10,6 +10,7 @@
 //   2. the restaurant's own place photo (inside, kitchen) when it shows no meat
 //   3. NEUTRAL_PHOTO, a veg meal
 //   4. the emoji, only if a photo file fails to load (FoodImage)
+// Category tiles with VEG on: a meat-only food (Seafood) is hidden instead of getting a stand-in.
 // Variety (restaurant cards only): a category has several photos; each card picks one by its id and
 // avoids the photos of the few cards just before it. Dishes always take the first allowed photo of
 // their type, so a dish looks like itself.
@@ -152,7 +153,15 @@ export function chooseDishPhoto(item, restaurant, categories, handMatched = null
   return food ?? placeStandIn(places, veg) ?? NEUTRAL_PHOTO;
 }
 
-/** A category tile: its usual photo, or (VEG on) its first veg photo, else the neutral photo. */
+/** The category tiles to show: with VEG on, not the meat-only ones (`meat_only`: Seafood). */
+export function categoryTiles(categories, vegOnly = false) {
+  return vegOnly ? categories.filter((c) => !c.meat_only) : categories;
+}
+
+/**
+ * A category tile: its usual photo, or (VEG on) its first veg photo. Every tile still shown with VEG on
+ * has one (tested); the neutral photo is only a safety net.
+ */
 export function chooseCategoryTile(category, vegOnly = false) {
   if (!vegOnly) return category.image;
   return photoOptions(category, true)[0] ?? NEUTRAL_PHOTO;

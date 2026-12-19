@@ -142,6 +142,9 @@ class Category(BaseModel):
     # Every photo that may stand for this food type, one per source file. Swiggy restaurants and dishes
     # get one of these; veg food only the veg ones (lib/photoPick.js).
     photos: list[CategoryPhoto]
+    # True = this food is never veg (Seafood): its tile is hidden while the VEG switch is on. Every other
+    # category has at least one veg photo for that case (tests/test_photos.py).
+    meat_only: bool = False
     cuisines: list[str]  # a restaurant with any of these cuisines belongs here
     keywords: list[str]  # ... or with any of these words in its name (lower case)
 

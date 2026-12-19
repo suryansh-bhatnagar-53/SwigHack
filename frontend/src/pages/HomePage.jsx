@@ -21,7 +21,7 @@ import { squadSpotPage, useDeliveryTarget, useSquadQuery } from "../context/Cart
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
 import { needByQuery, useNeedBy } from "../context/NeedByContext.jsx";
 import { useCategories } from "../lib/useCategories.js";
-import { categoryPhoto, restaurantPhotosInOrder } from "../lib/photos.js";
+import { categoryPhoto, restaurantPhotosInOrder, visibleCategories } from "../lib/photos.js";
 import { useTick } from "../lib/useTick.js";
 import { useVegOnly } from "../lib/useVegOnly.js";
 
@@ -124,7 +124,7 @@ export default function HomePage() {
 
         {categories.length > 0 && (
           <Carousel title="What's on your mind?">
-            {categories.map((c) => (
+            {visibleCategories(categories, vegOnly).map((c) => (
               <Link key={c.id} to={`/category/${c.id}`} className="group flex w-28 shrink-0 flex-col items-center md:w-36">
                 <FoodImage
                   src={categoryPhoto(c, vegOnly)}

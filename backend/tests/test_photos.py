@@ -1,7 +1,7 @@
 """Photos (19 Dec veg rule): veg food never gets a photo that shows meat, fish or egg, and neighbouring
 cards get different photos where we have more than one. Fallback order (19 Dec): the food's own allowed
 photo -> the restaurant's place photo (no meat in it) -> a neutral veg meal -> the emoji only if a file
-fails to load.
+fails to load. With VEG on, meat-only category tiles (Seafood, `meat_only`) are hidden instead.
 
 What a photo SHOWS is recorded by hand in frontend/public/images/credits.json ("shows_meat", checked by
 eye; unclear photos count as meat). These tests check our data against it, the backend's veg-only rule,
@@ -68,6 +68,18 @@ def test_categories_api_sends_the_photos(client):
     body = client.get("/api/categories").json()
     biryani = next(c for c in body if c["id"] == "biryani")
     assert any(p["veg"] for p in biryani["photos"]) and any(not p["veg"] for p in biryani["photos"])
+    assert {c["id"] for c in body if c["meat_only"]} == {"seafood"}
+
+
+def test_only_meat_only_categories_lack_a_veg_photo():
+    # With VEG on a meat-only tile is hidden; every other tile must have a veg photo of its own food,
+    # so no tile ever needs the neutral stand-in.
+    for category in categories.all_categories():
+        has_veg_photo = any(p.veg for p in category.photos)
+        if category.meat_only:
+            assert not has_veg_photo, f"{category.id} is meat-only but has a veg photo"
+        else:
+            assert has_veg_photo, f"{category.id} needs a veg photo (or meat_only: true)"
 
 
 def test_veg_mock_dishes_and_pure_veg_mock_places_never_show_meat():
@@ -152,9 +164,12 @@ out.order = {
   meatDish: pick.chooseDishPhoto({ ...vegFish, name: "Fish Fingers", is_veg: false }, momoLab, cats, null, momoPlaces),
   handMatched: pick.chooseDishPhoto(vegFish, momoLab, cats, "/images/dishes/m-ml-1.jpg", momoPlaces),
   vegPlaceCard: pick.chooseRestaurantPhoto(swiggyVeg, cats),
-  tileSeafoodVegOn: pick.chooseCategoryTile(cat("seafood"), true),
   tileNoodlesVegOn: pick.chooseCategoryTile(cat("noodles"), true),
   tileSeafoodVegOff: pick.chooseCategoryTile(cat("seafood"), false),
+};
+out.tiles = {
+  vegOn: pick.categoryTiles(cats, true).map((c) => c.id),
+  vegOff: pick.categoryTiles(cats, false).map((c) => c.id),
 };
 console.log(JSON.stringify(out));
 """
@@ -224,9 +239,14 @@ def test_fallback_order_food_then_place_then_neutral(picks):
     assert order["meatDish"] in {p.src for p in categories.find("seafood").photos}  # its own type first
     assert order["handMatched"] == "/images/dishes/m-ml-1.jpg"
     assert order["vegPlaceCard"] == picks["neutral"]  # a pure-veg seafood place: no veg seafood photo
-    assert order["tileSeafoodVegOn"] == picks["neutral"]
     assert order["tileNoodlesVegOn"] in veg_srcs("noodles")
     assert order["tileSeafoodVegOff"] == categories.find("seafood").image
+
+
+def test_veg_on_hides_meat_only_tiles(picks):
+    every = [c.id for c in categories.all_categories()]
+    assert picks["tiles"]["vegOff"] == every  # VEG off: all of them, in our order
+    assert picks["tiles"]["vegOn"] == [i for i in every if i != "seafood"]  # VEG on: no Seafood tile
 
 
 APP_SCRIPT = """
@@ -249,7 +269,9 @@ for (const { restaurant: r, sections } of menus) {
     }
   }
 }
-for (const c of cats) for (const vegOn of [false, true]) out.tiles.push({ id: c.id, vegOn, src: pick.chooseCategoryTile(c, vegOn) });
+for (const vegOn of [false, true]) {
+  for (const c of pick.categoryTiles(cats, vegOn)) out.tiles.push({ id: c.id, vegOn, src: pick.chooseCategoryTile(c, vegOn) });
+}
 console.log(JSON.stringify(out));
 """
 
@@ -273,7 +295,11 @@ def test_every_mock_card_dish_and_tile_has_a_photo_and_veg_food_never_shows_meat
     for tile in out["tiles"]:
         assert tile["src"], tile
         if tile["vegOn"]:
-            assert shows_no_meat(tile["src"]), f"VEG on: tile {tile['id']} shows {tile['src']}"
+            # a veg photo of the tile's OWN food (never the neutral stand-in), and no Seafood tile at all
+            assert tile["src"] in veg_srcs(tile["id"]), f"VEG on: tile {tile['id']} shows {tile['src']}"
+    veg_on = {t["id"] for t in out["tiles"] if t["vegOn"]}
+    veg_off = {t["id"] for t in out["tiles"] if not t["vegOn"]}
+    assert len(veg_off) == 15 and veg_on == veg_off - {"seafood"}
 
     # The photos that showed meat on veg food (19 Dec) now have safe stand-ins of the right food.
     by_name = {d["name"]: d["src"] for d in out["dishes"]}
