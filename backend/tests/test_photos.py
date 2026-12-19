@@ -1,5 +1,7 @@
 """Photos (19 Dec veg rule): veg food never gets a photo that shows meat, fish or egg, and neighbouring
-cards get different photos where we have more than one.
+cards get different photos where we have more than one. Fallback order (19 Dec): the food's own allowed
+photo -> the restaurant's place photo (no meat in it) -> a neutral veg meal -> the emoji only if a file
+fails to load.
 
 What a photo SHOWS is recorded by hand in frontend/public/images/credits.json ("shows_meat", checked by
 eye; unclear photos count as meat). These tests check our data against it, the backend's veg-only rule,
@@ -82,6 +84,14 @@ def test_veg_mock_dishes_and_pure_veg_mock_places_never_show_meat():
             assert shows_no_meat(src), f"pure-veg {r['id']} shows {src}"
 
 
+def test_place_photos_say_whether_they_show_meat():
+    # A place photo may stand in for veg food only when it shows no meat (photoPick.placeStandIn).
+    for photos in MOCK_PHOTOS["restaurants"].values():
+        for place in photos.get("places", []):
+            assert (PUBLIC / place["src"].lstrip("/")).is_file(), place["src"]
+            assert place.get("veg") == shows_no_meat(place["src"]), f"{place['src']}: veg flag is wrong"
+
+
 # --- The backend's veg-only rule ----------------------------------------------------------------------
 
 
@@ -126,22 +136,45 @@ const rowOf = (id, veg, n) => {
 };
 out.vegNorthIndianRow = rowOf("north-indian", true, 9);
 out.anyBiryaniRow = rowOf("biryani", null, 9);
-out.types = ["Veg Dum Biryani", "Paneer Tikka Kathi Roll", "Veg Hakka Noodles", "Jain Thali"].map(pick.categoryForText);
+out.types = ["Veg Dum Biryani", "Paneer Tikka Kathi Roll", "Veg Hakka Noodles", "Jain Thali", "Malabar Parotta (2)",
+  "Appam with Veg Stew (2)"].map(pick.categoryForText);
+out.neutral = pick.NEUTRAL_PHOTO;
+
+// Fallback order for food with no allowed photo of its own type (seafood has no veg photo)
+const cat = (id) => cats.find((c) => c.id === id);
+const momoLab = { id: "r-momo-lab", name: "Momo Lab", cuisines: ["Tibetan"], category_id: "momos", data_source: "mock" };
+const momoPlaces = [{ src: "/images/places/r-momo-lab-1.jpg", veg: false }, { src: "/images/places/r-momo-lab-2.jpg", veg: true }];
+const swiggyVeg = { id: "123", name: "Ocean Bites", cuisines: ["Seafood"], category_id: "seafood", pure_veg: true, data_source: "live" };
+const vegFish = { id: "d1", name: "Veg Fish Fingers", is_veg: true, section: "Starters", data_source: "live" };
+out.order = {
+  vegDishPlace: pick.chooseDishPhoto(vegFish, momoLab, cats, null, momoPlaces),
+  vegDishNoPlace: pick.chooseDishPhoto(vegFish, swiggyVeg, cats, null, []),
+  meatDish: pick.chooseDishPhoto({ ...vegFish, name: "Fish Fingers", is_veg: false }, momoLab, cats, null, momoPlaces),
+  handMatched: pick.chooseDishPhoto(vegFish, momoLab, cats, "/images/dishes/m-ml-1.jpg", momoPlaces),
+  vegPlaceCard: pick.chooseRestaurantPhoto(swiggyVeg, cats),
+  tileSeafoodVegOn: pick.chooseCategoryTile(cat("seafood"), true),
+  tileNoodlesVegOn: pick.chooseCategoryTile(cat("noodles"), true),
+  tileSeafoodVegOff: pick.chooseCategoryTile(cat("seafood"), false),
+};
 console.log(JSON.stringify(out));
 """
 
 
-@pytest.fixture(scope="module")
-def picks():
+def run_node(script: str, payload) -> dict:
+    """Run `script` (ES module) with photoPick.js's URL as argv[1] and `payload` as JSON on stdin."""
     node = shutil.which("node")
     if node is None:
         pytest.skip("Node isn't installed (the frontend needs it anyway)")
-    cats = [c.model_dump() for c in categories.all_categories()]
     run = subprocess.run(
-        [node, "--input-type=module", "-e", NODE_SCRIPT, PHOTO_PICK.as_uri()],
-        input=json.dumps(cats), capture_output=True, text=True, encoding="utf-8", timeout=30, check=True,
+        [node, "--input-type=module", "-e", script, PHOTO_PICK.as_uri()],
+        input=json.dumps(payload), capture_output=True, text=True, encoding="utf-8", timeout=30, check=True,
     )
     return json.loads(run.stdout)
+
+
+@pytest.fixture(scope="module")
+def picks():
+    return run_node(NODE_SCRIPT, [c.model_dump() for c in categories.all_categories()])
 
 
 def veg_srcs(category_id: str) -> set[str]:
@@ -155,7 +188,7 @@ def test_veg_food_only_ever_gets_veg_photos(picks):
             if allowed:
                 assert chosen in allowed, f"{category.id}: veg food got {chosen}"
             else:
-                assert chosen is None, f"{category.id} has no veg photo, so veg food gets the emoji"
+                assert chosen is None, f"{category.id} has no veg photo: the caller falls back (place, neutral)"
 
 
 def test_a_non_veg_dish_gets_a_meat_photo_when_the_category_has_one(picks):
@@ -174,4 +207,78 @@ def test_neighbouring_cards_get_different_photos_where_possible(picks):
 
 
 def test_dish_names_map_to_food_types(picks):
-    assert picks["types"] == ["biryani", "rolls", "noodles", "thali"]
+    assert picks["types"] == ["biryani", "rolls", "noodles", "thali", "paratha", "south-indian"]
+
+
+def test_the_neutral_photo_is_a_veg_meal(picks):
+    neutral = picks["neutral"]
+    assert (PUBLIC / neutral.lstrip("/")).is_file() and shows_no_meat(neutral)
+
+
+def test_fallback_order_food_then_place_then_neutral(picks):
+    order = picks["order"]
+    # A veg dish whose type has no veg photo gets the place's photo, but never one that shows meat:
+    # Momo Lab's first place photo has raw mince in it, so its empty kitchen stands in.
+    assert order["vegDishPlace"] == "/images/places/r-momo-lab-2.jpg"
+    assert order["vegDishNoPlace"] == picks["neutral"]  # Swiggy places have no place photos
+    assert order["meatDish"] in {p.src for p in categories.find("seafood").photos}  # its own type first
+    assert order["handMatched"] == "/images/dishes/m-ml-1.jpg"
+    assert order["vegPlaceCard"] == picks["neutral"]  # a pure-veg seafood place: no veg seafood photo
+    assert order["tileSeafoodVegOn"] == picks["neutral"]
+    assert order["tileNoodlesVegOn"] in veg_srcs("noodles")
+    assert order["tileSeafoodVegOff"] == categories.find("seafood").image
+
+
+APP_SCRIPT = """
+const pick = await import(process.argv[1]);
+let text = "";
+for await (const chunk of process.stdin) text += chunk;
+const { cats, mock, menus } = JSON.parse(text);
+// The same calls photos.js makes (it only adds the data from mockPhotos.json).
+const places = (r) => (r.data_source === "mock" ? mock.restaurants[r.id]?.places ?? [] : []);
+const out = { cards: [], dishes: [], tiles: [] };
+for (const { restaurant: r, sections } of menus) {
+  const cover = r.data_source === "mock" ? mock.restaurants[r.id]?.cover ?? null : null;
+  const bubble = pick.chooseRestaurantPhoto(r, cats, cover);
+  out.cards.push({ id: r.id, veg: pick.vegOnlyPlace(r), big: places(r)[0]?.src ?? bubble, bubble });
+  for (const s of sections) {
+    for (const item of s.items) {
+      const hand = item.data_source === "mock" ? mock.dishes[item.id] ?? null : null;
+      out.dishes.push({ id: item.id, name: item.name, veg: item.is_veg || pick.vegOnlyPlace(r),
+        src: pick.chooseDishPhoto(item, r, cats, hand, places(r)) });
+    }
+  }
+}
+for (const c of cats) for (const vegOn of [false, true]) out.tiles.push({ id: c.id, vegOn, src: pick.chooseCategoryTile(c, vegOn) });
+console.log(JSON.stringify(out));
+"""
+
+
+def test_every_mock_card_dish_and_tile_has_a_photo_and_veg_food_never_shows_meat(client):
+    near = {"lat": CENTRE.lat, "lng": CENTRE.lng}
+    cards_ = client.get("/api/restaurants", params=near).json()["restaurants"]
+    menus = [client.get(f"/api/restaurants/{c['id']}", params=near).json() for c in cards_]
+    out = run_node(APP_SCRIPT, {"cats": client.get("/api/categories").json(), "mock": MOCK_PHOTOS, "menus": menus})
+    assert len(out["cards"]) == 15 and len(out["dishes"]) > 100
+
+    for card in out["cards"]:
+        for src in (card["big"], card["bubble"]):
+            assert src and (PUBLIC / src.lstrip("/")).is_file(), card
+            if card["veg"]:
+                assert shows_no_meat(src), f"pure-veg {card['id']} shows {src}"
+    for dish in out["dishes"]:
+        assert dish["src"] and (PUBLIC / dish["src"].lstrip("/")).is_file(), dish
+        if dish["veg"]:
+            assert shows_no_meat(dish["src"]), f"veg dish {dish['name']} shows {dish['src']}"
+    for tile in out["tiles"]:
+        assert tile["src"], tile
+        if tile["vegOn"]:
+            assert shows_no_meat(tile["src"]), f"VEG on: tile {tile['id']} shows {tile['src']}"
+
+    # The photos that showed meat on veg food (19 Dec) now have safe stand-ins of the right food.
+    by_name = {d["name"]: d["src"] for d in out["dishes"]}
+    assert by_name["Veg Hakka Noodles"] in veg_srcs("noodles")
+    assert by_name["Malabar Parotta (2)"] in veg_srcs("paratha")
+    assert by_name["Appam with Veg Stew (2)"] in veg_srcs("south-indian")
+    maggi = next(c for c in out["cards"] if c["id"] == "r-midnight-maggi")
+    assert maggi["bubble"] in veg_srcs("noodles")

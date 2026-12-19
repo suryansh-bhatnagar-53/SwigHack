@@ -1,12 +1,21 @@
-// The rules for picking one of OUR photos for a Swiggy restaurant or a dish without its own photo.
+// The rules for picking one of OUR photos for a restaurant, a dish or a category tile.
 // Plain functions with no imports, so backend/tests/test_photos.py can run this file with Node.
 // photos.js connects them to our data (mockPhotos.json + the categories from /api/categories).
 //
 // Veg rule (19 Dec): veg food never gets a photo that shows meat, fish or egg. Each category photo
-// says `veg: true|false` (categories.json, checked against credits.json "shows_meat" by the test).
+// says `veg: true|false` (categories.json) and each place photo too (mockPhotos.json), both checked
+// against credits.json "shows_meat" by the test.
+// Fallback order (19 Dec, team's request), for dishes, restaurants and tiles:
+//   1. an allowed photo of the food itself (hand-matched mock photo, its food type, its category)
+//   2. the restaurant's own place photo (inside, kitchen) when it shows no meat
+//   3. NEUTRAL_PHOTO, a veg meal
+//   4. the emoji, only if a photo file fails to load (FoodImage)
 // Variety (restaurant cards only): a category has several photos; each card picks one by its id and
-// avoids the photos of the few cards just before it, so neighbours look different where we have enough
-// photos. Dishes always take the first allowed photo of their type, so a dish looks like itself.
+// avoids the photos of the few cards just before it. Dishes always take the first allowed photo of
+// their type, so a dish looks like itself.
+
+/** A neutral veg meal (naan, rice, dal, paneer, salad: credits.json "Vegetarian Curry.jpeg", no meat). */
+export const NEUTRAL_PHOTO = "/images/dishes/m-gl-1.jpg";
 
 // Words in a dish name (or its menu section) -> one of our food categories (categories.json ids).
 // Checked IN ORDER, so "Chicken Tikka Kathi Roll" is a roll before it is a tikka.
@@ -16,9 +25,9 @@ export const FOOD_WORDS = [
   ["burgers", ["burger"]],
   ["rolls", ["roll", "wrap", "frankie", "shawarma"]],
   ["momos", ["momo", "dumpling", "dimsum"]],
-  ["paratha", ["paratha"]],
+  ["paratha", ["paratha", "parotta"]],
   ["thali", ["thali"]],
-  ["south-indian", ["dosa", "idli", "vada", "uttapam", "sambar"]],
+  ["south-indian", ["dosa", "idli", "vada", "uttapam", "sambar", "appam"]],
   ["noodles", ["noodle", "chowmein", "maggi", "hakka", "fried rice", "manchurian", "pasta", "thukpa"]],
   ["chaat", ["chaat", "pani puri", "golgappa", "pav bhaji", "samosa", "tikki", "bhel"]],
   ["desserts", ["dessert", "sweet", "cake", "mousse", "halwa", "jamun", "kheer", "brownie", "ice cream", "kulfi",
@@ -44,7 +53,7 @@ export function categoryForText(text) {
 
 /**
  * The photos (src list) of a category that may stand for some food:
- *   veg = true  -> only veg photos (maybe none: then the caller shows the emoji)
+ *   veg = true  -> only veg photos (maybe none)
  *   veg = false -> a non-veg dish: its meat photos if the category has any, else all of them
  *   veg = null  -> anything (a restaurant that serves both)
  */
@@ -82,8 +91,8 @@ export function pickPhoto(options, seed, recent = []) {
 export const LOOK_BACK = 4;
 
 /**
- * Photos for a list shown in order (a grid, a row, a menu section): Map id -> src. `choose(thing, recent)`
- * picks one photo given the photos of the LOOK_BACK things before it.
+ * Photos for a list shown in order (a grid, a row): Map id -> src. `choose(thing, recent)` picks one
+ * photo given the photos of the LOOK_BACK things before it.
  */
 export function photosInOrder(things, choose) {
   const shown = [];
@@ -94,4 +103,57 @@ export function photosInOrder(things, choose) {
     if (src) shown.push(src);
   }
   return result;
+}
+
+const findCategory = (categories, id) => (id ? categories.find((c) => c.id === id) : null);
+
+/** A pure-veg place, or a veg-only cuisine like Jain (the backend's `veg_photos_only`). */
+export const vegOnlyPlace = (restaurant) => Boolean(restaurant?.veg_photos_only || restaurant?.pure_veg);
+
+/** A photo of the restaurant's food category (its category_id, else read from its name + cuisines), or null. */
+function categoryPhotoOf(restaurant, categories, veg, recent = []) {
+  const byText = categoryForText(`${restaurant.name} ${(restaurant.cuisines ?? []).join(" ")}`);
+  for (const id of [restaurant.category_id, byText]) {
+    const src = pickPhoto(photoOptions(findCategory(categories, id), veg), restaurant.id, recent);
+    if (src) return src;
+  }
+  return null;
+}
+
+/** The first place photo ({src, veg}) that may stand in for food: one without meat for veg food. */
+export function placeStandIn(places, veg) {
+  return (places ?? []).find((p) => veg !== true || p.veg === true)?.src ?? null;
+}
+
+/**
+ * Big photo for a restaurant card / the signature bubble. `cover`: its hand-matched photo (mock only).
+ * The card shows the place's own photo first anyway, so after the food comes the neutral photo.
+ */
+export function chooseRestaurantPhoto(restaurant, categories, cover = null, recent = []) {
+  if (cover) return cover;
+  const veg = vegOnlyPlace(restaurant) ? true : null;
+  return categoryPhotoOf(restaurant, categories, veg, recent) ?? NEUTRAL_PHOTO;
+}
+
+/**
+ * A dish's photo. `handMatched`: its own mock photo (none of those shows meat on a veg dish: tested).
+ * A dish whose NAME says its food type ("Veg Hakka Noodles") never gets another food's photo: without an
+ * allowed photo of that type it goes straight to the place photo, then the neutral photo.
+ */
+export function chooseDishPhoto(item, restaurant, categories, handMatched = null, places = []) {
+  if (handMatched) return handMatched;
+  // Swiggy treats a dish with no veg mark as non-veg, so a veg-only place's dishes count as veg here.
+  const veg = item.is_veg || vegOnlyPlace(restaurant) ? true : false;
+  const first = (id) => photoOptions(findCategory(categories, id), veg)[0] ?? null;
+  const byName = categoryForText(item.name);
+  const food = byName
+    ? first(byName)
+    : first(categoryForText(item.section)) ?? (restaurant ? categoryPhotoOf(restaurant, categories, veg) : null);
+  return food ?? placeStandIn(places, veg) ?? NEUTRAL_PHOTO;
+}
+
+/** A category tile: its usual photo, or (VEG on) its first veg photo, else the neutral photo. */
+export function chooseCategoryTile(category, vegOnly = false) {
+  if (!vegOnly) return category.image;
+  return photoOptions(category, true)[0] ?? NEUTRAL_PHOTO;
 }

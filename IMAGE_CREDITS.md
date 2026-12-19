@@ -10,7 +10,8 @@ CC0 / CC BY / CC BY-SA; author and licence below.
 Veg rule (19 Dec): `shows_meat` in `frontend/public/images/credits.json` says whether a photo shows meat,
 fish or egg (checked by eye; unclear photos count as meat). Veg dishes and pure-veg / Jain-type
 restaurants only ever get photos with `shows_meat: false`; if there is none for that food, the app shows
-the emoji instead. `backend/tests/test_photos.py` checks this.
+the restaurant's own place photo (one without meat in it), else a neutral veg meal (`m-gl-1.jpg`), and the
+emoji only if a file fails to load. `backend/tests/test_photos.py` checks this.
 
 | Used for | Author | Licence | Source |
 |---|---|---|---|

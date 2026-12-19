@@ -36,14 +36,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:%E0%A4%AC%E0%A5%88%E0%A4%82%E0%A4%97%E0%A4%B2%E0%A5%8B%E0%A4%B0_%E0%A4%AE%E0%A5%87%E0%A4%82_%E0%A4%B0%E0%A5%87%E0%A4%B8%E0%A5%8D%E0%A4%A4%E0%A4%B0%E0%A4%BE%E0%A4%82.jpg",
     "author": "artes1015",
     "licence": "CC BY-SA 4.0",
-    "file": "बैंगलोर में रेस्तरां.jpg"
+    "file": "बैंगलोर में रेस्तरां.jpg",
+    "shows_meat": false
   },
   "place:r-butter-and-bones-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:RestaurantKitchen.jpg",
     "author": "Raysonho @ Open Grid Scheduler / Grid Engine",
     "licence": "CC0",
-    "file": "RestaurantKitchen.jpg"
+    "file": "RestaurantKitchen.jpg",
+    "shows_meat": true
   },
   "restaurant:r-dosa-dynamics": {
     "article": "Masala dosa",
@@ -82,14 +84,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Khuushuur_Ulaanbaatar_restaurant.jpg",
     "author": "KQuhen",
     "licence": "CC BY-SA 4.0",
-    "file": "Khuushuur Ulaanbaatar restaurant.jpg"
+    "file": "Khuushuur Ulaanbaatar restaurant.jpg",
+    "shows_meat": true
   },
   "place:r-momo-lab-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Standard-Kitchen.jpg",
     "author": "湖の国の王子",
     "licence": "CC BY-SA 3.0",
-    "file": "Standard-Kitchen.jpg"
+    "file": "Standard-Kitchen.jpg",
+    "shows_meat": false
   },
   "place:r-midnight-maggi-1": {
     "article": null,
@@ -112,14 +116,16 @@
     "page": "https://commons.wikimedia.org/wiki/File:Pondicherry,_Cafe,_India.jpg",
     "author": "Vyacheslav Argenberg",
     "licence": "CC BY 4.0",
-    "file": "Pondicherry, Cafe, India.jpg"
+    "file": "Pondicherry, Cafe, India.jpg",
+    "shows_meat": false
   },
   "place:r-crust-and-crumbs-2": {
     "article": null,
     "page": "https://commons.wikimedia.org/wiki/File:Kuchnia_v_restorane.jpg",
     "author": "OOO \"ОЛИМП ГРУПП\"",
     "licence": "CC BY-SA 3.0",
-    "file": "Kuchnia v restorane.jpg"
+    "file": "Kuchnia v restorane.jpg",
+    "shows_meat": false
   },
   "restaurant:r-biryani-bandits": {
     "article": "Hyderabadi biryani",
@@ -134,7 +140,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Pictureofrestaurantandcommonarea.jpg",
     "author": "Kaabo Hostel",
     "licence": "CC BY-SA 4.0",
-    "file": "Pictureofrestaurantandcommonarea.jpg"
+    "file": "Pictureofrestaurantandcommonarea.jpg",
+    "shows_meat": false
   },
   "restaurant:r-kathi-kahani": {
     "article": "Kati roll",
@@ -149,7 +156,8 @@
     "page": "https://commons.wikimedia.org/wiki/File:Varanasi_(8748085876).jpg",
     "author": "Aleksandr Zykov from Russia",
     "licence": "CC BY-SA 2.0",
-    "file": "Varanasi (8748085876).jpg"
+    "file": "Varanasi (8748085876).jpg",
+    "shows_meat": false
   },
   "restaurant:r-green-leaf-thali": {
     "article": "Thali",
@@ -429,7 +437,7 @@
     "author": "m-louis from Osaka",
     "licence": "CC BY-SA 2.0",
     "file": "Thukpa, Tibetan noodle in Osaka, Japan.jpg",
-    "shows_meat": true
+    "shows_meat": false
   },
   "dish:m-ml-7": {
     "article": "Fried rice",

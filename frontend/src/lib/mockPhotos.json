@@ -5,11 +5,13 @@
       "places": [
         {
           "src": "/images/places/r-tawa-tales-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-tawa-tales-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -18,11 +20,13 @@
       "places": [
         {
           "src": "/images/places/r-butter-and-bones-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-butter-and-bones-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": false
         }
       ]
     },
@@ -31,11 +35,13 @@
       "places": [
         {
           "src": "/images/places/r-dosa-dynamics-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-dosa-dynamics-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -44,11 +50,13 @@
       "places": [
         {
           "src": "/images/places/r-momo-lab-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": false
         },
         {
           "src": "/images/places/r-momo-lab-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -57,7 +65,8 @@
       "places": [
         {
           "src": "/images/places/r-midnight-maggi-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },
@@ -66,11 +75,13 @@
       "places": [
         {
           "src": "/images/places/r-crust-and-crumbs-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         },
         {
           "src": "/images/places/r-crust-and-crumbs-2.jpg",
-          "label": "Kitchen"
+          "label": "Kitchen",
+          "veg": true
         }
       ]
     },
@@ -79,7 +90,8 @@
       "places": [
         {
           "src": "/images/places/r-biryani-bandits-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },
@@ -88,7 +100,8 @@
       "places": [
         {
           "src": "/images/places/r-kathi-kahani-1.jpg",
-          "label": "Inside the outlet"
+          "label": "Inside the outlet",
+          "veg": true
         }
       ]
     },

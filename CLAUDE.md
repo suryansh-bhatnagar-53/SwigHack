@@ -59,15 +59,19 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   with the line "Illustrative photos". Mock restaurants/dishes (ids `r-…` / `m-…`): the hand-matched files in
   `lib/mockPhotos.json` (place photos are mock only). Every other dish (changed 18 Dec: no emoji by default):
   the photo of its food TYPE read from its name, then its section (`photoPick.js` FOOD_WORDS: "… Biryani" → our
-  biryani photo), else the restaurant's category photo; the emoji only if nothing matches. Swiggy restaurants:
-  their food category's photo (`category_id`). The menu says "Dish photos are illustrative … not this
-  restaurant's dishes". Never download or show Swiggy's images, logo, icons or colours.
-  **Veg rule (19 Dec):** veg food never shows meat. Every dish/place photo in `credits.json` has `shows_meat`
-  (checked by eye); each category in `categories.json` lists `photos: [{src, veg}]`. A veg dish, a pure-veg
-  place or a veg-only cuisine (`categories.VEG_ONLY_CUISINES`: Jain, Satvik…; `RestaurantCard.veg_photos_only`)
-  gets only veg photos, else the emoji (noodles + seafood have no veg photo yet). Neighbouring restaurant cards
-  avoid repeating a photo (`photosInOrder`, last 4 cards); dishes always get their type's first allowed photo.
-  The rules live in `lib/photoPick.js` (no imports) so `tests/test_photos.py` runs them with Node.
+  biryani photo), else the restaurant's category photo. Swiggy restaurants: their food category's photo
+  (`category_id`). The menu says "Dish photos are illustrative … not this restaurant's dishes". Never download
+  or show Swiggy's images, logo, icons or colours.
+  **Veg rule (19 Dec):** veg food never shows meat. Every photo in `credits.json` has `shows_meat` (checked by
+  eye; unclear = meat); each category in `categories.json` lists `photos: [{src, veg}]`, each place photo in
+  `mockPhotos.json` has `veg`. A veg dish, a pure-veg place or a veg-only cuisine (`categories.VEG_ONLY_CUISINES`:
+  Jain, Satvik…; `RestaurantCard.veg_photos_only`) gets only veg photos. **Fallback order (19 Dec, team's
+  request):** the food's own allowed photo (hand-matched, its type; a dish whose name has a type never gets
+  another food's photo) → the restaurant's place photo with no meat in it → `NEUTRAL_PHOTO` (a veg thali) → the
+  emoji only if a file fails to load. Tiles with VEG on: first veg photo, else `NEUTRAL_PHOTO` (Seafood).
+  Neighbouring restaurant cards avoid repeating a photo (`photosInOrder`, last 4 cards); dishes always get their
+  type's first allowed photo. The rules live in `lib/photoPick.js` (no imports) so `tests/test_photos.py` runs
+  them with Node, on every mock card, dish and tile.
 - **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets); `md` 768px+
   (left sidebar with « Collapse, remembered in localStorage `squadsync_nav_collapsed`; top bar with
   "Delivering to" + the deadline picker); in a squad (lobby or group cart) "Delivering to" shows the SQUAD's
@@ -154,8 +158,9 @@ backend/
                        test_any_city.py (no snapping, mock follows a far pin, area notes, campus deadlines
                        ignored far away) · test_geo_api.py (TomTom faked: search, reverse, spot pins, no key, errors + rest, caps,
                        cache, no addresses/coords in logs) · test_categories.py (categories API, matching, every category photo exists + credited) ·
-                       test_photos.py (veg rule: shows_meat flags, veg dishes/places/Jain never get meat, runs
-                       lib/photoPick.js with Node (skipped without node), neighbouring cards differ) ·
+                       test_photos.py (veg rule: shows_meat flags on category + place photos, veg dishes/places/Jain
+                       never get meat, runs lib/photoPick.js with Node (skipped without node): fallback order, every
+                       mock card/dish/tile has a photo, neighbouring cards differ) ·
                        test_planner.py (checker, caps, fallback, prompt contents, Claude + Gemini wrappers with
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
@@ -188,7 +193,8 @@ frontend/
     lib/               geo.js (straight-line km + isNearCampus, display decisions only) · format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock) · photos.js (which photo
                        for a restaurant/dish: mock hand-matched, else our photo of the food type, emoji last) · mockPhotos.json ·
-                       photoPick.js (pure, no imports: FOOD_WORDS, veg-only photo choice, no repeats on neighbouring cards) ·
+                       photoPick.js (pure, no imports: FOOD_WORDS, the choice + fallback order for cards, dishes and tiles,
+                       veg-only photos, NEUTRAL_PHOTO, no repeats on neighbouring cards) ·
                        route.js (route maths for the map: metres along, point + heading at a progress) ·
                        useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
                        filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`)
