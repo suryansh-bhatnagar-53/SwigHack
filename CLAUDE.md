@@ -203,7 +203,10 @@ frontend/
                        useCategories.js (GET /api/categories once, shared) · useVegOnly.js (one veg choice: the "Pure Veg"
                        filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`) ·
                        whileStarting.js (askWhileStarting: the calls made on page load (demo users, campus, saved
-                       login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried)
+                       login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried) ·
+                       apkaTexts.js (pure, no imports: Apka AI quick replies + squad invite message in en/hinglish/hi)
+    components/assistant/ SquadInvite (Apka AI, after "Make the squad": code, link, ready-to-send message, Copy
+                       message, Share… (if the browser has it), Open the Squad page; no wa.me links)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
                        TopNav (Delivering to: mine, or the squad's spot + squad chip, on its own line below 640px; VEG switch,
                        deadline picker, demo time; sets --topbar-h), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
@@ -514,7 +517,7 @@ cart, bill split, Phase 6.5.
   maths) over my lobby budget → "Your share is ₹X, ₹Y over your ₹Z budget." A warning, never a block
   (`BudgetNote`, `PickOwnBanner` on home + menu). Budgets are set in the lobby (or by Apka AI) only.
 - Apka AI (C3, 18 Dec; asked as FREE CHAT; `services/apka_ai.py`, `routes/assistant.py`, `pages/ApkaAiPage.jsx`, nav
-  item below Orders; tests in `tests/test_apka_ai.py`):
+  item below Orders; tests in `tests/test_apka_ai.py` + `tests/test_apka_ai_natural.py`):
   - Chat: the page keeps the conversation (sessionStorage `squadsync_apka_ai`) and sends it + the "brief" (who me|squad,
     food, mood, veg, budget ₹50–5000 incl. fees + GST, by "HH:MM" | no_deadline). One AI call per message
     (`ai_mediator.chat`, `ChatTurn` schema, `<known>` + `<chat>` data blocks, ≤ 12 messages × 300 chars); the AI
@@ -524,8 +527,20 @@ cart, bill split, Phase 6.5.
   - Carts (me): `plan_order` for one diner (brief → budget/veg/cravings) at my location against my time,
     `exclude_ids` for "Show other carts" (≤ 3 per brief). "Use this cart" re-checks (open, makes the time, menu,
     stock, veg, total ≤ budget) → a normal solo cart (409 already_in_cart as usual) with the budget kept on the
-    member (C2 warning). Squad brief → the page starts a normal lobby (time = "Apka AI time") + my prefs → /squad.
+    member (C2 warning). Squad brief → the page starts a normal lobby (time = "Apka AI time") + my prefs, then
+    shows the invite in the chat (link to /squad).
   - Nothing orders or pays: lock + confirm screen as always.
+  - Natural chat (19 Dec, branch feat/apka-ai-natural, P0): the AI's `reply` is only a short acknowledgement;
+    the APP asks the ONE next question (`missing()` → `apka_ai.TEXTS[lang]`, English texts = the old QUESTIONS) or
+    says "ready", in the user's language: `detect_lang` (Devanagari → hi; Hinglish words → hinglish; English words →
+    en; else the chat keeps its language; `ChatRequest.lang` / `ChatReply.lang`). Greeting only in the opening;
+    unclear → "Sorry, I didn't get that." + the question. `clean_ack` drops sentences with "?", with a number the
+    user didn't type, or claiming an action (order/pay/check/ready/on the way…), and the whole ack if it's in
+    another language. `keep_typed_numbers`: an AI budget/time made of numbers the user never typed is undone
+    (seen: "4 log, 200-200" → 800). Prompt: "200 each"/"200-200"/"per head" = 200, never add or multiply. Rules
+    understand Hinglish/Hindi (me/squad, veg, "9 baje"/"बजे", "200-200", "kuch bhi"); bare "me" = just me only in
+    English; "veg + non-veg" leaves MY diet to ask. Squad: "Make the squad" stays in the chat and shows
+    `SquadInvite` (lobby + prefs through the existing calls; the chat itself never writes).
 - Phase 6 rules (decided 18 Dec; logic in `services/order_logic.py` + `services/delivery_sim.py`; tests in
   `tests/test_orders.py` + `tests/test_swiggy_provider.py`):
   - Placing: `POST /api/carts/{code}/order` runs the Phase 5 checks (host, locked, open, money received unless

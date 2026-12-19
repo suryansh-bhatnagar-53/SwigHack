@@ -8,12 +8,16 @@
 //      places already shown (max 3 times).
 //   3. "Use this cart" -> POST /api/assistant/use (checked again) -> a normal solo cart -> /cart.
 //      Nothing is ordered here: locking, the bill and the confirm screen work as always.
-//   A squad brief -> "Make the squad": the normal lobby (POST /api/carts/lobby with the chat's
-//   time) + my preferences from the brief -> /squad, where friends join and the lobby plans.
+//   A squad brief -> "Make the squad" (the tap is the confirmation): the normal lobby
+//   (POST /api/carts/lobby with the chat's time) + my preferences from the brief. The chat then
+//   stays here and shows the code, the link and a message for friends (components/assistant/SquadInvite).
+// The chat answers in the user's language ("en", "hinglish", "hi": the backend decides and sends it
+// back; the page keeps it and sends it with the next message). Quick replies follow that language.
 // The chat is kept in sessionStorage (this tab only) so it survives moving between pages.
 import { useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router";
 import { apiPatch, apiPost } from "../api/client.js";
+import SquadInvite from "../components/assistant/SquadInvite.jsx";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import DeadlineBadge from "../components/discovery/DeadlineBadge.jsx";
 import RatingBadge from "../components/discovery/RatingBadge.jsx";
@@ -22,19 +26,21 @@ import VegDot from "../components/ui/VegDot.jsx";
 import { useAuth } from "../context/AuthContext.jsx";
 import { useCart } from "../context/CartContext.jsx";
 import { useDeliveryLocation } from "../context/LocationContext.jsx";
+import { CHIPS, textsFor } from "../lib/apkaTexts.js";
 import { formatHhmm, formatRupees } from "../lib/format.js";
 
 const STORE_KEY = "squadsync_apka_ai";
 const MAX_REFRESHES = 3;
-const EMPTY = { messages: [], brief: {}, carts: null, shown: [], refreshes: 0, note: null, byAi: null };
-
-// Tappable answers for the question being asked (the same order as services/apka_ai.missing).
-const CHIPS = {
-  who: ["Just me", "Make a squad with friends"],
-  food: ["Biryani", "Something spicy", "Pizza", "Light and healthy", "Rolls"],
-  veg: ["Veg", "Non-veg"],
-  budget: ["₹150", "₹250", "₹400"],
-  time: ["By 9 PM", "By 10 PM", "No rush"],
+const EMPTY = {
+  messages: [],
+  brief: {},
+  lang: null, // the chat's language so far (null = not known yet)
+  carts: null,
+  shown: [],
+  refreshes: 0,
+  note: null,
+  byAi: null,
+  squad: null, // after "Make the squad": {code, spot, due} for the invite
 };
 
 function missing(brief) {
@@ -70,7 +76,8 @@ function Chat() {
 
   useEffect(() => {
     sessionStorage.setItem(STORE_KEY, JSON.stringify(state));
-    endRef.current?.scrollIntoView({ block: "end", behavior: "smooth" });
+    // Once the squad is made, the invite card scrolls itself into view instead (SquadInvite).
+    if (!state.squad) endRef.current?.scrollIntoView({ block: "end", behavior: "smooth" });
   }, [state]);
 
   // First visit: the assistant asks the first question.
@@ -88,11 +95,12 @@ function Chat() {
     setBusy("chat");
     setError("");
     try {
-      const answer = await apiPost("/api/assistant/chat", { messages, brief: state.brief });
+      const answer = await apiPost("/api/assistant/chat", { messages, brief: state.brief, lang: state.lang });
       const next = {
         ...state,
         messages: [...messages, { role: "assistant", text: answer.reply }],
         brief: answer.brief,
+        lang: opening ? state.lang : answer.lang,
         note: answer.note,
         byAi: answer.by_ai,
       };
@@ -133,6 +141,8 @@ function Chat() {
 
   const asking = missing(state.brief);
   const ready = asking === null;
+  const lang = textsFor(state.lang);
+  const chips = CHIPS[lang][asking];
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-3">
@@ -162,9 +172,9 @@ function Chat() {
         <div ref={endRef} />
       </section>
 
-      {!ready && CHIPS[asking] && (
+      {!ready && chips && (
         <div className="flex flex-wrap gap-2">
-          {CHIPS[asking].map((chip) => (
+          {chips.map((chip) => (
             <button
               key={chip}
               onClick={() => send(chip)}
@@ -208,7 +218,10 @@ function Chat() {
         </p>
       )}
 
-      {ready && state.brief.who === "squad" && <MakeSquad brief={state.brief} />}
+      {state.squad && <SquadInvite squad={state.squad} lang={lang} />}
+      {ready && state.brief.who === "squad" && !state.squad && (
+        <MakeSquad brief={state.brief} onMade={(squad) => setState((s) => ({ ...s, squad }))} />
+      )}
       {ready && state.brief.who === "me" && (
         <Carts
           state={state}
@@ -374,10 +387,10 @@ function CartOption({ option, brief }) {
   );
 }
 
-/** A squad brief: start the normal squad lobby with my brief as my preferences, then go there. */
-function MakeSquad({ brief }) {
+/** A squad brief: start the normal squad lobby with my brief as my preferences. The chat stays
+ * open and shows the invite (onMade gets the code, the spot and the deadline's label). */
+function MakeSquad({ brief, onMade }) {
   const { startLobby, askBeforeSwitching, refreshCart } = useCart();
-  const navigate = useNavigate();
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState("");
 
@@ -386,15 +399,16 @@ function MakeSquad({ brief }) {
     setError("");
     const choice = brief.by ? { kind: "custom", time: brief.by, label: "Apka AI time" } : { kind: "none" };
     try {
+      // Everything inside the action, so "Discard it and continue?" (a retry) also shows the invite.
       await askBeforeSwitching(async (replace) => {
         const lobby = await startLobby(replace, choice);
-        await apiPatch(`/api/carts/${lobby.code}/prefs`, {
+        const view = await apiPatch(`/api/carts/${lobby.code}/prefs`, {
           budget: brief.budget,
           diet: brief.veg ? "veg" : "nonveg",
           cravings: `${brief.food} ${brief.mood}`.trim().slice(0, 100),
         });
         await refreshCart();
-        navigate("/squad");
+        onMade({ code: view.code, spot: view.delivery_label, due: view.group_deadline?.deadline?.due_label ?? null });
       }, "start a squad with Apka AI");
     } catch (err) {
       setError(err.message);
