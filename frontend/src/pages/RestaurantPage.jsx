@@ -172,7 +172,7 @@ export default function RestaurantPage() {
 
         {/* Section shortcuts stick just under the top bar while you scroll */}
         <nav
-          className="no-scrollbar sticky top-16 z-10 -mx-4 mt-2 flex gap-2 overflow-x-auto bg-stone-50/95 px-4 py-2 backdrop-blur md:top-20 md:mx-0 md:px-0"
+          className="no-scrollbar sticky top-(--topbar-h) z-10 -mx-4 mt-2 flex gap-2 overflow-x-auto bg-stone-50/95 px-4 py-2 backdrop-blur md:mx-0 md:px-0"
           aria-label="Menu sections"
         >
           {sections.map((section) => (

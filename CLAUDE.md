@@ -74,7 +74,9 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   Neighbouring restaurant cards avoid repeating a photo (`photosInOrder`, last 4 cards); dishes always get their
   type's first allowed photo. The rules live in `lib/photoPick.js` (no imports) so `tests/test_photos.py` runs
   them with Node, on every mock card, dish and tile.
-- **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets); `md` 768px+
+- **Layouts:** phones < 768px (top bar, bottom nav, full-width photo cards, bottom sheets; below `sm` 640px the top
+  bar has two lines, logo + buttons, then the delivery spot's FULL name (wraps if long), changed 19 Dec; TopNav
+  measures the bar into the CSS variable `--topbar-h`, which sticky things under it use: `top-(--topbar-h)`); `md` 768px+
   (left sidebar with « Collapse, remembered in localStorage `squadsync_nav_collapsed`; top bar with
   "Delivering to" + the deadline picker); in a squad (lobby or group cart) "Delivering to" shows the SQUAD's
   spot with a squad chip and opens the squad page (`useDeliveryTarget`, 19 Dec; home/category/menu lists use the
@@ -203,7 +205,8 @@ frontend/
                        whileStarting.js (askWhileStarting: the calls made on page load (demo users, campus, saved
                        login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
-                       TopNav (Delivering to: mine, or the squad's spot + squad chip; VEG switch, deadline picker, demo time), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
+                       TopNav (Delivering to: mine, or the squad's spot + squad chip, on its own line below 640px; VEG switch,
+                       deadline picker, demo time; sets --topbar-h), VegToggle (useVegOnly), BottomNav (phones), CartCount, Footer, navItems
     components/ui/     Avatar, BottomSheet (footer, wide), Chip, VegDot (FSSAI marks), LoadState (error box, skeletons),
                        Logo, Icons (our own line icons: nav, clock, gate, cap, alert, pin, chef, scooter, filter…; no emoji in status UI), FoodImage (photo or emoji tile), PhasePlaceholder,
                        DataSourceBadge (Live Swiggy data / Replay / Mock data)
