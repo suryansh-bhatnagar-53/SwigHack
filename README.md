@@ -327,9 +327,6 @@ pick a passcode: long and random, e.g. four unrelated words. Never put it in the
 6. Open the service's address (`https://squadsync-….onrender.com`), enter the passcode, and share both
    with the team only. Every push to `deploy/render` redeploys by itself.
 
-If the Blueprint page rejects `TOMTOM_API_KEY` for having an empty value (Render's docs don't say),
-delete those two lines from `render.yaml`: an unset key means the same (TomTom off).
-
 ### What the free tier does
 - **Sleeps** after 15 minutes without visits. The next visit waits about a minute while it wakes up.
 - **Forgets everything** on every deploy, restart and wake-up (no lasting disk on the free tier): the
@@ -353,8 +350,8 @@ delivering to Main Gate, preferences filled in.
 ### Different from running it locally
 - `DATA_MODE=mock` only. On Render the app refuses to start with `live` or `replay`, and its Swiggy
   client refuses to connect at all. The image has no Swiggy tokens or recordings.
-- No TomTom key: no address search ("Pinned location (lat, lng)"), "Estimate (no live traffic)", and a
-  straight-line route on the tracking map.
+- No TomTom: `render.yaml` sets no `TOMTOM_API_KEY`, so no address search ("Pinned location (lat, lng)"),
+  "Estimate (no live traffic)", and a straight-line route on the tracking map.
 - Orders and payments are simulated, as always.
 - `/api/health` is open without the passcode (Render checks it). Everything else, `/docs` included,
   needs it.

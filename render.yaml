@@ -20,8 +20,8 @@ services:
         value: gemini
       - key: GEMINI_API_KEY       # optional: empty = "Plan our order" works "without AI"
         sync: false
-      - key: TOMTOM_API_KEY       # off on Render: "Pinned location" labels, no live traffic, straight route
-        value: ""
+      # No TOMTOM_API_KEY on purpose: unset = TomTom off ("Pinned location" labels, no live
+      # traffic, straight-line route on the tracking map).
       - key: ALLOW_REAL_ORDERS    # orders are always simulated; this stays false
         value: "false"
       # Every start (deploy, restart, wake-up) begins at 8:20 PM with a fresh demo squad:
