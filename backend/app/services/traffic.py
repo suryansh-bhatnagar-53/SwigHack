@@ -16,7 +16,10 @@ Guards (on top of services/tomtom.py's key check, 5-min cache, daily caps and 60
   - one call per restaurant + pin (both rounded to ~100 m) per 5 minutes: the cache key;
   - at most MAX_LOOKUPS_PER_PAGE restaurants per page (the nearest ones);
   - a page waits at most PAGE_WAIT_SECONDS for all of them together; anything not back by then
-    (or failed) uses the estimate without live traffic. Calls run in parallel.
+    (or failed) uses the estimate without live traffic. Calls run in parallel, nearest first, but
+    tomtom.py paces them (4 at once, then 2 per second: TomTom answers 429 above that): on a fresh
+    page about 10 are back in time; the rest finish in the background and come from the cache on
+    the next refresh (pages refetch every 60 s).
 """
 import math
 from concurrent.futures import ThreadPoolExecutor, wait

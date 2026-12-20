@@ -22,6 +22,7 @@ import urllib.request
 from pathlib import Path
 from typing import Optional
 
+from .. import config
 from ..config import BACKEND_DIR
 
 MCP_URL = "https://mcp.swiggy.com/food"
@@ -195,6 +196,10 @@ class McpClient:
 # --- helpers (module level so the tests can replace _post with a fake Swiggy) ---------------
 def _post(url: str, body: dict, headers: dict, form: bool = False):
     """POST and return (status, response headers, body text). Network trouble -> McpError."""
+    # Every Swiggy connection (tools, token renewal, scripts/swiggy_login.py) goes through here.
+    # Render runs fictional mock data only, so there nothing may ever reach Swiggy.
+    if config.ON_RENDER:
+        raise McpError("Swiggy is switched off on Render (mock data only): nothing was sent.")
     data = urllib.parse.urlencode(body).encode() if form else json.dumps(body).encode()
     all_headers = {
         "User-Agent": USER_AGENT,

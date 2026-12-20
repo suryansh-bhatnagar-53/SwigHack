@@ -16,9 +16,17 @@ Guards, so a demo can never run up a bill or hang a page:
   - daily caps: TOMTOM_DAILY_CAP for everything, and per API its free MONTHLY amount / 30
     (TomTom's free tier is counted per API per month: Search 2,500, Reverse Geocoding and
     Routing 20,000). Counts live in backend/.tomtom_usage.json (git-ignored) so a restart doesn't reset them;
-  - any error (timeout, network, HTTP 403 "not authorized / over quota", 429 "too many per second")
-    -> leave TomTom alone for 60 s (like the Swiggy breaker), and the caller falls back. Not after
-    HTTP 400: that is about one request (e.g. no route between two points).
+  - pacing, for all APIs together: up to BURST requests at once, then PER_SECOND more per second
+    (a bucket of BURST tickets, refilled at PER_SECOND a second; a request without a ticket waits).
+    TomTom answers HTTP 429 "TooManyRequests" with "Retry-After: 1" when we go too fast. Its docs say
+    5 queries per second per API by default (docs.tomtom.com "QPS limits", checked 19 Dec 2026), but
+    measured with our key on 19 Dec: 4 at once passed, a steady 4 per second got 429s, a steady 2 per
+    second passed. Before pacing, a page's 8 parallel traffic lookups got 429s and the 60 s rest turned
+    live traffic and road routes off for a minute;
+  - any error (timeout, network, HTTP 403 "not authorized", 429 "too fast" or "free quota used up")
+    -> leave TomTom alone for 60 s (like the Swiggy breaker), or for TomTom's Retry-After if it sends
+    one (1 s when we only went too fast), and the caller falls back. Not after HTTP 400: that is
+    about one request (e.g. no route between two points).
 Time here is REAL time on purpose (cache expiry, TomTom's day), not clock.now(): DEMO_CLOCK must not
 change how often we call a real service.
 
@@ -43,6 +51,8 @@ BASE_URL = "https://api.tomtom.com"
 TIMEOUT_SECONDS = 3.0  # a page never waits longer than this for TomTom
 CACHE_SECONDS = 5 * 60
 REST_SECONDS = 60  # after an error, don't call TomTom for this long
+BURST = 4  # requests that may start at once (measured: 4 at once pass)
+PER_SECOND = 2  # then this many more per second (measured: a steady 2 per second passes, 4 doesn't)
 LANGUAGE = "en-GB"  # English labels (Indian addresses are also written in Latin script this way)
 MONTHLY_FREE = {"search": 2500, "reverse": 20000, "routing": 20000}  # TomTom free tier, per API
 USAGE_FILE = config.BACKEND_DIR / ".tomtom_usage.json"
@@ -55,10 +65,39 @@ class TomTomUnavailable(Exception):
 _lock = threading.Lock()
 _cache: dict[tuple, tuple[float, object]] = {}  # key -> (expires at, answer)
 _resting_until = 0.0
+_tickets = float(BURST)  # pacing: tickets left in the bucket
+_refilled_at = time.monotonic()
+
+
+def wait_for_slot() -> None:
+    """Block until a request may start: take a ticket, or wait for the bucket to refill one.
+    Never sleeps while holding the lock, so other threads (and cache hits) aren't held up."""
+    global _tickets, _refilled_at
+    while True:
+        with _lock:
+            now = time.monotonic()
+            _tickets = min(BURST, _tickets + (now - _refilled_at) * PER_SECOND)
+            _refilled_at = now
+            if _tickets >= 1:
+                _tickets -= 1
+                return
+            pause = (1 - _tickets) / PER_SECOND  # until the next ticket
+        time.sleep(pause)
+
+
+def rest_seconds(error: urllib.error.HTTPError) -> int:
+    """How long to leave TomTom alone after this error: its Retry-After (1 s when we only went too
+    fast), else REST_SECONDS (no header, e.g. a bad key or a used-up quota)."""
+    try:
+        wait = int((error.headers or {}).get("Retry-After", ""))
+    except (TypeError, ValueError):
+        return REST_SECONDS
+    return wait if 1 <= wait <= REST_SECONDS else REST_SECONDS
 
 
 def fetch_json(url: str) -> dict:
-    """One HTTP GET. Tests replace this function, so tests never touch the network."""
+    """One HTTP GET, paced (wait_for_slot). Tests replace this function, so tests never touch the network."""
+    wait_for_slot()
     request = urllib.request.Request(url, headers={"Accept": "application/json", "User-Agent": "SquadSync-prototype"})
     with urllib.request.urlopen(request, timeout=TIMEOUT_SECONDS) as response:
         return json.loads(response.read().decode("utf-8"))
@@ -116,13 +155,15 @@ def call(api: str, path: str, params: dict, cache_key: tuple, read: Callable[[di
         _count_call(api)
 
     url = f"{BASE_URL}{path}?{urllib.parse.urlencode({'key': config.TOMTOM_API_KEY, **params})}"
+    rest = REST_SECONDS
     try:
         answer = read(fetch_json(url))
     except urllib.error.HTTPError as error:
         if error.code == 400:  # about THIS request (e.g. Routing: a point not near any road): no rest
             log.warning("TomTom %s refused one request (HTTP 400)", api)
             raise TomTomUnavailable("TomTom couldn't answer this one") from None
-        reason = f"HTTP {error.code}"  # 403 = bad key or over quota, 429 = too many per second
+        reason = f"HTTP {error.code}"  # 403 = bad key, 429 = too fast or free quota used up
+        rest = rest_seconds(error)
     except (urllib.error.URLError, TimeoutError, OSError) as error:
         reason = f"network: {type(error).__name__}"
     except (ValueError, KeyError, TypeError) as error:
@@ -132,9 +173,9 @@ def call(api: str, path: str, params: dict, cache_key: tuple, read: Callable[[di
             _cache[cache_key] = (time.monotonic() + CACHE_SECONDS, answer)
         return answer
 
-    log.warning("TomTom %s failed (%s); resting for %d s", api, reason, REST_SECONDS)  # no query, no position
+    log.warning("TomTom %s failed (%s); resting for %d s", api, reason, rest)  # no query, no position
     with _lock:
-        _resting_until = time.monotonic() + REST_SECONDS
+        _resting_until = max(_resting_until, time.monotonic() + rest)
     raise TomTomUnavailable("TomTom isn't answering right now")
 
 
@@ -144,8 +185,10 @@ def enabled() -> bool:
 
 def reset_for_tests() -> None:
     global _resting_until
+    global _tickets, _refilled_at
     with _lock:
         _cache.clear()
+        _tickets, _refilled_at = float(BURST), time.monotonic()
         _resting_until = 0.0
 
 

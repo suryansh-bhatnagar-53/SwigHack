@@ -165,3 +165,93 @@ def test_logs_never_contain_coordinates(client, fake, caplog):
     text = "\n".join(r.getMessage() for r in caplog.records if r.name.startswith("squadsync"))
     assert "routing" in text
     assert f"{CENTRE.lat:.3f}" not in text and f"{CENTRE.lng:.3f}" not in text and "test-key" not in text
+
+
+# --- Pacing: TomTom answers HTTP 429 + "Retry-After: 1" when we go too fast ---------------------
+# Measured with the real key (19 Dec): 4 at once pass, a steady 4 per second gets 429s, 2 per second passes.
+
+
+def gaps_after_burst(starts: list[float]) -> list[float]:
+    """Seconds between consecutive starts once the first BURST tickets are used."""
+    starts = sorted(starts)
+    return [b - a for a, b in zip(starts[tomtom.BURST - 1:], starts[tomtom.BURST:])]
+
+
+def test_4_requests_start_at_once_then_2_per_second():
+    tomtom.reset_for_tests()
+    starts = []
+    for _ in range(8):
+        tomtom.wait_for_slot()
+        starts.append(time.monotonic())
+    tomtom.reset_for_tests()
+    assert (tomtom.BURST, tomtom.PER_SECOND) == (4, 2)
+    assert starts[3] - starts[0] < 0.2  # the first 4 don't wait
+    assert all(gap >= 0.45 for gap in gaps_after_burst(starts))  # then one every 0.5 s
+    assert starts[7] - starts[0] >= 1.9
+
+
+def test_a_too_fast_429_rests_only_for_tomtoms_retry_after(client, fake):
+    fake.fail = urllib.error.HTTPError("u", 429, "Too Many Requests", {"Retry-After": "1"}, None)
+    assert momo_card(client)["eta_breakdown"]["live_traffic"] is False
+    fake.fail = None
+    tomtom._cache.clear()
+    assert momo_card(client)["eta_breakdown"]["live_traffic"] is False  # still resting: no call
+    assert len(fake.urls) == 1
+    time.sleep(1.1)
+    assert momo_card(client)["eta_breakdown"]["live_traffic"] is True  # back after 1 s, not 60 s
+    assert len(fake.urls) == 2
+
+
+@pytest.mark.parametrize(("headers", "seconds"), [({}, 60), ({"Retry-After": "1"}, 1), ({"Retry-After": "3600"}, 60),
+                                                    ({"Retry-After": "soon"}, 60), (None, 60)])
+def test_rest_seconds_reads_retry_after(headers, seconds):
+    error = urllib.error.HTTPError("u", 429, "Too Many Requests", headers, None)
+    assert tomtom.rest_seconds(error) == seconds
+
+
+def test_the_real_fetch_is_paced_even_from_many_threads(monkeypatch):
+    """fetch_json itself (the function the other tests replace) waits for a slot."""
+    starts, lock = [], threading.Lock()
+
+    class Answer:
+        def __enter__(self):
+            return self
+
+        def __exit__(self, *exc):
+            return False
+
+        def read(self):
+            return b'{"ok": true}'
+
+    def fake_urlopen(request, timeout):
+        with lock:
+            starts.append(time.monotonic())
+        return Answer()
+
+    monkeypatch.setattr(tomtom.urllib.request, "urlopen", fake_urlopen)
+    tomtom.reset_for_tests()
+    threads = [threading.Thread(target=tomtom.fetch_json, args=("https://api.tomtom.com/x",)) for _ in range(6)]
+    for thread in threads:
+        thread.start()
+    for thread in threads:
+        thread.join()
+    tomtom.reset_for_tests()
+    starts.sort()
+    assert len(starts) == 6 and starts[3] - starts[0] < 0.2 and starts[5] - starts[0] >= 0.9
+
+
+def test_a_page_is_paced_and_still_gets_most_cards_live(client, fake, monkeypatch):
+    """Seen with the real key (19 Dec): 8 lookups at once got HTTP 429s, and the 60 s rest that
+    followed turned live traffic and road routes off. Paced, the nearest cards still come back live."""
+    starts = []
+
+    def paced(url):  # what the real fetch_json does before calling TomTom
+        tomtom.wait_for_slot()
+        starts.append(time.monotonic())
+        return fake(url)
+
+    monkeypatch.setattr(tomtom, "fetch_json", paced)
+    cards = client.get("/api/restaurants", params=NEAR).json()["restaurants"]
+    live = [c for c in cards if c["eta_breakdown"] and c["eta_breakdown"]["live_traffic"]]
+    assert all(gap >= 0.45 for gap in gaps_after_burst(list(starts)))
+    assert len(live) >= 8  # 4 at once + 2 per second: about 10 within the page's 3 s

@@ -26,6 +26,12 @@ os.environ["GEMINI_API_KEY"] = ""
 # Tests never call TomTom either: no key; tests that need it fake the HTTP call (tests/test_geo_api.py).
 os.environ["TOMTOM_API_KEY"] = ""
 os.environ["TOMTOM_DAILY_CAP"] = "2000"
+# Hosting (Render): no passcode gate, no built React app, not "on Render", whatever the machine
+# says. tests/test_render_deploy.py switches these on per test.
+os.environ["SITE_PASSCODE"] = ""
+os.environ["SITE_SECRET"] = ""
+os.environ["FRONTEND_DIST"] = ""
+os.environ.pop("RENDER", None)
 
 
 @pytest.fixture

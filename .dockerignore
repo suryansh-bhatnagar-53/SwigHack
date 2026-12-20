@@ -1,0 +1,40 @@
+# What `docker build` must NEVER copy into the image (Dockerfile at the repo root).
+# Render builds from a fresh git clone, where most of these don't exist anyway; this file also
+# protects a local build from a working folder that has them.
+
+# Secrets and private data
+**/.env
+**/.env.*
+**/.swiggy_tokens.json
+**/live_fixtures
+**/.tomtom_usage.json
+
+# Databases (and SQLite's side files, and reset_demo.py backups: they hold login tokens)
+**/*.db
+**/*.db-*
+**/*.db.bak
+
+# Dependencies and builds: rebuilt inside the image
+**/node_modules
+**/.venv
+**/dist
+**/__pycache__
+**/*.pyc
+**/.pytest_cache
+
+# Swiggy setup scripts: the hosted app never talks to Swiggy
+backend/scripts/swiggy_login.py
+backend/scripts/swiggy_addresses.py
+backend/scripts/record_live_fixtures.py
+
+# Not needed to run the app
+.git
+**/.claude
+**/.vscode
+**/.idea
+backend/tests
+docs
+*.md
+**/~$*
+**/.DS_Store
+**/Thumbs.db
