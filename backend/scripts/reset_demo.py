@@ -20,13 +20,19 @@ What it does:
     no API key, no LLM call) and "Use this", so the cart, bill and pay flow are ready.
  4. Prints the squad code, the demo logins, the browser windows to open and the DEMO_CLOCK tip.
 
-Deadlines are pinned to real times when people join, using the app clock (DEMO_CLOCK in .env).
-So set DEMO_CLOCK first, run this, then start the backend with the same .env.
+Deadlines are pinned to real times when people join, using the app clock (DEMO_CLOCK from
+backend/.env, or from an environment variable set for one run: a real environment variable wins).
+So set DEMO_CLOCK first, run this, then start the backend with the same DEMO_CLOCK.
 """
 import argparse
+import os
 import shutil
 import sys
 from pathlib import Path
+
+# Checked BEFORE app.config loads backend/.env (it fills in missing variables, never overrides),
+# so the report can say where DEMO_CLOCK really came from.
+CLOCK_FROM_ENVIRONMENT = "DEMO_CLOCK" in os.environ
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # so "app" imports from backend/
 from app import config  # noqa: E402  (reads backend/.env; does not open the database)
@@ -39,6 +45,11 @@ PREFS = {
     "kabir": {"budget": 150, "diet": "nonveg", "cravings": "anything filling"},
 }
 WINDOWS = {"riya": "http://localhost:5173", "arjun": "http://arjun.localhost:5173", "kabir": "http://kabir.localhost:5173"}
+
+
+def clock_source() -> str:
+    """Where config.DEMO_CLOCK came from, in words for the report."""
+    return "this run's environment, not backend/.env" if CLOCK_FROM_ENVIRONMENT else "backend/.env"
 
 
 def stop(message: str) -> None:
@@ -174,7 +185,7 @@ def report(view: dict, stage: str) -> None:
     print("\nBrowser settings (delivery location, need-by, VEG) are saved PER WINDOW. If a window looks")
     print("different, open Status (/status) there and tap \"Reset this browser's demo settings\".")
     if config.DEMO_CLOCK:
-        print(f"\nDEMO_CLOCK={config.DEMO_CLOCK} (from backend/.env). Start the backend now with the same .env.")
+        print(f"\nDEMO_CLOCK={config.DEMO_CLOCK} (from {clock_source()}). Start the backend now with the same DEMO_CLOCK.")
     else:
         print(f"\nTip: DEMO_CLOCK is empty, so deadlines were pinned at the real time. For the video set")
         print(f"DEMO_CLOCK={SUGGESTED_CLOCK} in backend/.env (Arjun's 9:00 PM gate: some places tight, some too late),")
@@ -190,7 +201,7 @@ def main() -> None:
 
     check_mode(args.allow_live)
     if not config.DEMO_CLOCK:
-        print(f"Note: DEMO_CLOCK is empty in backend/.env (suggested for the video: {SUGGESTED_CLOCK}).")
+        print(f"Note: DEMO_CLOCK is empty (from {clock_source()}; suggested for the video: {SUGGESTED_CLOCK}).")
     fresh_database()
     view = seed(args.stage)
     report(view, args.stage)

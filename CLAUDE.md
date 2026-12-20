@@ -516,7 +516,8 @@ cart, bill split, Phase 6.5.
   only unless `--allow-live`; backs up to `squadsync.db.bak`; seeds via TestClient (all rules apply): Arjun hosts,
   Riya + Kabir join with their gates, spot = Main Gate, preferences (Arjun ₹250 non-veg, Riya ₹180 veg, Kabir
   ₹150 non-veg). `--stage cart` plans with the AI forced off (fallback) and "Use this". Suggested
-  `DEMO_CLOCK=20:20` (at 20:35 no mock restaurant reaches Main Gate by 9:00 PM). Status page: "Reset this
+  `DEMO_CLOCK=20:20` (at 20:35 no mock restaurant reaches Main Gate by 9:00 PM). `DATA_MODE`/`DEMO_CLOCK` may be set as
+  environment variables for one run (they win over `.env`); the report says where DEMO_CLOCK came from (`clock_source`). Status page: "Reset this
   browser's demo settings" clears our `squadsync*` localStorage/sessionStorage keys in that window.
 - Plans update themselves (C1, decided 18 Dec; `squad_planner.refresh_options`, `cart_logic.refresh_lobby_plan`;
   tests in `tests/test_lobby.py`): a stored plan keeps the squad `signature` (members, budget/diet/cravings, spot,

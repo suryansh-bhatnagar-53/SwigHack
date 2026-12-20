@@ -40,6 +40,17 @@ def test_lobby_stage_seeds_the_demo_squad(client):
     assert view["lobby"]["my_prefs"]["budget"] == 250  # Arjun's own view: only his budget
 
 
+@pytest.mark.parametrize(
+    "from_environment, source",
+    [(False, "(from backend/.env)"), (True, "(from this run's environment, not backend/.env)")],
+)
+def test_report_says_where_demo_clock_came_from(monkeypatch, capsys, from_environment, source):
+    monkeypatch.setattr(config, "DEMO_CLOCK", "20:20")
+    monkeypatch.setattr(reset_demo, "CLOCK_FROM_ENVIRONMENT", from_environment)
+    reset_demo.report({"code": "ABCDEF", "delivery_label": "Main Gate", "group_deadline": None}, "lobby")
+    assert f"DEMO_CLOCK=20:20 {source}. Start the backend now with the same DEMO_CLOCK." in capsys.readouterr().out
+
+
 def test_cart_stage_applies_a_plan_without_ai(client):
     view = reset_demo.seed("cart")
     assert view["status"] == "open" and view["restaurant"] is not None
