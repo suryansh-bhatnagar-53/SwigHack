@@ -4,6 +4,7 @@
 import { useState } from "react";
 import { Link, useNavigate } from "react-router";
 import InviteCard from "../components/cart/InviteCard.jsx";
+import { ChatButton, ChatSide } from "../components/chat/ChatDock.jsx";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
 import SquadDeadline from "../components/cart/SquadDeadline.jsx";
 import LobbyScreen from "../components/lobby/LobbyScreen.jsx";
@@ -47,53 +48,56 @@ export default function SquadPage() {
   const owner = cart.group_deadline;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-3">
-      <InviteCard cart={cart} />
-      <SquadDeadline cart={cart} />
+    <ChatSide code={cart.code}>
+      <div className="mx-auto max-w-2xl space-y-3">
+        <ChatButton code={cart.code} />
+        <InviteCard cart={cart} />
+        <SquadDeadline cart={cart} />
 
-      <section className="rounded-2xl bg-white px-4 shadow-sm ring-1 ring-stone-200">
-        <h2 className="border-b border-stone-100 py-3 font-bold">
-          In the squad <span className="font-medium text-stone-400">({cart.members.length})</span>
-        </h2>
-        <ul>
-          {cart.members.map((m) => {
-            const isEarliest = owner?.user_id === m.user_id && cart.members.length > 1;
-            return (
-              <li key={m.user_id} className="flex items-center gap-3 border-b border-stone-100 py-3 last:border-0">
-                <Avatar name={m.name} />
-                <div className="min-w-0 flex-1">
-                  <p className="font-semibold">
-                    {m.name}
-                    {m.is_me && <span className="font-medium text-stone-500"> (you)</span>}
-                    {m.is_host && (
-                      <span className="ml-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-bold text-brand-700">Host</span>
-                    )}
+        <section className="rounded-2xl bg-white px-4 shadow-sm ring-1 ring-stone-200">
+          <h2 className="border-b border-stone-100 py-3 font-bold">
+            In the squad <span className="font-medium text-stone-400">({cart.members.length})</span>
+          </h2>
+          <ul>
+            {cart.members.map((m) => {
+              const isEarliest = owner?.user_id === m.user_id && cart.members.length > 1;
+              return (
+                <li key={m.user_id} className="flex items-center gap-3 border-b border-stone-100 py-3 last:border-0">
+                  <Avatar name={m.name} />
+                  <div className="min-w-0 flex-1">
+                    <p className="font-semibold">
+                      {m.name}
+                      {m.is_me && <span className="font-medium text-stone-500"> (you)</span>}
+                      {m.is_host && (
+                        <span className="ml-2 rounded-full bg-brand-50 px-2 py-0.5 text-xs font-bold text-brand-700">Host</span>
+                      )}
+                    </p>
+                    <p className={`truncate text-xs ${isEarliest ? "font-semibold text-brand-700" : "text-stone-500"}`}>
+                      {m.deadline ? `${m.deadline.label} · ${m.deadline.due_label}` : "No deadline"}
+                      {isEarliest && " · ⏰ earliest"}
+                    </p>
+                  </div>
+                  <p className="shrink-0 text-right text-xs text-stone-500">
+                    {m.item_count} {m.item_count === 1 ? "item" : "items"}
+                    <br />
+                    <span className="text-sm font-semibold text-stone-800">{formatRupees(m.added_total)}</span>
                   </p>
-                  <p className={`truncate text-xs ${isEarliest ? "font-semibold text-brand-700" : "text-stone-500"}`}>
-                    {m.deadline ? `${m.deadline.label} · ${m.deadline.due_label}` : "No deadline"}
-                    {isEarliest && " · ⏰ earliest"}
-                  </p>
-                </div>
-                <p className="shrink-0 text-right text-xs text-stone-500">
-                  {m.item_count} {m.item_count === 1 ? "item" : "items"}
-                  <br />
-                  <span className="text-sm font-semibold text-stone-800">{formatRupees(m.added_total)}</span>
-                </p>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
+                </li>
+              );
+            })}
+          </ul>
+        </section>
 
-      <Link
-        to="/cart"
-        className="block rounded-xl bg-brand-500 py-3 text-center font-semibold text-white hover:bg-brand-600"
-      >
-        Open cart · {cart.item_count} {cart.item_count === 1 ? "item" : "items"} · {formatRupees(cart.item_total)}
-      </Link>
+        <Link
+          to="/cart"
+          className="block rounded-xl bg-brand-500 py-3 text-center font-semibold text-white hover:bg-brand-600"
+        >
+          Open cart · {cart.item_count} {cart.item_count === 1 ? "item" : "items"} · {formatRupees(cart.item_total)}
+        </Link>
 
-      <JoinByCode title="Have a different code?" small />
-    </div>
+        <JoinByCode title="Have a different code?" small />
+      </div>
+    </ChatSide>
   );
 }
 

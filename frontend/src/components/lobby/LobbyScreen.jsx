@@ -3,9 +3,11 @@
 // suggested carts. Updates by itself every 2.5 s (CartContext polls), like every cart screen.
 //
 // Phones: one column. lg (1024px+): the squad on the left, the plan on the right.
+// xl (1280px+): one column again, with the squad chat beside it (components/chat/ChatDock.jsx).
 import { useEffect, useState } from "react";
 import { useNavigate } from "react-router";
 import { useCart } from "../../context/CartContext.jsx";
+import { ChatButton, ChatSide } from "../chat/ChatDock.jsx";
 import InviteCard from "../cart/InviteCard.jsx";
 import SquadDeliverySpot from "../cart/SquadDeliverySpot.jsx";
 import SquadDeadline from "../cart/SquadDeadline.jsx";
@@ -33,20 +35,23 @@ export default function LobbyScreen({ cart }) {
   }
 
   return (
-    <div className="mx-auto max-w-2xl space-y-3 lg:grid lg:max-w-5xl lg:grid-cols-2 lg:items-start lg:gap-4 lg:space-y-0">
-      <div className="space-y-3">
-        <SquadDeliverySpot cart={cart} />
-        <InviteCard cart={cart} />
-        <SquadDeadline cart={cart} />
-        <PrefsForm saved={cart.lobby.my_prefs} />
-        <ChooseHow cart={cart} busy={busy} onPlan={runPlan} />
-        <ReadyList cart={cart} />
+    <ChatSide code={cart.code}>
+      <div className="mx-auto max-w-2xl space-y-3 lg:grid lg:max-w-5xl lg:grid-cols-2 lg:items-start lg:gap-4 lg:space-y-0 xl:max-w-2xl xl:grid-cols-1 xl:gap-3">
+        <div className="space-y-3">
+          <ChatButton code={cart.code} />
+          <SquadDeliverySpot cart={cart} />
+          <InviteCard cart={cart} />
+          <SquadDeadline cart={cart} />
+          <PrefsForm saved={cart.lobby.my_prefs} />
+          <ChooseHow cart={cart} busy={busy} onPlan={runPlan} />
+          <ReadyList cart={cart} />
+        </div>
+        <div className="space-y-3">
+          <PlanPanel cart={cart} busy={busy} error={error} />
+          <LobbyActions cart={cart} />
+        </div>
       </div>
-      <div className="space-y-3">
-        <PlanPanel cart={cart} busy={busy} error={error} />
-        <LobbyActions cart={cart} />
-      </div>
-    </div>
+    </ChatSide>
   );
 }
 

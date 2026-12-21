@@ -21,7 +21,7 @@ from ..providers import get_provider
 from ..providers.base import DataProvider
 from ..schemas import DeadlineOwner, OrderRequest, OrderSummary, OrderView
 from ..services import cart_logic as rules
-from ..services import clock, order_logic
+from ..services import clock, order_logic, squad_chat
 from .auth import get_current_user
 
 router = APIRouter(prefix="/api", tags=["orders"])
@@ -54,6 +54,7 @@ def place_order(
     # Tracking map: the restaurant's point, mock only (Swiggy shares no restaurant coordinates).
     restaurant = provider.get_restaurant(cart.restaurant_id, cart.delivery_lat, cart.delivery_lng)
     point = (restaurant.lat, restaurant.lng) if restaurant and restaurant.swiggy is None and restaurant.lat is not None else None
+    squad_chat.add_event(session, cart, "ordered", user.id)  # saved by place()'s commit, with the order
     order = order_logic.place(session, cart, card, owner, now, restaurant_point=point)
     return order_logic.order_view(session, order, user, now)
 

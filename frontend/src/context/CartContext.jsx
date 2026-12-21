@@ -6,9 +6,13 @@
 //
 // All rules (who may lock, edit, leave...) are checked by the backend. The cart view says what
 // I'm allowed to do (cart.me.can_lock, ...), and pages only use that to show or hide buttons.
+//
+// Squad chat (21 Dec) rides on the same poll: it sends ?chat=CODE&after=ID (the chat I have and its
+// newest line) and gets only newer lines back (lib/chatFeed.js merges them). No extra requests.
 import { createContext, useCallback, useContext, useEffect, useRef, useState } from "react";
 import { useNavigate } from "react-router";
 import { apiDelete, apiGet, apiPatch, apiPost } from "../api/client.js";
+import { lastChatId, mergeChat } from "../lib/chatFeed.js";
 import { useAuth } from "./AuthContext.jsx";
 import { useDeliveryLocation } from "./LocationContext.jsx";
 import { needByBody, useNeedBy } from "./NeedByContext.jsx";
@@ -22,7 +26,8 @@ export function CartProvider({ children }) {
   const { needBy } = useNeedBy();
   // Whose cart it is, so a different login never sees the previous person's cart for a moment.
   // liveOrder (Phase 6): my squad's order that is still on its way ({id, stage_label, minutes_left...}).
-  const [state, setState] = useState({ userId: null, cart: null, liveOrder: null });
+  // chat: my squad's chat ({code, messages, can_post...}), or null (no squad, a solo cart).
+  const [state, setState] = useState({ userId: null, cart: null, liveOrder: null, chat: null });
   const [pollError, setPollError] = useState("");
   // The "You already have a cart... Discard it?" question, when one is open (see askBeforeSwitching).
   const [switchQuestion, setSwitchQuestion] = useState(null);
@@ -34,13 +39,28 @@ export function CartProvider({ children }) {
   const loaded = userId !== null && state.userId === userId;
   const cart = loaded ? state.cart : null;
   const liveOrder = loaded ? state.liveOrder : null;
+  const chat = loaded ? state.chat : null;
+  // The chat the next poll asks about (a ref: the poll timer must not restart on every new line).
+  const chatRef = useRef(null);
+  useEffect(() => {
+    chatRef.current = chat;
+  }, [chat]);
 
   const refreshCart = useCallback(async () => {
     if (userId === null) return;
     const before = actionCount.current;
+    const have = chatRef.current;
+    const query = have ? `?chat=${encodeURIComponent(have.code)}&after=${lastChatId(have)}` : "";
     try {
-      const mine = await apiGet("/api/carts/mine");
-      if (actionCount.current === before) setState({ userId, cart: mine.cart, liveOrder: mine.live_order });
+      const mine = await apiGet(`/api/carts/mine${query}`);
+      if (actionCount.current === before) {
+        setState((prev) => ({
+          userId,
+          cart: mine.cart,
+          liveOrder: mine.live_order,
+          chat: mergeChat(prev.userId === userId ? prev.chat : null, mine.chat),
+        }));
+      }
       setPollError("");
     } catch (err) {
       setPollError(err.message); // keep showing the last cart; the next poll may work
@@ -59,7 +79,12 @@ export function CartProvider({ children }) {
     async (send) => {
       const result = await send();
       actionCount.current += 1;
-      if (result?.code) setState((prev) => ({ userId, cart: result, liveOrder: prev.userId === userId ? prev.liveOrder : null }));
+      if (result?.code) {
+        setState((prev) => {
+          const same = prev.userId === userId;
+          return { userId, cart: result, liveOrder: same ? prev.liveOrder : null, chat: same ? prev.chat : null };
+        });
+      }
       else await refreshCart(); // e.g. {left: true}, or a placed order: ask for the fresh state
       return result;
     },
@@ -138,9 +163,20 @@ export function CartProvider({ children }) {
 
   // --- Changing my cart (cart.code is the current cart) --------------------------
 
+  /** Squad chat: post {kind: "text", text} or {kind: "quick", quick}, then poll at once so it shows. */
+  const sendChat = useCallback(
+    async (code, message) => {
+      await apiPost(`/api/carts/${encodeURIComponent(code)}/messages`, message);
+      await refreshCart();
+    },
+    [refreshCart],
+  );
+
   const value = {
     cart,
     liveOrder,
+    chat,
+    sendChat,
     loaded,
     pollError,
     refreshCart,

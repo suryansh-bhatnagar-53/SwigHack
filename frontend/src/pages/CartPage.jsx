@@ -12,6 +12,7 @@ import ShareSheet from "../components/cart/ShareSheet.jsx";
 import SquadDeadline from "../components/cart/SquadDeadline.jsx";
 import SquadDeliverySpot from "../components/cart/SquadDeliverySpot.jsx";
 import BudgetNote from "../components/cart/BudgetNote.jsx";
+import { ChatButton, ChatSide } from "../components/chat/ChatDock.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
 import { SkeletonCards } from "../components/ui/LoadState.jsx";
 import VegDot from "../components/ui/VegDot.jsx";
@@ -35,79 +36,84 @@ export default function CartPage() {
   const isSquad = cart.members.length > 1;
 
   return (
-    <div className="mx-auto max-w-2xl space-y-3">
-      <header className="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
-        <div className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-brand-50 text-3xl" aria-hidden="true">
-          {r.emoji}
-        </div>
-        <div className="min-w-0 flex-1">
-          <Link to={`/restaurant/${r.id}`} className="block truncate text-lg font-extrabold hover:underline">
-            {r.name}
-          </Link>
-          <p className="truncate text-sm text-stone-500">
-            To {cart.delivery_label} · {r.eta_label}
-          </p>
-          {isSquad || cart.mode === "group" ? (
-            <Link to="/squad" className="text-sm font-semibold text-brand-600 hover:underline">
-              👥 {cart.host_name}'s squad · code {cart.code} · {cart.members.length}{" "}
-              {cart.members.length === 1 ? "person" : "people"}
+    // Squads: the squad chat beside the cart (1280px+) or a "Squad chat" row under the header.
+    <ChatSide code={cart.code}>
+      <div className="mx-auto max-w-2xl space-y-3">
+        <header className="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200">
+          <div className="grid h-14 w-14 shrink-0 place-items-center rounded-xl bg-brand-50 text-3xl" aria-hidden="true">
+            {r.emoji}
+          </div>
+          <div className="min-w-0 flex-1">
+            <Link to={`/restaurant/${r.id}`} className="block truncate text-lg font-extrabold hover:underline">
+              {r.name}
             </Link>
-          ) : (
-            <p className="text-sm text-stone-500">Solo cart</p>
-          )}
-        </div>
-        <StatusPill status={cart.status} />
-      </header>
+            <p className="truncate text-sm text-stone-500">
+              To {cart.delivery_label} · {r.eta_label}
+            </p>
+            {isSquad || cart.mode === "group" ? (
+              <Link to="/squad" className="text-sm font-semibold text-brand-600 hover:underline">
+                👥 {cart.host_name}'s squad · code {cart.code} · {cart.members.length}{" "}
+                {cart.members.length === 1 ? "person" : "people"}
+              </Link>
+            ) : (
+              <p className="text-sm text-stone-500">Solo cart</p>
+            )}
+          </div>
+          <StatusPill status={cart.status} />
+        </header>
 
-      {cart.planned_in_label && (
-        // Phase 6.7 measurement: squad lobby started -> cart first locked
-        <p className="rounded-xl bg-brand-50 px-3 py-2 text-center text-sm font-semibold text-brand-700">
-          ⏱️ {cart.planned_in_label}
-        </p>
-      )}
+        <ChatButton code={cart.code} />
 
-      {pollError && (
-        <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800" role="alert">
-          Couldn't refresh ({pollError}). Showing the cart from {cart.now_label}.
-        </p>
-      )}
+        {cart.planned_in_label && (
+          // Phase 6.7 measurement: squad lobby started -> cart first locked
+          <p className="rounded-xl bg-brand-50 px-3 py-2 text-center text-sm font-semibold text-brand-700">
+            ⏱️ {cart.planned_in_label}
+          </p>
+        )}
 
-      <BudgetNote cart={cart} />
-      {cart.mode === "group" && <SquadDeliverySpot cart={cart} />}
-      <SquadDeadline cart={cart} />
+        {pollError && (
+          <p className="rounded-xl bg-amber-50 px-3 py-2 text-xs text-amber-800" role="alert">
+            Couldn't refresh ({pollError}). Showing the cart from {cart.now_label}.
+          </p>
+        )}
 
-      {cart.members.map((member) => (
-        <MemberItems
-          key={member.user_id}
-          member={member}
-          items={cart.items.filter((item) => item.added_by_id === member.user_id)}
-          canEdit={cart.me.can_edit_items}
-          canShare={isSquad}
-          onShare={setSharing}
-        />
-      ))}
+        <BudgetNote cart={cart} />
+        {cart.mode === "group" && <SquadDeliverySpot cart={cart} />}
+        <SquadDeadline cart={cart} />
 
-      {cart.bill ? (
-        <BillCard bill={cart.bill} isSquad={isSquad} />
-      ) : (
-        <p className="rounded-2xl bg-white p-4 text-sm text-stone-500 shadow-sm ring-1 ring-stone-200">
-          Add dishes to see the bill.
-        </p>
-      )}
+        {cart.members.map((member) => (
+          <MemberItems
+            key={member.user_id}
+            member={member}
+            items={cart.items.filter((item) => item.added_by_id === member.user_id)}
+            canEdit={cart.me.can_edit_items}
+            canShare={isSquad}
+            onShare={setSharing}
+          />
+        ))}
 
-      {/* Solo carts have no one to pay; squads settle up with the host. */}
-      {isSquad && cart.bill && <PayPanel cart={cart} />}
+        {cart.bill ? (
+          <BillCard bill={cart.bill} isSquad={isSquad} />
+        ) : (
+          <p className="rounded-2xl bg-white p-4 text-sm text-stone-500 shadow-sm ring-1 ring-stone-200">
+            Add dishes to see the bill.
+          </p>
+        )}
 
-      <CartActions cart={cart} />
+        {/* Solo carts have no one to pay; squads settle up with the host. */}
+        {isSquad && cart.bill && <PayPanel cart={cart} />}
 
-      {sharing && (
-        <ShareSheet
-          item={cart.items.find((i) => i.id === sharing.id) ?? sharing}
-          members={cart.members}
-          onClose={() => setSharing(null)}
-        />
-      )}
-    </div>
+        <CartActions cart={cart} />
+
+        {sharing && (
+          <ShareSheet
+            item={cart.items.find((i) => i.id === sharing.id) ?? sharing}
+            members={cart.members}
+            onClose={() => setSharing(null)}
+          />
+        )}
+      </div>
+    </ChatSide>
   );
 }
 

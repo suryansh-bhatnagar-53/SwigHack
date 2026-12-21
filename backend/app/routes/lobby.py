@@ -29,7 +29,7 @@ from ..providers import get_provider
 from ..providers.base import DataProvider
 from ..schemas import CartView, ChooseRestaurantRequest, CreateLobbyRequest, PrefsRequest, UsePlanRequest, VoteRequest
 from ..services import cart_logic as rules
-from ..services import clock, lobby, metrics, squad_planner
+from ..services import clock, lobby, metrics, squad_chat, squad_planner
 from ..services.ai_mediator import BaseMediator, get_mediator
 from ..services.cards import make_card
 from ..services.errors import api_error
@@ -63,6 +63,7 @@ def create_lobby(
     rules.apply_deadline(host, deadline)
     rules.remember_home(host, user, body)
     session.add(host)
+    squad_chat.add_event(session, cart, "started", user.id)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -80,10 +81,17 @@ def set_my_prefs(
     problem = lobby.prefs_problem(cart)
     if problem:
         raise problem
+    was_ready = lobby.prefs_ready(member)
+    before = (member.budget, member.diet, member.cravings)
     member.budget = body.budget
     member.diet = body.diet
     member.cravings = " ".join(body.cravings.split())  # one line, no runs of spaces
     session.add(member)
+    # Squad chat: says THAT they're ready or changed something, never what (budgets stay private).
+    if not was_ready:
+        squad_chat.add_event(session, cart, "ready", user.id)
+    elif (member.budget, member.diet, member.cravings) != before:
+        squad_chat.add_event(session, cart, "prefs_changed", user.id)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -125,6 +133,7 @@ def plan_our_order(
     if result.options and cart.plan_shown_at is None:  # measurement: the FIRST plan shown
         cart.plan_shown_at = now
     session.add(cart)
+    squad_chat.add_event(session, cart, "planned", user.id, detail=squad_chat.plan_detail(len(result.options), result.planned_by))
     session.commit()
     metrics.plan_made(cart, result.stats)
     return rules.build_view(session, cart, user, provider)
@@ -202,6 +211,7 @@ def use_plan(
                 )
             )
     session.add(cart)
+    squad_chat.add_event(session, cart, "plan_used", user.id, detail=restaurant.name)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -236,5 +246,6 @@ def choose_restaurant(
     cart.restaurant_name = restaurant.name
     cart.status = "open"
     session.add(cart)
+    squad_chat.add_event(session, cart, "restaurant_chosen", user.id, detail=restaurant.name)
     session.commit()
     return rules.build_view(session, cart, user, provider)
