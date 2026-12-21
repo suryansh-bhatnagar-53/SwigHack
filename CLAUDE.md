@@ -640,6 +640,9 @@ cart, bill split, Phase 6.5.
   - Layout: 1280px+ a chat panel beside the lobby / squad / cart page (lg 1024–1279 unchanged); narrower, a
     "Squad chat" row that opens a sheet (a centred dialog from 768px); the tracking page always uses the row.
     The bell shows "New message(s) from …" (opens the page with `?chat=open`).
+  - Read = seen: lines count as read only while the panel/sheet is on screen AND its browser tab is visible
+    (a panel in a background tab doesn't clear "N new"). The box empties as soon as a message is sent (words
+    typed meanwhile stay); a refused message comes back with the server's reason ("One message a second, please.").
   - The AI never reads the chat (ai_mediator, squad_planner and apka_ai don't import it; tested).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 

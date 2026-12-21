@@ -1,7 +1,7 @@
 // The squad chat itself (21 Dec): the lines, the quick replies and the box to type in.
 // ChatDock.jsx puts it in a side panel (1280px+) or a bottom sheet. Lines come from the cart poll
 // (CartContext, every 2.5 s); the app's own lines ("Riya joined") are grey and centred.
-// While this panel is on screen, everything in it counts as read (NotificationsContext).
+// While this panel is on screen (and its tab visible), everything in it counts as read (NotificationsContext).
 import { useEffect, useId, useRef, useState } from "react";
 import { useCart } from "../../context/CartContext.jsx";
 import { useNotifications } from "../../context/NotificationsContext.jsx";
@@ -20,10 +20,21 @@ export default function SquadChat({ chat }) {
   const inputId = useId();
   const newest = lastChatId(chat);
 
+  // Lines count as read only while this page is really on screen: a chat panel in a background
+  // tab or a minimised window hasn't been seen, so it must not clear the "new" count. When the
+  // page comes back into view, what's in the panel counts as read.
   useEffect(() => {
-    markChatRead(chat.code, newest);
-    if (atBottom.current && list.current) list.current.scrollTop = list.current.scrollHeight;
+    function markIfSeen() {
+      if (document.visibilityState === "visible") markChatRead(chat.code, newest);
+    }
+    markIfSeen();
+    document.addEventListener("visibilitychange", markIfSeen);
+    return () => document.removeEventListener("visibilitychange", markIfSeen);
   }, [chat.code, newest, markChatRead]);
+
+  useEffect(() => {
+    if (atBottom.current && list.current) list.current.scrollTop = list.current.scrollHeight;
+  }, [newest]);
 
   function onScroll() {
     const box = list.current;
@@ -47,7 +58,13 @@ export default function SquadChat({ chat }) {
 
   async function submit(event) {
     event.preventDefault();
-    if (text.trim() && (await send({ kind: "text", text }))) setText("");
+    const sent = text;
+    if (!sent.trim()) return;
+    // Empty the box at once, so the next message can be typed while this one is sending
+    // (emptying it afterwards wiped words typed in between). Refused → the words come back,
+    // unless something new was typed meanwhile.
+    setText("");
+    if (!(await send({ kind: "text", text: sent }))) setText((now) => (now === "" ? sent : now));
   }
 
   return (
@@ -88,7 +105,7 @@ export default function SquadChat({ chat }) {
             />
             <button
               type="submit"
-              disabled={busy || !text.trim()}
+              disabled={!text.trim() /* not "busy": the box empties on send, so nothing goes twice */}
               className="rounded-xl bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-600 disabled:opacity-50"
             >
               Send
