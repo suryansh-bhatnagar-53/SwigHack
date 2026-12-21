@@ -83,7 +83,8 @@ The demo video is due **22 Dec 2026**. The repo is **private**: competition rule
   same spot); `lg` 1024px+ adds the squad/cart sidebar on home and menu pages, ONLY while I'm logged in with a
   cart/squad that has a restaurant (`useShowCartPanel`; not for a lobby); otherwise the content takes the full width
   (changed 18 Dec). Squad/order news: the bell in the top bar + a red count on "Squad" (`NotificationsContext`:
-  built from the polled cart, read ids in localStorage `squadsync_seen_notes`). No deadline set → no prompt on
+  built from the polled cart, read ids in localStorage `squadsync_seen_notes`). Squad chat (21 Dec): `xl` 1280px+
+  a chat panel beside the lobby/squad/cart page; narrower (and always on tracking) a "Squad chat" row + sheet. No deadline set → no prompt on
   the page; the top bar's "Need it by…" button sets it.
   Small print back on (19 Dec, for the submission): the footer (CC BY-SA credits + "Not an official Swiggy
   product") and the "Illustrative photos" lines show via `lib/smallPrint.js` `SHOW_SMALL_PRINT = true`. The card grid counts columns from its own width (Tailwind container queries `@lg/@3xl/@6xl`).
@@ -109,6 +110,8 @@ backend/
                        eta_breakdown_json (UI Step 4: the ETA split as it was when placed; None for Swiggy),
                        Tracking map: restaurant_lat/lng (mock only), delivery_lat/lng, route_json (≤ 300 [lat,lng]),
                        route_source "tomtom"|"straight" (frozen when placed; None for Swiggy). Changed: delete squadsync.db
+                       Squad chat (21 Dec): SquadMessage (cart_id, kind text|quick|event, body, user_id, about_user_id,
+                       detail, once_key unique); a NEW table, so create_all adds it (no need to delete squadsync.db)
     schemas.py         provider/API shapes: Restaurant, MenuItem, RestaurantCard, RestaurantDetail,
                        Campus, CampusSpot, ResolvedLocation; login shapes;
                        cart requests + CartView (members, items, group_deadline, warning, bill, host_upi_id,
@@ -118,11 +121,13 @@ backend/
                        P6: OrderRequest, OrderView (+ OrderStage, OrderPerson, OrderDish; + restaurant_point, delivery_point,
                        route, route_source, rider_progress 0–1 for the map), OrderSummary,
                        LiveOrder (MyCart.live_order)
+                       Squad chat: PostMessageRequest, ChatMessageView, QuickReply, SquadChatView (MyCart.chat)
     routes/            geo.py (UI Step 2: address search + pin labels via TomTom; no key → fallbacks) ·
                        auth.py (C: OTP, demo logins, get_current_user, optional_user, UPI shape check) ·
                        discovery.py (B: campus, location/resolve, categories, restaurants; &squad=CODE → squad
                        deadline; &category=ID → only that category) ·
-                       carts.py (C: + paid / received; /mine also sends live_order) ·
+                       carts.py (C: + paid / received; /mine also sends live_order, and chat with ?chat=CODE&after=ID) ·
+                       squad_chat.py (21 Dec: POST /api/carts/{code}/messages, members only) ·
                        orders.py (B, P6: place a simulated order, GET /api/orders, GET /api/orders/{id}) ·
                        assistant.py (C3, Apka AI: /api/assistant/chat, /carts, /use) ·
                        lobby.py (P6.7: start lobby, my prefs, plan, "Use this")
@@ -146,6 +151,8 @@ backend/
                        <data> block, schemas; + chat() for Apka AI) ·
                        apka_ai.py (C3: the chat brief, cleaning, rules without AI, per-person AI limit) ·
                        metrics.py (METRICS log lines: plan made, planning finished) ·
+                       squad_chat.py (21 Dec: event lines, worded per viewer at read time, who sees pay lines,
+                       when posting is open, rate limits, which chat the poll carries; imports no cart/order logic) ·
                        tomtom.py (UI Step 2: the ONLY file that calls TomTom; key, cache, daily caps, 60 s rest) ·
                        traffic.py (UI Step 5: TomTom Routing traffic delay for mock rides, via tomtom.call; ≤ 20 per
                        page, ≤ 3 s per page, in parallel) ·
@@ -174,7 +181,8 @@ backend/
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
                        test_orders.py (P6: confirm needed, frozen bill, live_order, new lobby after ordering,
-                       stages at frozen times, deadline line, history, frozen ETA breakdown; delivery_sim maths) ·
+                       stages at frozen times, deadline line, history, frozen ETA breakdown; delivery_sim maths;
+                       who paid shown only to the host and that person) ·
                        test_eta.py (UI Step 4: parts add up, wording, every mock card's breakdown = its badge numbers) ·
                        test_traffic.py (UI Step 5, TomTom faked: request params, cache, errors + rest, 400 no rest,
                        cap, 20 per page, 3 s page limit, order freezes traffic, no coordinates in logs) ·
@@ -182,7 +190,10 @@ backend/
                        test_swiggy_provider.py (mapping, cache, fallback, replay, privacy, a live order calls
                        only read-only tools; never the network) ·
                        test_road_route.py (TomTom faked: route frozen once, params, 300-point limit, detour/no key/
-                       error/slow → straight, Swiggy no route, no coordinates in logs, rider_progress per stage)
+                       error/slow → straight, Swiggy no route, no coordinates in logs, rider_progress per stage) ·
+                       test_squad_chat.py (members only, leavers, 300 chars, rate limits, every event's wording, solo =
+                       no chat, delivered once, order lines = tracking's times, pay lines only to host + that member, unread ignores them (Node),
+                       no budgets/money in lines, ?after=, open 2 h after delivery, cancelled = closed, the AI never reads it)
 docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) and our notes
 frontend/
   vite.config.js       Tailwind plugin + proxy /api → 127.0.0.1:8000
@@ -198,7 +209,10 @@ frontend/
                        2.5 s; all cart actions incl. markPaid/markReceived/placeOrder (confirm page only);
                        askBeforeSwitching → "Discard it and join?" dialog; useSquadQuery → &squad=CODE for
                        home/menu in a squad of 2+; useFollowOrder → my squad got ordered: go to its tracking;
-                       useDeliveryTarget → the squad's spot while in a squad, else my own location)
+                       useDeliveryTarget → the squad's spot while in a squad, else my own location; 21 Dec: also
+                       carries the squad chat (?chat=CODE&after=ID, merged by lib/chatFeed.js) + sendChat) ·
+                       NotificationsContext (the bell; 21 Dec: "New message from X" note + chatUnreadCount, read ids
+                       in localStorage `squadsync_chat_read`)
     lib/               geo.js (straight-line km + isNearCampus, display decisions only) · format.js (₹, ₹ from paise, ~km, counts) · filters.js (quick filters, sort, cuisines) ·
                        useTick.js (refetch every 60 s so badges follow the server clock) · photos.js (which photo
                        for a restaurant/dish: mock hand-matched, else our photo of the food type, emoji last) · mockPhotos.json ·
@@ -209,7 +223,12 @@ frontend/
                        filter = menus open with "Veg only" on; localStorage `squadsync_veg_only`) ·
                        whileStarting.js (askWhileStarting: the calls made on page load (demo users, campus, saved
                        login) ask again every 2 s for up to 30 s while the backend starts; 4xx answers never retried) ·
-                       apkaTexts.js (pure, no imports: Apka AI quick replies + squad invite message in en/hinglish/hi)
+                       apkaTexts.js (pure, no imports: Apka AI quick replies + squad invite message in en/hinglish/hi) ·
+                       chatFeed.js (pure, no imports: merge chat polls without duplicates, unread = others' messages,
+                       never event lines; run with Node by tests/test_squad_chat.py)
+    components/chat/   21 Dec: SquadChat (the lines, quick replies, 300-char box), ChatDock (ChatSide: a panel beside
+                       the page from 1280px; ChatButton: "Squad chat · 2 new" row + sheet below that, always on tracking;
+                       the sheet goes into <body> with a portal; ?chat=open opens it)
     components/assistant/ SquadInvite (Apka AI, after "Make the squad": code, link, ready-to-send message, Copy
                        message, Share… (if the browser has it), Open the Squad page; no wa.me links)
     components/layout/ AppLayout (also hosts the app-wide sheets, mobile cart bar + order bar), Sidebar (md+, « Collapse),
@@ -574,6 +593,8 @@ cart, bill split, Phase 6.5.
   - Who sees it: members of that squad only (404 `order_not_found` for others). `/api/carts/mine` also sends
     `live_order` (newest undelivered order of my squads) for the "🛵 Order on the way" bar; members on the cart or
     squad page move to tracking when their squad's cart turns up as `live_order` (`useFollowOrder`).
+    Who has paid (21 Dec): `OrderPerson.settled` ("paid ✓ / owes the host") goes only to the host and to that
+    person; everyone else gets None and sees no label (same rule as the squad chat's pay lines).
 - Tracking map (decided 18 Dec; `services/road_route.py`, `components/order/TrackingMap.jsx`, `pages/OrderPage.jsx`;
   tests in `tests/test_road_route.py`):
   - Placing a MOCK order asks TomTom Routing once (`tomtom.call`, same key/cache/caps/rest): `calculateRoute/{from}:{to}/json`
@@ -596,6 +617,36 @@ cart, bill split, Phase 6.5.
   an empty SITE_PASSCODE, and `mcp_client._post` refuses every Swiggy connection. Every page and /api call needs the
   passcode except `/api/health` (Render's health check). The free tier has no lasting disk, so every start seeds the
   demo squad again (`render_start.py`); DEMO_CLOCK=20:20 there.
+- Squad chat (21 Dec, branch feat/squad-chat, waiting for the team's check; `services/squad_chat.py`,
+  `routes/squad_chat.py`, `components/chat/`; tests in `tests/test_squad_chat.py`):
+  - One feed per squad (group carts only; a solo cart has no chat and writes no lines): people's messages + event
+    lines (started, joined, left, preferences ready/changed, plan asked (option count, with/without AI), plan used,
+    restaurant picked, locked, unlocked, marked paid, received, received undone, ordered, delivered). An event is
+    stored as a key + ids and worded per viewer when read ("You" / "Arjun", "your" / "their", "Riya's").
+    Lines never carry budgets, diets, cravings or money.
+  - Pay lines (marked paid, received, received undone) reach ONLY the host and the member they're about; other
+    members never get them, and unread counts never include event lines at all. The tracking page follows the
+    same rule for "paid ✓ / owes the host" (`OrderPerson.settled`, tested in `test_orders.py`).
+  - Members only (403 `not_member`; someone who left can neither read nor post). Posting: text ≤ 300 characters,
+    one line (422 `empty_message` / `message_too_long`), or a quick reply ("I'm in", "Make it cheaper?",
+    "Order now!"; after ordering "Where's the rider?"; 422 `bad_quick`). 1 message a second and 60 an hour per
+    person (429 `too_fast` / `too_many_messages`). Open while lobby/open/locked and until 2 h after delivery;
+    cancelled or later → read-only (409 `chat_closed`).
+  - "Delivered" is written once, by the first poll after the simulated arrival (`once_key` unique). The order
+    lines show the TRACKING page's times for every viewer (`squad_chat.order_times`, same functions as
+    `order_view`): "placed the order" = placed time, "delivered" = the story arrival ("Delivered at 8:53 PM"),
+    not the app-clock moment the sped-up trip ended. So a message typed after delivery can show an earlier
+    time than the delivered line (people's lines use the app clock).
+  - Transport: the existing 2.5 s poll. `/api/carts/mine?chat=CODE&after=ID` sends only newer lines (first load:
+    the last 50; `fresh` = replace the list). The poll carries my active squad's chat, else my newest group order
+    whose chat is still open. No squad → no query, `chat: null` (pages as before).
+  - Layout: 1280px+ a chat panel beside the lobby / squad / cart page (lg 1024–1279 unchanged); narrower, a
+    "Squad chat" row that opens a sheet (a centred dialog from 768px); the tracking page always uses the row.
+    The bell shows "New message(s) from …" (opens the page with `?chat=open`).
+  - Read = seen: lines count as read only while the panel/sheet is on screen AND its browser tab is visible
+    (a panel in a background tab doesn't clear "N new"). The box empties as soon as a message is sent (words
+    typed meanwhile stay); a refused message comes back with the server's reason ("One message a second, please.").
+  - The AI never reads the chat (ai_mediator, squad_planner and apka_ai don't import it; tested).
 - Git: the private GitHub repo is the `origin` remote. Never push unless the team asks.
 
 ## Commands (Windows PowerShell; macOS/Linux in README)

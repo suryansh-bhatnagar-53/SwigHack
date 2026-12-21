@@ -570,6 +570,8 @@ class MyCart(BaseModel):
     # Phase 6: my squad's newest order that hasn't been delivered yet (an ordered cart no longer
     # counts as "my cart", so I can start a new one while this is still on its way).
     live_order: Optional["LiveOrder"] = None
+    # Squad chat (21 Dec): my squad's chat, new messages only when the poll sends ?chat=CODE&after=ID
+    chat: Optional["SquadChatView"] = None
 
 
 class CartPreview(BaseModel):
@@ -618,7 +620,9 @@ class OrderPerson(BaseModel):
     is_me: bool = False
     dishes: list[OrderDish]
     pays: int  # whole rupees (the host's share absorbs the rounding)
-    settled: bool  # money received by the host when the order was placed (the host is always settled)
+    # Money received by the host when the order was placed (the host is always settled). Sent only to the host
+    # and to that person; None for everyone else, so squad-mates can't see who has or hasn't paid (21 Dec).
+    settled: Optional[bool] = None
 
 
 class OrderStage(BaseModel):
@@ -696,7 +700,44 @@ class LiveOrder(BaseModel):
     minutes_left: int
 
 
-MyCart.model_rebuild()  # MyCart (above) names LiveOrder before it is defined
+# --- Squad chat (21 Dec; services/squad_chat.py) -------------------------------------------
+
+
+class PostMessageRequest(BaseModel):
+    """POST /api/carts/{code}/messages. A typed message, or one of the ready-made quick replies."""
+
+    kind: Literal["text", "quick"]
+    text: str = Field("", max_length=2000)  # "text": tidied to one line, then 1-300 characters (squad_chat checks)
+    quick: Optional[str] = None  # "quick": a key from squad_chat.QUICK_REPLIES, e.g. "im_in"
+
+
+class ChatMessageView(BaseModel):
+    id: int
+    kind: str  # "text" | "quick" | "event"
+    text: str  # ready to show; events are worded for the viewer ("You locked the cart")
+    author_name: Optional[str] = None  # who wrote it (None for events)
+    is_mine: bool = False  # I wrote it (my events too)
+    time_label: str  # "8:42 PM" (app clock)
+
+
+class QuickReply(BaseModel):
+    key: str
+    label: str
+
+
+class SquadChatView(BaseModel):
+    code: str  # the squad's code: the page shows this chat only on that squad's screens
+    status: str  # the cart's status: "lobby" | "open" | "locked" | "ordered"
+    order_id: Optional[int] = None  # once ordered: the tracking page that shows this chat
+    title: str  # "Arjun's squad" / "Your squad"
+    fresh: bool  # True = the newest messages (replace what you have); False = only the ones after `after`
+    messages: list[ChatMessageView]
+    can_post: bool
+    post_blocked_reason: Optional[str] = None
+    quick_replies: list[QuickReply]
+
+
+MyCart.model_rebuild()  # MyCart (above) names LiveOrder and SquadChatView before they are defined
 
 
 # --- Apka AI (C3): the chat and its carts ------------------------------------------------

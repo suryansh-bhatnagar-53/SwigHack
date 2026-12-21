@@ -7,6 +7,7 @@ import { lazy, Suspense, useCallback, useEffect, useRef, useState } from "react"
 import { Link, useParams } from "react-router";
 import { apiGet } from "../api/client.js";
 import LoginPrompt from "../components/cart/LoginPrompt.jsx";
+import { ChatButton } from "../components/chat/ChatDock.jsx";
 import EtaBreakdown from "../components/discovery/EtaBreakdown.jsx";
 import { StatusDot } from "../components/discovery/DeadlineBadge.jsx";
 import Avatar from "../components/ui/Avatar.jsx";
@@ -197,6 +198,10 @@ function Details({ order, error }) {
         <p className="mt-3 text-xs text-stone-500">{order.speed_label}</p>
       </section>
 
+      {/* Squads: the chat stays open until 2 hours after delivery ("Where's the rider?"). Always a
+          sheet here: the map and these details already fill the screen. */}
+      <ChatButton code={order.cart_code} always />
+
       {/* The rider is simulated: no name, no phone number, and the call button is off. */}
       <section className="flex items-center gap-3 rounded-2xl bg-white p-4 shadow-sm ring-1 ring-stone-200" aria-label="Rider">
         <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full bg-brand-50 text-brand-600">
@@ -237,7 +242,8 @@ function Details({ order, error }) {
               </p>
               <p className="shrink-0 text-right">
                 <span className="block font-bold tabular-nums">{formatRupees(p.pays)}</span>
-                {!p.is_host && order.people.length > 1 && (
+                {/* settled comes only for me, or for everyone if I'm the host (null otherwise) */}
+                {!p.is_host && order.people.length > 1 && p.settled != null && (
                   <span className={`block text-xs ${p.settled ? "text-green-700" : "text-amber-700"}`}>
                     {p.settled ? "paid ✓" : "owes the host"}
                   </span>

@@ -18,7 +18,7 @@ from . import config, frontend, site_gate
 from .db import create_db_and_tables, engine
 from .providers import get_provider
 from .providers.base import DataProvider
-from .routes import assistant, auth, carts, discovery, geo, lobby, orders
+from .routes import assistant, auth, carts, discovery, geo, lobby, orders, squad_chat
 from .services import clock, tomtom
 from .services.campus import get_campus
 from .services.demo_users import demo_logins_allowed, seed_demo_users
@@ -65,6 +65,7 @@ app.include_router(geo.router)
 app.include_router(lobby.router)  # before carts: "/carts/lobby" must never be read as a cart code
 app.include_router(carts.router)
 app.include_router(orders.router)
+app.include_router(squad_chat.router)  # squad chat: posting (reading rides on /api/carts/mine)
 app.include_router(assistant.router)  # Apka AI (C3)
 
 

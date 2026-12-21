@@ -118,6 +118,27 @@ class SharedItemMember(SQLModel, table=True):
     user_id: int = Field(foreign_key="user.id", primary_key=True)
 
 
+class SquadMessage(SQLModel, table=True):
+    """One line in a squad's chat (services/squad_chat.py). Only the squad's CURRENT members read it.
+
+    A new table (21 Dec): the app creates missing tables at startup, so an existing squadsync.db
+    keeps working without being deleted.
+    """
+
+    id: Optional[int] = Field(default=None, primary_key=True)
+    cart_id: int = Field(foreign_key="cart.id", index=True)
+    kind: str  # "text" (typed) | "quick" (a ready-made reply) | "event" (written by the app)
+    # text: what they typed · quick: the quick reply's key · event: the event's key ("locked", "joined"...)
+    body: str
+    user_id: Optional[int] = Field(default=None, foreign_key="user.id", index=True)  # who wrote it / did it
+    about_user_id: Optional[int] = Field(default=None, foreign_key="user.id")  # events about someone: "Arjun ticked Riya's payment"
+    detail: Optional[str] = None  # events only: a restaurant name or an option count. Never money, budgets or diets.
+    # Set only for lines that must exist once ("delivered:<order id>"): the database refuses a second copy
+    # when two members poll at the same moment.
+    once_key: Optional[str] = Field(default=None, unique=True)
+    created_at: NaiveDatetime = Field(default_factory=now)
+
+
 class Order(SQLModel, table=True):
     """A placed order (Phase 6). It is SIMULATED: it exists only in this database and is never
     sent to Swiggy, in any DATA_MODE. The cart (members, items) stays in the DB with status

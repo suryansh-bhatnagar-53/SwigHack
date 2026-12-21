@@ -45,7 +45,7 @@ from ..schemas import (
     RestaurantCard,
     SetDeliveryRequest,
 )
-from . import campus, clock, demo_users, lobby, squad_planner, time_filter
+from . import campus, clock, demo_users, lobby, squad_chat, squad_planner, time_filter
 from .bill_split import BillMaths, Dish, split_bill, to_paise
 from .cards import make_card
 from .errors import api_error
@@ -264,7 +264,9 @@ def remove_member(session: Session, cart: Cart, member: CartMember) -> None:
     for item in items:
         if item.added_by == member.user_id:
             delete_item(session, item)
-    session.delete(member)
+    session.delete(member)  # no member row = no more reading or posting in the squad chat
+    # Here, not in the leave route, so leaving by switching squads ("Discard it and join?") says it too.
+    squad_chat.add_event(session, cart, "left", member.user_id)
 
 
 def already_in_cart_error(session: Session, cart: Cart, member: CartMember) -> HTTPException:

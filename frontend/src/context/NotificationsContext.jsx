@@ -2,15 +2,53 @@
 // Notifications are not stored on the server: they are read from the cart we already poll every 2.5 s
 // (CartContext). Each one has an id that changes when its news changes ("2 of 3 ready" → "3 of 3 ready"),
 // so a new id = unread. The ids I've seen are kept in localStorage (`squadsync_seen_notes`).
+//
+// Squad chat (21 Dec): the chat's unread count = messages other people wrote after the newest line I
+// read (`squadsync_chat_read`: "<my user id>:<squad code>" -> line id; the chat panel updates it while
+// it's open). While there are unread messages the bell has one "New message" note for them.
 import { createContext, useCallback, useContext, useEffect, useMemo, useState } from "react";
 import { useLocation } from "react-router";
 import { useAuth } from "./AuthContext.jsx";
 import { useCart } from "./CartContext.jsx";
+import { unreadMessages } from "../lib/chatFeed.js";
 import { formatRupees } from "../lib/format.js";
 
 const SEEN_KEY = "squadsync_seen_notes";
 const KEEP = 100; // only the newest ids are kept
+const CHAT_READ_KEY = "squadsync_chat_read";
+const KEEP_CHATS = 20; // squads remembered
 const NotificationsContext = createContext(null);
+
+/** The page that shows this squad's chat. */
+export function chatPage(chat) {
+  if (chat.status === "lobby") return "/squad";
+  if (chat.status === "ordered" && chat.order_id) return `/orders/${chat.order_id}`;
+  return "/cart";
+}
+
+/** One bell note for the chat's unread messages (null = nothing unread). Its id changes with every
+ * new message, so the bell counts it again. `?chat=open` opens the chat on that page. */
+export function chatNote(chat, unread) {
+  if (!chat || unread.length === 0) return null;
+  const newest = unread[unread.length - 1];
+  const people = [...new Set(unread.map((m) => m.author_name))].join(", ");
+  const text = newest.text.length > 80 ? `${newest.text.slice(0, 79)}…` : newest.text;
+  return {
+    id: `chat:${chat.code}:${newest.id}`,
+    title: unread.length === 1 ? `New message from ${newest.author_name}` : `${unread.length} new messages from ${people}`,
+    detail: `${newest.author_name}: ${text}`,
+    to: `${chatPage(chat)}?chat=open`,
+    squad: true,
+  };
+}
+
+function readChatRead() {
+  try {
+    return JSON.parse(localStorage.getItem(CHAT_READ_KEY)) ?? {};
+  } catch {
+    return {};
+  }
+}
 
 /** What's worth telling me about my cart/squad right now. `squad: true` ones also count on the Squad nav item. */
 export function buildNotes(cart, liveOrder) {
@@ -115,11 +153,34 @@ function readSeen() {
 
 export function NotificationsProvider({ children }) {
   const { user } = useAuth();
-  const { cart, liveOrder } = useCart();
+  const { cart, liveOrder, chat } = useCart();
   const { pathname } = useLocation();
   const [seen, setSeen] = useState(readSeen);
+  const [chatRead, setChatRead] = useState(readChatRead);
 
-  const notes = useMemo(() => (user ? buildNotes(cart, liveOrder) : []), [user, cart, liveOrder]);
+  const chatKey = user && chat ? `${user.id}:${chat.code}` : null;
+  const chatUnread = useMemo(() => (chatKey ? unreadMessages(chat, chatRead[chatKey]) : []), [chatKey, chat, chatRead]);
+
+  /** The chat panel is open: everything up to line `id` is read. */
+  const markChatRead = useCallback(
+    (code, id) => {
+      if (!user || !id) return;
+      const key = `${user.id}:${code}`;
+      setChatRead((prev) => {
+        if ((prev[key] ?? 0) >= id) return prev;
+        const next = Object.fromEntries([...Object.entries(prev).filter(([k]) => k !== key), [key, id]].slice(-KEEP_CHATS));
+        localStorage.setItem(CHAT_READ_KEY, JSON.stringify(next));
+        return next;
+      });
+    },
+    [user],
+  );
+
+  const notes = useMemo(() => {
+    if (!user) return [];
+    const note = chatNote(chat, chatUnread);
+    return note ? [note, ...buildNotes(cart, liveOrder)] : buildNotes(cart, liveOrder);
+  }, [user, cart, liveOrder, chat, chatUnread]);
   const seenSet = useMemo(() => new Set(seen), [seen]);
   const unread = notes.filter((n) => !seenSet.has(n.id));
 
@@ -145,6 +206,8 @@ export function NotificationsProvider({ children }) {
     unreadCount: unread.length,
     squadUnread: unread.filter((n) => n.squad).length,
     markAllSeen: () => markSeen(notes.map((n) => n.id)),
+    chatUnreadCount: chatUnread.length, // for the "Squad chat · 2 new" button
+    markChatRead,
   };
   return <NotificationsContext.Provider value={value}>{children}</NotificationsContext.Provider>;
 }

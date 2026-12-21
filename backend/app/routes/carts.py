@@ -17,7 +17,10 @@ GET /api/carts/mine every 2.5 s, so everyone in the squad sees changes within se
     POST   /api/carts/{code}/lock | /unlock | /cancel      host only (locking freezes the bill)
     POST   /api/carts/{code}/paid                          member: "I've paid" my share to the host
     POST   /api/carts/{code}/members/{user_id}/received    host: {received: true|false} (false = undo)
-    (placing the order: routes/orders.py)
+    (placing the order: routes/orders.py; posting in the squad chat: routes/squad_chat.py)
+
+Squad chat (21 Dec): /mine?chat=CODE&after=ID also carries my squad's chat (new lines only), and the
+routes below write the app's lines ("Riya joined", "Arjun locked the cart"; services/squad_chat.py).
 
 The bill is part of the cart view (CartView.bill): a live estimate while open, frozen once locked.
 
@@ -29,6 +32,8 @@ item's split. Blocked (409) once the cart is locked or the member has marked pai
 leave (they cancel instead). Being in another cart when starting/joining one: 409 "already_in_cart",
 unless the request says replace_current=true (the user confirmed "Discard it and join?").
 """
+from typing import Optional
+
 from fastapi import APIRouter, Depends
 from sqlmodel import Session
 
@@ -49,7 +54,7 @@ from ..schemas import (
     UpdateItemRequest,
 )
 from ..services import cart_logic as rules
-from ..services import clock, metrics, order_logic
+from ..services import clock, metrics, order_logic, squad_chat
 from ..services.errors import api_error
 from .auth import get_current_user
 
@@ -86,20 +91,29 @@ def create_cart(
     rules.apply_deadline(host, deadline)
     rules.remember_home(host, user, body)
     session.add(host)
+    squad_chat.add_event(session, cart, "started", user.id)  # "Start Group Order" only (solo carts: no chat)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
 
 @router.get("/carts/mine", response_model=MyCart)
 def my_cart(
+    chat: Optional[str] = None,
+    after: int = 0,
     user: User = Depends(get_current_user),
     session: Session = Depends(get_session),
     provider: DataProvider = Depends(get_provider),
 ):
+    """chat + after: the squad chat the page already has and its newest line's id (only newer
+    lines come back). Without them, the chat's newest lines."""
     current = rules.active_membership(session, user)
+    view = rules.build_view(session, current[0], user, provider) if current else None
+    now = clock.now()
+    chat_cart = squad_chat.my_chat_cart(session, user, current[0] if current else None, now)
     return MyCart(
-        cart=rules.build_view(session, current[0], user, provider) if current else None,
-        live_order=order_logic.live_order(session, user, clock.now()),  # Phase 6: "🛵 Order on the way"
+        cart=view,
+        live_order=order_logic.live_order(session, user, now),  # Phase 6: "🛵 Order on the way"
+        chat=squad_chat.chat_view(session, chat_cart, user, chat, after, now) if chat_cart else None,
     )
 
 
@@ -149,6 +163,7 @@ def join_cart(
     cart.mode = "group"  # a second person makes it a group order
     session.add(member)
     session.add(cart)
+    squad_chat.add_event(session, cart, "joined", user.id)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -309,6 +324,7 @@ def lock_cart(
         cart.first_locked_at = clock.now()
         metrics.planning_finished(cart)
     session.add(cart)
+    squad_chat.add_event(session, cart, "locked", user.id)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -327,6 +343,7 @@ def unlock_cart(
         raise problem
     cart.status = "open"
     session.add(cart)
+    squad_chat.add_event(session, cart, "unlocked", user.id)
     session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -365,6 +382,8 @@ def mark_paid(
         member.pay_status = "marked_paid"
         member.marked_share = pays
         session.add(member)
+        # Seen only by the host and this member (squad_chat.PAY_EVENTS); never the amount.
+        squad_chat.add_event(session, cart, "marked_paid", user.id, about_id=user.id)
         session.commit()
     return rules.build_view(session, cart, user, provider)
 
@@ -385,6 +404,7 @@ def mark_received(
     problem = rules.received_problem(cart, me, target, pays, body.received)
     if problem:
         raise problem
+    before = target.pay_status
     if body.received:
         target.pay_status = "received"  # the host can tick this even before the member taps "I've paid"
         target.marked_share = pays
@@ -392,5 +412,7 @@ def mark_received(
         target.pay_status = "pending"
         target.marked_share = None
     session.add(target)
+    if target.pay_status != before:  # ticking twice isn't news; seen only by the host and this member
+        squad_chat.add_event(session, cart, "received" if body.received else "received_undone", user.id, about_id=user_id)
     session.commit()
     return rules.build_view(session, cart, user, provider)

@@ -56,6 +56,14 @@ export const UserIcon = (props) => (
   </Icon>
 );
 
+// Squad chat: a speech bubble
+export const ChatIcon = (props) => (
+  <Icon {...props}>
+    <path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v9a1.5 1.5 0 0 1-1.5 1.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z" />
+    <path d="M8 9h8M8 12h5" />
+  </Icon>
+);
+
 export function Chevron({ className = "h-4 w-4" }) {
   return (
     <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="2.5" className={className} aria-hidden="true">
