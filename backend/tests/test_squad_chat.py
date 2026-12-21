@@ -284,6 +284,35 @@ def test_delivered_is_written_once_even_when_everyone_polls(client, squad, eveni
             session.commit()
 
 
+def test_order_lines_show_the_tracking_pages_times_for_everyone(client, squad, evening):
+    """At DEMO_SPEED the trip ends seconds after placing, but tracking says "Delivered at" the story
+    arrival time (placed + the trip's minutes). The chat must say the same time, not the app-clock
+    moment the line was written."""
+    to_locked_cart(client, squad)
+    order(client, squad)
+    evening["now"] += timedelta(minutes=2)  # delivered (the sped-up trip took under a minute)
+    poll(client, squad.riya)
+
+    delivered_row = next(m for m in rows(squad.code) if m.body == "delivered")
+    written_at = clock.format_time(delivered_row.created_at)  # the app clock: still ~7:00 PM
+    # The "placed the order" row is written a moment before the order is saved: push it into the
+    # next minute to prove its time comes from the order, not from when the row was written.
+    with Session(engine) as session:
+        ordered_row = session.exec(select(SquadMessage).where(SquadMessage.body == "ordered")).one()
+        ordered_row.created_at += timedelta(seconds=90)
+        session.add(ordered_row)
+        session.commit()
+
+    for headers in (squad.arjun, squad.riya, squad.kabir):
+        tracking = client.get(f"/api/orders/{squad.order['id']}", headers=headers).json()
+        assert tracking["delivered"] is True
+        lines = {m["text"]: m["time_label"] for m in feed(client, headers)["messages"]}
+        assert lines["The order was delivered to Main Gate"] == tracking["arrive_label"]
+        placed = next(label for text, label in lines.items() if text.endswith("placed the order (simulated)"))
+        assert placed == tracking["placed_label"]
+    assert tracking["arrive_label"] != written_at  # story time, not the sped-up app-clock moment
+
+
 # --- Privacy ----------------------------------------------------------------------------------
 
 

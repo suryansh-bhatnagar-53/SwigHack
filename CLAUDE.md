@@ -192,7 +192,7 @@ backend/
                        test_road_route.py (TomTom faked: route frozen once, params, 300-point limit, detour/no key/
                        error/slow → straight, Swiggy no route, no coordinates in logs, rider_progress per stage) ·
                        test_squad_chat.py (members only, leavers, 300 chars, rate limits, every event's wording, solo =
-                       no chat, delivered once, pay lines only to host + that member, unread ignores them (Node),
+                       no chat, delivered once, order lines = tracking's times, pay lines only to host + that member, unread ignores them (Node),
                        no budgets/money in lines, ?after=, open 2 h after delivery, cancelled = closed, the AI never reads it)
 docs/swiggy_mcp_tools.md  the real Swiggy tool list + schemas (from tools/list) and our notes
 frontend/
@@ -632,8 +632,11 @@ cart, bill split, Phase 6.5.
     "Order now!"; after ordering "Where's the rider?"; 422 `bad_quick`). 1 message a second and 60 an hour per
     person (429 `too_fast` / `too_many_messages`). Open while lobby/open/locked and until 2 h after delivery;
     cancelled or later → read-only (409 `chat_closed`).
-  - "Delivered" is written once, by the first poll after the simulated arrival (`once_key` unique), dated at
-    the arrival time.
+  - "Delivered" is written once, by the first poll after the simulated arrival (`once_key` unique). The order
+    lines show the TRACKING page's times for every viewer (`squad_chat.order_times`, same functions as
+    `order_view`): "placed the order" = placed time, "delivered" = the story arrival ("Delivered at 8:53 PM"),
+    not the app-clock moment the sped-up trip ended. So a message typed after delivery can show an earlier
+    time than the delivered line (people's lines use the app clock).
   - Transport: the existing 2.5 s poll. `/api/carts/mine?chat=CODE&after=ID` sends only newer lines (first load:
     the last 50; `fresh` = replace the list). The poll carries my active squad's chat, else my newest group order
     whose chat is still open. No squad → no query, `chat: null` (pages as before).

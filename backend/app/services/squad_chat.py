@@ -139,9 +139,20 @@ def order_of(session: Session, cart: Cart) -> Optional[Order]:
 
 def delivered_at(order: Order) -> datetime:
     """When the simulated trip reaches the door, on the app clock (delivery_sim runs DEMO_SPEED
-    simulated minutes per real minute, so a 35-minute trip at 60x ends 35 s after placing)."""
+    simulated minutes per real minute, so a 35-minute trip at 60x ends 35 s after placing).
+    This decides WHEN the line is written and when posting closes; the time the line SHOWS is
+    the tracking page's (order_times)."""
     _, _, total = delivery_sim.timeline(order.prep_minutes, order.total_minutes)
     return order.placed_at + timedelta(minutes=total / max(1, order.sim_speed))
+
+
+def order_times(order: Order) -> dict[str, str]:
+    """The times the order lines show: exactly what the tracking page says (order_logic.order_view
+    uses the same two functions), for every viewer. "Placed the order" = the order's placed time;
+    "delivered" = its arrival in story time ("Delivered at 8:53 PM"), not the moment the sped-up
+    trip ended on the app clock (8:23 PM at DEMO_SPEED 60), which would contradict tracking."""
+    arrival = delivery_sim.arrives_at(order.placed_at, order.prep_minutes, order.total_minutes)
+    return {"ordered": clock.format_time(order.placed_at), "delivered": clock.format_time(arrival)}
 
 
 def closed_reason(session: Session, cart: Cart, now: datetime) -> Optional[str]:
@@ -266,10 +277,15 @@ def event_text(message: SquadMessage, viewer_id: int, names: dict[int, str]) -> 
     )
 
 
-def line(message: SquadMessage, viewer_id: int, names: dict[int, str]) -> ChatMessageView:
-    """One chat line as THIS viewer sees it."""
+def line(
+    message: SquadMessage, viewer_id: int, names: dict[int, str], stage_times: Optional[dict[str, str]] = None
+) -> ChatMessageView:
+    """One chat line as THIS viewer sees it. `stage_times` (order_times) dates the order lines
+    like the tracking page; every other line shows when it was written."""
+    time_label = clock.format_time(message.created_at)
     if message.kind == "event":
         text, author = event_text(message, viewer_id, names), None
+        time_label = (stage_times or {}).get(message.body, time_label)
     elif message.kind == "quick":
         text, author = QUICK_REPLIES.get(message.body, message.body), names.get(message.user_id, "Someone")
     else:
@@ -280,7 +296,7 @@ def line(message: SquadMessage, viewer_id: int, names: dict[int, str]) -> ChatMe
         text=text,
         author_name=author,
         is_mine=message.user_id == viewer_id,
-        time_label=clock.format_time(message.created_at),
+        time_label=time_label,
     )
 
 
@@ -302,13 +318,14 @@ def chat_view(session: Session, cart: Cart, viewer: User, code: Optional[str], a
     names = {u.id: u.name for u in session.exec(select(User).where(col(User.id).in_(user_ids))).all()}
     reason = closed_reason(session, cart, now)
     order = order_of(session, cart) if cart.status == "ordered" else None
+    stage_times = order_times(order) if order else {}
     return SquadChatView(
         code=cart.code,
         status=cart.status,
         order_id=order.id if order else None,
         title="Your squad" if cart.host_id == viewer.id else f"{names.get(cart.host_id, 'Someone')}'s squad",
         fresh=fresh,
-        messages=[line(m, viewer.id, names) for m in shown],
+        messages=[line(m, viewer.id, names, stage_times) for m in shown],
         can_post=reason is None,
         post_blocked_reason=reason,
         quick_replies=[
