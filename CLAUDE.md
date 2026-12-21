@@ -181,7 +181,8 @@ backend/
                        fake SDK clients) ·
                        test_lobby.py (lobby API: rights, budget privacy, Use this, stale plans, "Planned in") ·
                        test_orders.py (P6: confirm needed, frozen bill, live_order, new lobby after ordering,
-                       stages at frozen times, deadline line, history, frozen ETA breakdown; delivery_sim maths) ·
+                       stages at frozen times, deadline line, history, frozen ETA breakdown; delivery_sim maths;
+                       who paid shown only to the host and that person) ·
                        test_eta.py (UI Step 4: parts add up, wording, every mock card's breakdown = its badge numbers) ·
                        test_traffic.py (UI Step 5, TomTom faked: request params, cache, errors + rest, 400 no rest,
                        cap, 20 per page, 3 s page limit, order freezes traffic, no coordinates in logs) ·
@@ -592,6 +593,8 @@ cart, bill split, Phase 6.5.
   - Who sees it: members of that squad only (404 `order_not_found` for others). `/api/carts/mine` also sends
     `live_order` (newest undelivered order of my squads) for the "🛵 Order on the way" bar; members on the cart or
     squad page move to tracking when their squad's cart turns up as `live_order` (`useFollowOrder`).
+    Who has paid (21 Dec): `OrderPerson.settled` ("paid ✓ / owes the host") goes only to the host and to that
+    person; everyone else gets None and sees no label (same rule as the squad chat's pay lines).
 - Tracking map (decided 18 Dec; `services/road_route.py`, `components/order/TrackingMap.jsx`, `pages/OrderPage.jsx`;
   tests in `tests/test_road_route.py`):
   - Placing a MOCK order asks TomTom Routing once (`tomtom.call`, same key/cache/caps/rest): `calculateRoute/{from}:{to}/json`
@@ -622,7 +625,8 @@ cart, bill split, Phase 6.5.
     stored as a key + ids and worded per viewer when read ("You" / "Arjun", "your" / "their", "Riya's").
     Lines never carry budgets, diets, cravings or money.
   - Pay lines (marked paid, received, received undone) reach ONLY the host and the member they're about; other
-    members never get them, and unread counts never include event lines at all.
+    members never get them, and unread counts never include event lines at all. The tracking page follows the
+    same rule for "paid ✓ / owes the host" (`OrderPerson.settled`, tested in `test_orders.py`).
   - Members only (403 `not_member`; someone who left can neither read nor post). Posting: text ≤ 300 characters,
     one line (422 `empty_message` / `message_too_long`), or a quick reply ("I'm in", "Make it cheaper?",
     "Order now!"; after ordering "Where's the rider?"; 422 `bad_quick`). 1 message a second and 60 an hour per

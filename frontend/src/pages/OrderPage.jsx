@@ -242,7 +242,8 @@ function Details({ order, error }) {
               </p>
               <p className="shrink-0 text-right">
                 <span className="block font-bold tabular-nums">{formatRupees(p.pays)}</span>
-                {!p.is_host && order.people.length > 1 && (
+                {/* settled comes only for me, or for everyone if I'm the host (null otherwise) */}
+                {!p.is_host && order.people.length > 1 && p.settled != null && (
                   <span className={`block text-xs ${p.settled ? "text-green-700" : "text-amber-700"}`}>
                     {p.settled ? "paid ✓" : "owes the host"}
                   </span>

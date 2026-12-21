@@ -240,7 +240,8 @@ def order_view(session: Session, order: Order, viewer: User, now: datetime) -> O
                 is_me=p["user_id"] == viewer.id,
                 dishes=[OrderDish(**d) for d in p["dishes"]],
                 pays=p["pays"],
-                settled=p["settled"],
+                # Who has paid is between the host and that person (as in the squad chat's pay lines).
+                settled=p["settled"] if order.host_id == viewer.id or p["user_id"] == viewer.id else None,
             )
             for p in people
         ],

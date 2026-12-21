@@ -119,6 +119,30 @@ def test_the_order_freezes_the_bill_and_who_had_what(client, ordered):
     assert error_code(client.post(f"/api/carts/{ordered.code}/unlock", headers=ordered.riya)) == "cart_not_locked"
 
 
+def test_tracking_shows_who_paid_only_to_the_host_and_that_person(client, squad):
+    """21 Dec: like the squad chat's pay lines, "paid ✓ / owes the host" is between the host and
+    that member. Kabir joins too; Arjun pays and Riya ticks him received; Kabir doesn't pay."""
+    unlocked = client.post(f"/api/carts/{squad.code}/unlock", headers=squad.riya)
+    assert unlocked.status_code == 200, unlocked.text
+    joined = client.post(f"/api/carts/{squad.code}/join", json={"need_by": "custom", "by": "22:30"}, headers=squad.kabir)
+    assert joined.status_code == 200, joined.text
+    add(client, squad.kabir, squad.code, dishes(client)[2])
+    bill = client.post(f"/api/carts/{squad.code}/lock", headers=squad.riya).json()["bill"]
+    ids = {s["name"]: s["user_id"] for s in bill["shares"]}
+    assert client.post(f"/api/carts/{squad.code}/paid", headers=squad.arjun).status_code == 200
+    received = client.post(f"/api/carts/{squad.code}/members/{ids['Arjun']}/received", json={"received": True}, headers=squad.riya)
+    assert received.status_code == 200, received.text
+    order_id = place(client, squad, host_confirmed=True, place_anyway=True).json()["id"]
+
+    def settled_seen_by(headers) -> dict:
+        people = client.get(f"/api/orders/{order_id}", headers=headers).json()["people"]
+        return {p["name"]: p["settled"] for p in people}
+
+    assert settled_seen_by(squad.riya) == {"Riya": True, "Arjun": True, "Kabir": False}  # the host sees everyone
+    assert settled_seen_by(squad.arjun) == {"Riya": None, "Arjun": True, "Kabir": None}  # only his own
+    assert settled_seen_by(squad.kabir) == {"Riya": None, "Arjun": None, "Kabir": False}  # only his own
+
+
 def test_everyone_in_the_squad_sees_the_order_on_its_way(client, ordered):
     for headers in (ordered.riya, ordered.arjun):
         data = mine(client, headers)

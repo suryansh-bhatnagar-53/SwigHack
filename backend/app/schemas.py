@@ -620,7 +620,9 @@ class OrderPerson(BaseModel):
     is_me: bool = False
     dishes: list[OrderDish]
     pays: int  # whole rupees (the host's share absorbs the rounding)
-    settled: bool  # money received by the host when the order was placed (the host is always settled)
+    # Money received by the host when the order was placed (the host is always settled). Sent only to the host
+    # and to that person; None for everyone else, so squad-mates can't see who has or hasn't paid (21 Dec).
+    settled: Optional[bool] = None
 
 
 class OrderStage(BaseModel):
