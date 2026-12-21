@@ -50,6 +50,9 @@ export default function MapPicker({ pin, flyKey, spots, onMove }) {
         <TileLayer
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+          // OSM's tile policy needs a Referer; this sends just our site's address, even if the
+          // page or the tunnel says "no-referrer" (else OSM shows its "403 Access blocked" tile).
+          referrerPolicy="strict-origin-when-cross-origin"
         />
         <FixSizeAfterOpen />
         <FollowPin pin={pin} flyKey={flyKey} />
