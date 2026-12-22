@@ -146,7 +146,7 @@ def check_render_safety(on_render: bool, data_mode: str, site_passcode: str) -> 
     from Swiggy may be shown publicly), and never without a passcode. Stops the server otherwise."""
     if not on_render:
         return
-    if data_mode != "mock":
+    if data_mode not in ("mock", "replay"):
         raise ValueError(f"DATA_MODE={data_mode} is not allowed on Render: only DATA_MODE=mock. Check the service's environment.")
     if not site_passcode:
         raise ValueError("SITE_PASSCODE is empty: on Render the site must have a passcode. Set it in the service's environment.")
