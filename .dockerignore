@@ -6,7 +6,7 @@
 **/.env
 **/.env.*
 **/.swiggy_tokens.json
-**/live_fixtures
+
 **/.tomtom_usage.json
 
 # Databases (and SQLite's side files, and reset_demo.py backups: they hold login tokens)
