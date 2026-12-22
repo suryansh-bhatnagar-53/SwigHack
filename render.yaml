@@ -8,14 +8,14 @@ services:
     runtime: docker
     plan: free
     region: singapore           # closest to India; can't be changed after creation
-    branch: deploy/render
+    branch: main
     dockerfilePath: ./Dockerfile
     dockerContext: .
     healthCheckPath: /api/health  # stays open without the passcode (app/site_gate.py)
     envVars:
       # Fictional mock restaurants only. The app refuses to start on Render with live or replay.
       - key: DATA_MODE
-        value: mock
+        value: replay
       - key: AI_PROVIDER
         value: gemini
       - key: GEMINI_API_KEY       # optional: empty = "Plan our order" works "without AI"
