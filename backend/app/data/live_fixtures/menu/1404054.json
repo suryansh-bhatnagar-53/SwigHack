@@ -1,0 +1,914 @@
+{
+ "kind": "menu",
+ "key": "1404054",
+ "recorded_at": "2026-12-18 17:36",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1404054",
+     "name": "Baap of Rolls",
+     "city": "Dehradun",
+     "areaName": "Clement Town ",
+     "cuisines": [
+      "Biryani",
+      "Beverages"
+     ],
+     "avgRating": 4.4,
+     "avgRatingString": "4.4",
+     "totalRatingsString": "100 ratings",
+     "costForTwoMessage": "₹249 for two",
+     "isOpen": true,
+     "deliveryTime": 17,
+     "slaString": "10-15 MINS",
+     "address": "Shop No : LANE NO. C-19, , Floor : , LANE NO. C-19, TURNER ROAD, CLEMENT TOWN , LANE NO. C-19, TURNER ROAD, CLEMENT TOWN , Dehradun Nagar Nigam , Dehradun Nagar Nigam, Dehradun, Uttarakhand-248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/19/f74ac2e9-c749-40a2-b882-877a5bc9b76e_1404054.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "205526530",
+        "name": "Classic Chicken Roll",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender, spiced chicken has been wrapped in a soft Laccha Parantha, delivering warmth and flavor in e...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/0320af74-f9e0-4d08-97c0-845bd1c9ce5d_4e463118-54f3-4081-a75a-df769cf24dda.jpg"
+       },
+       {
+        "id": "205526538",
+        "name": "Bhuna Chicken Roll",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Slow-cooked, spiced bhuna chicken has been wrapped in flaky Laccha Parantha, offering bold, robust f...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/73f125ac-ec46-426f-9884-fe2747241142_93e30be8-f63d-433d-a42c-d7df742da3f9.jpg"
+       },
+       {
+        "id": "205526512",
+        "name": "Malai Soya Chaap Roll",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smooth, creamy malai soya chaap has been wrapped in soft Laccha Parantha, delivering an indulgent an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/f73ea937-c325-4a3d-959d-77abfabf837a_a1365245-7743-4a66-ba78-7fa37e391185.jpg"
+       },
+       {
+        "id": "205526508",
+        "name": "Veggie Roll.",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fresh mixed veggies, seasoned to perfection, have been wrapped in a flaky Laccha Parantha for a ligh...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/902707b6-9efe-40ac-86c3-74dcff80cfb4_38a6ca64-5f34-4780-bb7e-efc609795417.jpg"
+       },
+       {
+        "id": "205526534",
+        "name": "Chicken Tandoori Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Marinated, smoky tandoori chicken has been wrapped in a soft Laccha Parantha, bringing the bold, cha...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3f25d4ca-582a-449e-9a47-f3c5934d198e_3fcf1e27-cd25-4330-8374-5f591a50cd47.jpg"
+       },
+       {
+        "id": "205526529",
+        "name": "Double Chicken Double Egg Roll",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This roll delivers double the flavour and nourishment with twice the chicken and two eggs, combined ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/037c4b2b-1038-471b-9d56-005973b76bfb_44a9ed05-b1bf-48f1-a5c6-4dd0e8667538.jpg"
+       },
+       {
+        "id": "205526523",
+        "name": "Tandoori Paneer Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky, char-grilled paneer marinated in tandoori spices has been wrapped in soft Laccha Parantha. Se...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/6429564b-970d-4f1b-aee6-fda7185975c9_3c6d528a-56e3-4ffd-a606-6c1145845677.jpg"
+       },
+       {
+        "id": "205526517",
+        "name": "Afghani Soya Chaap Roll",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delicate Afghani spices have been blended into creamy soya chaap and wrapped in soft Laccha Parantha...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/62b7b34b-c14d-47c5-8a85-ae27252d593b_49221eb9-00c6-4924-92cd-5d252ae66f7e.jpg"
+       },
+       {
+        "id": "205526535",
+        "name": "Malai Chicken Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Creamy malai-marinated chicken has been wrapped in a flaky Laccha Parantha, offering a rich and indu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b0b597d0-c20d-4c74-90ac-765ed6725d75_ec3dc304-965e-4e1d-a06a-f51bfc33906b.jpg"
+       },
+       {
+        "id": "205526518",
+        "name": "Paneer Roll",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Grilled paneer seasoned with flavorful spices has been wrapped in soft Laccha Parantha for a satisfy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/9a14bf36-0a48-4b0c-80f2-7bb0680ea1dd_8fa091dd-a299-4d9a-993f-23d4991b757b.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Veg Rolls",
+      "categoryId": "77598703",
+      "subcategories": [
+       {
+        "title": "Paneer Kaathi Rolls",
+        "categoryId": "77598717",
+        "items": [
+         {
+          "id": "205526523",
+          "name": "Tandoori Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Smoky, char-grilled paneer marinated in tandoori spices has been wrapped in soft Laccha Parantha. Se...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/6429564b-970d-4f1b-aee6-fda7185975c9_3c6d528a-56e3-4ffd-a606-6c1145845677.jpg"
+         },
+         {
+          "id": "205526518",
+          "name": "Paneer Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Grilled paneer seasoned with flavorful spices has been wrapped in soft Laccha Parantha for a satisfy...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/9a14bf36-0a48-4b0c-80f2-7bb0680ea1dd_8fa091dd-a299-4d9a-993f-23d4991b757b.jpg"
+         },
+         {
+          "id": "205526524",
+          "name": "Makhani Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Paneer coated in a buttery, tomato-based makhani sauce has been wrapped in soft Laccha Parantha. Del...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/a5003491-8045-4e67-b04c-a8afca871ef7_8ef05f54-72e1-454c-9996-2372f811f5ec.jpg"
+         },
+         {
+          "id": "205526527",
+          "name": "Afghani Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Delicate Afghani flavors have been infused into creamy paneer and wrapped in a fresh Laccha Parantha...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b656d698-076f-48c6-b597-91225dca5250_a2de62b5-824b-4f7c-bbec-8b7980bf6052.jpg"
+         },
+         {
+          "id": "205526519",
+          "name": "Paneer Bhurji Roll",
+          "price": 249,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Crumbled paneer saut",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/1b37c34a-0533-403d-8c06-6578f3ee0e55_6d896179-1467-4872-9705-35e64ea973e5.jpg"
+         },
+         {
+          "id": "205526522",
+          "name": "Malai Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Creamy malai paneer has been wrapped in soft Laccha Parantha for a smooth and satisfying treat. Pack...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b656d698-076f-48c6-b597-91225dca5250_a2de62b5-824b-4f7c-bbec-8b7980bf6052.jpg"
+         },
+         {
+          "id": "205526526",
+          "name": "Paneer Shawarma",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "This shawarma features tender paneer seasoned with Middle Eastern",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/914b8b8a-fd04-41ef-aaa3-19ff0888c0d9_b61b14f4-5c33-47f7-9eb0-83d631b28182.jpg"
+         },
+         {
+          "id": "205526521",
+          "name": "Korma Paneer Roll",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Paneer cooked in a rich korma gravy has been wrapped in soft Laccha Parantha. Served with ketchup an...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3c0f4832-e265-411d-b5b9-9add24ebdb01_6430fe29-9c53-417b-96fc-d35e0699e0d5.jpg"
+         },
+         {
+          "id": "205526520",
+          "name": "Achari Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tangy achari-spiced paneer has been wrapped in soft Laccha Parantha, delivering a burst of zesty fla...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/8310ca58-a14f-4af1-af3d-256ecc72699a_d70a45fd-7a81-4bff-9f90-b4543b2a2e2f.jpg"
+         },
+         {
+          "id": "205526525",
+          "name": "Butter Paneer Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Paneer wrapped in a creamy butter gravy has been enclosed in soft Laccha Parantha for a rich, indulg...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/5eae6c30-04db-4e57-9c9b-c984e571b498_c1137382-078e-46ad-be73-fc1946d39267.jpg"
+         }
+        ],
+        "totalItems": 10,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Soya Kaathi Rolls",
+        "categoryId": "77598716",
+        "items": [
+         {
+          "id": "205526510",
+          "name": "Masala Soya Chaap Roll",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Succulent soya chaap marinated in flavorful masala has been wrapped in a soft Laccha Parantha. Deliv...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/d7e9bc6b-a261-4836-be6b-6c6401785722_8a42ef64-a7bc-4993-9937-fdea58c45220.jpg"
+         },
+         {
+          "id": "205526512",
+          "name": "Malai Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Smooth, creamy malai soya chaap has been wrapped in soft Laccha Parantha, delivering an indulgent an...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/f73ea937-c325-4a3d-959d-77abfabf837a_a1365245-7743-4a66-ba78-7fa37e391185.jpg"
+         },
+         {
+          "id": "205526517",
+          "name": "Afghani Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Delicate Afghani spices have been blended into creamy soya chaap and wrapped in soft Laccha Parantha...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/62b7b34b-c14d-47c5-8a85-ae27252d593b_49221eb9-00c6-4924-92cd-5d252ae66f7e.jpg"
+         },
+         {
+          "id": "205526516",
+          "name": "Tandoori Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Smoky tandoori flavors have been infused into tender soya chaap, which is then wrapped in a soft Lac...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/e7614953-fc54-46c2-94d4-5e3b7dcc8646_dab6499f-e55b-4ea6-8717-2394a1749aae.jpg"
+         },
+         {
+          "id": "205526514",
+          "name": "Makhani Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Soya chaap has been coated in a rich, buttery makhani gravy and wrapped in soft Laccha Parantha. Ser...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/a4132062-67b0-4dac-bf99-8cac333ba170_a4e67553-6b07-4690-9086-42bfa1865d17.jpg"
+         },
+         {
+          "id": "205526513",
+          "name": "Achari Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Zesty achari flavors have been infused into tender soya chaap and wrapped in a fresh Laccha Parantha...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/62b7b34b-c14d-47c5-8a85-ae27252d593b_49221eb9-00c6-4924-92cd-5d252ae66f7e.jpg"
+         },
+         {
+          "id": "205526511",
+          "name": "Butter Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Rich, creamy butter soya chaap has been enveloped in a flaky Laccha Parantha, creating a velvety exp...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/185183ea-b125-41f6-ae60-b1344878af37_2179bcb3-4626-4f65-aaac-13143fba3507.jpg"
+         },
+         {
+          "id": "205526515",
+          "name": "Korma Soya Chaap Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender soya chaap has been cooked in a rich korma gravy and wrapped in a soft Laccha Parantha. Packa...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/606637ab-3e3a-4521-97f3-3520f5e91bc7_641fa8d5-1538-40d7-a7e1-c17ca473640d.jpg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg Classic Kaathi Rolls",
+        "categoryId": "77598715",
+        "items": [
+         {
+          "id": "205526508",
+          "name": "Veggie Roll.",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Fresh mixed veggies, seasoned to perfection, have been wrapped in a flaky Laccha Parantha for a ligh...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/902707b6-9efe-40ac-86c3-74dcff80cfb4_38a6ca64-5f34-4780-bb7e-efc609795417.jpg"
+         },
+         {
+          "id": "205527946",
+          "name": "Veggie Korma Roll.",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender vegetables cooked in a rich korma gravy have been wrapped in soft Laccha Parantha to create t...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/8d3660f2-a6cb-4b7a-8495-ceb96739fad5_40800150-b2d0-4962-8597-0ce1e114ccca.jpg"
+         },
+         {
+          "id": "205527945",
+          "name": "Aloo Roll.",
+          "price": 129,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A homely blend of mashed, spiced potatoes has been wrapped in a soft Laccha Parantha, delivering war...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/267f4c51-1a78-427f-bdad-8147b2a307dd_c7426e6f-1848-49eb-adb1-e5111bbd122e.jpg"
+         },
+         {
+          "id": "205526507",
+          "name": "Veg Seekh Kabab Roll.",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "This roll features tender veg seekh kababs made from a blend of vegetables, pulses, and aromatic spi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/b4f40124-6ff9-4d0d-b23f-248a6f02e0cd_a810cea2-0965-45a8-92e3-75c10657fc2e.jpg"
+         },
+         {
+          "id": "205526506",
+          "name": "Hara Bhara Kabab Roll.",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/c87f8f7b-0e91-4317-bd24-e7278b961009_d482a816-fd33-41bb-a3ec-bd0af289b97c.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Non-veg Rolls",
+      "categoryId": "77598704",
+      "subcategories": [
+       {
+        "title": "Chicken Kathi Rolls",
+        "categoryId": "77598718",
+        "items": [
+         {
+          "id": "205526538",
+          "name": "Bhuna Chicken Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Slow-cooked, spiced bhuna chicken has been wrapped in flaky Laccha Parantha, offering bold, robust f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/73f125ac-ec46-426f-9884-fe2747241142_93e30be8-f63d-433d-a42c-d7df742da3f9.jpg"
+         },
+         {
+          "id": "205526530",
+          "name": "Classic Chicken Roll",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender, spiced chicken has been wrapped in a soft Laccha Parantha, delivering warmth and flavor in e...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/0320af74-f9e0-4d08-97c0-845bd1c9ce5d_4e463118-54f3-4081-a75a-df769cf24dda.jpg"
+         },
+         {
+          "id": "205526529",
+          "name": "Double Chicken Double Egg Roll",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "This roll delivers double the flavour and nourishment with twice the chicken and two eggs, combined ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/037c4b2b-1038-471b-9d56-005973b76bfb_44a9ed05-b1bf-48f1-a5c6-4dd0e8667538.jpg"
+         },
+         {
+          "id": "205526535",
+          "name": "Malai Chicken Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Creamy malai-marinated chicken has been wrapped in a flaky Laccha Parantha, offering a rich and indu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b0b597d0-c20d-4c74-90ac-765ed6725d75_ec3dc304-965e-4e1d-a06a-f51bfc33906b.jpg"
+         },
+         {
+          "id": "205526534",
+          "name": "Chicken Tandoori Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Marinated, smoky tandoori chicken has been wrapped in a soft Laccha Parantha, bringing the bold, cha...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3f25d4ca-582a-449e-9a47-f3c5934d198e_3fcf1e27-cd25-4330-8374-5f591a50cd47.jpg"
+         },
+         {
+          "id": "205526537",
+          "name": "Afghani Chicken Roll",
+          "price": 269,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Delicate, creamy Afghani chicken has been wrapped in a soft Laccha Parantha, offering mild, luxuriou...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/426ee94a-d364-4dc7-8115-cfabd489df11_e23bdc66-01f3-4629-8f0e-1fba09bc8971.jpg"
+         },
+         {
+          "id": "205526541",
+          "name": "Butter Chicken Roll",
+          "price": 269,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Succulent chicken in a creamy butter gravy has been wrapped in soft Laccha Parantha, creating a rich...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/e62f6128-f784-4c06-9a1d-09b30cf8d605_a6e90820-f36d-4323-bf29-215cc206b8fa.jpg"
+         },
+         {
+          "id": "205526531",
+          "name": "Chicken Shawarma Roll",
+          "price": 249,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "This roll features juicy chicken seasoned with authentic shawarma spices, wrapped with crisp vegetab...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3c2a4a76-1f40-47c7-ac29-cdbda11cd8e9_72c3601a-5859-4c17-94a4-ab8c557667a1.jpeg"
+         },
+         {
+          "id": "205526528",
+          "name": "Classic Chicken Egg Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "This roll combines tender, mildly spiced chicken with a soft egg wrap, complemented by fresh vegetab...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/0320af74-f9e0-4d08-97c0-845bd1c9ce5d_4e463118-54f3-4081-a75a-df769cf24dda.jpg"
+         },
+         {
+          "id": "205526536",
+          "name": "Achari Chicken Roll",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Zesty achari-spiced chicken has been wrapped in soft Laccha Parantha, bringing the tangy, bold flavo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/585b8084-0aa4-4352-94a8-24b12aa957f3_24e4f0cb-bae3-4677-974b-f19354f74c85.jpg"
+         }
+        ],
+        "totalItems": 12,
+        "hasMoreItems": true
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Special Combos",
+      "categoryId": "77598701",
+      "items": [
+       {
+        "id": "205526502",
+        "name": "Butter Chicken + Drink",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent chicken simmered in a rich, buttery tomato gravy with aromatic spices, delivering the clas...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/0e399133-4146-441d-bd32-4425884ff951_9cd6a8e9-a05e-46f3-89ee-1c9ccd918d6a.jpg"
+       },
+       {
+        "id": "205526501",
+        "name": "Malai Chicken + Drink",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken marinated in a rich malai blend of cream, mild spices, and herbs, grilled for a silky...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/b4118f22-8bcc-4efd-ad96-070dd1766661_f0e358e3-d849-4c7e-9a21-fab941de6f93.jpg"
+       },
+       {
+        "id": "205526500",
+        "name": "Butter Paneer + Drink",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Creamy, rich Butter Paneer cooked in a smooth tomato-based gravy with aromatic spices. Paired with a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/4d54d539-5385-482c-ae34-a98d64aa41ee_9ef2e941-27b4-448f-bcf0-a5a73d870b3d.jpg"
+       },
+       {
+        "id": "205526499",
+        "name": "Tandoori Chaap + Drink",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy soya chaap marinated in bold tandoori spices and grilled to smoky perfection. Served with a re...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/344a6939-6b50-4fd2-abd3-44a54d7a6f42_a42d7813-07c8-4369-adbd-9014b2c6643c.jpg"
+       },
+       {
+        "id": "205526498",
+        "name": "Chicken Doner Shawarma + Drink",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender, spiced chicken carved doner-style and wrapped in soft pita with crisp veggies and house sauc...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/3f804b96-c7d6-4d4e-b365-afa4c04263ad_b9d40806-5134-4b1c-b93b-bff8d23f078b.jpg"
+       },
+       {
+        "id": "205526496",
+        "name": "Paneer Doner Shawarma + Drink",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft, marinated paneer shaved doner-style and wrapped in warm pita with fresh veggies and signature ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/658723bb-f846-4110-90c8-9b9d76aacf9e_7bfe2275-8f32-483c-99b1-f3ddf44d7201.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Beta Combo",
+      "categoryId": "77598705",
+      "subcategories": [
+       {
+        "title": "Non Veg Beta Combo",
+        "categoryId": "77598719",
+        "items": [
+         {
+          "id": "205526543",
+          "name": "Malai Chicken Roll & Masala Lemonade",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "This combo features tender chicken coated in a rich malai marinade, wrapped with fresh vegetables in...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/b4118f22-8bcc-4efd-ad96-070dd1766661_f0e358e3-d849-4c7e-9a21-fab941de6f93.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg Beta Combo",
+        "categoryId": "77598720",
+        "items": [
+         {
+          "id": "205526545",
+          "name": "Tandoori Paneer Roll & Masala Lemonade",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "This combo features tender paneer marinated in authentic tandoori spices, wrapped with fresh vegetab...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/344a6939-6b50-4fd2-abd3-44a54d7a6f42_a42d7813-07c8-4369-adbd-9014b2c6643c.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Special Shawarma Rolls (pita Bread)",
+      "categoryId": "77598695",
+      "items": [
+       {
+        "id": "205526491",
+        "name": "Doner Chicken Shawarma",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent marinated chicken has been carefully wrapped in soft pita bread, bringing the smoky, juicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b41d4b5e-3590-4879-ac89-2eae8113d822_f7c71159-2f77-4998-ac82-06a75ca86905.jpg"
+       },
+       {
+        "id": "205526490",
+        "name": "Doner Paneer Shawarma",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Grilled paneer marinated in rich spices has been wrapped in soft pita bread, creating a delightful f...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b4c710c3-0407-45b4-80c5-bde4b0b1e1ba_dbee28db-910e-4a14-912a-471db1d88d80.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "French Fries & Wedges",
+      "categoryId": "77598700",
+      "items": [
+       {
+        "id": "205527944",
+        "name": "Peri Peri Fries",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Golden fries have been generously dusted with a spicy peri peri seasoning, offering a fiery and flav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/a65c94ea-0d99-48fe-8536-012164780197_b30235e2-3d4b-4161-8b33-391963883c5e.jpg"
+       },
+       {
+        "id": "205527943",
+        "name": "Classic Fries",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy, golden fries have been perfectly seasoned with a sprinkle of salt, delivering a timeless and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/fdf4b7a3-8fa7-4116-aa1f-21832c964f31_543f6b34-1e94-4652-94cf-96634ca3d0e3.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "77598696",
+      "items": [
+       {
+        "id": "205527939",
+        "name": "Classic Nut Brownie",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This fudgy brownie has been studded with crunchy nuts for the perfect balance of rich chocolate and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/17/13a3a357-c541-4d28-b29d-1804632bdad1_6954bd84-a813-435c-89ba-0064bad7fce8.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 10,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1404054",
+     "name": "Baap of Rolls",
+     "city": "Dehradun",
+     "areaName": "Clement Town ",
+     "cuisines": [
+      "Biryani",
+      "Beverages"
+     ],
+     "avgRating": 4.4,
+     "avgRatingString": "4.4",
+     "totalRatingsString": "100 ratings",
+     "costForTwoMessage": "₹249 for two",
+     "isOpen": true,
+     "deliveryTime": 17,
+     "slaString": "10-15 MINS",
+     "address": "Shop No : LANE NO. C-19, , Floor : , LANE NO. C-19, TURNER ROAD, CLEMENT TOWN , LANE NO. C-19, TURNER ROAD, CLEMENT TOWN , Dehradun Nagar Nigam , Dehradun Nagar Nigam, Dehradun, Uttarakhand-248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/19/f74ac2e9-c749-40a2-b882-877a5bc9b76e_1404054.jpg"
+    },
+    "categories": [
+     {
+      "title": "Beverages",
+      "categoryId": "77598697",
+      "items": [
+       {
+        "id": "205527942",
+        "name": "Pulse Candy Chatkara",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This unique drink has been crafted to bring the tangy, chatpata flavor of Pulse candy to life in a r...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/eaa0643b-8709-4d33-9d75-ea23f28f2c15_97bfaf9f-1f54-4bd2-940d-14c3ed117558.jpg"
+       },
+       {
+        "id": "205527940",
+        "name": "Masala Lemonade",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh lemonade has been blended with a tangy, spiced masala mix to create a refreshing and flavorful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/81626ddf-1249-41c4-87c7-5c5d1416edad_77f9717c-69cf-486f-b509-af6308bf0458.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "205526491",
+        "name": "Doner Chicken Shawarma",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent marinated chicken has been carefully wrapped in soft pita bread, bringing the smoky, juicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b41d4b5e-3590-4879-ac89-2eae8113d822_f7c71159-2f77-4998-ac82-06a75ca86905.jpg"
+       },
+       {
+        "id": "205526490",
+        "name": "Doner Paneer Shawarma",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Grilled paneer marinated in rich spices has been wrapped in soft pita bread, creating a delightful f...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b4c710c3-0407-45b4-80c5-bde4b0b1e1ba_dbee28db-910e-4a14-912a-471db1d88d80.jpg"
+       },
+       {
+        "id": "205526526",
+        "name": "Paneer Shawarma",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This shawarma features tender paneer seasoned with Middle Eastern",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/914b8b8a-fd04-41ef-aaa3-19ff0888c0d9_b61b14f4-5c33-47f7-9eb0-83d631b28182.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 10,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

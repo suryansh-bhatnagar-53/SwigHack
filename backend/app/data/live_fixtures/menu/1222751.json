@@ -1,0 +1,738 @@
+{
+ "kind": "menu",
+ "key": "1222751",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1222751",
+     "name": "Captain Sam's Pizza",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Pizzas",
+      "Italian"
+     ],
+     "avgRating": 3.4,
+     "avgRatingString": "3.4",
+     "totalRatingsString": "1.6K+ ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 19,
+     "slaString": "15-20 MINS",
+     "address": "SHOP NO. 6, FIRST FLOOR, 600 SQ. FT. POST OFFICE ROAD CHOWK, NEAR BOYS HOSTEL, DEHRADUN ,Dehradun Nagar Nigam,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248002\t",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/10/1/254d1c21-b160-4531-af5c-7d6050417c25_1222751.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "183852856",
+        "name": "Tandoori Express Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky flavoured paneer, onion, capsicum, tomato, coriander and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/65b31d50-35a2-4149-8dee-490d67f22a6a_b4065a25-24f8-4f7a-a2b4-01b7210c988f.jpg_compressed"
+       },
+       {
+        "id": "183852847",
+        "name": "Paneer Singh Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Marinated paneer cubes topped with extra cheese and tandoori sauce.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/da11a1c5-5ab5-4e44-9003-abdc6f48cd24_a1b119a9-beb9-41c6-9823-91da8f20d155.jpg_compressed"
+       },
+       {
+        "id": "183852848",
+        "name": "Farm House (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, mushroom, tomato, olives and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75f1a472-9018-481a-904e-032738d707d1_eab63623-8a90-45dc-ac5b-bccf1dc16a03.jpg_compressed"
+       },
+       {
+        "id": "183852841",
+        "name": "Sweet Corn Pizza [7 Inch]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Loaded with golden corn and melting cheese. Every slice is pure yummy happiness!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/148b98b3-326d-4268-996f-3157647f3baf_e90985fc-76a2-4cc2-a4a9-93cb993e1417.jpg_compressed"
+       },
+       {
+        "id": "183852855",
+        "name": "Kings XI Punjab Fan Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, paneer and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/f7d736ee-3188-4238-a5d5-9b3d361deb2b_c8b8fc6c-91a2-42ee-a72b-c905ab9bc55f.jpg_compressed"
+       },
+       {
+        "id": "183852842",
+        "name": "Onion Pizza [7 Inch]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Topped with fresh, crunchy onions and lots of cheese. Simple, tasty, and super yummy in every bite!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/4d80fb64-5d2f-4050-93d6-fdbde0faf709_8e256e02-b18f-4fd5-b3a6-9705c3053de0.jpg_compressed"
+       },
+       {
+        "id": "192973885",
+        "name": "Choco Chip Cake",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Intense dark chocolate goodness loaded with bittersweet chocolate chips.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/19/dda5bfdc-68d0-487f-a87f-e7bcdebbe238_cd58afb9-4a99-4ee2-b87d-b944bdb7c722.jpg"
+       },
+       {
+        "id": "183852864",
+        "name": "Tandoori Express Pizza (9 Inch)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky Flavoured Paneer, Onion, Capsicum, Tomato, Coriander And Cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/65b31d50-35a2-4149-8dee-490d67f22a6a_b4065a25-24f8-4f7a-a2b4-01b7210c988f.jpg_compressed"
+       },
+       {
+        "id": "183852845",
+        "name": "Margherita Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Simple yet favourite extra cheese pizza.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/72fbbd38-93fb-4793-ab18-baf3f0b42f42_6e5ac55e-42fb-4ca8-9ce0-a45cde3f5efd.jpg_compressed"
+       },
+       {
+        "id": "191696314",
+        "name": "Farm House Pizza 12''",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Tomato, Mushroom, Black Olives & Mozzarella Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75f1a472-9018-481a-904e-032738d707d1_eab63623-8a90-45dc-ac5b-bccf1dc16a03.jpg_compressed"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Single Topping Cheesy Pizza",
+      "categoryId": "67449811",
+      "items": [
+       {
+        "id": "183852841",
+        "name": "Sweet Corn Pizza [7 Inch]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Loaded with golden corn and melting cheese. Every slice is pure yummy happiness!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/148b98b3-326d-4268-996f-3157647f3baf_e90985fc-76a2-4cc2-a4a9-93cb993e1417.jpg_compressed"
+       },
+       {
+        "id": "183852842",
+        "name": "Onion Pizza [7 Inch]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Topped with fresh, crunchy onions and lots of cheese. Simple, tasty, and super yummy in every bite!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/4d80fb64-5d2f-4050-93d6-fdbde0faf709_8e256e02-b18f-4fd5-b3a6-9705c3053de0.jpg_compressed"
+       },
+       {
+        "id": "183852843",
+        "name": "Tomato Pizza [7 Inch]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Juicy, tangy tomatoes baked with gooey cheese. A fresh and yummy classic you",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/53c39750-969a-4344-93f9-862d49de6e3b_048fc001-f985-480d-baa3-12157e58f168.jpg_compressed"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Classic Pizza Regular",
+      "categoryId": "67449812",
+      "items": [
+       {
+        "id": "183852847",
+        "name": "Paneer Singh Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Marinated paneer cubes topped with extra cheese and tandoori sauce.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/da11a1c5-5ab5-4e44-9003-abdc6f48cd24_a1b119a9-beb9-41c6-9823-91da8f20d155.jpg_compressed"
+       },
+       {
+        "id": "183852845",
+        "name": "Margherita Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Simple yet favourite extra cheese pizza.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/72fbbd38-93fb-4793-ab18-baf3f0b42f42_6e5ac55e-42fb-4ca8-9ce0-a45cde3f5efd.jpg_compressed"
+       },
+       {
+        "id": "183852846",
+        "name": "Mushoni Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mushroom, onion, chilly and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/7ad59d72-14ce-4a73-b6af-b086b59dfe20_586b7b33-31c4-45df-94b1-e88ae4d46e39.jpg_compressed"
+       },
+       {
+        "id": "183852844",
+        "name": "Farm Fresh Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spinach,Onion, Tomato & Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/6b67c740-986b-4fbc-a8cb-e810a9b36fbd_d6caf145-1102-42c7-a29f-28254b9d0063.jpg_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Premium Pizza Regular",
+      "categoryId": "67449813",
+      "items": [
+       {
+        "id": "183852848",
+        "name": "Farm House (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, mushroom, tomato, olives and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75f1a472-9018-481a-904e-032738d707d1_eab63623-8a90-45dc-ac5b-bccf1dc16a03.jpg_compressed"
+       },
+       {
+        "id": "183852850",
+        "name": "Party Chasers Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Capsicum, sweet corn, tomato and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/e03cb2af-90b8-4175-a967-99d5b4abd489_2b7c21ba-25bd-49c4-afb3-ff1970da9f64.jpg_compressed"
+       },
+       {
+        "id": "183852849",
+        "name": "Hawaiian Pizza ( 7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Paneer, Pineapple, Capsicum, Chilly & Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/78f8dba9-3842-440a-84e4-fab5e51e31d0_8a99a406-f901-4585-9c04-1b9c05b6fd1c.jpg_compressed"
+       },
+       {
+        "id": "183852852",
+        "name": "Spanish Fusion ( 7 Inch )",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sweetcorn, Olives, Jalapenos & Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/09251701-9c9d-4cb1-9ea3-2ed13d47a491_acc3b5fd-7c3c-4fb5-ac6a-8cac9611015b.jpg_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Supreme Pizza Regular",
+      "categoryId": "67449814",
+      "items": [
+       {
+        "id": "183852856",
+        "name": "Tandoori Express Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky flavoured paneer, onion, capsicum, tomato, coriander and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/65b31d50-35a2-4149-8dee-490d67f22a6a_b4065a25-24f8-4f7a-a2b4-01b7210c988f.jpg_compressed"
+       },
+       {
+        "id": "183852855",
+        "name": "Kings XI Punjab Fan Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, paneer and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/f7d736ee-3188-4238-a5d5-9b3d361deb2b_c8b8fc6c-91a2-42ee-a72b-c905ab9bc55f.jpg_compressed"
+       },
+       {
+        "id": "183852853",
+        "name": "American Dream Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Baby Corn, Jalapenos & Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75bd8ca4-91dd-4c9c-86a4-c721b19853d8_2cd1c68b-9377-423d-ad20-4ff7204e0860.jpg_compressed"
+       },
+       {
+        "id": "183852854",
+        "name": "Re- Union (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spanish, Capsicum,Baby Corn, Mushrooms , Olives, Garlic & Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/badd1b04-ada8-4568-8992-2985f91e5c03_8f683815-8713-4677-80be-522e81b4682f.jpg_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Pizza Special",
+      "categoryId": "78955190",
+      "items": [
+       {
+        "id": "208161328",
+        "name": "Paneer Makhani Tikka Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(Makhani Flavored Paneer, Onion, Capsicum & Mozzarella Cheese)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f3ed6c3b-df21-43f4-a3b7-f8856bf00821_5091492a-ee7d-4c56-a3d8-15b0862189b0.jpeg"
+       },
+       {
+        "id": "208161330",
+        "name": "Veggies Extravanganza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(Onion,Capsicum,Tomato, Black olives,Jalapeno, Sweet corn, Mushroom & Mozzarella Cheese)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b881fea5-42d5-4f0f-95f0-38cfc9d7141d_c55dcab9-9090-43da-a8c1-29bebca587dd.jpeg"
+       },
+       {
+        "id": "208161329",
+        "name": "Special Farm House Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "( Onion,Capsiucm,Tomato,Mushroom,Black Olives & Mozzarella Cheese)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/17/3aca9ade-a9ef-4edd-b01a-d727eee68040_f3f524de-a2ad-4230-b6d2-eae3092d08f1.jpg"
+       },
+       {
+        "id": "208161327",
+        "name": "Onion & Capsicum Pizza (7 Inch)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Double Topping Cheesey Pizza with Onion & Capsicum)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/2b0f7fca-398f-470c-bbd1-8400dc91a783_b7fc9839-d470-4385-a8da-0e4b1b3e91a8.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Medium Pizza",
+      "categoryId": "67449816",
+      "items": [
+       {
+        "id": "183852864",
+        "name": "Tandoori Express Pizza (9 Inch)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky Flavoured Paneer, Onion, Capsicum, Tomato, Coriander And Cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/65b31d50-35a2-4149-8dee-490d67f22a6a_b4065a25-24f8-4f7a-a2b4-01b7210c988f.jpg_compressed"
+       },
+       {
+        "id": "183852861",
+        "name": "American Dream Pizza (9 Inch)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Baby Corn, Jalapenos And Cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75bd8ca4-91dd-4c9c-86a4-c721b19853d8_2cd1c68b-9377-423d-ad20-4ff7204e0860.jpg_compressed"
+       },
+       {
+        "id": "209026507",
+        "name": "Farm House Pizza (9 Inch)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, mushroom, tomato, olives and cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/17/3aca9ade-a9ef-4edd-b01a-d727eee68040_f3f524de-a2ad-4230-b6d2-eae3092d08f1.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Supreme Pizza Large",
+      "categoryId": "70917915",
+      "items": [
+       {
+        "id": "191696314",
+        "name": "Farm House Pizza 12''",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Tomato, Mushroom, Black Olives & Mozzarella Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75f1a472-9018-481a-904e-032738d707d1_eab63623-8a90-45dc-ac5b-bccf1dc16a03.jpg_compressed"
+       },
+       {
+        "id": "191696324",
+        "name": "Tandoori Express Pizza 12''",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Somky Flavoured paneer, onion, capsicum, tomato and Mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/65b31d50-35a2-4149-8dee-490d67f22a6a_b4065a25-24f8-4f7a-a2b4-01b7210c988f.jpg_compressed"
+       },
+       {
+        "id": "191696320",
+        "name": "Hot N Spicy Pizza 12''",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, jalapeno, tomato, paneer and Mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/2226e74b-0a2b-4da6-8441-877b26ef8111_b8312c19-f763-4ce7-8076-93593a9ed855.jpg_compressed"
+       },
+       {
+        "id": "191696318",
+        "name": "American Dream Pizza 12''",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, capsicum, baby corn, jalapeno and Mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/75bd8ca4-91dd-4c9c-86a4-c721b19853d8_2cd1c68b-9377-423d-ad20-4ff7204e0860.jpg_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 12,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1222751",
+     "name": "Captain Sam's Pizza",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Pizzas",
+      "Italian"
+     ],
+     "avgRating": 3.4,
+     "avgRatingString": "3.4",
+     "totalRatingsString": "1.6K+ ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 19,
+     "slaString": "15-20 MINS",
+     "address": "SHOP NO. 6, FIRST FLOOR, 600 SQ. FT. POST OFFICE ROAD CHOWK, NEAR BOYS HOSTEL, DEHRADUN ,Dehradun Nagar Nigam,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248002\t",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/10/1/254d1c21-b160-4531-af5c-7d6050417c25_1222751.jpg"
+    },
+    "categories": [
+     {
+      "title": "Sides",
+      "categoryId": "67449818",
+      "items": [
+       {
+        "id": "188445877",
+        "name": "Garlic Breadsticks With Cheesy Dip",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly baked Garlic Breadsticks, with herbs for a flavour-rich bite",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/1/da9fc9d4-2d00-47d3-94e4-e521a13de66b_b42e8bf4-aee6-44a0-a82b-0ae96c2009b0.jpg_compressed"
+       },
+       {
+        "id": "213249993",
+        "name": "Garlic Bread With Cheese [4pcs]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh garlic bread loaded with melted mozzarella and herbs."
+       },
+       {
+        "id": "183852866",
+        "name": "Stuffed Garlic Breadsticks",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Infused with rich garlic butter and herbs. Perfectly golden and delicious",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/78c47c9b-6ced-47e6-bb38-922b6205e2ad_0fcf229c-b190-4a44-9ed3-50cd93bf5fc5.jpg"
+       },
+       {
+        "id": "209026508",
+        "name": "Zingy Parcel'",
+        "price": 59,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheesy Paneer Parcel is a tasty, pocket-sized snack filled with flavorful ingredients, ideal for a q...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/7/d3a6e1f2-2d58-4e9a-a602-6bfafbc2cfef_c96d4ef2-0bf2-434b-add4-677457d99518.jpeg"
+       },
+       {
+        "id": "191227109",
+        "name": "Crunchy Twisties",
+        "price": 39,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy twisties with a spicy kick full of flavour",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/30/d91de423-dd5f-47ad-8c0c-c930923b20ab_2d2b6b44-108e-4f75-8dd7-0f4ebe95af1d.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Cakes [Half Kg]",
+      "categoryId": "71494420",
+      "items": [
+       {
+        "id": "192973890",
+        "name": "Truffle Cake",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Elevated indulgence with moist cake layers enveloped in a smooth, glossy chocolate truffle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/19/067f257a-b816-444e-9b6d-bd20a50cb5b8_69659bc7-cd33-4d86-8fb8-e5fe6a83d8bf.jpg"
+       },
+       {
+        "id": "192973889",
+        "name": "Red Velvet Cake",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A velvety masterpiece with a luxurious texture with dense cream frosting.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/8/a4b6c8e6-c1b2-428e-b931-5278fc765927_34894884-38af-4ba7-8f70-b9f4d3fc21cb.jpg"
+       },
+       {
+        "id": "192973885",
+        "name": "Choco Chip Cake",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Intense dark chocolate goodness loaded with bittersweet chocolate chips.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/19/dda5bfdc-68d0-487f-a87f-e7bcdebbe238_cd58afb9-4a99-4ee2-b87d-b944bdb7c722.jpg"
+       },
+       {
+        "id": "192973884",
+        "name": "Butterscotch Cake",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sweet and buttery perfection, golden layers frosted to comfort your taste buds.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/18/b221278d-c3a5-4670-8513-f62d08abdb3a_76b8a65b-abbe-447a-9817-db9beac8060b.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Cake Jar",
+      "categoryId": "71520459",
+      "items": [
+       {
+        "id": "193030282",
+        "name": "Truffle Cake Jar",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Moist chocolate cake layered with rich, creamy truffle for a deliciously indulgent treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/35e84a67-30bf-4d18-a6e3-9aa1004a849d_68d3821c-7fa7-4cec-b29e-463f64546e25.jpg"
+       },
+       {
+        "id": "193030279",
+        "name": "Chocolate Cake Jar",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Moist chocolate cake layered with smooth chocolate cream for a rich and delicious treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/e06a398f-482d-4663-b908-c9194bfd3280_cec0306e-ae19-465b-8000-8b62fe760226.jpg"
+       },
+       {
+        "id": "193030280",
+        "name": "Pineapple Cake Jar",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft pineapple cake layered with creamy frosting and juicy pineapple for a refreshing, fruity treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/895b16fb-2b30-4392-a77a-f305e3321f75_ed3d251b-ff4c-4b96-895d-d7def90e39b9.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Char Ka Dum",
+      "categoryId": "67449820",
+      "items": [
+       {
+        "id": "209026523",
+        "name": "Char Ka Dum ( 4 Regular Pizza)",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular  Onion & Cheese Pizza + Regular Corn & Cheese Pizza + Regular Tomato & Cheese Pizza + Regula...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/8585f104-b7b6-4adc-a4b3-87cb04e2436d_35110b80-0773-49fe-868f-a266357945e4.jpeg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 12,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

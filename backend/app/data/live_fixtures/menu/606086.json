@@ -1,0 +1,1587 @@
+{
+ "kind": "menu",
+ "key": "606086",
+ "recorded_at": "2026-12-18 17:37",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "606086",
+     "name": "Vivan Home Kitchen",
+     "city": "Dehradun",
+     "areaName": "Chukkuwala",
+     "cuisines": [
+      "Indian",
+      "Snacks"
+     ],
+     "avgRating": 4.6,
+     "avgRatingString": "4.6",
+     "totalRatingsString": "2.4K+ ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 67,
+     "slaString": "60-70 MINS",
+     "address": "291/209, Dehradun Nagar Nigam,  Dehradun, Uttarakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kko2kox537x8mr7go5mh"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "100145631",
+        "name": "Aloo Tamatar Sabzi",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful and flavorful vegetable curry with a perfect blend of tangy tomatoes and tender potatoe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3693db575ce2b0ebf80ba25ece4b6936"
+       },
+       {
+        "id": "120037031",
+        "name": "Jeera Aloo +3 Paratha n achar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable breakfast combo featuring flavorful Jeera Aloo and 2 Parathas served with tangy achar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bc237a32f67bfa70b7dd6c879bce3adb"
+       },
+       {
+        "id": "100420718",
+        "name": "Pyaza Bhindi",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic Indian vegetable dish, perfect for a satisfying main course.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vjcnbv7eycbnbsgiefzp"
+       },
+       {
+        "id": "101694071",
+        "name": "Paneer Pyaz Paratha(1pcs)  N Achar",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A savory and flavorful Indian paratha filled with soft paneer cheese and caramelized onions, served ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e73764e964ab07af0e9173da8ab413f5"
+       },
+       {
+        "id": "104729653",
+        "name": "Aloo Paneer Sabji (Gravy)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delicious and aromatic vegetarian gravy dish made with a flavorful combination of potatoes and pan...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/6bd562ba5399f222ad833f8858afe1a1"
+       },
+       {
+        "id": "101414116",
+        "name": "Desi Ghee Moong Dal Khichdi (Full) with curd n Achar",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A heavenly blend of moong dal and rice, cooked to perfection in aromatic Desi Ghee, served with a si...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/215694f7973c2b51569e1a0f4d6483de"
+       },
+       {
+        "id": "111683108",
+        "name": "Kheer Vermicelli (normal)",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A silky Indian dessert made from thin vermicelli with dry fruits and condensed milk.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3ecf0c6e1622a4808cab565adb41d0c0"
+       },
+       {
+        "id": "100145637",
+        "name": "Dal Tarka",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic Indian dish that will delight your taste buds with its rich and savory flav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kidsrm45dsowsfssblqb"
+       },
+       {
+        "id": "100145634",
+        "name": "Punjabi Rajma",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and comforting classic from Punjab, this vegetarian main course is a must-try for its ri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mfaxdmrbssf6buz53huk"
+       },
+       {
+        "id": "100145569",
+        "name": "Aloo Paratha 2pc With Achar",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Deliciously stuffed parathas paired with tangy achar for the perfect vegetarian treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/abngeijhx725nhg5ztge"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Main Course",
+      "categoryId": "26557559",
+      "items": [
+       {
+        "id": "100420718",
+        "name": "Pyaza Bhindi",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic Indian vegetable dish, perfect for a satisfying main course.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vjcnbv7eycbnbsgiefzp"
+       },
+       {
+        "id": "100145637",
+        "name": "Dal Tarka",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic Indian dish that will delight your taste buds with its rich and savory flav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kidsrm45dsowsfssblqb"
+       },
+       {
+        "id": "104729653",
+        "name": "Aloo Paneer Sabji (Gravy)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delicious and aromatic vegetarian gravy dish made with a flavorful combination of potatoes and pan...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/6bd562ba5399f222ad833f8858afe1a1"
+       },
+       {
+        "id": "100145631",
+        "name": "Aloo Tamatar Sabzi",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful and flavorful vegetable curry with a perfect blend of tangy tomatoes and tender potatoe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3693db575ce2b0ebf80ba25ece4b6936"
+       },
+       {
+        "id": "100145627",
+        "name": "Mattar Aloo Gravy",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and satisfying vegetarian delight, showcasing tender potatoes and peas in a luscious gra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/l0f8ufqym7fdtjmgi54w"
+       },
+       {
+        "id": "100145634",
+        "name": "Punjabi Rajma",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and comforting classic from Punjab, this vegetarian main course is a must-try for its ri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mfaxdmrbssf6buz53huk"
+       },
+       {
+        "id": "101414116",
+        "name": "Desi Ghee Moong Dal Khichdi (Full) with curd n Achar",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A heavenly blend of moong dal and rice, cooked to perfection in aromatic Desi Ghee, served with a si...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/215694f7973c2b51569e1a0f4d6483de"
+       },
+       {
+        "id": "175019488",
+        "name": "Moong Dal",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy and tasty moong dal namkeen perfect for munching anytime.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/ab762ce1-1250-439b-9ea3-235331f348ba_4840c4b7-7e47-428d-9f6a-0aa21913c213.JPG"
+       },
+       {
+        "id": "131331437",
+        "name": "Moong Masri  dal",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable and wholesome lentil main course that will tantalize your taste buds with its rich and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a9a4d0c8e294bef49d3161f327fd41fe"
+       },
+       {
+        "id": "207313094",
+        "name": "Moong Chilka dal..",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no garlic"
+       }
+      ],
+      "totalItems": 26,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Recommended",
+      "categoryId": "26557557",
+      "items": [
+       {
+        "id": "209161739",
+        "name": "Poha..",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "207283348",
+        "name": "Jeera Aloo 6 Puri N Achar",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no garlic"
+       },
+       {
+        "id": "105721695",
+        "name": "Aloo Sabji +6puri n achar",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious and flavorful vegetable curry served with fluffy puris and tangy pickle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/980b8362e80a863aa2cf30c5e83507af"
+       },
+       {
+        "id": "100145607",
+        "name": "Aloo pyaaz toast  sandwich",
+        "price": 125,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delight in the flavors of perfectly seasoned potatoes and onions atop crispy toast.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/dxd69wbskztrp4tavrmr"
+       },
+       {
+        "id": "179655750",
+        "name": "Grill Sandwich (Aloo, Paneer N Pyaaz Mix)(4Pic)",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "102659232",
+        "name": "Paneer Pyaz aloo Toast 4pc",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Experience the perfect blend of smooth paneer and caramelized onions on a delightful, crunchy toast.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/70201fec5225066bdefb30e945639b96"
+       },
+       {
+        "id": "207284049",
+        "name": "Paneer Pyaj Beasan Chilla",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no garlic"
+       },
+       {
+        "id": "100145616",
+        "name": "Besan payaz chilla [1 pc]",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful and flavorsome savory delicacy with a crispy edge and a soft, mouthwatering center.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/yhlltbmv3vueaed66in1"
+       },
+       {
+        "id": "100145609",
+        "name": "Grilled Aloo Pyaz Sandwich",
+        "price": 125,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Succulent and flavorful sandwiches with lightly grilled potatoes and onions, perfect for a satisfyin...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fz0ovtmf57gh9cnnb8ok"
+       },
+       {
+        "id": "207300521",
+        "name": "Aloo Sabji + 4 Puri N Achar..",
+        "price": 156,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "...."
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Shakes / Milk / Tea / Lassi",
+      "categoryId": "26867257",
+      "items": [
+       {
+        "id": "106695409",
+        "name": "Besan Ka Sheera (desi Ghee, Milk N Dry Friut)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in a delectable blend of Desi Ghee, milk, and dry fruits with this rich and creamy sweet tre...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ea75eae14aa4444456f413b23f5cd140"
+       },
+       {
+        "id": "117188739",
+        "name": "Badam Milk Cold",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and creamy blend of almonds and milk, perfect for a cool and satisfying treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d4851db6341fcc48bb0099f9ab3b1b3e"
+       },
+       {
+        "id": "101367125",
+        "name": "Badam Milk Hot",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A comforting and soothing hot beverage blended with rich almonds, sure to tantalize and warm your ta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ddf30757fa17c5b644d756d807c92df8"
+       },
+       {
+        "id": "100612408",
+        "name": "Cold Coffe",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing blend of smooth, creamy goodness perfect to indulge in and beat the heat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/70a83e21117401092a8fcdfb7cd79556"
+       },
+       {
+        "id": "104788550",
+        "name": "Sweet Lassi.. ",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and creamy treat that satisfies your sweet tooth with every sip.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/6/f211c23e-2f8c-47f5-a222-72dfcd86991a_ec52d948-fb78-4b54-b89a-b410e56e0a6f.jpg"
+       },
+       {
+        "id": "207638669",
+        "name": "Sweet Lassi",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ba9eeb1e-7a90-4b58-b685-222232ff02a0_35dc309d-d11e-44e7-9c2b-500df58c4c4e.jpg"
+       },
+       {
+        "id": "207638668",
+        "name": "Salted Lassi",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/4d074b9a-f485-4a2a-b340-b8eb3caaaac3_db15228a-a3e6-416a-b08d-8a9dec70e9ad.jpg"
+       },
+       {
+        "id": "101447971",
+        "name": "Hot Milk (full Cream)",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in a creamy and rich blend of hot milk, perfect for those seeking a comforting and velvety t...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0aa3e1dfd9a9e8484d8bbae40285e3b2"
+       },
+       {
+        "id": "116837670",
+        "name": "Haldi Waala Doodh ( Full Cream Milk)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/829a736e3b135acfb675869edb59c3e8"
+       },
+       {
+        "id": "141438705",
+        "name": "Hot Coffee",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic hot drink to enjoy, perfect for coffee lovers seeking a warm sip.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/29/55d9d2d7-0fde-4a2e-a00a-5e1a2df16cbf_f58ec4a8-a0ed-4b76-b450-0cb397878fb6.JPG"
+       }
+      ],
+      "totalItems": 21,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Parathas",
+      "categoryId": "26557556",
+      "items": [
+       {
+        "id": "100145569",
+        "name": "Aloo Paratha 2pc With Achar",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Deliciously stuffed parathas paired with tangy achar for the perfect vegetarian treat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/abngeijhx725nhg5ztge"
+       },
+       {
+        "id": "121244426",
+        "name": "2 Pc Aloo pyaz paratha,n dahi n achar",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/af14cd49c5b209a8f88d8dc4f489b1ae"
+       },
+       {
+        "id": "172063759",
+        "name": "2 Paneer  pyaj Paratha With achar ",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "100145572",
+        "name": "Paneer Paratha  1pc With Achar",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable paratha filled with flavorsome paneer, served with tangy achar - a delightful vegetaria...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4b8a96dbd5bf9b40abcfd55e3617e052"
+       },
+       {
+        "id": "101694071",
+        "name": "Paneer Pyaz Paratha(1pcs)  N Achar",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A savory and flavorful Indian paratha filled with soft paneer cheese and caramelized onions, served ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e73764e964ab07af0e9173da8ab413f5"
+       },
+       {
+        "id": "209159672",
+        "name": "2 Aloo pyaz Paratha n achar",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "100145580",
+        "name": "Gobi paratha With Achar",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and mouthwatering vegetable-filled paratha paired with tangy achar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4bce29a29c411572ea527b66c3aa1248"
+       },
+       {
+        "id": "100255954",
+        "name": "Onion Paraths 1 Pc With Achar",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicately layered paratha stuffed with flavorful onions, served with a tangy achar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/u9v3yrhej5qksexok88f"
+       },
+       {
+        "id": "104290635",
+        "name": "Aloo Paratha 1 ",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Deliciously stuffed paratha served with tangy pickle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c8bdefac376511add7a9ff02e05ef55c"
+       },
+       {
+        "id": "191926851",
+        "name": "Aloo Pyaaz Paratha N Achar",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Snacks",
+      "categoryId": "26557563",
+      "items": [
+       {
+        "id": "100145668",
+        "name": "Mix Pakoda(aloo n pyaz)",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy fritters bursting with savory flavors, perfect for an irresistible snacking experience.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/deec4d8159366a4731329ebb938be3c2"
+       },
+       {
+        "id": "100145667",
+        "name": "Aloo Pakoda [10 Pieces].",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy potato fritters bursting with flavors, perfect as a delectable snack option.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/h88yfnp2zhvc8r73newv"
+       },
+       {
+        "id": "100145671",
+        "name": "Bread Roll (5 pic)",
+        "price": 146,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious and satisfying veggie bread rolls, perfect for a quick and flavorful snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/xdiwwb9fcqfglrlrffag"
+       },
+       {
+        "id": "199438768",
+        "name": "Onion Pakoda 10 Pie",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "100145666",
+        "name": "Paneer  (5 Pieces)",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy, golden-fried bites of indulgence for a delectable snack experience.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/gj64ymbfkqnqdi4zv25u"
+       },
+       {
+        "id": "100145672",
+        "name": "Plain Bread Pakoda [6Pieces)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious and crispy bread fritters perfect for snacking.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vwwax5qkk1ikioxrqdp6"
+       },
+       {
+        "id": "143740025",
+        "name": "Tamatar N Pyaz Tadka Maggi",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "132242142",
+        "name": "Atta Maggi (1 pack)",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/409a34c3f8a1ea8d386be80ba07ac8e9"
+       },
+       {
+        "id": "105724215",
+        "name": "Plain Paneer Maggi",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in a delectable and simple snack bursting with the delightful flavors of paneer and Maggi no...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5663237d4afd4ad89a465613e45431bf"
+       },
+       {
+        "id": "107052243",
+        "name": "French Fries",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The pieces of potato that have been deep-fried and are very thin, salted and are usually served at r...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/xgimcc2pavoiytczbwtd"
+       }
+      ],
+      "totalItems": 14,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Combo",
+      "categoryId": "27517565",
+      "items": [
+       {
+        "id": "120037031",
+        "name": "Jeera Aloo +3 Paratha n achar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable breakfast combo featuring flavorful Jeera Aloo and 2 Parathas served with tangy achar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bc237a32f67bfa70b7dd6c879bce3adb"
+       },
+       {
+        "id": "104168908",
+        "name": "Aloo Sabji With Puri 5 Pcs",
+        "price": 145,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful breakfast combo of flavorful potato curry and crispy puris.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3e66e782556687b0e664b44fca251592"
+       },
+       {
+        "id": "102055287",
+        "name": "Plain Paratha 3 Pcs + Paneer Bhurji  N Achar",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A perfect breakfast combo of warm, flaky parathas paired with flavorful paneer bhurji and tangy acha...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a0a0cb7ad10bc0f7b5c74f2135a087bc"
+       },
+       {
+        "id": "131089778",
+        "name": "Dal + 3 paratha n achar",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": ".................,...."
+       },
+       {
+        "id": "211317499",
+        "name": "3 Paratha +Paneer Bhurji N Achar",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "..............................."
+       },
+       {
+        "id": "110989602",
+        "name": "Aloo Pyaz Paratha (1 Pc) ,paneer Pyaz Paratha (1pc)With Achar",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flavorful parathas filled with potato-onion or paneer-onion, served with refreshing dahi and tangy a..."
+       },
+       {
+        "id": "170911639",
+        "name": "Ajwain paratha 3 pics n paneer bhurji n achar",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "196430415",
+        "name": "3 paratha +aloo sabji n achar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Bhindi without onion............"
+       },
+       {
+        "id": "211317595",
+        "name": "3 Paratha +Jeera Aloo N Achar",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no garlic no onion.............."
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combo Meal",
+      "categoryId": "27645978",
+      "items": [
+       {
+        "id": "122665604",
+        "name": "Dal 250ml, Jeera Aloo 250ml, 5 Roti N Achar",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable combo meal featuring aromatic lentils, flavorful jeera aloo, and soft roti accompanied ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8d53dbd249dcf62ec03f9968e9da6dc2"
+       },
+       {
+        "id": "102160406",
+        "name": "Pyaz Bhindi + 4 ghee  Roti N Achar",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Serves 1 | A tempting combination of sauteed onions, okra, and perfectly cooked roti served with a t...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5c74752f750fe3d6bc26bda28e1b3d55"
+       },
+       {
+        "id": "131089970",
+        "name": "Dal  +4 plain roti Achar",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful combo of smooth lentils with mouthwatering ghee roti and a tantalizing achar."
+       },
+       {
+        "id": "109661330",
+        "name": "4 Ghee Roti + Paneer Bhurji   N Achar",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delight in the harmonious flavors of soft paneer and aromatic Indian spices, perfectly paired with w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/xlust1lgkqwkzptrxj12"
+       },
+       {
+        "id": "117730456",
+        "name": "4 Ghee Roti+ Jeera Aloo N Achar",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious combo with four ghee roti, flavorful jeera aloo, and tangy achar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2585fd874191c752080a600a108d4bbc"
+       },
+       {
+        "id": "117730491",
+        "name": "4 Desi Ghee Roti + Aloo Sabji (gravy) N Achar",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in the perfect combination of four golden desi ghee rotis with a flavorful aloo sabji and ta..."
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 17,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "606086",
+     "name": "Vivan Home Kitchen",
+     "city": "Dehradun",
+     "areaName": "Chukkuwala",
+     "cuisines": [
+      "Indian",
+      "Snacks"
+     ],
+     "avgRating": 4.6,
+     "avgRatingString": "4.6",
+     "totalRatingsString": "2.4K+ ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 67,
+     "slaString": "60-70 MINS",
+     "address": "291/209, Dehradun Nagar Nigam,  Dehradun, Uttarakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kko2kox537x8mr7go5mh"
+    },
+    "categories": [
+     {
+      "title": "Bread",
+      "categoryId": "26557558",
+      "items": [
+       {
+        "id": "100145620",
+        "name": "Tawa laccha paratha",
+        "price": 59,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flaky and layered bread that is cooked on a hot griddle, offering a delightful and irresistible ta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/yilimfugsxwfmhuqvisw"
+       },
+       {
+        "id": "209565876",
+        "name": "Desi ghee roti",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Whole wheat flatbread cooked on the tawa and smothered in rich aromatic Desi Ghee",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/0dccfb4e-c044-4b11-998c-ad3816f75784_a25eda10-a99f-457b-93e9-977c016bb50a.jpg"
+       },
+       {
+        "id": "169458557",
+        "name": "Butter Roti",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft Indian bread with a buttery finish, perfect for pairing with your favorite veg curries.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/b2145d36-a78e-4dcf-a401-e57de78cf95d_b7bbb0bc-f16c-4d64-a312-4ccbbbda0ad4.JPG"
+       },
+       {
+        "id": "100145618",
+        "name": "Tawa roti",
+        "price": 17,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Unleavened, whole wheat flour flatbread made on a griddle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3edaf7581ed8a17370034cbe284e8eda"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desert",
+      "categoryId": "26557565",
+      "items": [
+       {
+        "id": "111683108",
+        "name": "Kheer Vermicelli (normal)",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A silky Indian dessert made from thin vermicelli with dry fruits and condensed milk.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3ecf0c6e1622a4808cab565adb41d0c0"
+       },
+       {
+        "id": "111406911",
+        "name": "Furit Custard",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in a creamy, fruity delight that will satisfy your dessert cravings.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/816f684ea40c5631e3f9b75b04557c07"
+       },
+       {
+        "id": "207256802",
+        "name": "Suji Halwa (Desi Ghee)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "desi ghee n dry fruits"
+       },
+       {
+        "id": "213494985",
+        "name": "Suji Halwa (Dry Fruits)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Food Without Garlic N Onion",
+      "categoryId": "40842088",
+      "items": [
+       {
+        "id": "136021690",
+        "name": "Moong Dal (Without Onion N Garlic Only Desi Ghee With Jeera Tarka)",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "126393257",
+        "name": "Aloo Tamatar Sabji + 6 Puri N Achar(without onion)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "138017617",
+        "name": "Jeera Aloo Without O",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/qxmsrcojtu9yrdcprw3w"
+       },
+       {
+        "id": "207006590",
+        "name": "Mong Chilka Dal Without Onion Only Tamaatar N Jeera",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no onion no garlic"
+       },
+       {
+        "id": "126405942",
+        "name": "Poha (without Onion)",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic vegetarian dish, bursting with unique flavors, perfect for those who prefer..."
+       },
+       {
+        "id": "125582878",
+        "name": "Gobi Aloo Without Onion N Garlic",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "125581510",
+        "name": "Aloo Tamter Sabji",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "207257555",
+        "name": "Jeera Aloo With Out Onion",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no onion no garlic"
+       },
+       {
+        "id": "207257580",
+        "name": "mong dal with out onion Only Jeera",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "no onion no garlic"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Accompaniments",
+      "categoryId": "26557564",
+      "items": [
+       {
+        "id": "100145679",
+        "name": "Boondi Raita ",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy yogurt combined with crispy, flavorful boondi creates a delightful and refreshing accompanime...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/rj2gcsewveum9k9kd3k3"
+       },
+       {
+        "id": "100145680",
+        "name": "Cucumber raita",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and creamy yogurt-based accompaniment that perfectly complements a variety of dishes wi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4b061bc7c9fce0cd93cb1ad6c35861a1"
+       },
+       {
+        "id": "100145678",
+        "name": "Aloo Raita 300 Ml",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy and refreshing yogurt-based accompaniment with a hint of tanginess, perfect to compliment any...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/pyqbruxxrnqp2mvp1fov"
+       },
+       {
+        "id": "160333759",
+        "name": "Mix Tamatar ,Pyaz,n khera Raita",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "116719504",
+        "name": "Dahi 250 Ml",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A creamy and refreshing accompaniment that complements any veggie delight.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b6eb3547a547650df8b9ffa328bb3478"
+       },
+       {
+        "id": "101264673",
+        "name": "Roasted Papad 2 Pc",
+        "price": 56,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy and flavorful roasted papads, a perfect accompaniment to any meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kr5rd7rvfwrc5ctayatw"
+       },
+       {
+        "id": "101264390",
+        "name": "Papad Fry",
+        "price": 49,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy and flavorful, this accompaniment brings a delightful crunch to your meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/96e7371692a752168889f3071280fd15"
+       },
+       {
+        "id": "199420457",
+        "name": "Rosted Papad",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": ".............",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/a3ffb96f-1e96-47c4-aeaf-c4fa43ac31aa_1ab6325f-f9fd-468f-a3e2-0d3d9a2cac56.JPG"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Navratri Food",
+      "categoryId": "32972570",
+      "items": [
+       {
+        "id": "112937758",
+        "name": "Navratri Tamater Aloo Paneer Sabji(gravy)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable Navratri gravy bursting with flavors of tomatoes, potatoes, and paneer.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/15/459ccb4d-4796-41c1-9423-a02946082cc1_885fe056-b7b1-4f7c-835e-c553e347513d.JPG"
+       },
+       {
+        "id": "112937729",
+        "name": "Navratri Special Tamatar Aloo Sabji(Gravy)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "112938725",
+        "name": "Navratri Tamater Aloo Sabji",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "138346031",
+        "name": "Navratri Jeera Aloo",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "126428794",
+        "name": "Sabudana Pappad",
+        "price": 26,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable and traditional Navratri dish bursting with flavors and textures."
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Punjab Ki Shaan (desi Ghee Special )",
+      "categoryId": "27227935",
+      "items": [
+       {
+        "id": "113419800",
+        "name": "Gobhi Paratha Desi Ghee With Achar",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable Punjabi specialty, this Gobhi Paratha is cooked with the rich and aromatic Desi Ghee, a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/abc0e14170782aa17d860486203eddff"
+       },
+       {
+        "id": "101188686",
+        "name": "Desi Ghee Aloo Pyaz Paratha 1 Pc With Achar",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in the delectable flavors of Punjab with this aromatic and mouthwatering paratha generously ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c8bdefac376511add7a9ff02e05ef55c"
+       },
+       {
+        "id": "191926254",
+        "name": "Desi Ghee Paneer Pyaaz Paratha N Achar",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "101187922",
+        "name": "Desi Ghee Namak Ajwain",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A mouthwatering and flavorful vegetarian dish, Punjab Ki Shaan brings you the richness of desi ghee ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3ad791aa36931515138cfce53034d607"
+       },
+       {
+        "id": "104367893",
+        "name": "Desi Ghee Plain Paratha 1pc With Achar",
+        "price": 95,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in the delectable flavors of Punjab Ki Shaan with this mouthwatering Desi Ghee Paratha accom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ff668e2c77ce83555b760b35f362dbd4"
+       },
+       {
+        "id": "110417610",
+        "name": "Desi Ghee Aloo Paratha n achar",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "160669708",
+        "name": "Butter Special Paneer Pyaz Paratha N Achar",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "160669724",
+        "name": "Butter Special Gobi Paratha N Achar",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Salad",
+      "categoryId": "31170029",
+      "items": [
+       {
+        "id": "109390312",
+        "name": "Mix Salad",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing medley of crisp and vibrant vegetables, tossed together to create a burst of flavors in...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/37f6dc87de34453a0cd09e6327196585"
+       },
+       {
+        "id": "109388967",
+        "name": "Cucumber",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and crisp salad bursting with fresh flavors and textures.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/adc5d503b0b995f6c266456233da4bd2"
+       },
+       {
+        "id": "109388979",
+        "name": "Onion",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and flavorful salad bursting with the sweet and tangy essence of onions.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/372d3ef2e3768f6b22c3e1b935614751"
+       },
+       {
+        "id": "109388982",
+        "name": "Tomato",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A vibrant and refreshing salad bursting with the bright flavors of ripe tomatoes - perfect for a lig...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/26/0dbba5ef-34f7-4b95-ac5f-c6e80ebaa173_e371e113-2e64-49f7-9faa-d9da3a8adef8.JPG"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rice",
+      "categoryId": "28941516",
+      "items": [
+       {
+        "id": "104975587",
+        "name": "Rice",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Veg plain rice which can be made an add on with any main dish to make it a perfect combo",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b76f053bf5e8ea705f6dcbdddb166d2f"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 17,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "606086",
+     "name": "Vivan Home Kitchen",
+     "city": "Dehradun",
+     "areaName": "Chukkuwala",
+     "cuisines": [
+      "Indian",
+      "Snacks"
+     ],
+     "avgRating": 4.6,
+     "avgRatingString": "4.6",
+     "totalRatingsString": "2.4K+ ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 67,
+     "slaString": "60-70 MINS",
+     "address": "291/209, Dehradun Nagar Nigam,  Dehradun, Uttarakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kko2kox537x8mr7go5mh"
+    },
+    "categories": [
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "101414116",
+        "name": "Desi Ghee Moong Dal Khichdi (Full) with curd n Achar",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A heavenly blend of moong dal and rice, cooked to perfection in aromatic Desi Ghee, served with a si...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/215694f7973c2b51569e1a0f4d6483de"
+       },
+       {
+        "id": "109388979",
+        "name": "Onion",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing and flavorful salad bursting with the sweet and tangy essence of onions.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/372d3ef2e3768f6b22c3e1b935614751"
+       },
+       {
+        "id": "100145625",
+        "name": "Paneer Bhuji",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable vegetarian main course that is rich in flavors, perfect for any occasion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/dyachny7kntqtf3zecfm"
+       },
+       {
+        "id": "126405942",
+        "name": "Poha (without Onion)",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic vegetarian dish, bursting with unique flavors, perfect for those who prefer..."
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 17,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,15 @@
+{
+ "kind": "coupons",
+ "key": "606086",
+ "recorded_at": "2026-12-18 17:37",
+ "data": {
+  "status_message": "done successfully",
+  "coupon_sections": [],
+  "summary": {
+   "total_coupons": 0,
+   "applicable_coupons": 0,
+   "sections_count": 0,
+   "filter_applied": "COD only"
+  }
+ }
+}

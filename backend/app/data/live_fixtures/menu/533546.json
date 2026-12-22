@@ -1,0 +1,1288 @@
+{
+ "kind": "menu",
+ "key": "533546",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "533546",
+     "name": "Goila Butter Chicken",
+     "city": "Dehradun",
+     "areaName": "Ballupur",
+     "cuisines": [
+      "North Indian",
+      "Biryani"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "2.7K+ ratings",
+     "costForTwoMessage": "₹600 for two",
+     "isOpen": true,
+     "deliveryTime": 61,
+     "slaString": "55-65 MINS",
+     "address": "1st Floor, Above Ugb Bank, R.B Towers, Krishna Nagar Ballupur Road 1, Khasra No. 1281 Mauza Garhi, Pargana Pachhwa Doon, Uttarakhand 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5e19832da032dd69547565e27104706f"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "91374105",
+        "name": "Chicken Tikka Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | juicy chicken tikka with crisp laccha pyaaz and tangy chutney, wrapped in a flaky paratha....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/328ee296-9eb1-4a6b-af9a-8a6c9c8ea0ff_e78d640a-1f4e-41ae-b68e-85cc23b1685f.jpg"
+       },
+       {
+        "id": "91719477",
+        "name": "Butter Chicken Thali",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | a wholesome thali with goila butter chicken, mix veg, dal makhani, jeera rice, 2 rumali r...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/f3ce308e-54d9-4a49-9116-8ffcebaf6e6b_57ebec95-c724-4ecb-baf2-0492a57c4e15.jpg"
+       },
+       {
+        "id": "209466331",
+        "name": "Chicken Of Your Choice With 2 Rotis",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | flavorful chicken curry of your choice paired with 2  rotis. A simple, wholesome combo. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/3650e68a-82a8-4648-a47f-e81867813748_871a2d2b-9395-411a-b5b6-1ef4e0306c08.jpg"
+       },
+       {
+        "id": "128856204",
+        "name": "Goila Chicken Kebab",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "6 pcs | goila version of galouti kebab made with minced chicken, ghee, herbs & spices. Smoky, soft &...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/704ba200-b889-4795-82e0-62b78ad65b65_db89e09c-4de5-45f9-b1ae-3f18f98c2c7d.jpg"
+       },
+       {
+        "id": "95665441",
+        "name": "Punjabi Tawa Chicken Thali",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | an authentic punjabi thali with tawa chicken, mix veg, dal makhani, jeera rice, 2 rumali ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/a2d2b86f-309b-4863-bd87-7c38974d09ae_0d75606d-2fb9-4229-ae64-fab01320052a.jpg"
+       },
+       {
+        "id": "91374074",
+        "name": "Murgh Malai Tikka",
+        "price": 479,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "8 pcs | tender boneless chicken marinated in creamy, cheesy malai mix. Soft, rich & indulgent. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/abc97769-2a36-4939-9429-d8499584fb5b_3ebac117-1875-4d37-a80b-a5b658dd22b9.jpg"
+       },
+       {
+        "id": "128856202",
+        "name": "Delhi Tandoori Chicken Half [4 Pcs]",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "4 pcs | tandoori chicken marinated in indian spices & roasted in tandoor for smoky, juicy flavors. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1f693c1d-0acf-4243-82f3-f9118b3fda02_05e63a70-743d-4c6d-b7a2-4f29d75ca3fd.jpg"
+       },
+       {
+        "id": "91374077",
+        "name": "Classic Chicken Tikka",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "8 pcs | juicy boneless chicken tikka marinated in goila spice mix & roasted to smoky perfection. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1ca042d2-6f90-4771-b707-dbdfb212245b_7e08d4ab-be5f-44a0-9a46-3673f0c69d9c.jpg"
+       },
+       {
+        "id": "91374081",
+        "name": "Butter Chicken Biryani",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | smoky goila butter chicken layered with saffron-scented rice, topped with fried ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/1bb2a2b6-783e-4f57-bea7-ecb2e5cf74d7_60346585-928e-4b4c-8588-4e69729f6388.jpg"
+       },
+       {
+        "id": "209466334",
+        "name": "Butter Chicken Roll ",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | signature smoky butter chicken with fresh laccha pyaaz and chutney, rolled in a rumali rot...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/6ddb05fb-faf3-4fc3-9b77-086d6b295ccd_27ba73a2-ab5a-41a9-871e-400e5fb8e40a.jpg_compressed"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Main Course",
+      "categoryId": "79629619",
+      "subcategories": [
+       {
+        "title": "Non Veg",
+        "categoryId": "79629628",
+        "items": [
+         {
+          "id": "119388875",
+          "name": "Goila Butter Chicken [Boneless]",
+          "price": 539,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.9",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Available in 500 & 750 ml | classic butter chicken, revived with goila�s smoky touch. Full of authen...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/ba870dd5-2cf7-4e36-a045-9da086d306c5_b864c1ab-8f43-408f-8361-b19bd51c65ca.jpg"
+         },
+         {
+          "id": "138234856",
+          "name": "Goila Butter Chicken With Bone",
+          "price": 649,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Available in 750 & 1200 ml |  classic butter chicken on the bone, revived with goila smoky touch. Fu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/9180a95d-994e-419b-881a-97d2828ca4ae_e9b7a14e-066f-4060-9f26-8818d19631d4.jpg"
+         },
+         {
+          "id": "91374086",
+          "name": "Punjabi Tawa Chicken [500ml]",
+          "price": 499,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | 5 pcs boneless chicken  | juicy boneless chicken seared on tawa with rich masala...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/c79c8bde-8347-4838-8fb7-c8edd518e864_751ffeed-41ba-4cdf-bb43-3f5204b16e9a.jpg"
+         },
+         {
+          "id": "119383755",
+          "name": "Chicken Tikka Masala",
+          "price": 499,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | boneless chicken tikka in butter gravy & onion tomato masala. Creamy with a bala...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/86fdd00f-18a3-4058-a264-cfd54112b547_d2db2fb7-00aa-4ce8-ad8b-fb0ac1430a8a.jpg"
+         },
+         {
+          "id": "99493784",
+          "name": "Gharwali Chicken Curry [500ml]",
+          "price": 469,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | homestyle chicken curry slow-cooked with spices & finished with desi ghee. Soulf...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/a95c6d75-4489-44ee-a735-bdcfecc66fdb_0b1358c1-3576-4119-9462-26ea26ae26ed.jpg"
+         },
+         {
+          "id": "137055091",
+          "name": "Desi Egg Curry [500ml]",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | 4 pcs egg | homestyle egg curry simmered in rich onion-tomato gravy infused with...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/2e9d77db-3c0e-48ff-b42c-2893a8fd2041_a8e47633-e18f-4be5-9c75-32a39714ba37.jpg_compressed"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg",
+        "categoryId": "79629629",
+        "items": [
+         {
+          "id": "92651572",
+          "name": "24/7 Dal Makhani",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | slow-cooked black dal in a rich buttery gravy, best enjoyed with indian breads. ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/4f364027-bd92-44fb-b0ed-a0e9d7844110_f0fccfae-b033-4529-a969-83df46b82676.jpg"
+         },
+         {
+          "id": "91719461",
+          "name": "Desi Ghee Wale Rajma",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | rajma simmered to perfection in desi ghee. Creamy, earthy & pure comfort in a bo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/a9da466a-39c1-4ce0-b027-a05965c948e9_9d468d4e-5a6e-4a27-9868-cb630198b633.jpg"
+         },
+         {
+          "id": "91374084",
+          "name": "Goila Butter Paneer",
+          "price": 469,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | masterchef goila version of the classic butter paneer, reviving the authentic fl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/ea720012-d61a-4411-8658-69303f87e157_d647f97a-e695-43c3-a138-8857473e0a59.jpg"
+         },
+         {
+          "id": "191908672",
+          "name": "Paneer Butter Masala",
+          "price": 469,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | soft paneer cubes simmered in a rich, creamy tomato-butter gravy with aromatic s...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/6465d70a-0379-410f-8da6-136884ef315a_7085df48-00fe-4542-b0e7-48beb0b1c67b.jpg"
+         },
+         {
+          "id": "119383761",
+          "name": "Mix Veg",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | seasonal mix of cauliflower, beans, carrots & paneer tossed in homestyle onion t...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/c982cd25-1f43-40bd-a105-d16959a96b92_682e5d6b-5aea-4aea-88e3-a78e8d45ecba.jpg"
+         },
+         {
+          "id": "191908674",
+          "name": "Soya Chaap Masala",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "500 ml | serves 2 | tender soya chaap cooked in a rich onion-tomato masala with aromatic spices. Hea...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/14e69ce7-7b45-44e4-8fdd-82b1bc578661_6883846c-c7a2-4de4-964f-50ed7e9db54c.jpg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Kebabs & Starter",
+      "categoryId": "79629620",
+      "subcategories": [
+       {
+        "title": "Non Veg.",
+        "categoryId": "79629630",
+        "items": [
+         {
+          "id": "91374077",
+          "name": "Classic Chicken Tikka",
+          "price": 439,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | juicy boneless chicken tikka marinated in goila spice mix & roasted to smoky perfection. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1ca042d2-6f90-4771-b707-dbdfb212245b_7e08d4ab-be5f-44a0-9a46-3673f0c69d9c.jpg"
+         },
+         {
+          "id": "128856202",
+          "name": "Delhi Tandoori Chicken Half [4 Pcs]",
+          "price": 419,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "4 pcs | tandoori chicken marinated in indian spices & roasted in tandoor for smoky, juicy flavors. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1f693c1d-0acf-4243-82f3-f9118b3fda02_05e63a70-743d-4c6d-b7a2-4f29d75ca3fd.jpg"
+         },
+         {
+          "id": "91374074",
+          "name": "Murgh Malai Tikka",
+          "price": 479,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | tender boneless chicken marinated in creamy, cheesy malai mix. Soft, rich & indulgent. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/abc97769-2a36-4939-9429-d8499584fb5b_3ebac117-1875-4d37-a80b-a5b658dd22b9.jpg"
+         },
+         {
+          "id": "128856201",
+          "name": "Delhi Tandoori Chicken Full [8 Pcs]",
+          "price": 689,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | tandoori chicken marinated in indian spices & roasted in tandoor for smoky, juicy flavors. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1f693c1d-0acf-4243-82f3-f9118b3fda02_05e63a70-743d-4c6d-b7a2-4f29d75ca3fd.jpg"
+         },
+         {
+          "id": "91374072",
+          "name": "Chicken Kalimirch",
+          "price": 439,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | juicy boneless chicken tikka in a peppery marinade, grilled till smoky & flavorful. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/07c7e457-05d1-475c-b760-2be158aa712c_8634ccc4-35bc-4840-8a9f-d7fda85d305d.jpg"
+         },
+         {
+          "id": "209466328",
+          "name": "Old Delhi Chickean Malai Seekh",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | succulent chicken seekh kebabs infused with spices, grilled & tossed in signature malai mari...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/735e1b85-6753-4275-acc3-a7ab2f71d0c0_216571cf-798a-4f26-a123-69ccd70da0b4.jpg"
+         },
+         {
+          "id": "209466329",
+          "name": "Dhaba Style Chilly Chicken ",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | fried chicken tossed in spicy, tangy desi-style sauce. Perfectly balanced heat & flavor. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/479e1069-c252-45fd-92b8-a539c65ce5bc_fe08c019-1522-419b-8d6c-f88382f606db.jpg"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg.",
+        "categoryId": "79629631",
+        "items": [
+         {
+          "id": "186187655",
+          "name": "Tandoori Soya Chaap",
+          "price": 279,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | tender soya chaap marinated in tandoori masala & cooked in traditional clay oven. | serving ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/6825389e-25f1-4691-b525-9316191798d8_9a73eb68-9e1d-4374-b2f9-05f629a6776b.jpg"
+         },
+         {
+          "id": "137055090",
+          "name": "Dahi Ke Kebab [6 Pcs]",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "6 pcs | creamy yogurt-based kebabs blended with aromatic spices. Soft, rich & indulgent appetizer. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/58b48a3b-7fc0-4359-8a4d-ad0d4ca09453_52f5de14-488f-4c9e-9de5-ae72b2a093f5.jpg"
+         },
+         {
+          "id": "91374076",
+          "name": "Classic Paneer Tikka",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "6 pcs | soft paneer marinated in goila  spicy house mix with onion, capsicum & tomato. Grilled to pe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/42ede829-5869-4137-8582-2cc2b41557c8_83724823-725f-40c7-9d10-ccb52bc2b20d.jpg"
+         },
+         {
+          "id": "186187654",
+          "name": "Soya Malai Chaap Tikka",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "8 pcs | tender soya chaap marinated in creamy malai mix. Aromatic, soft & utterly delicious. | servi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1eee4a8d-e6c0-4f71-bcf6-d56ac448c831_8edf5a14-c864-461a-b379-0846538bf0be.jpg"
+         },
+         {
+          "id": "137055094",
+          "name": "Hara Bhara Kebab [6 Pcs]",
+          "price": 279,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "6 pcs | veg kebabs crafted with spinach, peas & potatoes. Crispy outside, soft inside. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/e6bdbfbd-8893-427b-855f-f49c52f5c643_7697e0aa-0fe1-415f-8fd5-6aadd09c6d50.jpg"
+         },
+         {
+          "id": "110332919",
+          "name": "Dhaba Style Chilli Paneer",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "10 pcs | crispy paneer with veggies tossed in desi-style tangy & spicy in-house sauce. A mouthwateri...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/f348362a-b740-4aaa-8550-4816938ed36b_3163e37f-254e-4252-8467-65f5f0a691e0.jpg"
+         },
+         {
+          "id": "110332917",
+          "name": "Corn Cheese Tikki",
+          "price": 279,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "6 pcs | crispy tikki stuffed with corn & cheese. Golden, crunchy & delicious. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/84a0cacb-d53a-4528-a786-c2c7d8f45dd9_e544b30f-1c31-4ca2-8912-a81f074aa97f.jpg"
+         },
+         {
+          "id": "203873188",
+          "name": "Crispy Corn Stick",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "6 pcs | serves 1 | sweet corn blended with paneer, potato and chef�s spices, coated in crumbs and se...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/16/1bc439bf-69e3-4013-94c6-d27b74968cfd_ab854072-c4f7-40ab-8444-03120ce9e428.jpg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Thalis & Mini Meals",
+      "categoryId": "79629621",
+      "subcategories": [
+       {
+        "title": "Mini Meals",
+        "categoryId": "79629632",
+        "items": [
+         {
+          "id": "209466331",
+          "name": "Chicken Of Your Choice With 2 Rotis",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serve 1 | flavorful chicken curry of your choice paired with 2  rotis. A simple, wholesome combo. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/3650e68a-82a8-4648-a47f-e81867813748_871a2d2b-9395-411a-b5b6-1ef4e0306c08.jpg"
+         },
+         {
+          "id": "190386677",
+          "name": "Malai Soya Chaap + 2 Rumali Roti",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | malai soya chaap (8 pcs) + 2 rumali roti | soft, creamy malai soya chaap marinated in ric...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/bd241594-f77c-4480-8cf8-665f49a69b99_77e38cb8-88e2-4396-a877-3baaceae1f13.jpg"
+         },
+         {
+          "id": "209466332",
+          "name": "Veg Of Your Choice With 2 Rotis",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serve 1 | delicious vegetarian curry of your choice paired with 2 fresh rotis. A hearty and satisfyi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/21/16fd0392-f750-44f5-8beb-181ee70ca91c_289a4300-9cca-4270-a6af-612ef903813d.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Thalis",
+        "categoryId": "79629633",
+        "items": [
+         {
+          "id": "91719477",
+          "name": "Butter Chicken Thali",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | a wholesome thali with goila butter chicken, mix veg, dal makhani, jeera rice, 2 rumali r...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/f3ce308e-54d9-4a49-9116-8ffcebaf6e6b_57ebec95-c724-4ecb-baf2-0492a57c4e15.jpg"
+         },
+         {
+          "id": "95665441",
+          "name": "Punjabi Tawa Chicken Thali",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | an authentic punjabi thali with tawa chicken, mix veg, dal makhani, jeera rice, 2 rumali ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/a2d2b86f-309b-4863-bd87-7c38974d09ae_0d75606d-2fb9-4229-ae64-fab01320052a.jpg"
+         },
+         {
+          "id": "91719478",
+          "name": "Butter Paneer Thali",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | a wholesome thali with goila butter paneer, mix veg, dal makhani, jeera rice, 2 rumali ro...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/ad150999-3da2-441c-a5e6-9d25c2e29632_0210edc2-aa67-4d69-b6c9-fb2ad562ecc5.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Saransh Curated Biryani",
+      "categoryId": "79629622",
+      "items": [
+       {
+        "id": "91374081",
+        "name": "Butter Chicken Biryani",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | smoky goila butter chicken layered with saffron-scented rice, topped with fried ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/1bb2a2b6-783e-4f57-bea7-ecb2e5cf74d7_60346585-928e-4b4c-8588-4e69729f6388.jpg"
+       },
+       {
+        "id": "128856204",
+        "name": "Goila Chicken Kebab",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "6 pcs | goila version of galouti kebab made with minced chicken, ghee, herbs & spices. Smoky, soft &...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/704ba200-b889-4795-82e0-62b78ad65b65_db89e09c-4de5-45f9-b1ae-3f18f98c2c7d.jpg"
+       },
+       {
+        "id": "119383756",
+        "name": "Chicken Tikka Biryani",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | tender, charred chicken tikka pieces layered with fragrant basmati rice, slow-co...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/881edcfa-b824-4bc7-a0b1-9d67f365ead7_89aa541f-848c-4a73-9be5-c553eb62f089.jpg"
+       },
+       {
+        "id": "91719467",
+        "name": "Butter Paneer Biryani",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | creamy goila butter paneer layered with saffron-scented rice, finished with frie...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/3c52b1ca-3de8-43c5-aa00-21c4bdfb11ed_83d277dc-ff14-4dad-88f5-ed8f4631116f.jpg"
+       },
+       {
+        "id": "191908671",
+        "name": "Soya Chaap Biryani",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| serves 1 | 500 gms | tender soya chaap marinated in signature spices, layered with fragrant long-g...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/66c9420b-139b-46f7-87f7-6502da89caac_009d7fb1-d06f-4b95-a7e2-e7c5f234e8a5.jpg_compressed"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Signature Rice Bowl",
+      "categoryId": "79629623",
+      "items": [
+       {
+        "id": "177201985",
+        "name": "Butter Chicken Rice Bowl [Serve 1]",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | smoky, creamy butter chicken paired with fragrant basmati rice. A rich, indulgen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/24/c055a55e-0a86-4a50-b295-f505da95f923_284ed075-6b34-490d-9bb8-72b99ce90d21.jpg"
+       },
+       {
+        "id": "168181598",
+        "name": "Dal Makhani Rice Bowl [Serve 1]",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | slow-cooked, creamy dal makhani with aromatic spices served over steamed basmati...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/24/f8d76338-31f7-4dd4-86fd-07cca3d431c1_d8c91888-f719-47d7-9eda-b8e3b6717dfb.jpg"
+       },
+       {
+        "id": "168181599",
+        "name": "Chicken Tikka Masala Rice Bowl [Serve 1]",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | tender chicken tikka simmered in a spiced tomato gravy, served with fluffy basma...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/24/f1c1c4f1-dd81-4065-8b2f-00f02e5feef7_bd84a3d5-489d-4442-af7e-79ea71066ea9.jpg"
+       },
+       {
+        "id": "179241683",
+        "name": "Gharwali Chicken Curry Rice Bowl [Serve 1]",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | authentic homestyle chicken curry served with fluffy rice. Simple, soulful, and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/d0dbab87-c7ca-407f-b5c8-191bdac3f2d7_272fa5a6-47ed-4ed9-80b1-81b27410d47f.jpg"
+       },
+       {
+        "id": "209466333",
+        "name": "Desi Ghee Rajma Chawal",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | slow-cooked rajma in a secret spice blend, enriched with desi ghee, served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/008961b2-a184-4133-b8f0-3023e0d16dea_df3d132f-81ec-4471-9f89-8a67660b8907.jpg"
+       },
+       {
+        "id": "148274253",
+        "name": "Desi Egg Curry Rice Bowl [Serve 1]",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 500 gms| hearty desi egg curry paired with steamed rice. A classic, homestyle bowl that�s ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/24/dd99fbd4-cc15-4331-bb7c-1634c698c26a_932ae5ab-0d46-42ff-ab12-1f52d83f60df.jpg"
+       },
+       {
+        "id": "177201986",
+        "name": "Butter Paneer Rice Bowl [Serve 1]",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | 450 gms | soft paneer in creamy, smoky & buttery gravy served over fragrant basmati rice. ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/24/f2e31f63-5c13-4221-a706-d7b3a00d46aa_ac054667-24c7-4d20-923e-a7671b84e424.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rolls",
+      "categoryId": "79629624",
+      "items": [
+       {
+        "id": "91374105",
+        "name": "Chicken Tikka Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | juicy chicken tikka with crisp laccha pyaaz and tangy chutney, wrapped in a flaky paratha....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/328ee296-9eb1-4a6b-af9a-8a6c9c8ea0ff_e78d640a-1f4e-41ae-b68e-85cc23b1685f.jpg"
+       },
+       {
+        "id": "176806248",
+        "name": "Chicken Seekh Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | tender & flavourful chicken seekh kebab, wrapped in a flaky paratha with laccha pyaaz and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/0598ad98-bd90-45dd-866c-3b79c6741e52_71f9b91d-0f98-49fd-8483-889343c5b62b.jpg"
+       },
+       {
+        "id": "209466334",
+        "name": "Butter Chicken Roll ",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | signature smoky butter chicken with fresh laccha pyaaz and chutney, rolled in a rumali rot...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/6ddb05fb-faf3-4fc3-9b77-086d6b295ccd_27ba73a2-ab5a-41a9-871e-400e5fb8e40a.jpg_compressed"
+       },
+       {
+        "id": "91719474",
+        "name": "Paneer Tikka Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | soft paneer tikka with crunchy laccha pyaaz and chutney, wrapped in a flaky paratha. | ser...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/cfd0d84f-e04f-4599-b0b4-6aed90e46f16_88b065ce-2c45-4b6d-8dbd-895fb38358e7.jpg"
+       },
+       {
+        "id": "209466335",
+        "name": "Malai Soya Chaap Roll ",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | creamy malai soya chaap with crisp laccha pyaaz and tangy chutney, wrapped in a flaky para...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/5db5818d-95aa-4ef8-91eb-6d9d4664b708_a6b8a3f9-c231-4180-8b52-187d157f196c.jpg"
+       },
+       {
+        "id": "91719473",
+        "name": "Butter Paneer Roll",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | creamy smoky butter paneer with crisp laccha pyaaz and chutney, rolled in a rumali roti. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/e0922d08-a9af-4ffa-a45c-f872755fb217_a3f7f9f9-c4f7-4c2f-b70b-03bde3128b6f.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Breads & Rice",
+      "categoryId": "79629625",
+      "subcategories": [
+       {
+        "title": "Breads",
+        "categoryId": "79629637",
+        "items": [
+         {
+          "id": "91719469",
+          "name": "Jeera Rice",
+          "price": 130,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "300 gm | serves 1-2 | fragrant basmati rice tempered with cumin seeds, light & flavorful. | serving ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/2747b679-80a9-4977-bf1f-9825ebb70b4a_75381a26-a2e6-4ad3-8a7c-b70a9be25a35.jpg"
+         },
+         {
+          "id": "91374096",
+          "name": "Rice",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "300 gm | serves 1-2 | steamed basmati rice, soft & fluffy, perfect with any curry",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/70ec7326-b6da-4d72-88b9-3850bdd48d3e_819c0f1c-d61e-4fc3-ae09-a326e2ff5194.jpg"
+         },
+         {
+          "id": "176805557",
+          "name": "Malabar Paratha",
+          "price": 69,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "1 pc | flaky, layered south-style paratha. Perfectly paired with curries & kebabs. | serving size: 1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/9afcc9f3-bd17-431f-b54a-9890a905f514_3db0f5dc-8cf2-44b4-af79-08bdf49b89ef.jpg"
+         },
+         {
+          "id": "193331405",
+          "name": "Butter Tawa Roti",
+          "price": 32,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "1 pc | soft, thin tawa-roasted whole wheat roti, finished with a light butter glaze | serving size: ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/fd419db5-c607-49d0-9259-912844dee8cd_d99a3716-51d2-4e6b-91ca-00c8d198cca0.jpg"
+         },
+         {
+          "id": "209466336",
+          "name": "Roomali (Whole Wheat)",
+          "price": 29,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "1 pc | thin and soft wheat-based rumali roti, crafted to stay light and guilt-free. ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3178e0de-b538-44cf-aa1b-b1d8d96071a9_6d6b3511-a13a-4c8c-876d-b3598be5853c.jpg"
+         },
+         {
+          "id": "193331406",
+          "name": "Tawa Roti",
+          "price": 29,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "1 pc | soft, thin tawa-roasted whole wheat roti. A simple, everyday accompaniment to curries. | serv...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/fd419db5-c607-49d0-9259-912844dee8cd_d99a3716-51d2-4e6b-91ca-00c8d198cca0.jpg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     }
+    ],
+    "totalCategories": 11,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "533546",
+     "name": "Goila Butter Chicken",
+     "city": "Dehradun",
+     "areaName": "Ballupur",
+     "cuisines": [
+      "North Indian",
+      "Biryani"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "2.7K+ ratings",
+     "costForTwoMessage": "₹600 for two",
+     "isOpen": true,
+     "deliveryTime": 61,
+     "slaString": "55-65 MINS",
+     "address": "1st Floor, Above Ugb Bank, R.B Towers, Krishna Nagar Ballupur Road 1, Khasra No. 1281 Mauza Garhi, Pargana Pachhwa Doon, Uttarakhand 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5e19832da032dd69547565e27104706f"
+    },
+    "categories": [
+     {
+      "title": "Gbc Sweet Tooth",
+      "categoryId": "79629626",
+      "items": [
+       {
+        "id": "195645455",
+        "name": "Gulab Jamun With Rabri [2 Pc]",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 pcs |  soft gulab jamun served with creamy kesar rabri. | serving size: 2 pcs | servings per porti...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/baa8cb98-1ec9-47cd-b910-c9e8a8132430_dbe6b155-a1e6-4b1e-bf6e-129a279488f4.jpg"
+       },
+       {
+        "id": "195645454",
+        "name": "Gulab Jamun With Rabri [1 Pc]",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 pc | soft gulab jamun topped with rich kesar rabri. | serving size: 1 pc | servings per portion: 1...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/04458f35-a7a0-4fea-8f98-0baa69becf17_dcdeb72e-605a-4129-a684-bc1e727d3847.jpg"
+       },
+       {
+        "id": "91719475",
+        "name": "Gulab Jamun -2 Pcs",
+        "price": 90,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 pc | serves 1-2 | two soft and juicy gulab jamuns to end your gbc meal on a sweet note. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/014fd96a-c1b5-4cc1-b9f2-499f1301c7c6_3a39d1e8-134f-4df5-84c8-8b08e17a2acb.jpg"
+       },
+       {
+        "id": "107058204",
+        "name": "Gulab Jamun (1 Pc)",
+        "price": 45,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 pc | serve 1 | soft, syrup-soaked gulab jamun. The perfect single-bite indulgence. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/81830fd7-0efa-4759-8bdd-719ddfd9e0ca_f193b080-6e84-4d89-b76b-54538c0d977e.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Beverages & Extras",
+      "categoryId": "79629627",
+      "items": [
+       {
+        "id": "197192279",
+        "name": "Sweet Lassi",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "300 ml | thick, creamy yogurt blended with sugar for a rich, smooth and refreshing delight. | servin...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/170082eb-ce65-403d-9b05-dbf3e2b76d33_4d84ab37-7eab-4b47-96a8-f7ec3b013e91.jpg"
+       },
+       {
+        "id": "197192278",
+        "name": "Masala Chaas",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "300 ml | chilled, spiced buttermilk blended with black salt for a light, refreshing sip. | serving s...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/12/f57076b1-e5c7-4c75-9032-dba0bdcc08c7_0c219f35-7a77-4b20-bf57-097386ae64aa.jpg"
+       },
+       {
+        "id": "209466338",
+        "name": "Coolberg Cranberry Non-alcoholic Beer",
+        "price": 94.29,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "330 ml | fruity cranberry non-alcoholic beer with a crisp finish. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/8e79c475-50c8-4f11-9a7a-15b2e5b3ca33_b54db7a4-ecae-4df7-8cef-6c9e10fe7b8d.jpg"
+       },
+       {
+        "id": "98340167",
+        "name": "Bombay Banta Masala",
+        "price": 84.76,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "250 ml | fizzy banta with a spicy masala kick. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/b7aa24aa-70d5-49c6-9999-7ba792f7041d_0cd54ba3-5353-47fd-bb1a-256f83bf8fe2.jpg"
+       },
+       {
+        "id": "176336577",
+        "name": "Coolberg Ginger Non Alcoholic Beer",
+        "price": 94.29,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "330 ml | zesty ginger-flavoured non-alcoholic beer, crisp & refreshing. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/ce5f9757-8daa-41fc-88a6-50f9cdb26bf9_0413f22d-c831-41a5-bd39-f8ac09d81262.jpg"
+       },
+       {
+        "id": "98340168",
+        "name": "Bombay Banta Mint Spritzer",
+        "price": 84.76,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "250 ml | sparkling banta with a refreshing minty touch. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/a8497ee2-b1a5-4b64-b58b-6f8fdca3eabd_341e1f00-50d6-4a7f-be8e-df5938c8b78f.jpg"
+       },
+       {
+        "id": "91374107",
+        "name": "Extra Raita",
+        "price": 30,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "200 gms| cool & creamy raita that pairs well with every dish. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/7765c8b1-0e36-471d-84ae-d8b6b1378847_3af721c9-6b5d-41c9-983d-9e3d61d1a29e.jpg"
+       },
+       {
+        "id": "91719481",
+        "name": "Extra Chutney",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tangy & flavourful chutney, perfect for your meal",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/cdb5c410-517a-4e6e-93a6-7dd0fc32d9dd_a65f8821-b8c9-4321-abc7-35544f43b4cd.jpg"
+       },
+       {
+        "id": "91374109",
+        "name": "Extra Onion",
+        "price": 12,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly cut onions to pair with your meal. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/55367abd-8a89-4ded-a5d2-b3e4670c3195_4645b9fb-67c1-4b1c-aeba-8fc6d9765b94.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "91374105",
+        "name": "Chicken Tikka Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | juicy chicken tikka with crisp laccha pyaaz and tangy chutney, wrapped in a flaky paratha....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/328ee296-9eb1-4a6b-af9a-8a6c9c8ea0ff_e78d640a-1f4e-41ae-b68e-85cc23b1685f.jpg"
+       },
+       {
+        "id": "137055090",
+        "name": "Dahi Ke Kebab [6 Pcs]",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "6 pcs | creamy yogurt-based kebabs blended with aromatic spices. Soft, rich & indulgent appetizer. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/58b48a3b-7fc0-4359-8a4d-ad0d4ca09453_52f5de14-488f-4c9e-9de5-ae72b2a093f5.jpg"
+       },
+       {
+        "id": "91374077",
+        "name": "Classic Chicken Tikka",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "8 pcs | juicy boneless chicken tikka marinated in goila spice mix & roasted to smoky perfection. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1ca042d2-6f90-4771-b707-dbdfb212245b_7e08d4ab-be5f-44a0-9a46-3673f0c69d9c.jpg"
+       },
+       {
+        "id": "91374076",
+        "name": "Classic Paneer Tikka",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "6 pcs | soft paneer marinated in goila  spicy house mix with onion, capsicum & tomato. Grilled to pe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/42ede829-5869-4137-8582-2cc2b41557c8_83724823-725f-40c7-9d10-ccb52bc2b20d.jpg"
+       },
+       {
+        "id": "128856202",
+        "name": "Delhi Tandoori Chicken Half [4 Pcs]",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "4 pcs | tandoori chicken marinated in indian spices & roasted in tandoor for smoky, juicy flavors. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1f693c1d-0acf-4243-82f3-f9118b3fda02_05e63a70-743d-4c6d-b7a2-4f29d75ca3fd.jpg"
+       },
+       {
+        "id": "186187654",
+        "name": "Soya Malai Chaap Tikka",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "8 pcs | tender soya chaap marinated in creamy malai mix. Aromatic, soft & utterly delicious. | servi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/1eee4a8d-e6c0-4f71-bcf6-d56ac448c831_8edf5a14-c864-461a-b379-0846538bf0be.jpg"
+       },
+       {
+        "id": "91374074",
+        "name": "Murgh Malai Tikka",
+        "price": 479,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "8 pcs | tender boneless chicken marinated in creamy, cheesy malai mix. Soft, rich & indulgent. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/2/abc97769-2a36-4939-9429-d8499584fb5b_3ebac117-1875-4d37-a80b-a5b658dd22b9.jpg"
+       },
+       {
+        "id": "190386677",
+        "name": "Malai Soya Chaap + 2 Rumali Roti",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | malai soya chaap (8 pcs) + 2 rumali roti | soft, creamy malai soya chaap marinated in ric...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/bd241594-f77c-4480-8cf8-665f49a69b99_77e38cb8-88e2-4396-a877-3baaceae1f13.jpg"
+       },
+       {
+        "id": "176806248",
+        "name": "Chicken Seekh Roll",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | tender & flavourful chicken seekh kebab, wrapped in a flaky paratha with laccha pyaaz and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/0598ad98-bd90-45dd-866c-3b79c6741e52_71f9b91d-0f98-49fd-8483-889343c5b62b.jpg"
+       },
+       {
+        "id": "91719473",
+        "name": "Butter Paneer Roll",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serve 1 | creamy smoky butter paneer with crisp laccha pyaaz and chutney, rolled in a rumali roti. ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/22/e0922d08-a9af-4ffa-a45c-f872755fb217_a3f7f9f9-c4f7-4c2f-b70b-03bde3128b6f.jpg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 11,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1075 @@
+{
+ "kind": "menu",
+ "key": "998135",
+ "recorded_at": "2026-12-19 19:58",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "998135",
+     "name": "Zam Zam Family Restraunt",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani",
+      "Indian"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "1.2K+ ratings",
+     "costForTwoMessage": "₹550 for two",
+     "isOpen": true,
+     "deliveryTime": 30,
+     "slaString": "25-30 MINS",
+     "address": "NEAR MUSKAN HOTEL HARIDWAR BYPASS ,Majra,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248171",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/26/c7dfb8e1-cb1d-40c0-b46c-331e4a2bb874_998135.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "198317089",
+        "name": "Chicken Seekh Kabab",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "The chicken in this Kebab is first marinated in yogurt and tandoori masala, then grilled in a tandoo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/8e60fc68-845b-492f-8e97-2e6e3a4f4b4a_c6a30de1-d806-4f49-9665-12051338114a.jpg"
+       },
+       {
+        "id": "198317118",
+        "name": "Chicken Changezi",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Changezi is a delicious and aromatic curry that hails from the culinary traditions of the Mu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/d1d521f9-c191-4d74-a0b1-12988a6da92f_8deb3a5b-f02f-4f2b-8d22-459ca68952d9.jpg"
+       },
+       {
+        "id": "198317095",
+        "name": "Hyderabadi Chicken Biryani",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Hyderabadi biryani (also known as Hyderabadi dum biryani) is a style of biryani originating from Hyd...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/432fa3e5-ec1b-4772-b30c-7bdc23d71d27_c77cf3a7-0876-4fe2-a3f7-ede92d1e990f.jpg"
+       },
+       {
+        "id": "198317106",
+        "name": "Chicken Biryani",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken biryani is a flavorful, one pot dish of layered basmati rice and tender chicken, slow cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/08e05dc0-4c30-4894-818d-f2ee462991cd_3925f6e6-df4a-4a75-bd93-88087f51a6ba.jpg"
+       },
+       {
+        "id": "198317094",
+        "name": "Chicken Tangdi [Quarter]",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tangdi kabab are a popular restaurant style appetizer made with chicken drumsticks, spices, curd and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/dbd4d6c5-f598-44e5-a556-2ff383aca015_e674dbed-9cd3-401c-9b77-fb992663b1fe.jpg"
+       },
+       {
+        "id": "202542338",
+        "name": "Afghani chicken Seekh Kabab",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Afghani Kebab RecipeAfghani kebab, also known as Kebab-e-Murgh, is a popular dish featuring marinate...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/9/7566d7ee-15d5-4ec8-adf2-2ead7208595d_7466f982-eb87-47ed-bb86-59811be99d9f.jpg"
+       },
+       {
+        "id": "198317134",
+        "name": "Chicken Lababdar",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken lababdar is a popular chicken gravy made using tomato onion based gravy with spices. Cashew ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/bc740365-fd31-482b-b767-78c82977c2f2_94643542-6bfe-40e6-ad2a-7d9d71ad4050.jpg"
+       },
+       {
+        "id": "198317123",
+        "name": "Kadhai Chicken",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Kadai chicken is well-known for its strong, spicy, and profound taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/31a17d90-b13b-4573-9fcb-498366d08200_3dbfa10a-f4ad-4fbd-8232-0d381a5fcb9a.jpg"
+       },
+       {
+        "id": "202538437",
+        "name": "Chicken Malai Tikka",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A flavorful and tender, essentially a boneless version of tandoori chicken.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/c0c68069-40bd-445f-acf0-4914a54bb33b_e24b365c-fffc-437d-b9f4-df9a5910dff8.jpg"
+       },
+       {
+        "id": "198317136",
+        "name": "Chicken Rara",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Rarha literally means 'rar na' or 'bhun na'. That means the meat is cooked till it falls off the bon...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/bdcf36bc-4d34-4df0-9174-d2f9bc8463a0_df2ed8d4-d4cc-4825-96de-5879795b060e.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Combo And Platters",
+      "categoryId": "76044646",
+      "items": [
+       {
+        "id": "198317084",
+        "name": "Chicken Platter",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken Kebab [2 Pieces]+Chicken Barra [2 Pieces]+Chicken Tandoori [1 Piece]+Chicken Afghani",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/9/13d37a55-2ae4-4a61-b6d0-1fb71e5e70ee_662c449a-2a82-45a3-8f1b-54aafa7d76f2.jpg"
+       },
+       {
+        "id": "202370056",
+        "name": "Grill special",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken tangdi [2 pieces]+chicken tikka boneless [5pieces]+chicken kabab dry[2pieces]+2 rumali",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/f7108255-9126-4532-b55b-474c8b2eaa25_986ede73-eee3-4b3f-9f48-6342b175bc07.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Starters",
+      "categoryId": "76044645",
+      "items": [
+       {
+        "id": "198317089",
+        "name": "Chicken Seekh Kabab",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "The chicken in this Kebab is first marinated in yogurt and tandoori masala, then grilled in a tandoo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/8e60fc68-845b-492f-8e97-2e6e3a4f4b4a_c6a30de1-d806-4f49-9665-12051338114a.jpg"
+       },
+       {
+        "id": "198317094",
+        "name": "Chicken Tangdi [Quarter]",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tangdi kabab are a popular restaurant style appetizer made with chicken drumsticks, spices, curd and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/dbd4d6c5-f598-44e5-a556-2ff383aca015_e674dbed-9cd3-401c-9b77-fb992663b1fe.jpg"
+       },
+       {
+        "id": "202542338",
+        "name": "Afghani chicken Seekh Kabab",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Afghani Kebab RecipeAfghani kebab, also known as Kebab-e-Murgh, is a popular dish featuring marinate...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/9/7566d7ee-15d5-4ec8-adf2-2ead7208595d_7466f982-eb87-47ed-bb86-59811be99d9f.jpg"
+       },
+       {
+        "id": "202538437",
+        "name": "Chicken Malai Tikka",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A flavorful and tender, essentially a boneless version of tandoori chicken.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/c0c68069-40bd-445f-acf0-4914a54bb33b_e24b365c-fffc-437d-b9f4-df9a5910dff8.jpg"
+       },
+       {
+        "id": "198317110",
+        "name": "Tandoori Chicken",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tandoori chicken is a popular Indian dish consisting of roasted chicken marinated in yogurt and spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/fea2ca10-9df0-49ba-bc2e-a9d65019f440_011112c0-f779-4b16-bfb6-5d0198be8426.jpg"
+       },
+       {
+        "id": "198317152",
+        "name": "Chicken Afghani Gravy",
+        "price": 649,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Afghani chicken curry is a rich, creamy, and subtly spiced dish, known for its unique blend of flavo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/60d24f56-7f98-4039-812d-2a986d75930a_fb8add93-fff9-49bf-93b4-97a0f094f5ef.jpg"
+       },
+       {
+        "id": "198317150",
+        "name": "Chicken Barra",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "a delicious and flavorful Indian dish that combines succulent pieces of chicken with a rich and arom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/4b0006e0-5560-48ca-ad72-4e87eacf3542_de082c9c-7d8b-4b44-92f4-3fe74719c874.jpg"
+       },
+       {
+        "id": "198317108",
+        "name": "Chicken Alfaham",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Al Faham is a popular Arabian-style grilled chicken dish, known for its smoky flavor and ten...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/c712c3c3-7c90-412d-b6b7-9683ceb9b755_96a6a8b5-c292-4858-be08-3149fb850a84.jpg"
+       },
+       {
+        "id": "198317112",
+        "name": "Zam Zam Chicken Chatkara",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Chatkara is a flavorful Indian dish known for its spicy and tangy taste.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/e262c50b-be9e-4421-a1c6-e23d9a92a300_f81ed90a-aad7-4ee3-885f-07952299ace6.jpg"
+       },
+       {
+        "id": "202538438",
+        "name": "Chicken Tikka Boneless",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "It is traditionally small pieces of boneless chicken baked using skewers on a brazier called angeeth...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/9/1704496c-9116-44b8-889c-a4b7a10a65c0_e375f6f9-43c9-435c-b6f2-5b4446619834.jpg"
+       }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Main Course",
+      "categoryId": "76044644",
+      "items": [
+       {
+        "id": "198317118",
+        "name": "Chicken Changezi",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Changezi is a delicious and aromatic curry that hails from the culinary traditions of the Mu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/d1d521f9-c191-4d74-a0b1-12988a6da92f_8deb3a5b-f02f-4f2b-8d22-459ca68952d9.jpg"
+       },
+       {
+        "id": "198317123",
+        "name": "Kadhai Chicken",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Kadai chicken is well-known for its strong, spicy, and profound taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/31a17d90-b13b-4573-9fcb-498366d08200_3dbfa10a-f4ad-4fbd-8232-0d381a5fcb9a.jpg"
+       },
+       {
+        "id": "198317129",
+        "name": "Butter Chicken",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Butter chicken, also known as murgh makhani, is a popular Indian dish featuring grilled chicken in a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/6b269a36-4f53-4ac5-8ea2-961cc8a34922_3026c777-7338-4715-b48f-58d81fc3ba6e.jpg"
+       },
+       {
+        "id": "198317134",
+        "name": "Chicken Lababdar",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken lababdar is a popular chicken gravy made using tomato onion based gravy with spices. Cashew ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/bc740365-fd31-482b-b767-78c82977c2f2_94643542-6bfe-40e6-ad2a-7d9d71ad4050.jpg"
+       },
+       {
+        "id": "198317139",
+        "name": "Chicken Maharaja",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Maharaja is an authentic recipe from the Mughlai Cuisine. It is rich ,delicious and flavourf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/b2acb1fe-055a-44ee-875b-f74b17016fed_c8ed6544-bca2-401a-ba31-ae03aba7a4a9.jpg"
+       },
+       {
+        "id": "198317121",
+        "name": "Chicken Korma",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken korma is a mild, creamy Indian curry dish featuring chicken cooked in a sauce of yogurt, cre...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/e2c41a68-eefd-41e9-9186-4bd0d590e3ec_7c223d70-ef7f-4d29-8b80-96b345b0617b.jpg"
+       },
+       {
+        "id": "198317127",
+        "name": "Chicken Kali Mrich",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Kali Mirch has a subtle heat from black pepper and green chilies, but it's not overly spicy....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/56aa88f5-01bf-44d5-8f0d-d0c4425e45e2_78ac1643-16f6-41eb-86fa-39714da4a45a.jpg"
+       },
+       {
+        "id": "198317148",
+        "name": "Chicken Shahi Korma",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Shahi Korma is creamier due to the use of a paste of almonds and cashews and cream instead of yogurt",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/4ba5472f-06a4-439e-9973-9b8feee0730c_4549592b-605d-4bcf-8425-082acbb43cc1.jpg"
+       },
+       {
+        "id": "198317125",
+        "name": "Chicken Stew",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken stew is a hearty and comforting dish featuring chicken and vegetables simmered in a flavorfu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/aedbc03a-a474-467b-be32-2688299f1d28_44a98f4b-8eb5-41bb-a2b3-e2422d4611a4.jpg"
+       },
+       {
+        "id": "206893229",
+        "name": "Chicken shinwari",
+        "price": 619,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "+7                    Chicken Shinwari is a famous, rustic-style karahi from the Pashtun cuisine of ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/18/dbad349a-f1c1-44c8-996d-d8d7a795c777_96045b84-906c-459c-8d9b-795084b3aed1.jpg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Veg Main Course",
+      "categoryId": "76044643",
+      "items": [
+       {
+        "id": "198317165",
+        "name": "Kadhai Paneer",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Kadai Paneer (or known as Kadhai Paneer) is an Indian dish made by cooking paneer and bell peppers i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/1de043ba-2e06-4a58-bb03-d7a283a1bbc8_0c2d993c-078d-468b-9705-56233f65520a.jpg"
+       },
+       {
+        "id": "198317166",
+        "name": "Paneer Butter Masala",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Paneer butter masala can be part of a healthy diet when consumed in moderation, as it offers some nu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/f9792b76-b1b5-4bc2-9739-c055eba6ebc8_2349d7c8-47f3-4b54-b4fd-595c592d33c8.jpg"
+       },
+       {
+        "id": "198317162",
+        "name": "Shahi Paneer",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Shahi Paneer has a rich, creamy, and slightly sweet taste, with a distinct aromatic flavor from nuts...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/892926dd-b661-47c1-82d0-2cac3c40988c_66a9eeb8-8fbd-4815-944a-9d2024229731.jpg"
+       },
+       {
+        "id": "198317167",
+        "name": "Paneer Lababdar",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Lababdar curry is a rich, creamy North Indian dish, typically featuring either paneer (Indian cheese...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/7afa99ab-d3be-49d3-8728-85ba11d81629_a5178c6c-75b3-4ef1-bf72-5043ddffd301.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Bread",
+      "categoryId": "76044642",
+      "items": [
+       {
+        "id": "198317090",
+        "name": "Butter Naan",
+        "price": 49,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, slightly chewy, and often brushed with ghee (clarified butter)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/01bac17e-df05-476f-af90-2ad2dde1bcd1_0458676e-1158-4a8c-94cf-4068dd8c12d0.jpg"
+       },
+       {
+        "id": "198317091",
+        "name": "Garlic Naan",
+        "price": 59,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chewy homemade naan bread covered in fresh minced garlic and green onions.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/5a903bb5-3be2-4e2d-9cd6-e3d0a160e0c0_db1b7808-a71a-4bcc-8059-ac6251aa9e34.jpg"
+       },
+       {
+        "id": "198317093",
+        "name": "Butter Tandoori Roti",
+        "price": 29,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Khamiri roti also spelled khameeri roti is a leavened Indian flatbread known for its soft, spongy an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/0a672962-dc98-4f04-875d-bc91c7013e82_4e3af1c3-8486-4e8a-876c-7e46925a03fa.jpg"
+       },
+       {
+        "id": "198317085",
+        "name": "Rumali Roti",
+        "price": 25,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Rumali roti, also known as handkerchief bread, is a thin and soft Indian flatbread, traditionally ma...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/15/e6a477ff-7761-4fbb-9306-c6a953464950_436a1ccd-39bb-4b49-990f-7a9a80f11d11.jpg"
+       },
+       {
+        "id": "198317088",
+        "name": "Khamiri Roti",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Khamiri Roti, also spelled Khameeri Roti, is a leavened Indian flatbread known for its soft, spongy,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/09507223-6afe-4a38-ad2e-05daabe8d26c_0c420b96-3803-4b35-a5a8-0000b7329e4f.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani",
+      "categoryId": "76044641",
+      "items": [
+       {
+        "id": "198317106",
+        "name": "Chicken Biryani",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken biryani is a flavorful, one pot dish of layered basmati rice and tender chicken, slow cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/08e05dc0-4c30-4894-818d-f2ee462991cd_3925f6e6-df4a-4a75-bd93-88087f51a6ba.jpg"
+       },
+       {
+        "id": "198317095",
+        "name": "Hyderabadi Chicken Biryani",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Hyderabadi biryani (also known as Hyderabadi dum biryani) is a style of biryani originating from Hyd...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/432fa3e5-ec1b-4772-b30c-7bdc23d71d27_c77cf3a7-0876-4fe2-a3f7-ede92d1e990f.jpg"
+       },
+       {
+        "id": "198317104",
+        "name": "Arabic Mandi Rice Chicken",
+        "price": 749,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken al-faham+chicken sheek kabab+boil egg+khabsa biryani+salad",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/31899abe-de08-4b94-9191-9c9ba240a952_4755d50a-59a6-4465-a3c0-35646794e4b4.jpg"
+       },
+       {
+        "id": "198317101",
+        "name": "Chicken Khabsa",
+        "price": 749,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Tandoori+chicken sheek kabab+boil egg+khabsa biryani+salad(Chicken Kabsa is a popular Middle...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/8563ba7c-e419-447c-8a68-1f006d358526_e6a6f3bd-2f0d-4def-a00f-4293c226779d.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Pizza",
+      "categoryId": "77169278",
+      "items": [
+       {
+        "id": "198317119",
+        "name": "Chicken Pizza [7 inches]",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pizza is a popular Italian dish consisting of a flattened and usually round, bread base topped with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/68a00c72-2d95-4f20-93f2-3252a5763dfb_420bd3e3-1c40-40ca-94c4-0fe5497e1f55.jpg"
+       },
+       {
+        "id": "198317120",
+        "name": "Veg Pizza [7 inches]",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A vegetable pizza or veg pizza is a popular dish featuring a pizza crust topped with tomato sauce, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/63f0d47f-12dd-446b-b612-60934c782318_d1f7355c-daee-4af5-a27b-e194828798cc.jpg"
+       },
+       {
+        "id": "198317117",
+        "name": "Onion Pizza [Medium, 7 inches]",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pizza is an Italian, specifically Neapolitan, dish typically consisting of a flat base of leavened w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/f127e5f7-a2d1-4983-b4c9-96520474de7f_6577892d-1aaf-4d94-8177-5e886908a2c1.jpg"
+       },
+       {
+        "id": "198317122",
+        "name": "Capsicum Pizza [7 inches]",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Capsicum pizza also known as bell pepper pizza is a veg pizza featuring sliced bell peppers [capsicu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/9bf206f2-fa36-4842-813c-f4c4d7b9f958_2b5febb6-5e0e-4fd8-8e49-713f9d47242f.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 16,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "998135",
+     "name": "Zam Zam Family Restraunt",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani",
+      "Indian"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "1.2K+ ratings",
+     "costForTwoMessage": "₹550 for two",
+     "isOpen": true,
+     "deliveryTime": 30,
+     "slaString": "25-30 MINS",
+     "address": "NEAR MUSKAN HOTEL HARIDWAR BYPASS ,Majra,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248171",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/26/c7dfb8e1-cb1d-40c0-b46c-331e4a2bb874_998135.jpg"
+    },
+    "categories": [
+     {
+      "title": "Burgers",
+      "categoryId": "77169277",
+      "items": [
+       {
+        "id": "198317128",
+        "name": "Chicken Zinger Burger",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge into the Hot Nashville Zinger, a crispy chicken fillet, a veggie mix of onion, tomato, capsi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/2cf13630-6996-462d-9ac6-5dc9c6c630cf_6062887d-b431-44aa-9616-fb6afd99662b.jpg"
+       },
+       {
+        "id": "198317126",
+        "name": "Chicken crispy burger",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Marinade chicken breasts in ketchup, brown sauce, honey, garlic and chilli sauce. Barbecue the chick...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/a15d1015-f381-4eff-b6df-b18ff6124b98_aeb4c082-2070-4acb-80d8-88f0ff0a730a.jpg"
+       },
+       {
+        "id": "198317124",
+        "name": "Veg Burger",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A veggie burger or meatless burger is a hamburger made with a patty that does not contain meat, or t...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/16981e02-3dc0-4525-aa24-86ba5b8c2b61_9364d892-9699-4fe8-a477-b417faa202ab.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Crunchy Fried",
+      "categoryId": "76044638",
+      "items": [
+       {
+        "id": "198317131",
+        "name": "Chicken Popcorn",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Popcorn chicken is a dish consisting of small, bite-sized pieces of chicken (about the size of poppe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/503c5464-a547-4e7a-b8e5-01a4f240d3a1_c38236a8-9212-4a28-a70d-81681f4ad4c9.jpg"
+       },
+       {
+        "id": "202370050",
+        "name": "Chicken Nuggets",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken nuggets are small, bite-sized pieces of chicken that are typically breaded and deep-fried or...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/12/02e382fb-3c9c-45dc-ab38-b4ea55e943a1_169f931d-8749-4f7e-b9d6-f1d2960f7c99.jpg"
+       },
+       {
+        "id": "198317130",
+        "name": "French Fries",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Crispy golden potato fries, lightly salted and fried to perfection. A classic snack that's perfect o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/4ad36400-4586-4430-99cc-91e190b61c5d_030c6628-85dd-493c-b447-c934de5cb303.jpg"
+       },
+       {
+        "id": "202538433",
+        "name": "Crispy Leg",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "It is outside crispy and inside juicy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/9276dba4-6229-4ff5-9355-704e4adc24fc_96f524f1-2b32-4468-bc57-4a21db29d2bd.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rolls",
+      "categoryId": "76044637",
+      "items": [
+       {
+        "id": "198317137",
+        "name": "Chicken Twister",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "KFC twister, a chicken twister is a wrap typically consisting of seasoned and fried chicken strips, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/4344e84c-f0a4-4cbb-ace8-beee443027ad_fb95d797-0f3b-4d61-905d-407ba10fcf9e.jpg"
+       },
+       {
+        "id": "202370049",
+        "name": "Paneer crispy twister",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A paneer crispy twister is a mouthwatering wrap loaded with golden fried crispy paneer strips.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/7083bce6-3ca6-4321-8aa5-56a498cd09b0_8141d458-951a-4a63-9b3f-a98bf1c8f19e.jpg"
+       },
+       {
+        "id": "202370061",
+        "name": "Veg Twisters",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Veg Twister is a delicious and crunchy wrap made with a soft tortilla stuffed with crispy veggie pat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/671bc44c-f744-4b2a-845e-18308b44b4fc_c8a778a4-290f-43fd-b27c-0a68d3c5ac86.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Drinks (Beverages)",
+      "categoryId": "76044636",
+      "items": [
+       {
+        "id": "198317146",
+        "name": "Thums Up (750 ml)",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Thums Up in 750 ml PET",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/b06274ae-1254-4f43-9f26-4fdaad6884d3_43b1288a-e1fb-45d9-982a-fed535628537.jpg"
+       },
+       {
+        "id": "202370060",
+        "name": "Coca-Cola (750 ml)",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Coca-Cola in 750 ml PET",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/5d1d8751-e8a0-4b2d-bb84-08af9358a2b9_e5ba143e-39c4-4a52-a2c5-2c2966815015.jpg"
+       },
+       {
+        "id": "198317144",
+        "name": "Pepsi Cola (750 ml)",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pepsi Cola in 750 ml PET",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/ed5a025f-aa6f-47a3-a404-40cee71dc48a_f5305ebd-7e18-4250-8a32-a1c286d9712f.jpg"
+       },
+       {
+        "id": "202370059",
+        "name": "Coca-Cola (250 ml)",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Coca-Cola in 250 ml PET",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/173eb9c8-9707-409c-9f80-4b93082b7ee2_61963138-9322-43b2-bb06-d5a8b71af237.jpg"
+       },
+       {
+        "id": "202370055",
+        "name": "Aquafina Water (1.0 L)",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Aquafina Water in 1.0 L PET",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/4/d2509078-4627-4a34-b7e4-0540e3a0bacb_438f639e-7d98-41a1-a394-09b22b164306.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Egg Main Course",
+      "categoryId": "76044635",
+      "items": [
+       {
+        "id": "198317151",
+        "name": "Special Egg Curry",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Egg curry is a flavorful Indian dish made with hard boiled eggs simmered in a rich, spiced gravy, ty...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Handi special(chicken/mutton)",
+      "categoryId": "76044634",
+      "items": [
+       {
+        "id": "202370045",
+        "name": "Zam Zam Chicken Handi",
+        "price": 719,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A typical curry from the Indian subcontinent consists of chicken stewed in an onion- and tomato-base...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       },
+       {
+        "id": "198317099",
+        "name": "Zam Zam Chicken Handi Biryani",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Handi Biryani is a flavorful Indian rice dish where marinated chicken is cooked with fragran...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "One to one crunchy meal",
+      "categoryId": "77169276",
+      "items": [
+       {
+        "id": "202370051",
+        "name": "Family bucket",
+        "price": 999,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 chicken zinger burger+ chicken pizza[medium]+ French fries[medium] + chicken popcorn[medium]+ 4DIP...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       },
+       {
+        "id": "202370044",
+        "name": "Medium pizza box",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 Chicken pizza [medium]+1 chicken zinger burger+French fries medium +2dip+ 750 ml cock",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       },
+       {
+        "id": "202370048",
+        "name": "Burger box",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 chicken zinger burger+1 French frich medium+1dip+220ml thums-up",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       },
+       {
+        "id": "202370057",
+        "name": "Friendly bucket",
+        "price": 649,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 chicken zinger burger +1 chicken twister +1 chicken popcorn medium +2DIP+750ml thumbs up",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       },
+       {
+        "id": "202370047",
+        "name": "Mega bucket",
+        "price": 949,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken Lollipop [3 pieces]+ chicken wing [2 pieces]+cruncy leg [1pieces]+1 chicken zinger burger +1...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/27/adbfdd43-662a-4693-99e4-28c0aafc2fe5_117ef665-fb26-4f78-a99f-fe96c4b6eb6d.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "198317110",
+        "name": "Tandoori Chicken",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tandoori chicken is a popular Indian dish consisting of roasted chicken marinated in yogurt and spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/fea2ca10-9df0-49ba-bc2e-a9d65019f440_011112c0-f779-4b16-bfb6-5d0198be8426.jpg"
+       },
+       {
+        "id": "198317108",
+        "name": "Chicken Alfaham",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Al Faham is a popular Arabian-style grilled chicken dish, known for its smoky flavor and ten...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/c712c3c3-7c90-412d-b6b7-9683ceb9b755_96a6a8b5-c292-4858-be08-3149fb850a84.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 16,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

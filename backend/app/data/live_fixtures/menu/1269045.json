@@ -1,0 +1,533 @@
+{
+ "kind": "menu",
+ "key": "1269045",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1269045",
+     "name": "FUEL - Protein Pizza by Nomad",
+     "city": "Dehradun",
+     "areaName": "Nagar Nigam",
+     "cuisines": [
+      "Pizzas",
+      "Fast Food"
+     ],
+     "avgRating": 4.5,
+     "avgRatingString": "4.5",
+     "totalRatingsString": "80 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 58,
+     "slaString": "55-65 MINS",
+     "address": "51-A SUBHASH ROAD, Dehradun Nagar Nigam, Dehradun, Uttarakhand-248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/29/1707beeb-9a74-48fb-a26a-e02c993787be_1269045.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "200773037",
+        "name": "SUPERYOU High Protein Sourdough Smoked Chicken with Goat Cheese Panini",
+        "price": 545,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our sourdough pizza base is a slowly baked artisnal recipe that elevate your  high protein panini ex...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/19066bae-1486-478d-a204-af574c195a79_cf5f4706-c93f-4b1a-adf7-a17e93b0713d_compressed"
+       },
+       {
+        "id": "198879814",
+        "name": "SUPERYOU High Protein(32 g) Sourdough Mediterranean Caprese Sandwich",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "High protein sourdough base (with added protein) filled with creamy Bocconcini cheese, sun-dried tom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/16/78cea359-4dd3-4f6a-8151-d3637ef8c524_afa4aa91-a2c1-4340-943f-2abc1b6d8870.jpg_compressed"
+       },
+       {
+        "id": "212101496",
+        "name": "SuperYou High Protein Clean-Cheat Loaded Veggie Club Sandwich",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "High protein veg sandwich on sourdough made with added SuperYou protein, packed with 80g grilled mix...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/22972a33-73ca-4802-9442-d348575f8ba7_dbcfd6ec-40ec-49a0-b419-9a82a70d9a51.jpg"
+       },
+       {
+        "id": "212101504",
+        "name": "SuperYou High Protein Post-Workout Chicken Power Sandwich",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "High protein chicken sandwich on sourdough made with added SuperYou protein, filled with 60g grilled...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/7db849ff-a88b-4eac-87de-6938c3d23e56_595212e7-b998-4aca-908f-0c4bf22bb290.jpg"
+       },
+       {
+        "id": "200773034",
+        "name": "SUPERYOU High Protein Sourdough Roasted Veg with Feta Cheese Panini",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our signature sourdough base high protein Panini is a slowly baked artisnal recipe that elevates you...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/2692d96b-40c6-44c9-9147-2976d0566c1d_bf3deb08-bbba-4c60-a734-40cdc807bfb7_compressed"
+       },
+       {
+        "id": "212101498",
+        "name": "SuperYou High Protein Avocado Egg Post-Workout Sandwich",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "High protein egg sandwich on sourdough made with added SuperYou protein, filled with 2 Scrambled egg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/886f42e2-8443-4cd0-b103-09feac3fad00_0923491b-c6a1-4060-9e63-e1645843c2de.jpg"
+       },
+       {
+        "id": "200773035",
+        "name": "SUPERYOU High Protein Sourdough Paneer Makhani Pizza Panini",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our signature sourdough base  high proteinpanini is a slowly baked artisnal recipe that elevated you...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/7641b0c0-8bdb-4e32-9791-2177bebd56a6_5511f297-004a-4c6c-b3d4-92812fc15f10_compressed"
+       },
+       {
+        "id": "212101509",
+        "name": "SuperYou High Protein Spinach Egg & Cherry Tomato Toast",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "High protein egg toast on thick-cut sourdough made with added SuperYou protein, topped with sauteed ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/158edd95-a26c-466c-aeb8-a7f96ade6504_26e847a6-90f4-46a8-8e67-7ab3415ce0dd.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "SUPERYOU High Protein Sandwiches",
+      "categoryId": "74170737",
+      "items": [
+       {
+        "id": "198879814",
+        "name": "SUPERYOU High Protein(32 g) Sourdough Mediterranean Caprese Sandwich",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "High protein sourdough base (with added protein) filled with creamy Bocconcini cheese, sun-dried tom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/16/78cea359-4dd3-4f6a-8151-d3637ef8c524_afa4aa91-a2c1-4340-943f-2abc1b6d8870.jpg_compressed"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "SUPERYOU High Protein Sides",
+      "categoryId": "74170738",
+      "items": [
+       {
+        "id": "198879825",
+        "name": "SUPERYOU High Protein(16 g) Sourdough Plain Garlic Bread",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "High protein sourdough base (with added protein) brushed with fresh Garlic Butter and herbs. An perf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mhlpk9m4jikbarp4t03g"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "74170743",
+      "items": [
+       {
+        "id": "198879914",
+        "name": "Fibre Spicy Picante - Lemonade",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Prebiotic Metabolic Refresher\nJalapeño, cumin, chaat masala, black salt, and chia seeds for a bold, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/11/95bed62e-7d41-4a7b-9615-4a674362b9b2_74730199-d5d9-4ff4-adac-d1e572801e89.jpg_compressed"
+       },
+       {
+        "id": "200773038",
+        "name": "Fibre Spicy Picante - Lemonade(300ml)",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Prebiotic Metabolic Refresher\nJalapeño, cumin, chaat masala, black salt, and chia seeds for a bold, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/11/95bed62e-7d41-4a7b-9615-4a674362b9b2_74730199-d5d9-4ff4-adac-d1e572801e89.jpg_compressed"
+       },
+       {
+        "id": "198879909",
+        "name": "Fibre Citrus Zing - Lemon Apple",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Prebiotic Lemon Refresher\nA crisp blend of lemon, chia seeds, coriander with a hint of cinnamon. Nat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/11/ac05bfb6-ebe5-4e85-89d6-f6e54d06d6e4_090cb0ec-72aa-4180-83f5-8f3f83c4a339.jpg_compressed"
+       },
+       {
+        "id": "198879910",
+        "name": "Fibre Sunrise Glow - Lemon Orange",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Prebiotic Orange Hydrator\nFresh orange and imported lemon with mint and chia seeds. A bright, fibre-...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/11/9c4d931f-e447-44bc-b3e7-c6c046d5e8ae_87c60695-ef45-4e20-84ba-58be9591a144.jpg_compressed"
+       },
+       {
+        "id": "198879911",
+        "name": "Fibre Spark Boost - Fresh Lime",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Prebiotic Electrolyte Blend\nLemon juice with pink salt, black salt, coriander, and chia seeds. Suppo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/11/563451ca-86dc-4f6c-af09-bb39c7d4da27_144b13b7-a908-4c25-9f66-c901f5dccc30.jpg_compressed"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "SUPERYOU High Protein Pizza Panini",
+      "categoryId": "74842917",
+      "items": [
+       {
+        "id": "200773037",
+        "name": "SUPERYOU High Protein Sourdough Smoked Chicken with Goat Cheese Panini",
+        "price": 545,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our sourdough pizza base is a slowly baked artisnal recipe that elevate your  high protein panini ex...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/19066bae-1486-478d-a204-af574c195a79_cf5f4706-c93f-4b1a-adf7-a17e93b0713d_compressed"
+       },
+       {
+        "id": "200773035",
+        "name": "SUPERYOU High Protein Sourdough Paneer Makhani Pizza Panini",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our signature sourdough base  high proteinpanini is a slowly baked artisnal recipe that elevated you...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/7641b0c0-8bdb-4e32-9791-2177bebd56a6_5511f297-004a-4c6c-b3d4-92812fc15f10_compressed"
+       },
+       {
+        "id": "200773036",
+        "name": "SUPERYOU High Protein Sourdough Crisp Bacon & Caramelized Onion Panini",
+        "price": 545,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our sourdough pizza base is a slowly baked artisnal recipe that elevate your  high protein panini ex...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/6/a7d4a8b8-32e3-4614-ab68-bd98b2da63a6_fa2fa5e9-6119-49f6-9e7e-5a10466fedba_compressed"
+       },
+       {
+        "id": "200773034",
+        "name": "SUPERYOU High Protein Sourdough Roasted Veg with Feta Cheese Panini",
+        "price": 445,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our signature sourdough base high protein Panini is a slowly baked artisnal recipe that elevates you...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/5/2692d96b-40c6-44c9-9147-2976d0566c1d_bf3deb08-bbba-4c60-a734-40cdc807bfb7_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "All Day Breakfast",
+      "categoryId": "80713078",
+      "subcategories": [
+       {
+        "title": "SUPERYOU All Day Breakfast Pizzas (Veg)",
+        "categoryId": "80713079",
+        "items": [
+         {
+          "id": "212101490",
+          "name": "SuperYou High Protein Smoky Mushroom Breakfast Pizza",
+          "price": 645,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "High protein mushroom pizza on a sourdough base made with added SuperYou protein, loaded with 80g gr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/6d9cf95a-4ffe-4b51-8258-e0648901586d_87716c9b-bf4d-4383-b98f-e58ad70c7629.jpg"
+         },
+         {
+          "id": "212101491",
+          "name": "SuperYou High Protein Peri Peri Paneer Power Pizza",
+          "price": 645,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Spicy paneer pizza on a high protein sourdough base made with added SuperYou protein, topped with 80...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/ff50276d-575b-42d8-b478-029755d817a4_487d7557-68fc-496e-8685-fa1ce65e9dad.jpg"
+         },
+         {
+          "id": "212101489",
+          "name": "SuperYou High Protein Mediterranean Feta Pizza",
+          "price": 645,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "High protein vegetarian pizza on our sourdough base made with added SuperYou protein, topped with sa...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/fd40da2f-f6f9-42c7-a974-aba9b942693d_8ee1a986-7481-4626-a179-896402367cad.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "SUPERYOU All Day Breakfast Sandwiches (Veg)",
+        "categoryId": "80713080",
+        "items": [
+         {
+          "id": "212101496",
+          "name": "SuperYou High Protein Clean-Cheat Loaded Veggie Club Sandwich",
+          "price": 445,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein veg sandwich on sourdough made with added SuperYou protein, packed with 80g grilled mix...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/22972a33-73ca-4802-9442-d348575f8ba7_dbcfd6ec-40ec-49a0-b419-9a82a70d9a51.jpg"
+         },
+         {
+          "id": "212101492",
+          "name": "SuperYou High Protein Caprese Melt Sandwich",
+          "price": 445,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein caprese sandwich on sourdough made with added SuperYou protein, stuffed with 90g creamy...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/d6c2012b-79d9-42af-a05b-e32cf3a3e00b_2c5e9cb2-8e9d-4bd0-bab5-f6d0e47040af.jpg"
+         },
+         {
+          "id": "212101494",
+          "name": "SuperYou High Protein Roasted Mushroom & Caramalised Onion Sandwich",
+          "price": 445,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein mushroom sandwich on sourdough made with added SuperYou protein, filled with grilled mu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/136a348b-df07-4ccf-a231-c701ceb8b14e_73d9ff63-979f-4c41-8766-3b7b68dbead0.jpg"
+         },
+         {
+          "id": "212101493",
+          "name": "SuperYou High Protein Spicy Corn & Cheese Melt Sandwich",
+          "price": 445,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein cheese melt sandwich on sourdough made with added SuperYou protein, loaded with sweet c...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/a50b6bbc-2cb4-4ff3-8de9-d67291730cfd_754b4499-c429-4944-90e0-1291953e8c67.jpg"
+         },
+         {
+          "id": "212101495",
+          "name": "SuperYou High Protein Truffle All Veg Cheese Melt Sandwich",
+          "price": 445,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Gourmet truffle sandwich on high protein sourdough made with added SuperYou protein, filled with sau...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/4391833b-6bd0-4435-a701-03991378aff4_aa44fbd7-349e-4970-99a9-614d61437c25.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "SUPERYOU All Day Breakfast Pizzas (Egg)",
+        "categoryId": "80713081",
+        "items": [
+         {
+          "id": "212101497",
+          "name": "SuperYou High Protein Sun-Dried Tomato Tuscan Egg Pizza",
+          "price": 695,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "High protein breakfast pizza on sourdough made with added SuperYou protein, topped with 3 sunny side...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/f5c3ed5d-8f84-4e86-af45-fb1fafee537c_ba3d9c69-9698-4831-9497-cc39326a684a.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "SUPERYOU All Day Breakfast Sandwiches (Egg)",
+        "categoryId": "80713082",
+        "items": [
+         {
+          "id": "212101498",
+          "name": "SuperYou High Protein Avocado Egg Post-Workout Sandwich",
+          "price": 495,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein egg sandwich on sourdough made with added SuperYou protein, filled with 2 Scrambled egg...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/886f42e2-8443-4cd0-b103-09feac3fad00_0923491b-c6a1-4060-9e63-e1645843c2de.jpg"
+         },
+         {
+          "id": "212101500",
+          "name": "SuperYou High Protein Keto Creamy Avocado Egg Scramble Sandwich",
+          "price": 495,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein scrambled egg sandwich on sourdough made with added SuperYou protein, stuffed with crea...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/c855b807-33eb-44ed-aab9-8eb609306d93_4af620fd-a673-4dd3-a6c1-f7a3ff2c9c1a.jpg"
+         },
+         {
+          "id": "212101499",
+          "name": "SuperYou High Protein Pesto Egg Crunch Sandwich",
+          "price": 495,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "High protein egg sandwich on sourdough made with added SuperYou protein, layered with 2 eggs, basil ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/4d43246e-3fa5-4d8c-ab3b-22c5b29a8fd3_84f950b5-f39b-42b1-8130-582071feea63.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "SUPERYOU All Day Breakfast Pizzas (Non-Veg)",
+        "categoryId": "80713083",
+        "items": [
+         {
+          "id": "212101502",
+          "name": "SuperYou High Protein Lean Chicken Sausage Sunrise Pizza",
+          "price": 695,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "High protein chicken pizza on sourdough made with added SuperYou protein, topped with 80g grilled ch...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/fcdfc100-4472-4880-949b-24698ca7d012_411b5cca-d49d-4e22-8e7c-cfa7d757b2b8.jpg"
+         },
+         {
+          "id": "212101503",
+          "name": "SuperYou High Protein Peri Peri Grilled Chicken Pizza",
+          "price": 695,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Spicy high protein pizza on sourdough made with added SuperYou protein, topped with 80g peri peri gr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/d410bc3e-3215-428d-94c0-5d323e00fb60_b85570e0-b266-45d8-8852-35aee5f2e02f.jpg"
+         },
+         {
+          "id": "212101501",
+          "name": "SuperYou High Protein Signature Bacon & Egg Power Pizza",
+          "price": 695,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "High protein bacon pizza on sourdough made with added SuperYou protein, topped with 3 sunny side up ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/11/0d3b395c-df33-4c18-afee-05dc9ca7156b_13f0850b-e235-46fe-926b-57cab9590108.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 9
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "198879814",
+        "name": "SUPERYOU High Protein(32 g) Sourdough Mediterranean Caprese Sandwich",
+        "price": 495,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "High protein sourdough base (with added protein) filled with creamy Bocconcini cheese, sun-dried tom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/16/78cea359-4dd3-4f6a-8151-d3637ef8c524_afa4aa91-a2c1-4340-943f-2abc1b6d8870.jpg_compressed"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 7,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

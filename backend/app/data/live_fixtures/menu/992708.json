@@ -1,0 +1,2516 @@
+{
+ "kind": "menu",
+ "key": "992708",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "992708",
+     "name": "LunchBox - Meals and Thalis",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Thalis",
+      "North Indian"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "586 ratings",
+     "costForTwoMessage": "₹350 for two",
+     "isOpen": true,
+     "deliveryTime": 44,
+     "slaString": "40-45 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/8/115fa01f-8edf-4b71-9928-4661e99c1bab_992708.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "171520622",
+        "name": "Chicken Biryani Bowl (Boneless)",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Juicy chicken with basmati rice and rich spices. This small bowl is made just for one. Pick Lucknowi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/45fb960a-47c6-41bf-924a-8442fd771da4_0ed255c5-f130-4c96-a135-4c32ac997004.jpeg"
+       },
+       {
+        "id": "159903563",
+        "name": "Chicken Kheema & Rumali Roti Lunchbox",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Aromatic Chicken Kheema served with 2 soft Rumali Rotis and salad. Upgrade to Jumbo for Chicken Khee...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/123821a0-6952-4dab-979b-84aa095bdd8a_da03b8e1-5254-4c63-8dbe-8bf69213c8f2.jpeg"
+       },
+       {
+        "id": "155772956",
+        "name": "Rajma Chawal LunchBox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A comforting classic. This LunchBox includes flavourful rajma masala, steaming hot rice, and a side ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/0d4d38dd-677f-43b0-b263-4635b697df73_3b465b8b-a442-4cc4-b18a-c267f1611e33.jpeg"
+       },
+       {
+        "id": "172763690",
+        "name": "Pindi Chole with Kulcha Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic North Indian style delicious Pindi chole served with 2 warm bread kulchas. Sufficient for ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5d4ef7b-0721-4830-b0b2-2ce008207d81_95fe8b8e-99d5-46a7-8fb5-82971032385b.jpeg"
+       },
+       {
+        "id": "155773075",
+        "name": "Smoked Butter Chicken & Rice LunchBox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A smoky take on a classic favourite! This includes tender chicken in creamy butter gravy, served wit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/59fd17ea-29fd-4742-949f-7ebc0afa5205_535ba1e8-b6f5-482a-b0b9-3d2a556b436e.jpeg"
+       },
+       {
+        "id": "171520620",
+        "name": "Paneer Biryani Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Soft paneer cubes mixed with flavourful rice and aromatic spices, served in a bowl just right for on...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/197aa2c3-0260-4b7d-a8b4-74a950ba6a9c_a2185054-56c4-48f0-b9bc-5784aa1ec13e.jpeg"
+       },
+       {
+        "id": "171656659",
+        "name": "Mughlai Egg Curry & Rice Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft & mellow boiled eggs cooked in a sweet, spicy and comforting Mughlai gravy. Served with a good ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/89fefeda-bb6d-4298-99dd-3f8f7819a393_f977efc7-da2d-4c54-b592-09ec021488e4.jpeg"
+       },
+       {
+        "id": "155773070",
+        "name": "Chicken Kheema & Rice LunchBox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox features juicy chicken kheema cooked with mild spices, served with rice and a side of ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/42f9ce89-fbc4-41f5-b75f-a71cabf6c8a3_04896759-3b09-444a-bd0d-e3e344f997e8.jpeg"
+       },
+       {
+        "id": "155774210",
+        "name": "Aloo Paratha Curd Meal (2 pcs)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Humble beginning of the day with these dhaba style parathas stuffed with aloo masala. Served with cr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/acd62c5b-703c-4b56-9184-057ce42fee25_b3d3cc66-7506-48ac-bf4e-52e0d5d385fd.jpeg"
+       },
+       {
+        "id": "155773930",
+        "name": "Sabudana Khichdi & Curd Meal",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Light yet satisfying Sabudana Khichdi made with perfectly cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/a1f365a2-089e-4439-a691-34e4689d97f9_dfa01a68-2341-4860-90ac-153d464d81a9.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Christmas Specials",
+      "categoryId": "85072347",
+      "items": [
+       {
+        "id": "188817266",
+        "name": "Plum Cake (100 gm)",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft, flavour-packed slice of classic plum cake rich with fruits, subtly spiced, and perfectly moi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/d3763c69-81de-461f-b456-b27f5dba67ba_11860e2a-ea0e-461d-8e84-87c151e7d810.jpeg"
+       },
+       {
+        "id": "218123444",
+        "name": "Strawberry Choco Mousse Jar",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Silky chocolate mousse layered with sweet strawberry, so every spoonful has a bit of both. Creamy, i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/287c3b8f-d9e0-4b75-8ec7-7a1e8affcd25_52d5ec12-c4a0-42d2-8c65-1e4794a03224.jpeg"
+       },
+       {
+        "id": "218123445",
+        "name": "Strawberry Tres Leches Jar",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, airy sponge soaked in a creamy milk mixture until lusciously moist, topped with cream and stra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/fba8e813-d2f9-4a94-839d-b824465a2375_34afc63d-e897-45f6-952b-e066bc892b63.jpeg"
+       },
+       {
+        "id": "218462374",
+        "name": "Christmas Tree-Shaped Plum Cake (250gm)",
+        "price": 550,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich, moist plum cake made with a generous blend of fruits and warm spices, baked slow for deep fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/0dbc98c8-b5f3-46ce-9123-e6387a5629ce_4ba370a3-cafd-4eed-9eed-b23d85cbd439.png"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "All Day Breakfast Box",
+      "categoryId": "55273320",
+      "items": [
+       {
+        "id": "155774210",
+        "name": "Aloo Paratha Curd Meal (2 pcs)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Humble beginning of the day with these dhaba style parathas stuffed with aloo masala. Served with cr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/acd62c5b-703c-4b56-9184-057ce42fee25_b3d3cc66-7506-48ac-bf4e-52e0d5d385fd.jpeg"
+       },
+       {
+        "id": "155774185",
+        "name": "Aloo Paratha With Dal Makhani",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 warm Aloo Parathas served with a comforting portion of creamy Dal Makhni. (Allergens: Cereals cont...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/c90c9545-de81-40c3-ae83-a5b2959e494b_aef768e2-71be-44ce-93ac-3c58eac8a1fe.jpeg"
+       },
+       {
+        "id": "187691052",
+        "name": "Sabudana Khichdi Curd Meal with Aloo Pattice.",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - A simple and comforting Upvas meal with soft Sabudana Khichdi an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/16c95299-e037-4e19-8ca2-80e34fdb334d_73e27504-23fb-4cc3-bd80-8154841fde95.jpeg"
+       },
+       {
+        "id": "155774252",
+        "name": "Aloo Paratha with Double Omelette Combo",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 warm Aloo Parathas served with a sumptuous omelette made of 2 eggs. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/097f087c-ea74-45a4-a035-7b7bd24205c4_8ed40472-0787-4ab5-9212-14edf7636db3.jpeg"
+       },
+       {
+        "id": "187691050",
+        "name": "Sabudana Paratha (2 pcs) & Curd Meal",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Soft, pan-cooked Sabudana Parathas with a hearty, comforting bit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/a20b85f3-1833-41e5-86fb-0f56cb25540a_4e4c3b25-22b1-4d08-aacd-2fc496c19932.jpeg"
+       },
+       {
+        "id": "163554646",
+        "name": "Gobi Paratha With Pindi Chole",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Craving something hearty... Experience the unbeatable pairing of soft, stuffed Gobi Paratha and flav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/9a15268d-9629-4ec9-8014-844d1835bc1b_721407fe-f8e0-4e7f-af65-8e4338ffeedc.jpeg"
+       },
+       {
+        "id": "172763688",
+        "name": "Aloo Paratha with Pindi Chole Lunchbox",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delicious dhaba style parathas stuffed with aloo masala(2 pcs) served with authentic Pindi Chole & o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/21/2b21f987-9d16-4e91-9d81-ca0c19c99716_f8b49282-d7a4-41c7-94d0-51c896d1cd37.jpeg"
+       },
+       {
+        "id": "184617334",
+        "name": "Paratha of Your Choice with Pindi Chole Lunchbox",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Choose from Aloo, Gobi, or Paneer Paratha, perfectly paired with flavorful Pindi Chole for that clas...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/21/2b21f987-9d16-4e91-9d81-ca0c19c99716_f8b49282-d7a4-41c7-94d0-51c896d1cd37.jpeg"
+       },
+       {
+        "id": "163554648",
+        "name": "Gobi Paratha with Double Omelette Combo",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Dig into the goodness of Gobi Paratha paired with a fluffy omelette and a dollop of butter. It's the...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/b7a312e0-10fa-45c2-a7fd-2e3c46a1d454_57598b44-d01e-422c-937d-6bbbb5900dca.jpeg"
+       },
+       {
+        "id": "163554645",
+        "name": "Gobi Paratha With Dal Makhani",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in a hearty combo of soft, spiced Gobi Paratha served alongside creamy Dal Makhani. The rich...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/1f609c61-8995-499d-b3a3-24bfe1cd1013_385379eb-c856-42f0-aa40-6ddae3d01204.jpeg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Laccha Paratha Lunchbox",
+      "categoryId": "78441988",
+      "items": [
+       {
+        "id": "207191379",
+        "name": "Mutton Kefta & Laccha Paratha Lunchbox",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Succulent mutton keftas in a hearty gravy, best enjoyed with laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/be572cbd-767f-4062-95c0-12743f54f083_cff1945f-b4df-4f82-8e1b-e2cb08703178.jpeg"
+       },
+       {
+        "id": "207191385",
+        "name": "Paneer Makhani & Laccha Paratha Lunchbox",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Velvety makhani gravy, soft paneer and buttery laccha paratha come together perfectly.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/730e7f5c-2a83-4857-b955-835e7d14791d_0abee2ba-7ad5-4cf4-a120-0eb864af61f4.jpeg"
+       },
+       {
+        "id": "207191369",
+        "name": "Chicken Tikka Masala & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky chicken tikka in a robust masala gravy, paired with laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/dbb49f0f-16f5-4e06-9873-7266a0e3d1e6_73acf4f5-dbe9-45b9-828d-c7ff8186c910.jpeg"
+       },
+       {
+        "id": "207191364",
+        "name": "Chicken Lababdar & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Rich, creamy chicken lababdar meets buttery layers of laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/0803985a-c2f7-4bd2-8550-69f65e3d3578_6699e825-0215-4f9d-8820-9978cb440682.jpeg"
+       },
+       {
+        "id": "207191388",
+        "name": "Smoked Butter Chicken & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoky butter chicken and flaky laccha paratha - a match made for indulgence.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/17/72dd30d6-5d11-476e-ad6e-52be719419d5_2d522ad3-c274-43d4-a658-0bf00ef6d44b.jpeg"
+       },
+       {
+        "id": "207191394",
+        "name": "Paneer Tikka Masala & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Charred paneer tikka in a rich masala gravy with flaky laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/35b4a80d-d25a-4306-aeec-e1172d4591b8_cd880f93-7632-4c1d-90a5-96c2e6125cf5.jpeg"
+       },
+       {
+        "id": "207191381",
+        "name": "Palak Paneer & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy palak paneer paired with soft, buttery layers of laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/17/72c3ee69-f988-4e05-b727-f12bc198166a_9afd2646-8207-4cb7-94f2-e9fd71bf1c2e.jpeg"
+       },
+       {
+        "id": "207191383",
+        "name": "Paneer Lababdar & Laccha Paratha Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulgent paneer lababdar served alongside flaky laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/0fadf451-e607-430b-b3e7-832024c8c19b_1ae3d6f6-a2db-43f5-bd7b-8133713e001e.jpeg"
+       },
+       {
+        "id": "207191363",
+        "name": "Chicken Kheema & Laccha Paratha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flavourful chicken kheema with flaky laccha paratha, made for a satisfying bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/4e8d815f-65c5-487a-aa05-ef446cd0c570_46658c40-f156-4728-8219-cd630d974f93.jpeg"
+       },
+       {
+        "id": "207191367",
+        "name": "Chicken Mughlai Gravy & Laccha Paratha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy Mughlai-style chicken served with soft, flaky laccha paratha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/7/8c8a4471-c537-413b-a6ce-3a2bc23d971f_fbf596e4-290e-4bb5-a754-0e78341dc362.jpeg"
+       }
+      ],
+      "totalItems": 14,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Stuffed Paratha Lunchbox",
+      "categoryId": "62861116",
+      "items": [
+       {
+        "id": "173141168",
+        "name": "Aloo Paratha & Curd Meal (2 pcs)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Humble beginning of the day with these dhaba style parathas stuffed with aloo masala. Served with cr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/acd62c5b-703c-4b56-9184-057ce42fee25_b3d3cc66-7506-48ac-bf4e-52e0d5d385fd.jpeg"
+       },
+       {
+        "id": "173141166",
+        "name": "Aloo Paratha with Pindi Chole",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delicious dhaba style parathas stuffed with aloo masala(2 pcs) served with authentic Pindi Chole & o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/21/2b21f987-9d16-4e91-9d81-ca0c19c99716_f8b49282-d7a4-41c7-94d0-51c896d1cd37.jpeg"
+       },
+       {
+        "id": "173141164",
+        "name": "Gobi Paratha & Pindi Chole",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Craving something hearty... Experience the unbeatable pairing of soft, stuffed Gobi Paratha and flav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/9a15268d-9629-4ec9-8014-844d1835bc1b_721407fe-f8e0-4e7f-af65-8e4338ffeedc.jpeg"
+       },
+       {
+        "id": "173141161",
+        "name": "Aloo Paratha & Dal Makhani",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 warm Aloo Parathas served with a comforting portion of creamy Dal Makhni. (Allergens: Cereals cont...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/c90c9545-de81-40c3-ae83-a5b2959e494b_aef768e2-71be-44ce-93ac-3c58eac8a1fe.jpeg"
+       },
+       {
+        "id": "173141171",
+        "name": "Gobi Paratha & Double Omelette Combo",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Dig into the goodness of Gobi Paratha paired with a fluffy omelette and a dollop of butter. It's the...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/b7a312e0-10fa-45c2-a7fd-2e3c46a1d454_57598b44-d01e-422c-937d-6bbbb5900dca.jpeg"
+       },
+       {
+        "id": "173141163",
+        "name": "Gobi Paratha & Dal Makhani",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in a hearty combo of soft, spiced Gobi Paratha served alongside creamy Dal Makhani. The rich...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/1f609c61-8995-499d-b3a3-24bfe1cd1013_385379eb-c856-42f0-aa40-6ddae3d01204.jpeg"
+       },
+       {
+        "id": "173141159",
+        "name": "Gobi Paratha With Curd & Green Chutney",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Savor the classic comfort of stuffed Gobi Paratha paired with cooling curd and a zesty green chutney...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/804ded93-8646-47d7-bddc-973f905f2016_423a9f9f-55f5-4d95-a23f-ec80012fe6d8.jpeg"
+       },
+       {
+        "id": "173141169",
+        "name": "Aloo Paratha & Double Omelette Combo",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 warm Aloo Parathas served with a sumptuous omelette made of 2 eggs. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/097f087c-ea74-45a4-a035-7b7bd24205c4_8ed40472-0787-4ab5-9212-14edf7636db3.jpeg"
+       },
+       {
+        "id": "173141170",
+        "name": "Gobi Paratha With Curd and Butter",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy the simplicity of our Gobi Paratha, stuffed with spiced cauliflower and served with refreshing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/594b47e7-1af0-4eb1-839e-8664f9f66187_01273b9a-0013-40b3-9af4-7660eb78f046.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rumali Roti Lunchbox",
+      "categoryId": "57324693",
+      "items": [
+       {
+        "id": "159903563",
+        "name": "Chicken Kheema & Rumali Roti Lunchbox",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Aromatic Chicken Kheema served with 2 soft Rumali Rotis and salad. Upgrade to Jumbo for Chicken Khee...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/123821a0-6952-4dab-979b-84aa095bdd8a_da03b8e1-5254-4c63-8dbe-8bf69213c8f2.jpeg"
+       },
+       {
+        "id": "159903565",
+        "name": "Smoked Butter Chicken & Rumali Roti Lunchbox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender, smoky Butter Chicken served with 2 soft Rumali Rotis and salad. Upgrade to Jumbo for Smoked ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/57e79e91-4557-4766-8476-be4faef8cc44_507f2895-ae4b-4a96-ae4a-d470807743c0.jpeg"
+       },
+       {
+        "id": "159903576",
+        "name": "Paneer Makhani & Rumali Roti Lunchbox",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Rich, creamy Paneer Makhani served with 2 soft Rumali Rotis and salad. Jumbo includes Paneer Makhani...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/14/6f9b961d-992c-4b35-b288-af0a0980dcea_c2701896-53b6-412d-8c8e-3a1cf4d3a3c5.jpeg"
+       },
+       {
+        "id": "159903571",
+        "name": "Paneer Tikka Masala Rumali Roti Lunchbox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Wholesome Paneer Tikka Masala served with 2 soft Rumali Rotis and salad. Jumbo includes Paneer Tikka...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/30102188-41b2-4672-91e2-ca461c2aba3d_d26ea76b-564d-4ece-a553-632d65d1abb7.jpeg"
+       },
+       {
+        "id": "159903570",
+        "name": "Paneer Lababdar Rumali Roti Lunchbox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Indulgent Paneer Lababdar served with 2 soft Rumali Rotis and salad. Jumbo includes Paneer Lababdar,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/d403d49e-5c82-4975-8218-ac08ccd03318_d6af7a4b-7448-44c3-a078-7fc20adb3e04.jpeg"
+       },
+       {
+        "id": "159903574",
+        "name": "Mushroom Masala with Rumali Roti Lunchbox",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Mushroom Masala served with 2 soft Rumali Rotis and salad. Jumbo includes Mushroom Masala, 1 Rumali ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/206deae4-9341-4b0c-ac07-a38f08a81e5f_a8ec807e-302c-4f21-93ce-bd9d16c2a3aa.jpeg"
+       },
+       {
+        "id": "159903572",
+        "name": "Chicken Lababdar Rumali Roti Lunchbox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Delectable Chicken Lababdar served with 2 soft Rumali Rotis and salad. Jumbo includes Chicken Lababd...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/06538fc3-0bcc-40cc-9a64-f79183792ce9_f6cedf47-9d73-4874-8d0d-5ddfed26f46d.jpeg"
+       },
+       {
+        "id": "159903568",
+        "name": "Palak Paneer & Rumali Roti Lunchbox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Healthy, hearty Palak Paneer served with 2 Rumali Rotis and salad. Upgrade to Jumbo for Palak Paneer...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/90777c06-55f6-41a3-8e8f-d72b9f4f5a81_eea80c05-45cb-4371-a939-2dd8f409ffb2.jpeg"
+       },
+       {
+        "id": "159903573",
+        "name": "Chicken Tikka Masala Rumali Roti Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Rich Chicken Tikka Masala served with 2 soft Rumali Rotis and fresh salad. Jumbo includes Chicken Ti...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/37a8c309-fce9-41a0-9517-a9e28c165d2f_946f5597-059f-4c21-82ae-af4452009494.jpeg"
+       },
+       {
+        "id": "216254489",
+        "name": "Mutton Haleem and Rumali Roti Thali",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Slow-cooked Mutton Haleem served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/24/e2b74a91-fdb0-42c1-ab5c-7b3c76146dc9_6553dfa0-c0f5-468d-961f-a64ad7e4b49a.jpeg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Paratha Lunchbox",
+      "categoryId": "55273315",
+      "items": [
+       {
+        "id": "155773483",
+        "name": "Palak Paneer & Paratha Lunchbox",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mild and nourishing, this LunchBox has spinach-paneer gravy, 3 soft parathas, and a side of onion-le...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/ab4d78b7-a053-4268-b465-9a7fefd69484_bf2ff5b3-39aa-49b9-b487-167b8319c657.jpeg"
+       },
+       {
+        "id": "155773616",
+        "name": "Chicken Kheema and Paratha Lunchbox",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox includes juicy chicken kheema, served with 3 parathas and onion-lemon salad for the pe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/de6c2611-3720-4805-903d-1d3dea13ffab_95553d2c-ce42-43f1-9046-50796b9351f9.jpeg"
+       },
+       {
+        "id": "171662903",
+        "name": "Mutton Bhuna with Paratha",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Try our Mutton Bhuna with Parathas. Slow cooked to perfecion with hand-picked spices, paired with st...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/a8d9ad3e-1a60-4342-93df-facd6340a11c_0fdc1400-cd99-46a3-9b23-ee8b9b088527.jpeg"
+       },
+       {
+        "id": "155773639",
+        "name": "Smoked Butter Chicken and Paratha Lunchbox",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A rich, smoky butter chicken curry paired with 3 parathas and onion-lemon salad perfect for indulgen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/af932fca-3f61-438e-9152-c34bf86b3589_7ccd658b-010f-4923-9853-4147a67b8365.jpeg"
+       },
+       {
+        "id": "155773445",
+        "name": "Dal Makhani & Paratha Lunchbox",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic Dal Makhni, creamy & rich at its core, will fill you with a feeling of contentment and del...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/13478aed-875f-4f57-b49d-2e82e30b1953_619d7119-75e5-4062-8ea6-5db58c4e7974.jpeg"
+       },
+       {
+        "id": "172763692",
+        "name": "Pindi Chole & Paratha Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy, bold, and full of flavour, this LunchBox comes with Pindi-style chole, 3 parathas, and onion-...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/7eba1d18-edac-4ae7-91da-ec6ed142bacf_581f7b27-3548-435d-b8f6-36aab0ad84c2.jpeg"
+       },
+       {
+        "id": "155773427",
+        "name": "Rajma and Paratha Lunchbox",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox includes flavourful rajma masala, 3 soft parathas, and a side of onion-lemon salad.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/a78ec9ed-574e-4098-bd7e-0e1d0c96d41f_e6d65174-82c5-4ad3-8134-523b84da3eea.jpeg"
+       },
+       {
+        "id": "155773547",
+        "name": "Paneer Tikka Masala Paratha Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender paneer cubes grilled, charred perfectly and tossed in a rich and creamy gravy served with hot...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/f6df48a8-d095-4ec2-9546-cc8066b0f551_34bcf0b6-a027-455d-b4d2-97e195b82847.jpeg"
+       },
+       {
+        "id": "155773531",
+        "name": "Paneer Lababdar Paratha Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A North-Indian Favourite! Satisfy your cravings with our rich and creamy Paneer Lababdar gravy that ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/9075a7d0-7f5e-4d22-ab32-369361f94f59_4d13872a-3da8-41f5-8906-928b4f5995e9.jpeg"
+       },
+       {
+        "id": "155773698",
+        "name": "Chicken Lababdar Paratha Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Order this for an explosion of flavours! Tender chicken tossed in delicious gravy served with hot Pa...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/7199ada9-6f85-4265-9220-9d030fe85cfc_f93fca3c-aba9-4ede-828e-43738e2f82a8.jpeg"
+       }
+      ],
+      "totalItems": 19,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Upvas Specials",
+      "categoryId": "72215793",
+      "items": [
+       {
+        "id": "155773930",
+        "name": "Sabudana Khichdi & Curd Meal",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Light yet satisfying Sabudana Khichdi made with perfectly cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/a1f365a2-089e-4439-a691-34e4689d97f9_dfa01a68-2341-4860-90ac-153d464d81a9.jpeg"
+       },
+       {
+        "id": "176466013",
+        "name": "Sabudana Khichdi Curd Meal with Aloo Pattice",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - A simple and comforting Upvas meal with soft Sabudana Khichdi an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/16c95299-e037-4e19-8ca2-80e34fdb334d_73e27504-23fb-4cc3-bd80-8154841fde95.jpeg"
+       },
+       {
+        "id": "176466017",
+        "name": "Sabudana Khichdi & Paneer Makhmali Vrat Thali",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Velvety Paneer Makhmali served alongside classic Sabudana Khichd...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/08f8f2f5-7da8-4e66-b90f-91335e9840da_976eae70-f494-45b4-98c0-5260d941f0f5.jpeg"
+       },
+       {
+        "id": "196899974",
+        "name": "Sabudana Khichdi & Hariyali Malai Paneer Thali",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - Flavourful Hariyali Malai paneer served with comforting Sabudana...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/d686fa7b-1018-4a89-9205-793280858f58_2d5f243f-8ecb-4788-98be-aa914a667b0a.jpeg"
+       },
+       {
+        "id": "206518963",
+        "name": "Sabudana Paratha with Paneer Makhmali and Masala Arbi",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Soft Sabudana Paratha served with flavourful Masala Arbi, bringi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/d2d77695-fdcf-4455-a644-d9eea71d2bdb_48e5dde6-37fb-41a7-ae9f-31c1c39fd28a.jpeg"
+       },
+       {
+        "id": "196899973",
+        "name": "Sabudana Paratha, Hariyali Malai Paneer & Masala Arbi Thali",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - A satisfying trio of soft Sabudana Paratha, flavourful hariyali ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/fe14ba3f-6530-44c5-a7bd-0c9adc61dd05_be01176c-5d49-4a85-969b-ce52496332db.jpeg"
+       },
+       {
+        "id": "196899975",
+        "name": "Sabudana Paratha & Hariyali Malai Paneer Thali",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - Flavourful Hariyali malai paneer paired with soft Sabudana Parat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/72f277f1-5807-4361-9eb3-d390503adbea_ed6537fb-e11a-45d1-8477-4ccbf33ca6f8.jpeg"
+       },
+       {
+        "id": "155773950",
+        "name": "Sabudana Paratha (2 pcs) Curd Meal",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Soft, pan-cooked Sabudana Parathas with a hearty, comforting bit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/a20b85f3-1833-41e5-86fb-0f56cb25540a_4e4c3b25-22b1-4d08-aacd-2fc496c19932.jpeg"
+       },
+       {
+        "id": "189155253",
+        "name": "Upvas Aloo Pattice with Imli Chutney and Curd",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Crispy Upwas Aloo Pattice served with sweet-tangy imli chutney f...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/1d1c34b6-28fb-4258-b636-9b6b73284b32_3e9b3a02-20ec-4a4b-a4c3-921b1fee7825.jpeg"
+       },
+       {
+        "id": "189155254",
+        "name": "Sabudana Vada with Imli Chutney and Curd",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Golden Sabudana Vada served with sweet-tangy imli chutney, bring...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/6f5dded3-e501-48ba-afb9-4d98d227adf0_2b5cd7d4-f579-4928-9972-f4fc532b92ca.jpeg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 21,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "992708",
+     "name": "LunchBox - Meals and Thalis",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Thalis",
+      "North Indian"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "586 ratings",
+     "costForTwoMessage": "₹350 for two",
+     "isOpen": true,
+     "deliveryTime": 44,
+     "slaString": "40-45 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/8/115fa01f-8edf-4b71-9928-4661e99c1bab_992708.JPG"
+    },
+    "categories": [
+     {
+      "title": "Upvas Thalis & A La Carte",
+      "categoryId": "77961382",
+      "items": [
+       {
+        "id": "196899978",
+        "name": "Hariyali Malai Paneer & Upwas Aloo Pattice Thali",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - A flavour-packed Upvas thali featuring aromatic Hariyali malai p...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/02735cc7-4cde-439a-96cf-90f92444c585_5dd34d51-9b1e-403c-841b-acfeafe3f01f.jpeg"
+       },
+       {
+        "id": "196899977",
+        "name": "Hariyali Malai Paneer & Sabudana Vada Thali",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - A comforting Upvas thali with flavourful Hariyali malai paneer, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/fb8e15b8-8724-4370-9391-5877f9f0fcd5_c327ac9b-eba9-4386-a2a9-74bad43ac9cd.jpeg"
+       },
+       {
+        "id": "206518966",
+        "name": "Hariyali Malai Paneer & Sweet Potato Tikki Thali",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Made for Upvas indulgence, this thali brings together rich hariy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/4ec40647-f3f0-4917-bb21-198b72273fc4_aee624eb-3148-47ed-98db-0200d2ccd06a.jpeg"
+       },
+       {
+        "id": "196899980",
+        "name": "Paneer Makhmali & Upwas Aloo Pattice Thali",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic - Enjoy creamy Paneer Makhmali, comforting Sabudana Khichdi, crispy Upwas Aloo P...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/bf86084b-0c77-499e-b593-644a13378cab_951969d1-aaa0-4b0d-8ffd-4edfc835874e.jpeg"
+       },
+       {
+        "id": "196899979",
+        "name": "Paneer Makhmali & Sabudana Vada Thali",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic - A royal Upvas thali featuring rich, velvety Paneer Makhmali, comforting Sabuda...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/4b796b20-6fcc-48f2-98fe-68ef2a0dbe22_b13a5319-fe42-403f-80b7-baf8df662f62.jpeg"
+       },
+       {
+        "id": "196985385",
+        "name": "Paneer Makhmali Bowl.",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak)\nSoft paneer cooked in a light, creamy gravy. (Allerge...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/65feccdb-b756-4799-b08b-e2965d492726_314eb5f8-6ac8-4cb5-b9ea-05f96fc0a4ac.jpeg"
+       },
+       {
+        "id": "196899976",
+        "name": "Masala Arbi & Upwas Aloo Pattice Thali",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - A hearty Upvas thali featuring spiced Masala Arbi and comforting...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/21/ff04cc55-9a6b-44a4-a3f2-c93d3e3e911c_5731e1d5-ae1a-43a5-87c6-d21e86a1f0cf.jpeg"
+       },
+       {
+        "id": "168024495",
+        "name": "Sabudana Paratha Tub - 3 pcs",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft parathas stuffed with soaked Sabudana, mashed Potatoes, crushed Peanuts and mild spices. Lightl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/19/4222759f-46b6-4cec-8aa8-9bfa40636e56_b92b4d9c-35f2-4528-b2b0-9892d2721d6f.jpeg"
+       },
+       {
+        "id": "196985383",
+        "name": "Masala Arbi",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak)\nSoft, mildly spiced arbi that pairs well with any fas...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/67e06fd3-9225-4fb8-83cd-c1b08e6b141a_0ea6eb5b-b70e-47cf-a8a9-e9a982921153.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Kulcha Lunchbox",
+      "categoryId": "55273314",
+      "items": [
+       {
+        "id": "172763690",
+        "name": "Pindi Chole with Kulcha Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic North Indian style delicious Pindi chole served with 2 warm bread kulchas. Sufficient for ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5d4ef7b-0721-4830-b0b2-2ce008207d81_95fe8b8e-99d5-46a7-8fb5-82971032385b.jpeg"
+       },
+       {
+        "id": "155773363",
+        "name": "Chicken Kheema & Bread Kulcha Lunchbox",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Finely minced Chicken Kheema is slow-cooked to perfection with a lot of care and the perfect blend o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/61d58dd0-47fa-44f8-88d8-42f4257bbc78_d99a0178-38b7-4806-b103-56a063f03f0b.jpeg"
+       },
+       {
+        "id": "155773390",
+        "name": "Smoked Butter Chicken & Bread Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Marinated tandoori chicken served in a mild but aromatic curry made is nourished with goodness by ou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/a00278c2-5456-43dc-9faf-2f2926133dbc_d573de15-19ac-4df8-a199-c9193b6fd81a.jpeg"
+       },
+       {
+        "id": "216254493",
+        "name": "Mutton Haleem & Kulcha Thali",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Slow-cooked Mutton Haleem served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/24/3bfd2e0c-fd8f-4de7-b73a-26ed8126808d_54528a56-d465-4151-851c-4fa4472e42f4.jpeg"
+       },
+       {
+        "id": "155773331",
+        "name": "Paneer Lababdar Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A North-Indian Favourite! Soft & tender Paneer cooked in rich and creamy gravy paired with soft Kulc...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/2d821177-0549-4d53-b2df-f3ade50db927_46bc4118-2ffd-43bd-93d5-be9b26a713b8.jpeg"
+       },
+       {
+        "id": "155773324",
+        "name": "Paneer Tikka Masala Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Add a smoky touch to your lunch! This is Paneer Tikka Masala served with soft Kulchas (Allergens: Ce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/bec180ed-173b-47f4-87c0-e649bdbd928f_5bf3bf5f-8a42-455d-8488-3ca8d484e165.jpeg"
+       },
+       {
+        "id": "155773345",
+        "name": "Palak Paneer Bread Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This delicious favourite of Palak Paneer is prepared to perfection and served with a two kulchas. Su...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/b089c8f8-dab5-462e-bbe5-102b6c5ed818_f711e880-54d9-4135-801a-bac208198587.jpeg"
+       },
+       {
+        "id": "155773321",
+        "name": "Paneer Makhani Kulcha Meal",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Creamy Paneer Gravy made with aromatic spices served with delicious kulchas. (Allergens: Cereals con...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/68a1fe92-7bfd-4a54-984b-6087f3ec10ed_0440646f-d79b-4593-80cb-a446a7815cbd.jpeg"
+       },
+       {
+        "id": "155773374",
+        "name": "Chicken Lababdar Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken tossed in creamy & delicious gravy served with soft Kulchas (Allergens: Cereals conta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/648daeb8-af17-4fe8-931c-c268aabb430e_17625a40-2baa-4bf4-85fd-68fc07011469.jpeg"
+       },
+       {
+        "id": "155773382",
+        "name": "Chicken Tikka Masala Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Savour the perfection of our delicious Chicken Tikka Masala served with Soft Kulchas. (Allergens: Ce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6c999953-ea9a-419e-a281-7c247431679d_813ab1df-ea8b-42cf-914e-5e985ae24838.jpeg"
+       }
+      ],
+      "totalItems": 17,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Biryani Lunchbox",
+      "categoryId": "55273319",
+      "items": [
+       {
+        "id": "171520622",
+        "name": "Chicken Biryani Bowl (Boneless)",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Juicy chicken with basmati rice and rich spices. This small bowl is made just for one. Pick Lucknowi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/45fb960a-47c6-41bf-924a-8442fd771da4_0ed255c5-f130-4c96-a135-4c32ac997004.jpeg"
+       },
+       {
+        "id": "171520620",
+        "name": "Paneer Biryani Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Soft paneer cubes mixed with flavourful rice and aromatic spices, served in a bowl just right for on...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/197aa2c3-0260-4b7d-a8b4-74a950ba6a9c_a2185054-56c4-48f0-b9bc-5784aa1ec13e.jpeg"
+       },
+       {
+        "id": "155773245",
+        "name": "Chicken Biryani Lunchbox",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable combination of tender marinated chicken pieces & authentic spices layered with long-gra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/75ade802-2d6f-4f7e-86f4-b5327d5dddad_7f83e990-cc9d-4366-9f0f-6298d413dec2.jpeg"
+       },
+       {
+        "id": "171520623",
+        "name": "Egg Biryani Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Boiled eggs with flavourful rice and masala, perfect for quick biryani cravings. Choose Lucknowi for...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/9908297e-4880-4574-987d-5c09ba3fc852_b5a025fc-880f-461c-84e1-574d70639d9a.jpeg"
+       },
+       {
+        "id": "171520621",
+        "name": "Veg Biryani Bowl",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tasty rice cooked with fresh veggies and Indian spices. A small bowl just for you! Choose between mi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/ad955ced-aadb-49db-8459-4be21c8e0f06_1e814b2f-de63-46af-8fea-f9fa6275f767.jpeg"
+       },
+       {
+        "id": "171520624",
+        "name": "Mutton Kheema Biryani Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tasty mutton kheema mixed with basmati rice and bold spices. This one-person bowl is perfect when yo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/dd61e899-897f-490d-86f0-3bca9a4a796f_8ecb96d3-b273-41d7-adb7-b85f9ae39986.jpeg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rice Lunchbox",
+      "categoryId": "55273312",
+      "items": [
+       {
+        "id": "155772956",
+        "name": "Rajma Chawal LunchBox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A comforting classic. This LunchBox includes flavourful rajma masala, steaming hot rice, and a side ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/0d4d38dd-677f-43b0-b263-4635b697df73_3b465b8b-a442-4cc4-b18a-c267f1611e33.jpeg"
+       },
+       {
+        "id": "155773070",
+        "name": "Chicken Kheema & Rice LunchBox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox features juicy chicken kheema cooked with mild spices, served with rice and a side of ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/42f9ce89-fbc4-41f5-b75f-a71cabf6c8a3_04896759-3b09-444a-bd0d-e3e344f997e8.jpeg"
+       },
+       {
+        "id": "155772975",
+        "name": "Dal Makhani & Rice Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic Dal Makhni, creamy & rich at its core, will fill you with a feeling of contentment and del...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/48979aea-194b-4af9-8d14-cd7552f28e9a_bf312f05-3dab-4090-866e-5b38db8bf834.jpeg"
+       },
+       {
+        "id": "155773075",
+        "name": "Smoked Butter Chicken & Rice LunchBox",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A smoky take on a classic favourite! This includes tender chicken in creamy butter gravy, served wit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/59fd17ea-29fd-4742-949f-7ebc0afa5205_535ba1e8-b6f5-482a-b0b9-3d2a556b436e.jpeg"
+       },
+       {
+        "id": "171656659",
+        "name": "Mughlai Egg Curry & Rice Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft & mellow boiled eggs cooked in a sweet, spicy and comforting Mughlai gravy. Served with a good ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/89fefeda-bb6d-4298-99dd-3f8f7819a393_f977efc7-da2d-4c54-b592-09ec021488e4.jpeg"
+       },
+       {
+        "id": "171656658",
+        "name": "Chicken Mughlai Gravy with Rice",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent chicken pieces slow cooked in a creamy and flavour-rich Mughlai gravy. Served with a good ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/93d7aac6-ae4d-49f5-8fb2-73c781bceb76_725fad8a-d251-448e-8cb2-f055bdfdda66.jpeg"
+       },
+       {
+        "id": "155773104",
+        "name": "Smoked Butter Chicken, Rice Lunchbox with Gulab Jamun (2 pcs)",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs.20! Get 2 pieces of Gulab Jamun with your favorite Smoked Butter Chicken with Rice Lunchbox....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/8d284d25-51db-4a27-be5d-1616699542ee_89bdef9d-f866-4bef-927b-0141752be8ab.jpeg"
+       },
+       {
+        "id": "155773015",
+        "name": "Paneer Lababdar Rice LunchBox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cubes in a rich, creamy tomato-based lababdar gravy served with fragrant rice and onion-...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/bd120dc9-f9af-475b-b4e5-19e130b4192c_ca23a39d-8767-451e-b019-9da6532c9664.jpeg"
+       },
+       {
+        "id": "155773100",
+        "name": "Chicken Tikka Masala Rice LunchBox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Bold and flavourful, this one comes with chicken tikka in a spicy masala gravy, rice, and a side of ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/eaff2d7d-2905-4ac4-b49a-ba4dfd6ae2bc_1274acd8-d8a2-4a55-ba17-0afc38b4cb71.jpeg"
+       },
+       {
+        "id": "155773089",
+        "name": "Chicken Lababdar Rice LunchBox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox includes chicken in a rich lababdar gravy paired with rice and onion-lemon salad for a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/8c34d16e-5b8d-441d-b0e3-3087cecc0463_ccb8547e-c01e-4cfe-8f9d-be527e153e8f.jpeg"
+       }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Chapati Lunchbox",
+      "categoryId": "55273316",
+      "items": [
+       {
+        "id": "155773847",
+        "name": "Chicken Kheema & Chapati Lunchbox",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Finely minced Chicken Kheema is slow-cooked to perfection with a lot of care and the perfect blend o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/ad1bf77a-e56f-4452-a3ac-08987633dde2_b501ed58-866a-4fb3-a696-a0f6ef0c170b.jpeg"
+       },
+       {
+        "id": "155773765",
+        "name": "Dal Makhani & Chapati Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic Dal Makhni, creamy & rich at its core, will fill you with a feeling of contentment and del...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/a8205fe8-8284-421a-b982-b9a009ece289_cb756d74-74e2-4d41-9014-3f5bab64e0e5.jpeg"
+       },
+       {
+        "id": "155773739",
+        "name": "Rajma & Chapati Lunchbox",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Home-style rajma cooked in thick & mildly spiced tomato gravy will surely make you nostalgic for hom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/53bbe602-a89b-4494-a4d6-3163838c0021_c47bb841-3c39-45a5-9097-83eebe0aea2f.jpeg"
+       },
+       {
+        "id": "155773911",
+        "name": "Chicken Mughlai Gravy with Chapati",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent chicken pieces slow cooked in a creamy and flavour-rich Mughlai gravy. Served with 4 warm ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/afc382c9-1e25-423c-ad89-0b5a058810a8_29dc6bd5-4300-4e52-8959-c907aac9b288.jpeg"
+       },
+       {
+        "id": "155773785",
+        "name": "Paneer Lababdar Chapati Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A North-Indian Favourite! Make your Lunch Time truly worth it with our Paneer Lababdar gravy that is...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/14/0f0ecb0e-3627-49fe-b604-1a752e93cc29_3d80f1ce-cca3-42ca-b0e4-9707e5f09381.jpeg"
+       },
+       {
+        "id": "155773775",
+        "name": "Paneer Tikka Masala Chapati Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Treat yourself to the goodness of Paneer Tikka Masala & Chapatis (Allergens: Cereals containing glut...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/fd684a9a-50c1-468c-9711-0751cf8fa7b3_4724f8e0-165b-4c1a-afa6-d07953973611.jpeg"
+       },
+       {
+        "id": "172763693",
+        "name": "Pindi Chole with Chapati Lunchbox",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic North Indian Pindi Chole cooked in thick masala gravy, served with 4 pieces of warm homest...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/c7934a68-96c3-418c-933f-b6c1f0e09a56_c5371178-1c17-4e3a-8ea2-bb6ba9692748.jpeg"
+       },
+       {
+        "id": "155773881",
+        "name": "Smoked Butter Chicken & Chapati Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky Butter Chicken gravy served with 2 warm chapatis. Comfort and care, served in a box. (Allergen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/4ddcb428-1faa-42cf-a912-b8094273a542_16373f5b-49a9-4672-99de-3daf544e2383.jpeg"
+       },
+       {
+        "id": "155773820",
+        "name": "Palak Paneer & Chapati Lunchbox",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Minced Palak Paneer is prepared to perfection with spices and served with 4 warm homestyle Chapatis....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/93d8e9fb-93d8-4b8e-abd9-540c1eb715c9_6d1fc435-b3ca-47b9-af24-8f4e13fd28db.jpeg"
+       },
+       {
+        "id": "155773918",
+        "name": "Mughlai Egg Curry with Chapati Lunchbox",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Creamy, aromatic Mughlai Egg Curry with boiled eggs simmered in a rich gravy, perfectly balanced wit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/d2fc762a-b2d8-425d-abb2-382e0d66b299_37573705-26ec-4778-94f7-c1f59ac0291a.jpeg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Khichdi Lunchbox",
+      "categoryId": "70134897",
+      "items": [
+       {
+        "id": "203511829",
+        "name": "Dal Khichdi Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy the simplicity of this Dal Khichdi, where soft rice and lentils are spiced with cumin, turmeri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/f4b081ea-749d-4224-b630-01824ac57964_7de11463-b2ce-4ddb-8821-198e06bddb34.jpeg"
+       },
+       {
+        "id": "203511822",
+        "name": "Masala Khichdi Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This is not your everyday khichdi it is got a bold twist. Made with a spicy masala tadka, this Dal K...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/b6ca4479-b441-4d98-aa3b-3e96ca529568_c4a9d282-9781-4762-89f3-38bda52a9c9d.jpeg"
+       },
+       {
+        "id": "189973158",
+        "name": "Palak Paneer Khichdi",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A light and comforting moong dal khichdi, enriched with spinach and soft paneer.\nBalanced, wholesome...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/7341c2a7-f37d-4cfc-9597-3976e350d465_ac61f14d-355b-484f-a82c-d8e9dbf56df1.jpeg"
+       },
+       {
+        "id": "189973159",
+        "name": "Chicken Kheema Khichdi",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our homestyle dal khichdi, made extra hearty with spiced chicken kheema.\nHigh in protein, full on fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/5/b84c535e-29bd-489c-b2cf-2ca887f61202_e30cc4d4-ec5d-4198-a6ef-8e1cbe508c94.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Executive Lunchbox",
+      "categoryId": "55273313",
+      "items": [
+       {
+        "id": "155773126",
+        "name": "Paneer Tikka Masala Jumbo Lunchbox",
+        "price": 459,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Treat yourself to the goodness of Paneer Tikka Gravy served with creamy Dal Makhani, Gulab Jamun, an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/3a3fd6dd-655c-4b8a-9bc7-e94325bbbef3_8c072bce-a17a-4743-af69-a607ca621b96.jpeg"
+       },
+       {
+        "id": "204307703",
+        "name": "Butter Chicken Jumbo Lunchbox",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tender Smoked Chicken in tomato gravy with butter and spices. Served with Dal Makhani, Gulab Jamun, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/b0362c3f-bea2-46d5-93c6-6030fd458174_e3638671-e909-4a1c-b206-71fcdc455bb9.jpeg"
+       },
+       {
+        "id": "155773120",
+        "name": "Paneer Lababdar Jumbo Lunchbox",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Indulge in our delicious Paneer Lababdar Gravy served with creamy Dal Makhani, Gulab Jamun and choos...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/0a60c57a-d81c-4281-af8c-4d73cf7134c2_883dbd1e-c40e-441b-847c-f153842e67f5.jpeg"
+       },
+       {
+        "id": "155773204",
+        "name": "Chicken Lababdar Jumbo Lunchbox",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Rich boneless chicken in creamy Lababdar gravy, served with Dal Makhani, Gulab Jamun, and a choice o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/d2b7fda4-99ba-499d-be4d-1f6d2bdf9803_faccb0ed-b472-4fc1-ac3d-06d0f62f67a1.jpeg"
+       },
+       {
+        "id": "155773144",
+        "name": "Palak Paneer Jumbo Lunchbox",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Creamy cubes of paneer simmered in a flavourful spinach gravy. Served with Dal Makhani, Gulab Jamun,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/f251a4ba-77de-4425-b430-3c495da025d9_2f7deff4-6947-45ab-a00f-4669a007c8c3.jpeg"
+       },
+       {
+        "id": "204307701",
+        "name": "Paneer Makhmali Jumbo Lunchbox",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Soft paneer cooked in a luscious, creamy Makhmali gravy. Served with Dal Makhani, Gulab Jamun, and c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/52943f02-235d-417a-9795-923aeb6b77c8_3b6d0e61-d14f-46a6-8d1c-068a8fcf86d7.jpeg"
+       },
+       {
+        "id": "155773194",
+        "name": "Chicken Kheema Jumbo Lunchbox",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Finely minced and perfectly spiced Chicken Kheema is slow-cooked to perfection. Served with creamy D...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/3acad850-81e8-46df-b164-176fe6dbec68_02113d58-2a9b-4357-b22a-051aaf5746ce.jpeg"
+       },
+       {
+        "id": "155773237",
+        "name": "Chicken Mughlai Gravy Jumbo Lunchbox",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Succulent chicken in creamy, flavour-rich Mughlai gravy, served with Dal Makhani, Gulab Jamun, and F...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/82286abf-740a-4942-8253-f7a9715788b0_7790fa42-dbed-4bd8-b990-8e350952b7f9.jpeg"
+       },
+       {
+        "id": "155773109",
+        "name": "Rajma Masala Jumbo Lunchbox",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Fibre-rich, wholesome Rajma, slowly cooked in a thick and spicy onion tomato masala gravy. Served wi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/f56dfce9-609c-4955-bffc-13c0ab9c6bf3_10a2feb8-4a9f-4d31-b3aa-ec617140241e.jpeg"
+       },
+       {
+        "id": "155773261",
+        "name": "Mughlai Egg Curry Jumbo Lunchbox",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Indulgent Mughlai Egg Curry paired with creamy Dal Makhani, Gulab Jamun, and choose between Flavourf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/23893009-9b7f-4c12-bcd3-06689786c313_f5216f66-855c-4e25-891d-c8c2ec2a8f19.jpeg"
+       }
+      ],
+      "totalItems": 12,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Curries and Rice",
+      "categoryId": "71512164",
+      "subcategories": [
+       {
+        "title": "North Indian Curries",
+        "categoryId": "71512165",
+        "items": [
+         {
+          "id": "155774314",
+          "name": "Paneer Lababdar Bowl (500 gms)",
+          "price": 509,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Soft paneer simmered in creamy buttery gravy. Too much deliciousness in one bowl, isnt it. (Allergen...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/2eb03052-2a7f-41a0-b249-fdefa727b464_6bad3b62-be9f-4b66-8b7a-e87e8c3b03e1.jpeg"
+         },
+         {
+          "id": "213987771",
+          "name": "Paneer Hariyali (500gm)",
+          "price": 509,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+         },
+         {
+          "id": "155774279",
+          "name": "Paneer Makhani Bowl",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "(No Onion, No Garlic & Made with Sendha Namak)\nSoft paneer cooked in a light, creamy gravy. (Allerge...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/65feccdb-b756-4799-b08b-e2965d492726_314eb5f8-6ac8-4cb5-b9ea-05f96fc0a4ac.jpeg"
+         },
+         {
+          "id": "155774320",
+          "name": "Mushroom Masala Bowl (500 gms)",
+          "price": 469,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Flavorful Mushroom Masala tender mushrooms cooked in a aromatic gravy, perfect for enjoying with ric...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/ab180fea-e29e-4675-b0d6-0d0d1fa59395_eaa003a1-b0a0-4561-b1da-42ebb315adb2.jpeg"
+         },
+         {
+          "id": "155774304",
+          "name": "Smoked Butter Chicken Bowl",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Marinated tandoori chicken served in a mild but aromatic curry made is nourished with goodness by ou...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/cbef586c-2759-4e58-b371-844fb8fbfe65_0b2fd4e4-7fc9-461a-b281-def238a5064b.jpeg"
+         },
+         {
+          "id": "194664013",
+          "name": "Mutton Haleem (300 Gm)",
+          "price": 469,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk, gluten (wheat) and tree nuts. A rich medley of mutton, lentils, barley, and spices co...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/14/b2cb498d-fb30-4617-a1b9-53dedae7af51_63fe7c47-5a3c-46c7-a685-96232405e708.jpeg"
+         },
+         {
+          "id": "155774291",
+          "name": "Palak Paneer Bowl",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Indulge in our Palak Paneer Gravy, infused with aromatic spices, offering a deliciously mild flavor....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/ed79d568-60fe-4b22-98a9-eae4b922068f_cd30ebdb-a6cf-4804-9d4d-a92465b2a783.jpeg"
+         },
+         {
+          "id": "155774310",
+          "name": "Tandoori Paneer Tikka Masala",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Contains milk. Take your love for paneer up a notch! Our Tandoori Paneer Tikka Masala blends smoky t...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/8d032d5d-bc40-46c5-ae61-fa6b99eb4adc_90c99e25-ad64-44cb-a464-e04f3b92c5e6.jpeg"
+         },
+         {
+          "id": "214040668",
+          "name": "Paneer Lababdar (300 gms)",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "(Allergens: Milk and milk products, Tree nuts and their products, Peanuts and their products)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/2/80df379a-f7d3-47cc-bf0c-3d4bcbdd963e_b208dd28-fbca-494c-a74c-c7b202a7a0a4.jpeg"
+         },
+         {
+          "id": "213987770",
+          "name": "Paneer Hariyali (300gm)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+         }
+        ],
+        "totalItems": 16,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Breads & Rice",
+        "categoryId": "71512166",
+        "items": [
+         {
+          "id": "155774338",
+          "name": "Sabudana Paratha Tub (3 pcs)",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Soft parathas stuffed with soaked Sabudana, mashed Potatoes, crushed Peanuts and mild spices. Lightl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/19/4222759f-46b6-4cec-8aa8-9bfa40636e56_b92b4d9c-35f2-4528-b2b0-9892d2721d6f.jpeg"
+         },
+         {
+          "id": "159903579",
+          "name": "Rumali Roti (4 Pcs)",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Soft, thin, and perfectly folded Rumali Rotis enjoy them with any curry or on their own. (Allergens:...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/14/354bf293-c0df-48c2-bd34-d065e9a3d6e2_f9c55fe8-6ebd-4371-9d8c-ab4aa7222dd4.jpeg"
+         },
+         {
+          "id": "155774331",
+          "name": "Whole wheat Triangle paratha (6 pcs)",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Delicious North Indian Parathas makes for an ideal accompaniment with curries. We make ours in the s...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/94eaace5-d37b-442f-b463-e5155e04f81b_329ab90c-e745-4b8e-bc04-2db5909172ca.jpeg"
+         },
+         {
+          "id": "155774336",
+          "name": "Chapati Tub (6 pcs)",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "6 pcs of warm & homestyle chapatis. (Allergens: Cereals containing gluten)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/1f53a842-cb9d-48b3-8714-540680de1983_a22977cf-ef79-4754-a182-2ae9ca89de2e.jpeg"
+         },
+         {
+          "id": "205007765",
+          "name": "Lachha Paratha (Pack of 4)",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk and gluten (wheat). Make it an indulgent daawat with these flaky parathas, fried until...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/eb2381be-c3bb-418b-9500-eda8321b36dd_fcd84ce2-395b-4c66-9c0f-3b98f654f117.jpeg"
+         },
+         {
+          "id": "155774327",
+          "name": "Wheat Paratha (3 pcs)",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Wheat-based parathas heated to a buttery, golden-brown perfection, makes for an ideal accompaniment ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/bc3e1cb8-624b-4657-bc96-2dd0a2951b65_5a43ef69-af0f-480f-afec-328bbb21f588.jpeg"
+         },
+         {
+          "id": "159903578",
+          "name": "Rumali Roti (2 Pcs)",
+          "price": 139,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Warm & soft Rumali Rotis - perfect to pair with your favourite gravies. (Allergens: Cereals containi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/14/6d75fdbe-445f-444f-b87f-791a43f79c5e_16cce0a9-8bbb-4068-baf3-f8c30992e5b3.jpeg"
+         },
+         {
+          "id": "155774341",
+          "name": "Flavourful Steamed Rice Bowl",
+          "price": 129,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Lush long grain Basmati rice cooked with fried onions and home-style spices consisting of turmeric, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e8d37ccd-acc6-42a1-9169-b04eb0671756_f7bc4bc6-2c67-43f8-a25b-4334ae4069ae.jpeg"
+         },
+         {
+          "id": "205007764",
+          "name": "Lachha Paratha (Pack of 2)",
+          "price": 90,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk and gluten (wheat). Make it an indulgent daawat with these flaky parathas, fried until...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/dec51e33-9603-40e0-9c29-7922a0f5f418_8dde6b49-d6ca-46b8-994b-38433fa85d6e.jpeg"
+         },
+         {
+          "id": "155774333",
+          "name": "Kulcha Tub (2 pcs)",
+          "price": 79,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A north Indian speciality, Kulcha is a popular soft leavened bread that melts in your mouth (2 Kulch...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/a43fb8a1-a712-4eb9-a7a2-2f86dbd0219f_c54d232b-6fea-4490-bc0d-883319b03e75.jpeg"
+         }
+        ],
+        "totalItems": 10,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     }
+    ],
+    "totalCategories": 21,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "992708",
+     "name": "LunchBox - Meals and Thalis",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Thalis",
+      "North Indian"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "586 ratings",
+     "costForTwoMessage": "₹350 for two",
+     "isOpen": true,
+     "deliveryTime": 44,
+     "slaString": "40-45 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/8/115fa01f-8edf-4b71-9928-4661e99c1bab_992708.JPG"
+    },
+    "categories": [
+     {
+      "title": "Starters",
+      "categoryId": "55273323",
+      "items": [
+       {
+        "id": "194664016",
+        "name": "Chicken Patti Samosa (8 Pcs)",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Crispy golden patti samosas filled with flavou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/9/cfcb6de1-95a0-4334-a7eb-e33de4b7031e_27589866-eff3-4888-98e7-f2e258e7b251.jpeg"
+       },
+       {
+        "id": "193435746",
+        "name": "Chicken Seekh Kebab",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "One of the most revered kebab delicacies, this culinary marvel is crafted with minced chicken that i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/5f4b4f4f-1541-4d30-9cf0-0c8e27c92cf9_9ce27d6c-44f0-492f-9f83-e94e1304db20.jpeg"
+       },
+       {
+        "id": "193435745",
+        "name": "Angara Chicken Kebab",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Spicy, smoky, and char-grilled to perfection - these fiery Angara chicken kebabs are served with a c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/3/327015b5-fdbd-4925-921f-4b7f03b07063_22a272d5-e065-421f-b453-6f26e2db7e27.jpeg"
+       },
+       {
+        "id": "193435743",
+        "name": "Dahi Kebab",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Enriched with gentle flavours of curd, this kebab is delicately spiced with cumin and ginger & beaut...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3aa28eac-1393-4603-b532-a7b1409b502b_76c6a812-cb36-454d-b6d1-b7b83ceadd92.jpeg"
+       },
+       {
+        "id": "163602838",
+        "name": "Pizza Puff (Pack of 4)",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Snack-time just got cheesier! Munch on yummy pizza pockets loaded with veggies, diced cheddar mixed ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/8bbb4151-972f-46a6-a383-0921771acaed_cd9e712b-6518-41da-83e2-a5ea51639e9d.jpeg"
+       },
+       {
+        "id": "155774355",
+        "name": "Chicken Tikki (5 pcs)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken grounded and flavored with cardamom and green chilli and grilled to perfection, served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/d808af1a-a4e6-48a2-89b3-495cf28bc5e4_c657c930-09bd-46b2-8fcb-f363705c5757.jpeg"
+       },
+       {
+        "id": "194664015",
+        "name": "Chicken Patti Samosa (4 Pcs)",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Crispy golden patti samosas filled with flavou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/9/445e487c-cbde-48cf-a3ef-924eb0ef8a8a_c52e36c5-23c7-43d3-9b25-5bd780510a06.jpeg"
+       },
+       {
+        "id": "188500769",
+        "name": "Sabudana Vada (2Pcs) & Aloo Pattice (2Pcs).",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Two crisp aloo pattice and two golden sabudana Vadas, mildly spiced and perfect for Vrat. Crunchy ou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/f55af230-f184-42ad-afc9-a574d367659a_b9272372-9468-470c-8631-9e1a4dedf93e.jpeg"
+       },
+       {
+        "id": "155774352",
+        "name": "Potato Chilli Shots with Mayo Dip",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy and spiced potato shots served with a cheesy mayonnaise dip to tantalize your tastebuds. (All...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/27/ca74bc21-42a4-4856-a2e4-524421830bd0_0147bb35-ad34-4b96-99db-c4bae4630a05.jpeg"
+       },
+       {
+        "id": "155774348",
+        "name": "Potato Wedges (Medium)",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "When you do not know what to eat next we suggest keeping it simple and calling for the wedges. (Alle...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/8e76faab-ae73-4f45-a880-9e574cae4db3_112358a8-b68c-4c2f-99b9-3224b871363f.jpeg"
+       }
+      ],
+      "totalItems": 13,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Desserts ",
+      "categoryId": "55273325",
+      "items": [
+       {
+        "id": "155774470",
+        "name": "Mango Cheesecake",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This New York Style Mango Cheesecake, made with premium quality mango infused cream cheese with the ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/54b8405e-1296-4c1b-8033-9ee273f3055e_19886108-2594-419b-86e5-dd5323531bf4.jpeg"
+       },
+       {
+        "id": "158122375",
+        "name": "Chocolate Cheesecake Slice",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheesecake and chocolate lovers, 'tis one's specially for you! A match made for the season, sure to ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/edf9b2d5-7dab-460f-a8da-a041aa12b794_c522de54-dd74-4bac-bbe0-55dc094ab47a.jpeg"
+       },
+       {
+        "id": "155774473",
+        "name": "Blueberry Cheesecake",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The combination of delicious cream cheese and blueberries is what makes our Blueberry cheesecake sta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/74719c7f-2578-4247-b3b4-b87ab46cfab2_2e4118de-a228-4f04-824c-8b3d4c2631c5.jpeg"
+       },
+       {
+        "id": "155774462",
+        "name": "New York Cheesecake",
+        "price": 180,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The classic, melt-in-your-mouth New York cheesecake is the perfect combination of cream cheese and a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/dcf5e4ca-6789-4450-b29d-cdbfe93f7d4a_5ec8a5ef-4e17-44be-83ea-e1c9ce0cdb1e.jpeg"
+       },
+       {
+        "id": "155774464",
+        "name": "Death by Chocolate Cake Jar",
+        "price": 151.43,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dont take the name literally, but our Death By Chocolate Jar is a chocolate heaven sure to transport...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/6f008118-fa9b-4671-9809-e0448a0902ab_a0bed421-7319-4fae-8a8e-0a652fa1109d.jpeg"
+       },
+       {
+        "id": "161276478",
+        "name": "Moong Dal Halwa",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.8",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Add this rich & decadent Indian dessert made with moong lentils, ghee, milk, sugar, garnished with c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/22/629ad627-29fa-4c51-a491-ddbb12987004_202e4cb5-cd6a-48ac-8cb4-ba71069ee18b.jpeg"
+       },
+       {
+        "id": "155774467",
+        "name": "Rich Red Velvet Pastry",
+        "price": 122.86,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Rich and moist Red Velvet cake layered with cream cheese makes our Red Velvet pastry difficult to sh...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/136b0ed1-c7e0-4db7-ac18-c34d3a49d6a8_25d350aa-e0fa-4351-97df-56d750de3a93.jpeg"
+       },
+       {
+        "id": "155774480",
+        "name": "Walnut Brownie",
+        "price": 113.33,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Our Walnut Brownie is the perfect combination of Chocolate & Crunch, featuring a dense, fudgy loaded...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/713a97d0-90aa-425a-810f-5507eee08e84_dc01f7d4-df54-4c27-bf86-3c1612fd2b48.jpeg"
+       },
+       {
+        "id": "155774478",
+        "name": "Choco Chip Brownie",
+        "price": 113.33,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Get ready for a chocolate explosion! Our Choco Chip Brownie is packed with chocolate chips and a sof...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/4d2ae37a-3411-4f79-bb41-504031a37dae_2c1a8cd3-793f-45d7-ba6c-e74ffc7deed3.jpeg"
+       },
+       {
+        "id": "155774454",
+        "name": "Choco Lava Cake",
+        "price": 103.81,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A perfect match of Chocolate Cake on the outside and molten Chocolate on the inside, our Choco Lava ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/bdf5dba9-4b22-4ec8-8415-cc07a62762e1_a2b8667a-0be5-467a-a25e-ceff9011a420.jpeg"
+       }
+      ],
+      "totalItems": 12,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "55273324",
+      "items": [
+       {
+        "id": "155774388",
+        "name": "Lemon Ice Tea (250 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sip on this refreshing drink for a citrusy lemon punch, infused with brewed tea. This iced tea is a ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/28f5f24c-4d2b-45ac-9d8f-503dd6218911_e15bbad4-c81a-404a-b202-a55e3a462374.jpeg"
+       },
+       {
+        "id": "155774389",
+        "name": "Coca Cola Bottle (475 mL)",
+        "price": 59,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "475 mL Coca Cola Bottle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/74fe8967-82b8-4185-8f79-94fb8bc3ec31_2505aede-4b8f-4dca-9879-e9c7d968e6d6.jpeg"
+       },
+       {
+        "id": "155774376",
+        "name": "Masala Lemonade (200 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing classic drink with combined goodness of fresh lime , himalayan pink salt & infused spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/69816644-1260-45f9-9eab-734f32b25ceb_1990a3cb-ae63-4eb7-99e0-ce1dd9df385b.jpeg"
+       },
+       {
+        "id": "178285761",
+        "name": "Jeera Masala Cola (250 ml)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Experience a twisty take on the classic bubbly cola, infused with cumin that makes for a refreshing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/1be5791b-e3da-4a0d-836b-67d9550eb46f_345b9b24-1a3a-45b6-a5fe-4afef6fce9c6.jpeg"
+       },
+       {
+        "id": "155774368",
+        "name": "Skimmed Mint Buttermilk",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mildly spiced Indian buttermilk with the flavour of mint. (Allergens: Milk & its Products.)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/9d71ead8-493d-4e75-b85e-f92bd3475e25_f12c185f-c362-4e02-8a4e-25db1f4e21c2.jpeg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Value Combos",
+      "categoryId": "69549626",
+      "items": [
+       {
+        "id": "188612921",
+        "name": "Team Celebration Combo for 4",
+        "price": 1169,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Kheema, Mughlai Egg Curry, Pindi Chole, and Rajma Masala Executive LunchBox with Moong Dal H...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/17/8206d7cb-082c-41d7-a548-47af3310fa55_02fc121a-3f87-4dee-b0fd-6e2b18af8a56.png"
+       },
+       {
+        "id": "188612920",
+        "name": "Team Celebration Combo for 2",
+        "price": 679,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Rajma Masala + Pindi Chole Executive LunchBox served with two portions of Moong Dal Halwa. A classic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/17/1bb5fcf8-2123-49fd-987b-142a83765c88_9be6f0da-98cc-4610-a028-827f7840bd59.png"
+       },
+       {
+        "id": "159975115",
+        "name": "Aloo Paratha with Double Omelette Combo.",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 warm Aloo Parathas served with a sumptuous omelette made of 2 eggs. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/097f087c-ea74-45a4-a035-7b7bd24205c4_8ed40472-0787-4ab5-9212-14edf7636db3.jpeg"
+       },
+       {
+        "id": "208784642",
+        "name": "Paneer Tikka Masala Paratha Lunchbox + Potato Wedges Combo",
+        "price": 459,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flaky parathas and smoky paneer tikka masala, served with crispy, seasoned potato wedges for a satis...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/27/6ae522c5-7349-4e16-8fae-09289d7f6720_8f361a18-1e7f-4c7f-a6ac-b0ede015e5de.jpeg"
+       },
+       {
+        "id": "188612918",
+        "name": "Veg Celebration Thali Combo",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Pick your favourite Veg LunchBox - Rajma Masala, Pindi Chole, or Paneer Biryani and pair it with a d...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/17/46917d50-520e-4c89-b140-9a406ccaa9c9_103e9072-638a-4b8f-af14-313a1758d05c.png"
+       },
+       {
+        "id": "188612919",
+        "name": "Non-Veg Celebration Thali Combo",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Choose between Chicken Kheema, Mughlai Egg Curry, or Chicken Biryani, and finish with a dessert of y...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/17/c9635efc-a4f6-4677-bf0f-148126583593_d7e8ff25-ad29-488c-bfa0-735c58db8bd4.png"
+       },
+       {
+        "id": "217016177",
+        "name": "Pindi Chole Kulcha Lunchbox with Gulab Jamun - 2 pcs Combo",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Contains Onion and garlic)Save Rs.20! Get 2 pieces of Gulab Jamun along with our bestseller - Pindi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/64bb844d-0eb0-48a1-85f0-8e14d82a4d08_9771198b-50d5-40cf-a80a-0ed8fbbab10c.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "172763690",
+        "name": "Pindi Chole with Kulcha Lunchbox",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic North Indian style delicious Pindi chole served with 2 warm bread kulchas. Sufficient for ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5d4ef7b-0721-4830-b0b2-2ce008207d81_95fe8b8e-99d5-46a7-8fb5-82971032385b.jpeg"
+       },
+       {
+        "id": "155773382",
+        "name": "Chicken Tikka Masala Kulcha Lunchbox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Savour the perfection of our delicious Chicken Tikka Masala served with Soft Kulchas. (Allergens: Ce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6c999953-ea9a-419e-a281-7c247431679d_813ab1df-ea8b-42cf-914e-5e985ae24838.jpeg"
+       },
+       {
+        "id": "155773070",
+        "name": "Chicken Kheema & Rice LunchBox",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "This LunchBox features juicy chicken kheema cooked with mild spices, served with rice and a side of ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/10/42f9ce89-fbc4-41f5-b75f-a71cabf6c8a3_04896759-3b09-444a-bd0d-e3e344f997e8.jpeg"
+       },
+       {
+        "id": "155773359",
+        "name": "Mushroom Masala with Kulcha Lunchbox",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Elevate your mealtime with flavourful Mushroom Masala and soft Kulchas. A burst of flavours at your ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/205178e2-0e18-4063-8eaa-c92688d56863_8e0448b2-cc21-485a-8ac9-0fbd1ca8f77c.jpeg"
+       },
+       {
+        "id": "155773930",
+        "name": "Sabudana Khichdi & Curd Meal",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - Light yet satisfying Sabudana Khichdi made with perfectly cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/a1f365a2-089e-4439-a691-34e4689d97f9_dfa01a68-2341-4860-90ac-153d464d81a9.jpeg"
+       },
+       {
+        "id": "155773837",
+        "name": "Mushroom Masala with Chapati Lunchbox",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy the hearty goodness of Mushroom Masala paired with warm chapatis. A comfort dish for your meal...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/30c8d22c-6658-49e8-ab1e-6687d7bb2045_238ca173-a537-4b4e-b278-ba302ac5b4ee.jpeg"
+       },
+       {
+        "id": "155773739",
+        "name": "Rajma & Chapati Lunchbox",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Home-style rajma cooked in thick & mildly spiced tomato gravy will surely make you nostalgic for hom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/53bbe602-a89b-4494-a4d6-3163838c0021_c47bb841-3c39-45a5-9097-83eebe0aea2f.jpeg"
+       },
+       {
+        "id": "193435746",
+        "name": "Chicken Seekh Kebab",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "One of the most revered kebab delicacies, this culinary marvel is crafted with minced chicken that i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/5f4b4f4f-1541-4d30-9cf0-0c8e27c92cf9_9ce27d6c-44f0-492f-9f83-e94e1304db20.jpeg"
+       },
+       {
+        "id": "203511829",
+        "name": "Dal Khichdi Bowl",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy the simplicity of this Dal Khichdi, where soft rice and lentils are spiced with cumin, turmeri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/f4b081ea-749d-4224-b630-01824ac57964_7de11463-b2ce-4ddb-8821-198e06bddb34.jpeg"
+       },
+       {
+        "id": "155773312",
+        "name": "Dal Makhani & Bread Kulcha Lunchbox",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Authentic Dal Makhni, creamy & rich at its core, will fill you with a feeling of contentment and del...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/524a9972-c31d-4bfe-af71-9e59e5ff4ec7_581e2d89-df20-47ac-b1a2-c469c7180a2e.jpeg"
+       }
+      ],
+      "totalItems": 26,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 21,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1373 @@
+{
+ "kind": "menu",
+ "key": "1054355",
+ "recorded_at": "2026-12-19 19:53",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1054355",
+     "name": "Dabba & Co.",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Home food",
+      "Indian"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "568 ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "deliveryTime": 40,
+     "slaString": "35-45 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/3/19/9beb59b0-43c5-44a2-818c-cfe27d91aae0_1054355.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "172028516",
+        "name": "Masala Chicken Curry & Roti",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Rich, royal, and oh-so-satisfying. Mughlai-style chicken gravy served with soft chapatis. (Allergens...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e2e82c07-a50e-43d8-8205-60f6af8f0ddd_65ccdde7-ccc6-4558-b1a8-19a0ee2a99bf.jpeg"
+       },
+       {
+        "id": "172028532",
+        "name": "Chicken Masala Gravy & Rice Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken tikka in a spiced masala gravy. Paired with warm rice for full-on flavour satisfactio...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/d37482b8-6079-4535-b54e-46f279b6f6ce_871b9abb-7756-4887-af63-c272e9b4359f.jpeg"
+       },
+       {
+        "id": "172028540",
+        "name": "Paneer Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori spiced paneer curry with rice, making for a flavorful bite. (Allergens: Cereals containing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/7273b8ca-0a79-46d5-a3e6-70b92a0a2583_0f345c5e-d21a-4119-8878-58721b5d9ad7.jpeg"
+       },
+       {
+        "id": "172028530",
+        "name": "Pindi Chole & Rice Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flavorful chole with rice, just like a home-cooked Dabba. (Allergens: Cereals containing gluten, Mil...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/b6428e6f-388e-41ba-9e14-fc65d90d71b5_c9d07e79-d896-4a5c-a1c9-21cc483a0373.jpeg"
+       },
+       {
+        "id": "172028548",
+        "name": "Masala Egg curry & Paratha Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Egg curry in a royal-style gravy, with crispy parathas. (Allergens: Cereals containing gluten, Milk ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/7b179fb9-2c02-40b8-9585-52fde870925d_2230a7be-14c3-441c-adfd-ce9063f29ccf.jpeg"
+       },
+       {
+        "id": "172028542",
+        "name": "Mutton Keema & Rice Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Minced mutton curry with rice, great for a hearty Dabba. (Allergens: Cereals containing gluten, Milk...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4970a25e-fd01-4ada-b503-fb4a2abd12a2_16b84932-25aa-4fcf-a52a-5cf94c228a7d.jpeg"
+       },
+       {
+        "id": "172028517",
+        "name": "Chicken Kheema & Roti Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chicken kheema paired with soft chapatis. (Allergens: Cereals containing gluten, Soybean and i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e002f03b-b3cf-4848-aab3-acbfbfd38f97_eab4c69a-ae7b-4696-828b-696c0f7a56f2.jpeg"
+       },
+       {
+        "id": "172028531",
+        "name": "Masala Egg Curry & Rice Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Boiled eggs in creamy Mughlai gravy, served with warm rice. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/08953fd8-dd79-44a3-ad80-40b603f5dd8e_e3c3f9d5-3c19-4dd9-85ae-9f24adf03e22.jpeg"
+       },
+       {
+        "id": "172028538",
+        "name": "Chicken Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori-spiced chicken with rice, making for a Dabba you will enjoy. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/063a6eb6-43e3-462d-ae4f-5933f68f63f3_e850562f-2954-4739-85c0-f4e389eb408f.jpeg"
+       },
+       {
+        "id": "172028539",
+        "name": "Butter Chicken & Rice Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky, buttery chicken served with rice for a rich and comforting Dabba. (Allergens: Cereals contain...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/b2113d77-81cd-4c9e-bdd3-b028faa2be3a_c16e5d32-1f1c-4664-85b2-463b888d21a4.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Christmas Specials",
+      "categoryId": "85072439",
+      "items": [
+       {
+        "id": "218123713",
+        "name": "Plum Cake (100 gm)",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft, flavour-packed slice of classic plum cake rich with fruits, subtly spiced, and perfectly moi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/d3763c69-81de-461f-b456-b27f5dba67ba_11860e2a-ea0e-461d-8e84-87c151e7d810.jpeg"
+       },
+       {
+        "id": "218123715",
+        "name": "Strawberry Tres Leches Jar",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, airy sponge soaked in a creamy milk mixture until lusciously moist, topped with cream and stra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/fba8e813-d2f9-4a94-839d-b824465a2375_34afc63d-e897-45f6-952b-e066bc892b63.jpeg"
+       },
+       {
+        "id": "218123714",
+        "name": "Strawberry Choco Mousse Jar",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Silky chocolate mousse layered with sweet strawberry, so every spoonful has a bit of both. Creamy, i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/287c3b8f-d9e0-4b75-8ec7-7a1e8affcd25_52d5ec12-c4a0-42d2-8c65-1e4794a03224.jpeg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Breakfast Specials",
+      "categoryId": "81448969",
+      "items": [
+       {
+        "id": "172028506",
+        "name": "Aloo paratha (1 Pc) With Omelette",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A stuffed aloo paratha served with a fluffy omelette simple and filling. (Allergens: Cereals contain...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/f8f9eaaa-c1e0-4aed-aec2-45d11582cd37_d4f8f18e-70bf-4f7a-aa4e-e62c68f61445.jpeg"
+       },
+       {
+        "id": "172028507",
+        "name": "Gobi Paratha (1 Pc) With Omelette",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A crisp gobi paratha paired with an omelette for a homely Dabba. (Allergens: Cereals containing glut...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/92dd8819-8927-4085-beaa-37220821613c_15a7f71a-16e3-41d0-aa06-50ac1ad064ff.jpeg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Value Combos",
+      "categoryId": "73600377",
+      "items": [
+       {
+        "id": "208731856",
+        "name": "Chicken Kheema & Roti Dabba + Potato Wedges Combo",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious chicken kheema with soft rotis, paired with crispy, seasoned potato wedges. (Allergens: Ce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/27/4d60752f-6577-4891-9342-d28ba3465302_cd214e9a-693f-4d2f-bcc5-668b14a71799.jpeg"
+       },
+       {
+        "id": "208731854",
+        "name": "Rajma Chawal Dabba + Potato Wedges Combo",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Comforting rajma chawal paired with crispy, seasoned potato wedges for the perfect hearty meal. (All...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/27/f8b8263f-bae1-4e6c-9c7f-a1922f56c993_9d0dfe52-5424-49e9-b4c0-9c56ad483f8d.jpeg"
+       },
+       {
+        "id": "172028511",
+        "name": "1 + 1 Dabba at 349 (Non Veg)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy two non-veg meals in one delicious combo!\nPick from rice or roti dabbas with delicious gravies...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/d9e4509d-7e40-4877-9bad-6cdeff06a224_f24a104b-ab4c-44ab-9bb0-8f5ebc0e7f11.jpeg"
+       },
+       {
+        "id": "208731858",
+        "name": "Gobi Paratha (1 Pc) with Omelette + Potato Wedges Combo",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A wholesome gobi paratha with a fluffy omelette, paired with crispy potato wedges for a satisfying m...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/27/2bc66b7a-4449-40d3-906c-0f2c14ed561a_b92c16c4-8838-4864-b3b2-3548a1d54323.jpeg"
+       },
+       {
+        "id": "172028510",
+        "name": "1 + 1 Dabba at 299 (Veg)",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Choose from rice or roti dabbas with your favourite curries like Paneer Tikka Masala, Rajma, Dal Mak...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/34bb78ce-e8df-4e91-aa18-31293701eac8_5c4d65d0-fbd2-4b11-94f2-10b19112761d.jpeg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dal Khichdi Bowls",
+      "categoryId": "70082143",
+      "items": [
+       {
+        "id": "189861851",
+        "name": "Dal Khichdi",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy the simplicity of this Dal Khichdi, where soft rice and lentils are spiced with cumin, turmeri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/f4b081ea-749d-4224-b630-01824ac57964_7de11463-b2ce-4ddb-8821-198e06bddb34.jpeg"
+       },
+       {
+        "id": "189861854",
+        "name": "Palak Paneer Khichdi",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A light and comforting moong dal khichdi, enriched with spinach and soft paneer.\nBalanced, wholesome...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/7341c2a7-f37d-4cfc-9597-3976e350d465_ac61f14d-355b-484f-a82c-d8e9dbf56df1.jpeg"
+       },
+       {
+        "id": "189861853",
+        "name": "Chicken Kheema Khichdi",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Our homestyle dal khichdi, made extra hearty with spiced chicken kheema.\nHigh in protein, full on fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/5/b84c535e-29bd-489c-b2cf-2ca887f61202_e30cc4d4-ec5d-4198-a6ef-8e1cbe508c94.jpeg"
+       },
+       {
+        "id": "204926325",
+        "name": "Masala Khichdi Bowl",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This is not your everyday khichdi it is got a bold twist. Made with a spicy masala tadka, this Dal K...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/b6ca4479-b441-4d98-aa3b-3e96ca529568_c4a9d282-9781-4762-89f3-38bda52a9c9d.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Chapati Meals",
+      "categoryId": "62363764",
+      "items": [
+       {
+        "id": "172028516",
+        "name": "Masala Chicken Curry & Roti",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Rich, royal, and oh-so-satisfying. Mughlai-style chicken gravy served with soft chapatis. (Allergens...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e2e82c07-a50e-43d8-8205-60f6af8f0ddd_65ccdde7-ccc6-4558-b1a8-19a0ee2a99bf.jpeg"
+       },
+       {
+        "id": "172028517",
+        "name": "Chicken Kheema & Roti Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chicken kheema paired with soft chapatis. (Allergens: Cereals containing gluten, Soybean and i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e002f03b-b3cf-4848-aab3-acbfbfd38f97_eab4c69a-ae7b-4696-828b-696c0f7a56f2.jpeg"
+       },
+       {
+        "id": "172028515",
+        "name": "Pindi Chole & Roti Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tangy chole gravy paired with simple, wholesome chapatis. (Allergens: Cereals containing gluten, Mil...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4022186c-cfed-4c2a-9619-1ba3acf714a4_1ed8256f-9532-415e-ad7b-746cb8e36d00.jpeg"
+       },
+       {
+        "id": "172028513",
+        "name": "Rajma Masala & Roti Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A hearty rajma curry with 3 warm rotis. Just the kind of Dabba that feels familiar and filling. (All...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/6cae19b2-3a82-4669-9c56-04da2cea4a3e_381d3710-2219-48a8-b74c-65d1f7bfd904.jpeg"
+       },
+       {
+        "id": "172028525",
+        "name": "Butter Chicken & Roti Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A smoky, buttery chicken curry paired with 3 soft rotis. (Allergens: Cereals containing gluten, Milk...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/dd348db5-9ead-4fdf-9937-c1da2fcc9a43_d1766a3a-50b3-4e62-a1b9-f73c2c2f1327.jpeg"
+       },
+       {
+        "id": "172028514",
+        "name": "Masala Egg Curry Roti Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A comforting egg curry with 3 rotis, perfect for a Dabba that reminds you of home. (Allergens: Cerea...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/f23e2503-08e3-4ed8-9c7e-0bd4f719c466_d1c80419-6502-4ca3-bb58-7d733c57b7e7.jpeg"
+       },
+       {
+        "id": "172028523",
+        "name": "Paneer Tikka Masala & Roti Dabba",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky & spiced paneer curry with 3 soft rotis for a wholesome bite. (Allergens: Cereals containing g...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/444a0cc9-fd10-4de4-bb78-f60f8f7737f0_4ca9a4e4-538c-461b-ac4d-82e5a32d80a0.jpeg"
+       },
+       {
+        "id": "172028526",
+        "name": "Mutton Keema & Roti Dabba",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mutton keema cooked just right, paired with 3 soft rotis for a filling Dabba. (Allergens: Cereals co...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/a21083de-bddb-4e15-bd58-e33652560806_d3c66e83-fc3d-4a0c-863b-242c3f18f1d9.jpeg"
+       },
+       {
+        "id": "172028522",
+        "name": "Palak Paneer & Roti Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer in a spinach curry, served with 3 rotis for a light yet fulfilling Dabba. (Allergens: Ce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/25fd5c76-3338-4b10-86ad-b5c943e41697_680398c0-9a4c-4579-9419-386193ee9c81.jpeg"
+       },
+       {
+        "id": "172028521",
+        "name": "Chicken Tikka Masala & Roti Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spiced chicken tikka curry with 3 rotis, bringing warmth to every bite. (Allergens: Cereals containi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/1e4a8c2b-9c3a-47de-bb09-5fec5478a032_239f6d49-4106-4d89-bf5d-75f033ce6b37.jpeg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Rice Meals",
+      "categoryId": "62363765",
+      "items": [
+       {
+        "id": "172028532",
+        "name": "Chicken Masala Gravy & Rice Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken tikka in a spiced masala gravy. Paired with warm rice for full-on flavour satisfactio...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/d37482b8-6079-4535-b54e-46f279b6f6ce_871b9abb-7756-4887-af63-c272e9b4359f.jpeg"
+       },
+       {
+        "id": "172028538",
+        "name": "Chicken Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori-spiced chicken with rice, making for a Dabba you will enjoy. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/063a6eb6-43e3-462d-ae4f-5933f68f63f3_e850562f-2954-4739-85c0-f4e389eb408f.jpeg"
+       },
+       {
+        "id": "172028540",
+        "name": "Paneer Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori spiced paneer curry with rice, making for a flavorful bite. (Allergens: Cereals containing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/7273b8ca-0a79-46d5-a3e6-70b92a0a2583_0f345c5e-d21a-4119-8878-58721b5d9ad7.jpeg"
+       },
+       {
+        "id": "172028530",
+        "name": "Pindi Chole & Rice Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flavorful chole with rice, just like a home-cooked Dabba. (Allergens: Cereals containing gluten, Mil...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/b6428e6f-388e-41ba-9e14-fc65d90d71b5_c9d07e79-d896-4a5c-a1c9-21cc483a0373.jpeg"
+       },
+       {
+        "id": "172028542",
+        "name": "Mutton Keema & Rice Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Minced mutton curry with rice, great for a hearty Dabba. (Allergens: Cereals containing gluten, Milk...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4970a25e-fd01-4ada-b503-fb4a2abd12a2_16b84932-25aa-4fcf-a52a-5cf94c228a7d.jpeg"
+       },
+       {
+        "id": "172028531",
+        "name": "Masala Egg Curry & Rice Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Boiled eggs in creamy Mughlai gravy, served with warm rice. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/08953fd8-dd79-44a3-ad80-40b603f5dd8e_e3c3f9d5-3c19-4dd9-85ae-9f24adf03e22.jpeg"
+       },
+       {
+        "id": "172028529",
+        "name": "Rajma Chawal Dabba",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Comfort in a box. North Indian-style rajma masala paired with steamed rice. (Allergens: Cereals cont...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/99967df3-f905-4815-b3d9-422dbef99c58_2a696de9-8f77-4c91-94bd-b54850678aaf.jpeg"
+       },
+       {
+        "id": "172028533",
+        "name": "Chicken Kheema & Rice Dabba",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy chicken kheema with warm rice for a protein-packed lunch. (Allergens: Cereals containing glute...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/5b5e6431-4944-43ef-8866-96a45a99ba5c_b5e92364-d400-4b24-8000-a0e12950b6e9.jpeg"
+       },
+       {
+        "id": "172028539",
+        "name": "Butter Chicken & Rice Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky, buttery chicken served with rice for a rich and comforting Dabba. (Allergens: Cereals contain...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/b2113d77-81cd-4c9e-bdd3-b028faa2be3a_c16e5d32-1f1c-4664-85b2-463b888d21a4.jpeg"
+       },
+       {
+        "id": "172028536",
+        "name": "Chicken Lababdar & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy chicken cooked in a creamy, spiced gravy, paired with rice for a no-fuss, hearty Dabba. (Aller...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/8d9abf98-def0-4f1f-a5f9-4a27c1f61630_c2f4cb91-2992-4cd1-867e-0e5d84483560.jpeg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Main Course",
+      "categoryId": "62827409",
+      "items": [
+       {
+        "id": "213990168",
+        "name": "Paneer Hariyali (500gm)",
+        "price": 500,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+       },
+       {
+        "id": "173052820",
+        "name": "Smoked Butter Chicken Bowl",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A classic cooked in a mildly spiced gravy and tender chicken. (Allergens: Milk and milk products, Tr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/9556d5e7-b2b0-4da3-9770-51ef55d12537_eaeb98ce-1e0b-4d15-9b42-8598ba56181e.jpeg"
+       },
+       {
+        "id": "213990166",
+        "name": "Paneer Hariyali (300gm)",
+        "price": 340,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+       },
+       {
+        "id": "173052814",
+        "name": "Chicken Kheema Bowl",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Minced chicken cooked with gentle spices. Simple and flavourful (Allergens: Soybean and its products...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/a39c51ab-ff38-4b4e-b6ba-fa8b09376cc8_89f32713-394b-479b-b6f8-1a614209e78e.jpeg"
+       },
+       {
+        "id": "173052803",
+        "name": "Paneer Makhmali Bowl",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Soft paneer cooked in a creamy gravy. (Allergens: Milk and milk products)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/94010abd-8047-46bf-8b49-49bba94076b7_d2599696-362a-43c6-b9cd-6d4d16983416.jpeg"
+       },
+       {
+        "id": "173052812",
+        "name": "Palak Paneer Bowl",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Paneer cooked in spinach gravy, healthy and homely (Allergens: Milk and milk products)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/3b7821f8-941e-4461-a6c4-c610826b3e57_19796f72-414f-4d4a-8446-e540c1698b17.jpeg"
+       },
+       {
+        "id": "173052806",
+        "name": "Pindi Chole Bowl",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Spicy & tangy chole that feels like a home treat. (Allergens: Milk and milk products, Soybean and it...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/06e9ec7e-685b-4fcc-a2d9-06ecb9843d9a_6d123d9c-3372-4180-9a49-210e481acaca.jpeg"
+       },
+       {
+        "id": "173052795",
+        "name": "Dal Makhani Bowl",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Homestyle dal makhani that brings you the comforting taste of home. (Allergens: Milk and milk produc...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/11caf858-2d86-4abf-925f-ca93a91d30d7_085ab70b-2558-4c46-93b3-46649f749edf.jpeg"
+       },
+       {
+        "id": "173052798",
+        "name": "Rajma Masala Bowl",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Soft rajma in a tasty tomato gravy, full of comfort (Allergens: Tree nuts and their products, Peanut...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/30/169ffbc7-1893-417f-bde4-c2cef4405a71_92952729-6ebf-4adf-8b18-934406cdec28.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 15,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1054355",
+     "name": "Dabba & Co.",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Home food",
+      "Indian"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "568 ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "deliveryTime": 40,
+     "slaString": "35-45 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/3/19/9beb59b0-43c5-44a2-818c-cfe27d91aae0_1054355.jpg"
+    },
+    "categories": [
+     {
+      "title": "Biryani Bowls (Powered by The Good Bowl)",
+      "categoryId": "77530886",
+      "items": [
+       {
+        "id": "205418334",
+        "name": "Chicken Biryani Bowl (Boneless)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Juicy chicken with basmati rice and rich spices. This small bowl is made just for one. Pick Lucknowi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/45fb960a-47c6-41bf-924a-8442fd771da4_0ed255c5-f130-4c96-a135-4c32ac997004.jpeg"
+       },
+       {
+        "id": "205418332",
+        "name": "Egg Biryani Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Boiled eggs with flavourful rice and masala, perfect for quick biryani cravings. Choose Lucknowi for...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/9908297e-4880-4574-987d-5c09ba3fc852_b5a025fc-880f-461c-84e1-574d70639d9a.jpeg"
+       },
+       {
+        "id": "205418333",
+        "name": "Paneer Biryani Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Soft paneer cubes mixed with flavourful rice and aromatic spices, served in a bowl just right for on...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/197aa2c3-0260-4b7d-a8b4-74a950ba6a9c_a2185054-56c4-48f0-b9bc-5784aa1ec13e.jpeg"
+       },
+       {
+        "id": "205418335",
+        "name": "Veg Biryani Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tasty rice cooked with fresh veggies and Indian spices. A small bowl just for you! Choose between mi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/ad955ced-aadb-49db-8459-4be21c8e0f06_1e814b2f-de63-46af-8fea-f9fa6275f767.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Upvas Special Dabbas",
+      "categoryId": "64352971",
+      "items": [
+       {
+        "id": "206428900",
+        "name": "Navratri Feast for 2 : Khichdi & Starters",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(no onion, no garlic, made with sendha namak) A wholesome Shravan meal for two with 2 sabudana khich...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/2d78cc1d-c96d-4508-a0a3-4b826e022df7_07797e58-4c96-456c-8765-79964af037d1.jpeg"
+       },
+       {
+        "id": "206428898",
+        "name": "Sabudana Khichdi With Paneer Makhmali & Sabudana Vada",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic, Made with Sendha Namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/c3b994a7-0a39-4245-94bb-a9db8e8384f0_78a995ba-73cd-4ca5-acf0-ad25d625ea0b.jpeg"
+       },
+       {
+        "id": "206766478",
+        "name": "Sabudana Khichdi & Hariyali Malai Paneer Dabba",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No onion, no garlic, made with sendha namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/5bd69d7b-772b-4c7e-bd58-6971db04145f_08ce1ee8-8bb8-4683-b0bc-e80442018c43.jpeg"
+       },
+       {
+        "id": "206428895",
+        "name": "Sabudana Khichdi With Curd Dabba & Sabudana Vada",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic, Made with Sendha Namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/ab1ff258-21ba-487a-b91c-ac4402187730_fd33f40f-217e-43f7-90a3-725732d93346.jpeg"
+       },
+       {
+        "id": "206373573",
+        "name": "Sabudana Khichdi & Paneer Makhmali Dabba",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No onion, no garlic, made with sendha namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/95355808-2cfd-4cf4-89d4-f8f253e42d27_7cd38762-5b6d-406c-b04c-bf55fde14492.jpeg"
+       },
+       {
+        "id": "206428896",
+        "name": "Sabudana Khichdi With Curd Dabba & Upvas Aloo Pattice",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic, Made with Sendha Namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/bbe520d3-1525-49e3-b535-a7851007254b_adf2749e-930b-4ecc-952e-29500da00cbd.jpeg"
+       },
+       {
+        "id": "206373569",
+        "name": "Sabudana Khichdi & Curd Dabba",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No onion, no garlic, made with sendha namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/09388f6a-5bb1-44a1-beab-089ee0a96d64_42e0794a-cf8b-4a19-a730-feada4dfae02.jpeg"
+       },
+       {
+        "id": "206428897",
+        "name": "Sabudana Khichdi With Curd Dabba & Kuttu Paneer Pakoda",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic, Made with Sendha Namak) Light, fluffy sabudana khichdi with roasted peanuts an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/840f82ee-f852-4cd1-aa34-1bb940d00658_b7b15c24-bb40-471b-9474-7ac733266efb.jpeg"
+       },
+       {
+        "id": "176871879",
+        "name": "Sabudana Khichdi",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak)\nSoft Sabudana cooked with potatoes, green chillies, c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/15/0e3a649f-fb3b-41e5-ae8d-2a79964fef2e_fa7861b9-239c-4535-85e0-5e983353a982.jpeg"
+       },
+       {
+        "id": "197022170",
+        "name": "Upvas Aloo Pattice - 2pcs",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "No Onion, No Garlic, Sendha Namak - 2 pcs Crisp Upwas Aloo Pattice with a soft, flavourful center an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/d00ff042-c810-4db2-8be0-21f0aa94a0e0_81ef582e-0276-4114-a3e2-156f1eba3005.jpeg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Paratha Meals",
+      "categoryId": "62363766",
+      "items": [
+       {
+        "id": "172028548",
+        "name": "Masala Egg curry & Paratha Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Egg curry in a royal-style gravy, with crispy parathas. (Allergens: Cereals containing gluten, Milk ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/7b179fb9-2c02-40b8-9585-52fde870925d_2230a7be-14c3-441c-adfd-ce9063f29ccf.jpeg"
+       },
+       {
+        "id": "172028545",
+        "name": "Rajma Masala & Paratha Dabba",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 Parathas served with a hearty rajma curry, just like home. (Allergens: Cereals containing gluten, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/e838d525-e8e3-492b-9457-4893e0c1c6e4_5032700b-a593-41f3-a03e-dea38b7d9101.jpeg"
+       },
+       {
+        "id": "172028550",
+        "name": "Chicken Kheema & Paratha Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Lightly spiced minced chicken curry with 2 parathas, a great combination. (Allergens: Cereals contai...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/16b280f4-8128-47c1-a808-78d2f8371a5a_da9b3646-d3ad-4947-af21-1ba720e47e3a.jpeg"
+       },
+       {
+        "id": "172028555",
+        "name": "Palak Paneer & Paratha Dabba",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A spinach and paneer curry with 2 parathas for a well balanced Dabba. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/59044d0b-8b1b-4947-9ea6-ce734515d546_fe81bde2-e196-44e1-99eb-06f387d1c1f9.jpeg"
+       },
+       {
+        "id": "175051371",
+        "name": "Butter Chicken & Paratha Dabba",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A smoky, buttery chicken curry paired with 2 warm parathas. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/25/35b475f6-6b24-4da3-bf9c-3795278e4076_674e23f6-5437-4db9-9fc7-42b79dc9446e.jpeg"
+       },
+       {
+        "id": "172028547",
+        "name": "Pindi Chole & Paratha Dabba",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Bold, tangy chole in an authentic North Indian style gravy & served with flaky parathas. (Allergens:...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/e3118522-5225-4784-a832-a45608a1af31_6b4f11ac-fa88-4865-a4c7-8e574fb02618.jpeg"
+       },
+       {
+        "id": "172028557",
+        "name": "Paneer Lababdar & Paratha Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cooked in a mildly spiced, creamy curry, served with 2 warm parathas for a wholesome Dab...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/f869f8fc-1ad5-48d8-870f-b074bcc775a1_e9129434-aa45-4d71-b003-a20fe5a7a6e8.jpeg"
+       },
+       {
+        "id": "172028553",
+        "name": "Chicken Lababdar & Paratha Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft chicken in a creamy, flavorful gravy, paired with 2 soft parathas for a satisfying Dabba. (Alle...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/055655cc-a22b-4d71-8be6-efc98797a682_8738d6fd-6402-4582-b713-b5b5141bbb2a.jpeg"
+       },
+       {
+        "id": "172028554",
+        "name": "Chicken Tikka Masala & Paratha Dabba",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spiced chicken curry with 2 parathas filling and flavorful. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c2929bee-bba5-4bf9-ae67-414e4d70677f_e14f1255-7170-42f0-a710-b078bcc90e75.jpeg"
+       },
+       {
+        "id": "172028549",
+        "name": "Chicken Masala Gravy & Paratha Dabba",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A flavorful chicken curry served with 2 soft parathas- simple, tasty, and filling. (Allergens: Cerea...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/36b44781-2376-4e10-a40f-ba0001a4ffc8_818622c5-de55-4fcc-a1a9-1f5e0fa74c2a.jpeg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Sides & Accompaniments",
+      "categoryId": "59623770",
+      "items": [
+       {
+        "id": "173551272",
+        "name": "Whole Wheat Triangle Paratha (3-pcs)",
+        "price": 135,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Wheat-based parathas heated to a buttery, golden-brown perfection, makes for an ideal accompaniment ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/6/351a440d-a66c-48f7-84da-ba7d53568608_8557793b-9ff9-452e-a342-3fcf6783cbef.jpeg"
+       },
+       {
+        "id": "173551273",
+        "name": "Flavourful Rice Tub",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Lush long grain Basmati rice cooked with fried onions and home-style spices consisting of turmeric, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c30c0109-77b6-4803-a4cb-0b60910c87f5_dcffd2de-e1c6-413f-b6d3-8306b15f8636.jpeg"
+       },
+       {
+        "id": "172028561",
+        "name": "Chapati 2Pc",
+        "price": 45,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Two warm, wholesome chapatis. An ideal as a light add-on or to double up the comfort with your meal....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/14/3d1d7662-9e19-418e-870e-289647581353_19f88c50-2d30-49e5-a97c-b0be6ab17c59.jpeg"
+       },
+       {
+        "id": "166198841",
+        "name": "Spiced North Indian Gravy",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mughlai Gravy, a classic popular North Indian dish, has a thick & creamy gravy with a flavor of yogu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/a8a6ffc9-c572-4b7a-a586-62ce77ebd44c_9ed851c4-13e0-459a-950a-09b58bf9ebcc.jpeg"
+       },
+       {
+        "id": "166198839",
+        "name": "Mint Raita (80 gm)",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk. Mint raita is a refreshing and cooling raita made with mint, whisk yogurt and cumin.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3a4d4cba-263e-4c05-8fc9-af7e28e13851_52c2fcfa-f9e1-4056-a378-9c8152c5b01f.jpeg"
+       },
+       {
+        "id": "166198843",
+        "name": "Curd (80 gms)",
+        "price": 30,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Refreshing, creamy curd perfect to pair with all your meals. (Allergens: Milk and milk products)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/2df99747-569d-4dce-82cb-b59ceecb2880_4ac3eafa-2bdb-4374-87d4-8fbcef857483.jpeg"
+       },
+       {
+        "id": "172028560",
+        "name": "Chapati 1Pc",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, homemade-style chapati. A perfect for rounding off your meal or scooping up every last bite. (...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/14/594849fd-b955-4abe-93a1-010e020e5505_2c860c7b-9ed9-4a47-920e-1f27c84d10a8.jpeg"
+       },
+       {
+        "id": "166198844",
+        "name": "Green Chutney (20 gm)",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A spicy and refreshing coriander-mint chutney to elevate every bite. (Allergens: Milk and milk produ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/66b9eed2-b394-4ce8-817e-1786fe518a81_0917845f-eb1a-4660-94ea-f6473a30fe95.jpeg"
+       },
+       {
+        "id": "166198846",
+        "name": "Imli Chutney",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A sweet and tangy tamarind chutney that adds the perfect zing to your meal. (Allergens: Allergen Fre...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/f14fe866-89f9-4f64-8a3b-b962b7ef08a8_351367cf-2a2b-4693-af99-21229171e840.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "59623771",
+      "items": [
+       {
+        "id": "166198849",
+        "name": "Gulab Jamun (Pack Of 2)",
+        "price": 65,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk and gluten (wheat). Gulab Jamun. Soft. Plump and the way we are used to. There is noth...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/369fb893-7f02-4186-96e9-0229cc57a2ab_321e8038-47fb-4107-bbce-6fbcaf8b0865.jpeg"
+       },
+       {
+        "id": "166198848",
+        "name": "Gulab Jamun - Pack of 1",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk and gluten (wheat). These melt in mouth sweet dumplings are the one dessert which can ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3ae1c9fa-8a03-48d0-959f-4619718d6561_998eac2b-cce3-4003-b53a-4504258f3636.jpeg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "59623772",
+      "items": [
+       {
+        "id": "166198855",
+        "name": "Coca Cola Bottle (475 mL)",
+        "price": 66.5,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "475 mL Coca Cola Bottle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/74fe8967-82b8-4185-8f79-94fb8bc3ec31_2505aede-4b8f-4dca-9879-e9c7d968e6d6.jpeg"
+       },
+       {
+        "id": "166198854",
+        "name": "Masala Lemonade (200 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing classic drink with combined goodness of fresh lime , himalayan pink salt & infused spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/69816644-1260-45f9-9eab-734f32b25ceb_1990a3cb-ae63-4eb7-99e0-ce1dd9df385b.jpeg"
+       },
+       {
+        "id": "166198852",
+        "name": "Skimmed Mint Buttermilk",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mildly spiced Indian buttermilk with the flavour of mint. (Allergens: Milk & its Products.)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/9d71ead8-493d-4e75-b85e-f92bd3475e25_f12c185f-c362-4e02-8a4e-25db1f4e21c2.jpeg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "172028516",
+        "name": "Masala Chicken Curry & Roti",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Rich, royal, and oh-so-satisfying. Mughlai-style chicken gravy served with soft chapatis. (Allergens...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/e2e82c07-a50e-43d8-8205-60f6af8f0ddd_65ccdde7-ccc6-4558-b1a8-19a0ee2a99bf.jpeg"
+       },
+       {
+        "id": "172028524",
+        "name": "Paneer Lababdar & Roti Dabba",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer in rich & creamy tomato gravy, served with chapatis. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c61585d3-0bff-4cb0-b95c-a40dfb6ca5c8_ae5b9003-6cc6-4150-b3d4-44e684418e82.jpeg"
+       },
+       {
+        "id": "172028538",
+        "name": "Chicken Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori-spiced chicken with rice, making for a Dabba you will enjoy. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/063a6eb6-43e3-462d-ae4f-5933f68f63f3_e850562f-2954-4739-85c0-f4e389eb408f.jpeg"
+       },
+       {
+        "id": "172028555",
+        "name": "Palak Paneer & Paratha Dabba",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A spinach and paneer curry with 2 parathas for a well balanced Dabba. (Allergens: Cereals containing...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/59044d0b-8b1b-4947-9ea6-ce734515d546_fe81bde2-e196-44e1-99eb-06f387d1c1f9.jpeg"
+       },
+       {
+        "id": "172028540",
+        "name": "Paneer Tikka Masala & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tandoori spiced paneer curry with rice, making for a flavorful bite. (Allergens: Cereals containing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/7273b8ca-0a79-46d5-a3e6-70b92a0a2583_0f345c5e-d21a-4119-8878-58721b5d9ad7.jpeg"
+       },
+       {
+        "id": "175051371",
+        "name": "Butter Chicken & Paratha Dabba",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A smoky, buttery chicken curry paired with 2 warm parathas. (Allergens: Cereals containing gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/25/35b475f6-6b24-4da3-bf9c-3795278e4076_674e23f6-5437-4db9-9fc7-42b79dc9446e.jpeg"
+       },
+       {
+        "id": "172028530",
+        "name": "Pindi Chole & Rice Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flavorful chole with rice, just like a home-cooked Dabba. (Allergens: Cereals containing gluten, Mil...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/b6428e6f-388e-41ba-9e14-fc65d90d71b5_c9d07e79-d896-4a5c-a1c9-21cc483a0373.jpeg"
+       },
+       {
+        "id": "172028536",
+        "name": "Chicken Lababdar & Rice Dabba",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy chicken cooked in a creamy, spiced gravy, paired with rice for a no-fuss, hearty Dabba. (Aller...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/8d9abf98-def0-4f1f-a5f9-4a27c1f61630_c2f4cb91-2992-4cd1-867e-0e5d84483560.jpeg"
+       },
+       {
+        "id": "172028515",
+        "name": "Pindi Chole & Roti Dabba",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tangy chole gravy paired with simple, wholesome chapatis. (Allergens: Cereals containing gluten, Mil...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4022186c-cfed-4c2a-9619-1ba3acf714a4_1ed8256f-9532-415e-ad7b-746cb8e36d00.jpeg"
+       },
+       {
+        "id": "204926325",
+        "name": "Masala Khichdi Bowl",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This is not your everyday khichdi it is got a bold twist. Made with a spicy masala tadka, this Dal K...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/b6ca4479-b441-4d98-aa3b-3e96ca529568_c4a9d282-9781-4762-89f3-38bda52a9c9d.jpeg"
+       }
+      ],
+      "totalItems": 29,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 15,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

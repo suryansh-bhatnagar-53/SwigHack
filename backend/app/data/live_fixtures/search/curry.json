@@ -1,0 +1,196 @@
+{
+ "kind": "search",
+ "key": "curry",
+ "recorded_at": "2026-12-19 19:53",
+ "data": {
+  "restaurants": [
+   {
+    "id": "97172",
+    "name": "Dana Pani Restaurant (Old One)",
+    "cuisines": [
+     "Indian"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "4.5K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Majra",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 29,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b9asgmfvrnfnopvnuhqc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1446951",
+    "name": "Garhwal Tadka",
+    "cuisines": [
+     "North Indian",
+     "Punjabi",
+     "Kebabs"
+    ],
+    "avgRating": 3.6,
+    "totalRatings": "198",
+    "costForTwo": "₹200 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 32,
+    "deliveryTimeRange": "25-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/9/5/7cac1c68-fc15-4064-b17b-fa4e65d0d691_1446951.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "258058",
+    "name": "Walk In Woods",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "20K+",
+    "costForTwo": "₹500 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 4.5,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/shazu3f8od15s6wwwm28",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "918455",
+    "name": "Gagar Restaurant",
+    "cuisines": [
+     "Chinese",
+     "North Indian",
+     "Tandoor",
+     "Indian",
+     "Mughlai"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "247",
+    "costForTwo": "₹300 for two",
+    "areaName": " Kargi Chowk",
+    "distanceKm": 0.8,
+    "deliveryTimeMinutes": 17,
+    "deliveryTimeRange": "10-15 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/6/30/2c5426d7-50d1-4997-a572-aa59fa490936_918455.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "934",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 4.1,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/452d1f5f5076476894da811bb5a2e8cc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "947582",
+    "name": "Kumar Sweets And Restaurant (Ad)",
+    "cuisines": [
+     "Sweets",
+     "North Indian",
+     "South Indian",
+     "Tandoor",
+     "Chinese"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "808",
+    "costForTwo": "₹550 for two",
+    "areaName": "Sahastradhara Road",
+    "distanceKm": 8.3,
+    "deliveryTimeMinutes": 50,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/8/26/0a226512-b425-4103-a172-33b45a389581_947582.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "97177",
+    "name": "New Dana Pani Family Restaurant",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Mughlai"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "1.3K+",
+    "costForTwo": "₹350 for two",
+    "areaName": "Majra",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 26,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/zxk6fndx5dpegqilsqfq",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "992708",
+    "name": "LunchBox - Meals and Thalis",
+    "cuisines": [
+     "Thalis",
+     "North Indian",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "586",
+    "costForTwo": "₹350 for two",
+    "areaName": "Central Doon",
+    "distanceKm": 1.7,
+    "deliveryTimeMinutes": 27,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/8/115fa01f-8edf-4b71-9928-4661e99c1bab_992708.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1054355",
+    "name": "Dabba & Co.",
+    "cuisines": [
+     "Home food",
+     "Indian",
+     "Thalis"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "568",
+    "costForTwo": "₹200 for two",
+    "areaName": "Central Doon",
+    "distanceKm": 1.7,
+    "deliveryTimeMinutes": 24,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/3/19/9beb59b0-43c5-44a2-818c-cfe27d91aae0_1054355.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "311806",
+    "name": "Burger King (Ad)",
+    "cuisines": [
+     "Burgers",
+     "American"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "24K+",
+    "costForTwo": "₹350 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 6.3,
+    "deliveryTimeMinutes": 57,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/11/5/ecb4161a-c0a4-4f27-a1f0-8ce5248a0077_311806.JPG",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 264,
+  "totalDishes": 0,
+  "query": "curry",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

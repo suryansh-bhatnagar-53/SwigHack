@@ -1,0 +1,272 @@
+{
+ "kind": "menu",
+ "key": "1277503",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1277503",
+     "name": "Zorain Biryani & Albaik Murga Restaurant",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Mughlai"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "352 ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "deliveryTime": 34,
+     "slaString": "30-35 MINS",
+     "address": "NIRANJANPUR MANDI CHOCK SAHARANPUR ROAD DEHRADUN 248171 ,Niranjanpur (Itbp),Dehradun Nagar Nigam,Dehradun,Uttarakhand-248171\t",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/12/3/ebbd95a7-edd5-43c8-9e9b-38d2a4d82d67_1277503.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "188399396",
+        "name": "Moradabadi chicken biryani [2 piece 250grm]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken moradabadi biryani delicious fresh biryani with tamato garlic chutney and salad",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189197770",
+        "name": "Moradabadi Chicken Biryani [ 4 Pieces 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty chicken biryani with tender pieces, perfect for a filling meal or sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "191749576",
+        "name": "Hyderabadi Chicken Biryani [2 Piece 250 G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Hyderabadi Chicken Biryani made with flavourful rice and tender chicken, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/511645b0-df7c-4044-8ca5-88e63dbb249c_bcb9b005-7122-4bdd-ac70-1d247df8624d.jpg"
+       },
+       {
+        "id": "191749605",
+        "name": "Hyderabadi Chicken Biryani [4 Piece 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy this hearty Hyderabadi chicken biryani, a meal of flavorful rice and tender chicken.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/30/d5029c08-7212-4041-a20c-f3fc22da0fda_281b7b87-2995-495b-91ec-8ecc00daac2e.jpg"
+       },
+       {
+        "id": "188399395",
+        "name": "Chicken biryani [4 piece 500g]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty rice dish with flavorful chicken pieces, perfect for a filling meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189199874",
+        "name": "Moradabadi Chicken Biryani [8 Pieces 1Kg] campa",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189197752",
+        "name": "Moradabadi Chicken Biryani [2 Piece 250G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189199777",
+        "name": "Moradabadi Chicken Biryani [3 Pieces 300G]",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty Moradabadi-style chicken biryani, perfect for enjoying tender pieces with spiced rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/db03ee24-1515-440d-a2f5-036f1e6bc761_1e3a7313-34e9-4380-a00f-1245a87d1c65.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani",
+      "categoryId": "69451909",
+      "items": [
+       {
+        "id": "188399396",
+        "name": "Moradabadi chicken biryani [2 piece 250grm]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken moradabadi biryani delicious fresh biryani with tamato garlic chutney and salad",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189197770",
+        "name": "Moradabadi Chicken Biryani [ 4 Pieces 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty chicken biryani with tender pieces, perfect for a filling meal or sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "191749605",
+        "name": "Hyderabadi Chicken Biryani [4 Piece 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy this hearty Hyderabadi chicken biryani, a meal of flavorful rice and tender chicken.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/30/d5029c08-7212-4041-a20c-f3fc22da0fda_281b7b87-2995-495b-91ec-8ecc00daac2e.jpg"
+       },
+       {
+        "id": "191749576",
+        "name": "Hyderabadi Chicken Biryani [2 Piece 250 G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Hyderabadi Chicken Biryani made with flavourful rice and tender chicken, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/511645b0-df7c-4044-8ca5-88e63dbb249c_bcb9b005-7122-4bdd-ac70-1d247df8624d.jpg"
+       },
+       {
+        "id": "188399395",
+        "name": "Chicken biryani [4 piece 500g]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty rice dish with flavorful chicken pieces, perfect for a filling meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189199874",
+        "name": "Moradabadi Chicken Biryani [8 Pieces 1Kg] campa",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "189197752",
+        "name": "Moradabadi Chicken Biryani [2 Piece 250G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg"
+       },
+       {
+        "id": "188399397",
+        "name": "Moradabadi Chicken Biryani 6 pieces 750 grm",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Moradabadi chicken biryani served with soft rice and tender chicken pieces, plus a cool Campa drink.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/91129d4b-eed9-469c-9bfa-491ab5facb38_e99d217d-a92d-4b15-8c47-52188ffacc1e.jpg_compressed"
+       },
+       {
+        "id": "189199799",
+        "name": "Moradabadi Chicken Biryani [6 Pieces 750G]",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Moradabadi-style chicken biryani with tender pieces and flavorful rice, perfect for sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/7c21049b-04e0-4db6-98e7-d7ee260d1e15_478bf36e-fed4-4af9-b19d-80aa8d8fb35b.jpg"
+       },
+       {
+        "id": "189199777",
+        "name": "Moradabadi Chicken Biryani [3 Pieces 300G]",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty Moradabadi-style chicken biryani, perfect for enjoying tender pieces with spiced rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/db03ee24-1515-440d-a2f5-036f1e6bc761_1e3a7313-34e9-4380-a00f-1245a87d1c65.jpg"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 2,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

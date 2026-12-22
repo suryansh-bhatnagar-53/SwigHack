@@ -1,0 +1,1170 @@
+{
+ "kind": "menu",
+ "key": "691806",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "691806",
+     "name": "Dum Safar Biryani",
+     "city": "Dehradun",
+     "areaName": "Solus Towers",
+     "cuisines": [
+      "Biryani",
+      "Hyderabadi"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.8K+ ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "deliveryTime": 41,
+     "slaString": "35-40 MINS",
+     "address": "2nd Floor, Solus Towers, Kamla Palace tri junction, GMS Road, Dehradun, Uttarakhand, Dehradun Nagar Nigam, Dehradun, Uttarak",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/1154cffac2453eb0bf7fdda7e5ea1659"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "178504684",
+        "name": "Chicken Dum Biryani - Bachelor",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Serving Size - 325 to 350gm)Flavorful Chicken Dum Biryani cooked with aromatic spices, served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/df808c26-afab-4d22-8a55-ac265460e318_757a05a0-c746-41fe-87e3-4a18002ed0fa.png"
+       },
+       {
+        "id": "129238736",
+        "name": "Half Chicken Dum Biryani",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Satiate yourself with tender, juicy chicken pieces marinated in exquisite in-house spices and cooked...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c4d939fd-17d0-45ae-9339-ad2ce0a96fe2_53a6bc4c-0d55-4e32-bb7b-8d62c4fc6a33.png_compressed"
+       },
+       {
+        "id": "129238737",
+        "name": "Half Chicken Tikka Biryani (Boneless)",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Boneless, succulent chicken chunks marinated in exquisite in-house spices and layered with aromatic ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c2b51c1e-2578-46a3-976c-8b92f18af279_cd9bd969-c85d-442a-9e8d-6a805ed49a04.png_compressed"
+       },
+       {
+        "id": "187360430",
+        "name": "Tandoori Trio Combo - (Non Veg)",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A tasty combo of chicken tikka bites (6 Pcs), smoky wings (3 Pcs) and a juicy tangdi (1 Pc). Perfect...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/5392a24d-475a-4de8-8400-e5bd208aee6e_5098b8c3-5b61-4ef4-b159-bc57537db760.png_compressed"
+       },
+       {
+        "id": "187360424",
+        "name": "Grilled Chicken Bites (9 Pcs)",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and juicy grilled chicken pieces seasoned with mild spices. Tasty, healthy, and perfect for sna...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2ec43a5c-4948-41bd-96ab-dda126264f36_c0ba9607-fa0f-47dc-b320-6451f1efaf76.jpg"
+       },
+       {
+        "id": "183852371",
+        "name": "Chicken Dum Biryani (Serves 1-2)",
+        "price": 489,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender Juicy Chicken Biryani+ Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried Onions+ An...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ac68259a3f53d6fbd5233a69e6b32183"
+       },
+       {
+        "id": "178504686",
+        "name": "Veg Dum Biryani - Bachelor",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Serving Size - 325 to 350gm)Flavorful Veg Dum Biryani cooked with aromatic spices, served with refr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/480c867b-9cc7-4c9d-84e5-d4d12f6a0315_b76551b3-68c8-4b57-886d-38eca7bac0a5.png"
+       },
+       {
+        "id": "129384650",
+        "name": "Tandoori Chicken Wings (12 Pcs)",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Nothing better than a crispy yet juicy hot barbecue chicken wings , tossed in BBQ sauce, will surely...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bb0ab3038ce9299149ee0c4d0a220883"
+       },
+       {
+        "id": "129238734",
+        "name": "Half Veg Dum Biryani",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "For all the Barbecue lovers, an assortment of fresh vegetables barbecued with a smoky finesse and co...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/e456f0c0-69e8-463e-b874-34122d644b15_d15033d4-539f-4ac4-8435-fc00db12c89c.png_compressed"
+       },
+       {
+        "id": "129347343",
+        "name": "Half Paneer Dum Biryani",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fire grilled Paneer Tikka layered with aromatic long grain Basmati rice and cooked in the Hyderabadi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/8e9ac90b-1cc2-44e5-a9e7-f19f094ed0d4_ba5a1719-9e78-46d6-bdd0-ac45815cc121.png_compressed"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Dum Biryani (Serves 1-2)",
+      "categoryId": "67449521",
+      "items": [
+       {
+        "id": "183852371",
+        "name": "Chicken Dum Biryani (Serves 1-2)",
+        "price": 489,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | Tender Juicy Chicken Biryani+ Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ac68259a3f53d6fbd5233a69e6b32183"
+       },
+       {
+        "id": "183852373",
+        "name": "Chicken Tikka Biryani (Boneless) (Serves 1-2)",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | Boneless Chicken Biryani + Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried On...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vrcavwn79xbbsbzy1vja"
+       },
+       {
+        "id": "183852375",
+        "name": "Paneer Tikka Dum Biryani (Serves 1-2)",
+        "price": 479,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | Paneer Tikka Biryani+Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried Onions +...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/pkhkicc5kjcxy1nmu8fj"
+       },
+       {
+        "id": "183852385",
+        "name": "Veg Dum Biryani (Serves 1-2)",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Served with 4 Angoori Gulab Jamun + Veg Raita + authentic Ghee + a rich garnish of Gourme...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecce9599bc79dc118732c7d69238479c"
+       },
+       {
+        "id": "183852382",
+        "name": "Egg Masala Dum Biryani (Serves 1-2)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Egg Biryani+ Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried Onions+ 4 Angoor...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8d4793f995de9751ee8d26a455111160"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani Bowls & Kebab Combos",
+      "categoryId": "69547958",
+      "items": [
+       {
+        "id": "168569285",
+        "name": "Chicken Tikka Biryani (Boneless) Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A flavorful combination of aromatic Biryani rice, Chicken tikka (4 Pcs). Served with rait...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/19/27a95d99-dd2f-45df-b0c0-ad16eb2e9e1e_3be2df4d-c17c-4c06-80a9-9ecb24baf3be.png_compressed"
+       },
+       {
+        "id": "168569287",
+        "name": "Prawn Tikka Biryani Bowl",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Prawn Tikka (6 Pcs). Served with rai...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/1/d8b0e9d2-c87a-4167-84d2-833d5a4fddff_039888da-cf46-44a3-8040-d758be3f92db.jpg"
+       },
+       {
+        "id": "202493648",
+        "name": "Chicken Dum Biryani Combo(Serves 1)",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Chicken Dum Biryani (3 Pcs) + Chicken Tikka (3 Pcs) + Gulab Jamun (2 Nos) + Raita - A per..."
+       },
+       {
+        "id": "168569289",
+        "name": "Paneer Tikka Biryani Bowl",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Paneer Tikka (4 Pcs). Served with ra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/1/91667798-8d72-4d30-a64d-732fbf511bb0_cc456bfc-cac7-4bff-b1fc-682a2d65c7c8.jpg"
+       },
+       {
+        "id": "202493649",
+        "name": "Veg Dum Biryani Combo (Serves 1)",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Veg Dum Biryani + Paneer Tikka (3 Pcs) + Gulab Jamun (2 Nos) + Raita - A perfect combo."
+       },
+       {
+        "id": "168569288",
+        "name": "Egg Biryani Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Egg (2 Nos). Served with raita, this...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/1/4f1ab899-c27e-4be7-a2e2-600a9da94bb8_b926c8f0-a80f-4b7c-b311-439723729e10.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Half Biryani",
+      "categoryId": "43155597",
+      "items": [
+       {
+        "id": "129238736",
+        "name": "Half Chicken Dum Biryani",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Satiate yourself with tender, juicy chicken pieces marinated in exquisite in-house spices...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c4d939fd-17d0-45ae-9339-ad2ce0a96fe2_53a6bc4c-0d55-4e32-bb7b-8d62c4fc6a33.png_compressed"
+       },
+       {
+        "id": "129238734",
+        "name": "Half Veg Dum Biryani",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | For all the Barbecue lovers, an assortment of fresh vegetables barbecued with a smoky fin...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/e456f0c0-69e8-463e-b874-34122d644b15_d15033d4-539f-4ac4-8435-fc00db12c89c.png_compressed"
+       },
+       {
+        "id": "129238737",
+        "name": "Half Chicken Tikka Biryani (Boneless)",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Boneless, succulent chicken chunks marinated in exquisite in-house spices and layered wit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c2b51c1e-2578-46a3-976c-8b92f18af279_cd9bd969-c85d-442a-9e8d-6a805ed49a04.png_compressed"
+       },
+       {
+        "id": "129347343",
+        "name": "Half Paneer Dum Biryani",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Fire grilled Paneer Tikka layered with aromatic long grain Basmati rice and cooked in the...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/8e9ac90b-1cc2-44e5-a9e7-f19f094ed0d4_ba5a1719-9e78-46d6-bdd0-ac45815cc121.png_compressed"
+       },
+       {
+        "id": "129238735",
+        "name": "Half Egg Dum Biryani",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Freshly boiled eggs spiced in a special in-house masala and Hyderabadi Dum Biryani Style ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/152cfd8d-2fa8-455d-a581-ce6ca392b5bc_5f7a2a02-0823-49b9-97fb-0fc1a2f2c93b.png_compressed"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Bachelor Biryani",
+      "categoryId": "65034932",
+      "items": [
+       {
+        "id": "178504684",
+        "name": "Chicken Dum Biryani - Bachelor",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | (Serving Size - 325 to 350gm)Flavorful Chicken Dum Biryani cooked with aromatic spices, s...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/df808c26-afab-4d22-8a55-ac265460e318_757a05a0-c746-41fe-87e3-4a18002ed0fa.png"
+       },
+       {
+        "id": "178504686",
+        "name": "Veg Dum Biryani - Bachelor",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | (Serving Size - 325 to 350gm)Flavorful Veg Dum Biryani cooked with aromatic spices, serve...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/480c867b-9cc7-4c9d-84e5-d4d12f6a0315_b76551b3-68c8-4b57-886d-38eca7bac0a5.png"
+       },
+       {
+        "id": "178504685",
+        "name": "Egg Dum Biryani - Bachelor",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | (Serving Size - 325 to 350gm)Flavorful Egg Dum Biryani cooked with aromatic spices, serve...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/b166e8a2-5b95-4dd3-9326-7fd149fedb2d_e6892e59-fdfc-4d20-865a-0b5bcf4e40d9.png"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dum Biryani Family Pack (Serves 2-4)",
+      "categoryId": "67449522",
+      "items": [
+       {
+        "id": "183852386",
+        "name": "Chicken Dum Biryani",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | A delectable Dum Biryani featuring juicy chicken pieces embedded in layers of aromatic, l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/94babdfc-bb21-4dcf-9a80-1cf3d4b7e44d_1f78a1df-bed4-4667-b178-fe151190861e.jpg"
+       },
+       {
+        "id": "183852389",
+        "name": "Chicken Tikka Biryani (Boneless)",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | A delectable Dum Biryani featuring succulent boneless chicken pieces embedded in layers o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/72c20da1-3911-4cfa-b276-1051db07054b_c429561f-99f5-459e-9345-9cb56d7914b0.jpg"
+       },
+       {
+        "id": "183852394",
+        "name": "Chicken Seekh Dum Biryani",
+        "price": 759,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | A delectable Dum Biryani featuring juicy Chicken Seekh embedded in layers of aromatic, lo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/5e0dadf4-36ca-4bb6-aef1-4f3393618fbe_4a829212-7392-4fac-8330-e5cc98092daf.jpg"
+       },
+       {
+        "id": "183852393",
+        "name": "Paneer Tikka Dum Biryani",
+        "price": 739,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | A delectable Dum Biryani featuring flavourful Paneer Tikka embedded in layers of aromatic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/14b838ac-d2fd-471e-b578-29dbcd220129_fc31a3ee-7d87-4c6f-b87d-3c0db264d5a7.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Kebabs And Tikkas",
+      "categoryId": "73752877",
+      "subcategories": [
+       {
+        "title": "Lite Bites",
+        "categoryId": "73752879",
+        "items": [
+         {
+          "id": "187360424",
+          "name": "Grilled Chicken Bites (9 Pcs)",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft and juicy grilled chicken pieces seasoned with mild spices. Tasty, healthy, and perf...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2ec43a5c-4948-41bd-96ab-dda126264f36_c0ba9607-fa0f-47dc-b320-6451f1efaf76.jpg"
+         },
+         {
+          "id": "187360430",
+          "name": "Tandoori Trio Combo - (Non Veg)",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A tasty combo of chicken tikka bites (6 Pcs), smoky wings (3 Pcs) and a juicy tangdi (1 P...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/5392a24d-475a-4de8-8400-e5bd208aee6e_5098b8c3-5b61-4ef4-b159-bc57537db760.png_compressed"
+         },
+         {
+          "id": "187360425",
+          "name": "Smoky Chicken Wings (6 Pcs)",
+          "price": 189,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Smoky, tender chicken wings coated in mild spices. Juicy, flavourful, and perfect for a q...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/e1eac873-9f3a-4ce5-a576-068b25bef6bb_26ef2c57-df5f-456b-abb8-a227a9c1877c.jpg"
+         },
+         {
+          "id": "187360428",
+          "name": "Grilled Paneer Bites  (9 Pcs)",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft, marinated paneer cubes grilled to a light smoky flavour. Tasty, healthy and perfect...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/9838cda0-0156-4c3d-bd43-c7d3633e581e_6fa307d9-c759-476a-97a8-753b086360f4.jpg"
+         },
+         {
+          "id": "187360431",
+          "name": "Tandoori Trio Combo - (Veg)",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavourful combo of paneer tikka bites (6 Pcs), BBQ pineapple (6 Pcs) and tandoori mush...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2845404a-5e9a-460e-a2f3-cbb104ce3bcf_140a6922-6447-4ba8-a074-60e310493e28.jpg"
+         },
+         {
+          "id": "187360427",
+          "name": "Tandoori Tangadi Solo (1 Pc)",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Juicy tandoori chicken leg marinated in mild spices and grilled to perfection. Flavourful...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/bad96266-8663-42c6-8842-2b01b1cc8677_7ca6d3fe-268d-48fb-a4b6-9baea13976c2.png_compressed"
+         },
+         {
+          "id": "188609865",
+          "name": "BBQ Pineapple Bites (6 Pcs )",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Sweet pineapple cubes grilled with a light BBQ glaze. Smoky, juicy and perfect for a refr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/40315a21-9fe3-4990-ae92-94698477680f_90d077e0-eab5-4ade-a101-85c4717dd967.jpg_compressed"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Kebabs & Tikkas",
+        "categoryId": "73752878",
+        "items": [
+         {
+          "id": "129384650",
+          "name": "Tandoori Chicken Wings (12 Pcs)",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Nothing better than a crispy yet juicy hot barbecue chicken wings , tossed in BBQ sauce, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bb0ab3038ce9299149ee0c4d0a220883"
+         },
+         {
+          "id": "193042742",
+          "name": "Hariyali Chicken Tikka (8 Pcs)",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Tender chicken in a mint-coriander marinade, grilled to perfection.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/31/27abe983-949f-4be9-8135-2a06cd268eef_5d72626c-2852-437e-be66-aedbb5e96f76.jpg"
+         },
+         {
+          "id": "129384651",
+          "name": "Tandoori Tangdi (3Pcs)",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Chicken Drumstick marinated in Indian spices and hung curd cooked in clay oven -Tandoor a...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/43c91a42d76e180ce9b3a6f9c3c19b91"
+         },
+         {
+          "id": "115997145",
+          "name": "Tandoori Paneer Tikka (8 Pcs)",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Cottage Cheese marinated in Indian spices and Hung Curd and Tandoor cooked in a clay oven...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/anbpeocqnjffhsjelziv"
+         },
+         {
+          "id": "115997144",
+          "name": "Chicken Seekh Kebab",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Succulent Kebabs (6 Nos.) made from tender meat, masalas and seasoning, grilled on skewer...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ac028j8dkvnagduqk0a8"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Desserts & Beverages",
+      "categoryId": "40117476",
+      "subcategories": [
+       {
+        "title": "Desserts",
+        "categoryId": "73891174",
+        "items": [
+         {
+          "id": "115997141",
+          "name": "Angoori Jamun (12 Nos)",
+          "price": 189,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A bliss to gobble up these spongy, juicy Gulab Jamun (12 Nos). A perfect Mithai to conclu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/4/30/c1c9d2b8-1f90-47a3-80f9-a69ee0ca8492_010f31d2-bab6-4692-b4eb-193523d37f35.jpg"
+         },
+         {
+          "id": "115997142",
+          "name": "Moong Dal Halwa",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.5",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Delicious golden brown Halwa made from Moong lentils and clarified butter and garnished w...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/hyl6qewuj6u32pg3fmdz"
+         },
+         {
+          "id": "115997143",
+          "name": "Kesari Phirni",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A classic, creamy sweet Indian pudding made with Powdered Rice, Milk and a rich addition ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/qxzjgnp76ymevmphpx5m"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "73891175",
+        "items": [
+         {
+          "id": "205312034",
+          "name": "Sweet Lassi",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Creamy and refreshing traditional sweet lassi topped with crunchy dry fruits for a rich d...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/6aa7c9a9-8a26-40d9-9cba-1056915d50d4_6ce81b65-de36-46f8-9f91-76a8e165e321.png_compressed"
+         },
+         {
+          "id": "148962523",
+          "name": "Coolberg Non Alcoholic Beer",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 5 | Coolberg Non-Alcoholic Beer-Malt (330 Ml)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mqiknqggbntzl0fretm1"
+         },
+         {
+          "id": "205312033",
+          "name": "Masala Chaas",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Refreshing chilled chaas topped with roasted jeera powder and freshly chopped coriander f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ddb87590-ef9b-4b7c-9715-7db22598e896_0021f2ef-fbdc-424a-b2d3-0fb8ebba5812.png_compressed"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     }
+    ],
+    "totalCategories": 12,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "691806",
+     "name": "Dum Safar Biryani",
+     "city": "Dehradun",
+     "areaName": "Solus Towers",
+     "cuisines": [
+      "Biryani",
+      "Hyderabadi"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.8K+ ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "deliveryTime": 41,
+     "slaString": "35-40 MINS",
+     "address": "2nd Floor, Solus Towers, Kamla Palace tri junction, GMS Road, Dehradun, Uttarakhand, Dehradun Nagar Nigam, Dehradun, Uttarak",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/1154cffac2453eb0bf7fdda7e5ea1659"
+    },
+    "categories": [
+     {
+      "title": "Curries, Rice And Breads",
+      "categoryId": "43212553",
+      "subcategories": [
+       {
+        "title": "Curries",
+        "categoryId": "73891176",
+        "items": [
+         {
+          "id": "129384642",
+          "name": "Butter Chicken",
+          "price": 449,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | One of the most popular Punjabi style chicken dishes in the world, cooked in tomato puree...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ichhu25fx4xuewgyz3yg"
+         },
+         {
+          "id": "129384646",
+          "name": "Paneer Makhani",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Rich creamy dish of cottage cheese chunks cooked  in a tomato  and cashew paste. mild swe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b6itdmkcsd7twh2dcyoh"
+         },
+         {
+          "id": "129384647",
+          "name": "Dal Makhani",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | India's most loved and sought after Dal. lentils slowly simmered in a very aromatic butte...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/db9pbvznhewszyap6axq"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Rice",
+        "categoryId": "73891178",
+        "items": [
+         {
+          "id": "129384649",
+          "name": "Steamed Basmati Rice",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Steamed Basmati rice, perfect & fluffy. A must try with our mains.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kpu46sg8n5cvzyp3hehz"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Breads",
+        "categoryId": "73891177",
+        "items": [
+         {
+          "id": "129471671",
+          "name": "Whole Wheat Paratha ( 1 No)",
+          "price": 55,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Enjoy this warm, crispy layered flatbread delight with any of curries or Kebabs. Kcal - 3...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/eqjzqem69jeifzbbmvnh"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Late Night Hunger",
+      "categoryId": "77472519",
+      "subcategories": [
+       {
+        "title": "Bachelor Biryani",
+        "categoryId": "77472520",
+        "items": [
+         {
+          "id": "205312035",
+          "name": "Chicken Dum Biryani (Bachelor)",
+          "price": 189,
+          "isVeg": false,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Flavorful Chicken Dum Biryani cooked with aromatic spices, served with raita.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/df808c26-afab-4d22-8a55-ac265460e318_757a05a0-c746-41fe-87e3-4a18002ed0fa.png"
+         },
+         {
+          "id": "205312039",
+          "name": "Veg Dum Biryani (Bachelor)",
+          "price": 169,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Flavorful Veg Dum Biryani cooked with aromatic spices, served with refreshing raita.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/480c867b-9cc7-4c9d-84e5-d4d12f6a0315_b76551b3-68c8-4b57-886d-38eca7bac0a5.png"
+         },
+         {
+          "id": "205312037",
+          "name": "Egg Dum Biryani (Bachelor)",
+          "price": 179,
+          "isVeg": false,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Flavorful Egg Dum Biryani cooked with aromatic spices, served with refreshing raita.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/b166e8a2-5b95-4dd3-9326-7fd149fedb2d_e6892e59-fdfc-4d20-865a-0b5bcf4e40d9.png"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Half Biryani",
+        "categoryId": "77472521",
+        "items": [
+         {
+          "id": "205312042",
+          "name": "Half Chicken Dum Biryani.",
+          "price": 309,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Satiate yourself with tender, juicy chicken pieces marinated in exquisite in-house spices...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c4d939fd-17d0-45ae-9339-ad2ce0a96fe2_53a6bc4c-0d55-4e32-bb7b-8d62c4fc6a33.png_compressed"
+         },
+         {
+          "id": "205312040",
+          "name": "Half Veg Dum Biryani.",
+          "price": 249,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | For all the Barbecue lovers, an assortment of fresh vegetables barbecued with a smoky fin...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/e456f0c0-69e8-463e-b874-34122d644b15_d15033d4-539f-4ac4-8435-fc00db12c89c.png_compressed"
+         },
+         {
+          "id": "205312044",
+          "name": "Half Chicken Tikka Biryani (Boneless).",
+          "price": 309,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Boneless, succulent chicken chunks marinated in exquisite in-house spices and layered wit...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/c2b51c1e-2578-46a3-976c-8b92f18af279_cd9bd969-c85d-442a-9e8d-6a805ed49a04.png_compressed"
+         },
+         {
+          "id": "205312043",
+          "name": "Half Paneer Dum Biryani.",
+          "price": 309,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Fire grilled Paneer Tikka layered with aromatic long grain Basmati rice and cooked in the...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/8e9ac90b-1cc2-44e5-a9e7-f19f094ed0d4_ba5a1719-9e78-46d6-bdd0-ac45815cc121.png_compressed"
+         },
+         {
+          "id": "205312041",
+          "name": "Half Egg Dum Biryani.",
+          "price": 269,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Freshly boiled eggs spiced in a special in-house masala and Hyderabadi Dum Biryani Style ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/11/152cfd8d-2fa8-455d-a581-ce6ca392b5bc_5f7a2a02-0823-49b9-97fb-0fc1a2f2c93b.png_compressed"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Dum Biryani (Serves 1-2)",
+        "categoryId": "77472522",
+        "items": [
+         {
+          "id": "205312046",
+          "name": "Chicken Tikka Biryani (Boneless) (Serves 1-2) (Regular)",
+          "price": 499,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Boneless Chicken Biryani + Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried On...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/vrcavwn79xbbsbzy1vja"
+         },
+         {
+          "id": "205312045",
+          "name": "Chicken Dum Biryani (Serves 1-2) (Regular)",
+          "price": 489,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Tender Juicy Chicken Biryani+ Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ac68259a3f53d6fbd5233a69e6b32183"
+         },
+         {
+          "id": "205312047",
+          "name": "Egg Masala Dum Biryani (Serves 1-2) (Regular)",
+          "price": 419,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Egg Biryani+ Veg Raita + Ghee + a rich garnish of Gourmet Nuts and Fried Onions+ 4 Angoor...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8d4793f995de9751ee8d26a455111160"
+         },
+         {
+          "id": "205312048",
+          "name": "Veg Dum Biryani (Serves 1-2) (Regular)",
+          "price": 439,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Served with 4 Angoori Gulab Jamun + Veg Raita + authentic Ghee + a rich garnish of Gourme...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecce9599bc79dc118732c7d69238479c"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "77472523",
+        "items": [
+         {
+          "id": "207067037",
+          "name": "Sweet Lassi.",
+          "price": 99,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Creamy and refreshing traditional sweet lassi topped with crunchy dry fruits for a rich d...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/6aa7c9a9-8a26-40d9-9cba-1056915d50d4_6ce81b65-de36-46f8-9f91-76a8e165e321.png_compressed"
+         },
+         {
+          "id": "205312051",
+          "name": "Coolberg Non Alcoholic Beer (Cranberry)",
+          "price": 99,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 5 | Coolberg Non-Alcoholic Beer-Malt (330 Ml)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mqiknqggbntzl0fretm1"
+         },
+         {
+          "id": "207067040",
+          "name": "Masala Chaas.",
+          "price": 89,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Refreshing chilled chaas topped with roasted jeera powder and freshly chopped coriander f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ddb87590-ef9b-4b7c-9715-7db22598e896_0021f2ef-fbdc-424a-b2d3-0fb8ebba5812.png_compressed"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Desserts",
+        "categoryId": "77472524",
+        "items": [
+         {
+          "id": "205312053",
+          "name": "Angoori Jamun (12 Nos).",
+          "price": 189,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A bliss to gobble up these spongy, juicy Gulab Jamun (12 Nos). A perfect Mithai to conclu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fb3ytsavphi1spvzxj9r"
+         },
+         {
+          "id": "205312052",
+          "name": "Moong Dal Halwa.",
+          "price": 179,
+          "isVeg": true,
+          "rating": "3.5",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Delicious golden brown Halwa made from Moong lentils and clarified butter and garnished w...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/48df2c54-3347-4b8b-8789-b55712578970_4ea3bbd8-6c37-4e33-b5bd-43d8b019ea39.jpg"
+         },
+         {
+          "id": "205312054",
+          "name": "Kesari Phirni.",
+          "price": 169,
+          "isVeg": true,
+          "rating": "2.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A classic, creamy sweet Indian pudding made with Powdered Rice, Milk and a rich addition ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/jrcybjwsd49gf3wtffmz"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 5
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "193042742",
+        "name": "Hariyali Chicken Tikka (8 Pcs)",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken in a mint-coriander marinade, grilled to perfection.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/31/27abe983-949f-4be9-8135-2a06cd268eef_5d72626c-2852-437e-be66-aedbb5e96f76.jpg"
+       },
+       {
+        "id": "115997144",
+        "name": "Chicken Seekh Kebab",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent Kebabs (6 Nos.) made from tender meat, masalas and seasoning, grilled on skewers till perf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ac028j8dkvnagduqk0a8"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "183852389",
+        "name": "Chicken Tikka Biryani (Boneless)",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A delectable Dum Biryani featuring succulent boneless chicken pieces embedded in layers of aromatic,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/72c20da1-3911-4cfa-b276-1051db07054b_c429561f-99f5-459e-9345-9cb56d7914b0.jpg"
+       },
+       {
+        "id": "183852386",
+        "name": "Chicken Dum Biryani",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A delectable Dum Biryani featuring juicy chicken pieces embedded in layers of aromatic, long-grain B...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/94babdfc-bb21-4dcf-9a80-1cf3d4b7e44d_1f78a1df-bed4-4667-b178-fe151190861e.jpg"
+       },
+       {
+        "id": "183852393",
+        "name": "Paneer Tikka Dum Biryani",
+        "price": 739,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A delectable Dum Biryani featuring flavourful Paneer Tikka embedded in layers of aromatic, long-grai...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/14b838ac-d2fd-471e-b578-29dbcd220129_fc31a3ee-7d87-4c6f-b87d-3c0db264d5a7.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 12,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

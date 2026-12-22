@@ -1,0 +1,212 @@
+{
+ "kind": "search",
+ "key": "noodles",
+ "recorded_at": "2026-12-20 15:54",
+ "data": {
+  "restaurants": [
+   {
+    "id": "223238",
+    "name": "Down Town (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Continental",
+     "North Indian"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "365",
+    "costForTwo": "₹200 for two",
+    "areaName": "Jwalapur",
+    "distanceKm": 4.8,
+    "deliveryTimeMinutes": 31,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/16/5eb4baa7-b116-474f-b9af-2b153faaa44b_d19b638d-83af-4f9d-8fe9-cf03d9a64327.jpg_compressed",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "109521",
+    "name": "The Pizzeria Castle",
+    "cuisines": [
+     "Pizzas",
+     "Pastas",
+     "Chinese"
+    ],
+    "avgRating": 4,
+    "totalRatings": "13K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Ranipur",
+    "distanceKm": 3.7,
+    "deliveryTimeMinutes": 29,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/701641d726991f4d236fe1fa9de00018",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "549748",
+    "name": "Sky High Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Tandoor",
+     "Snacks",
+     "Desserts"
+    ],
+    "avgRating": 4,
+    "totalRatings": "647",
+    "costForTwo": "₹300 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 42,
+    "deliveryTimeRange": "35-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/4f286fa3-f20f-4088-92c1-61e957948a44_51efc868-b67c-439d-9152-7890004d8d2d.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "110573",
+    "name": "Om Fast Food",
+    "cuisines": [
+     "Snacks",
+     "Chinese",
+     "North Indian"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "2.7K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Ranipur Mode",
+    "distanceKm": 3.9,
+    "deliveryTimeMinutes": 34,
+    "deliveryTimeRange": "30-35 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/cdd88450-fd37-4121-9562-9e9bcd58368b_64ca35ee-bb44-4d65-83ed-449e9f793656.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "341055",
+    "name": "Shree Ji Malai Chaap Wale (Ad)",
+    "cuisines": [
+     "Tandoor",
+     "Snacks",
+     "Indian",
+     "Chinese",
+     "Fast Food"
+    ],
+    "avgRating": 3.6,
+    "totalRatings": "904",
+    "costForTwo": "₹300 for two",
+    "areaName": "Jwalapur",
+    "distanceKm": 4.5,
+    "deliveryTimeMinutes": 34,
+    "deliveryTimeRange": "30-35 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/48846edfa7115d2e21c48ee36ce62f2c",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "519807",
+    "name": "Hungry Oven",
+    "cuisines": [
+     "Pizzas",
+     "Italian",
+     "Burger",
+     "Chinese",
+     "North Indian",
+     "Fast Food"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "2.9K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Panchwati Colony",
+    "distanceKm": 2.7,
+    "deliveryTimeMinutes": 28,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/17/9eb7fee4-9a80-4c87-b479-72418ce3e6de_efebe08f-4345-4288-ae92-2955fff22aef.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1316261",
+    "name": "Downtown 2.0 (Ad)",
+    "cuisines": [
+     "North Indian",
+     "Indian",
+     "Chinese",
+     "Continental"
+    ],
+    "avgRating": 3.6,
+    "totalRatings": "39",
+    "costForTwo": "₹300 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9.3,
+    "deliveryTimeMinutes": 41,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/23/821e12a0-8f2f-426f-bf83-ecdd71c954a2_ed9b3b77-989d-4578-be71-4b458a432d7d.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "918004",
+    "name": "Elite's Diner Multi Cuisine Restaurant",
+    "cuisines": [
+     "Indian",
+     "Continental",
+     "Snacks",
+     "Beverages"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.3K+",
+    "costForTwo": "₹400 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9.5,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-50 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/8/706bf6dc-12d0-4aa0-b835-452414fd2f7f_3ae88cf9-0a4e-49fd-a0c0-d9c4d51a0a0f.png",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1400072",
+    "name": "Delhi Chole Bhature Food (Ad)",
+    "cuisines": [
+     "Fast Food",
+     "Burgers",
+     "Cafe",
+     "North Indian",
+     "Chinese",
+     "Indian",
+     "Asian"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "5",
+    "costForTwo": "₹300 for two",
+    "areaName": "Jwalapur",
+    "distanceKm": 6.3,
+    "deliveryTimeMinutes": 41,
+    "deliveryTimeRange": "35-40 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/3952cafa-673d-40de-826c-7cfc467c15b5_bbcb7719-2b92-45b1-be0a-21a609acc432.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "965558",
+    "name": "Pandit Ji Bhoj",
+    "cuisines": [
+     "Indian"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "521",
+    "costForTwo": "₹300 for two",
+    "areaName": "Jwalapur",
+    "distanceKm": 0.2,
+    "deliveryTimeMinutes": 16,
+    "deliveryTimeRange": "10-15 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/11/7bd0ab7f-d921-48a2-890b-4829b9057cc2_c15c326c-57d7-4d17-a770-9e5f78bdd356.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 154,
+  "totalDishes": 0,
+  "query": "noodles",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

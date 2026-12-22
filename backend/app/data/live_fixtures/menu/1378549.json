@@ -1,0 +1,1671 @@
+{
+ "kind": "menu",
+ "key": "1378549",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1378549",
+     "name": "Bikkgane Biryani",
+     "city": "Dehradun",
+     "areaName": "Dharampur",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "325 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 46,
+     "slaString": "40-45 MINS",
+     "address": "Second Floor, GG Tower, 295/275, Dharampur 1, Dharampur, Dehradun, 248001, Ajabpur Kalan, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/5/27/7a286338-c2eb-4d8b-90f8-bba664a3c51f_1378549.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "202168522",
+        "name": "Special Chicken Hyderabadi Boneless Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] A unique take on the classic Chicken Biryani. Energy (kcal) 1196, Carbohydrates ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d77d1649d122f49b06c9c96678d00ba0"
+       },
+       {
+        "id": "202168518",
+        "name": "Chicken Dum Hyderabadi Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] signature Chicken Biryani with tastefully marinated and succulent pieces of chic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecf6dbe7d880fbbc19a2d3ef3b79e021"
+       },
+       {
+        "id": "202168537",
+        "name": "Chilli Chicken",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A south-east Asian staple of crispy batter friend chicken chunks tossed in a spicy mix of garlic, ch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/9/a76dffb3-bb42-4fd4-a854-da51b0a0ae56_88721ac0-7710-464a-a749-2d5592d888b5.jpg"
+       },
+       {
+        "id": "202168523",
+        "name": "Chicken 65 Hyderabadi Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita]Classic fusion of our lipsmacking chicken 65 and famous Hyderabadi Biryani. Energ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/13036b97aff0ae30115ea2ed3094d7fb"
+       },
+       {
+        "id": "201552323",
+        "name": "Kolkata Chicken Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita and Egg] Kolkata style chicken Biryani with a long grain rice Energy (kcal) 1046,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8cbe4e80c31d2eada31f7b9c3a2cf09e"
+       },
+       {
+        "id": "202168538",
+        "name": "Chicken Dry Roast",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Diced cubes of chicken cooked with a traditional, spicy and fresh mix of spices and herbs - fried in...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/3b0ec306-5663-4c09-99bc-ad9d20c5cc6e_dd689223-e7f6-43c6-bab7-613bb832a03d.jpg"
+       },
+       {
+        "id": "202168479",
+        "name": "Pepper Chicken Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and half Egg] Classic fusion of our lipsmacking fresh grounded Peppe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/1608f840-7cfd-427a-bab0-158b01d8a723_bf7eb6bb-02a6-46b3-bbd5-ec37fa4749c3.jpg"
+       },
+       {
+        "id": "202168513",
+        "name": "Special Paneer Hyderabadi Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Fragrant long grain Basmati rice steamed with delicately spiced cottage cheese a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c910dcc1ab700ae8c52e327ff66fda9c"
+       },
+       {
+        "id": "202168526",
+        "name": "Pepper Chicken Hyderabadi Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Classic fusion of our lipsmacking Pepper Chicken and famous Hyderabadi Biryani R...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/26ce265596ef885c250456a4137d5a25"
+       },
+       {
+        "id": "202168517",
+        "name": "Egg Hyderabadi Biryani",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Delicately spiced and boiled eggs immersed in wholesome aromatic long grained ri...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a12d3933225459039e3ed8b780370752"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Hyderabadi Biryani",
+      "categoryId": "77140975",
+      "subcategories": [
+       {
+        "title": "Chicken Biryani",
+        "categoryId": "77140980",
+        "items": [
+         {
+          "id": "202168522",
+          "name": "Special Chicken Hyderabadi Boneless Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] A unique take on the classic Chicken Biryani. Energy (kcal) 1196, Carbohydrates ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d77d1649d122f49b06c9c96678d00ba0"
+         },
+         {
+          "id": "202168518",
+          "name": "Chicken Dum Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] signature Chicken Biryani with tastefully marinated and succulent pieces of chic...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecf6dbe7d880fbbc19a2d3ef3b79e021"
+         },
+         {
+          "id": "202168523",
+          "name": "Chicken 65 Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita]Classic fusion of our lipsmacking chicken 65 and famous Hyderabadi Biryani. Energ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/13036b97aff0ae30115ea2ed3094d7fb"
+         },
+         {
+          "id": "202168526",
+          "name": "Pepper Chicken Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.9",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Classic fusion of our lipsmacking Pepper Chicken and famous Hyderabadi Biryani R...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/26ce265596ef885c250456a4137d5a25"
+         },
+         {
+          "id": "202168517",
+          "name": "Egg Hyderabadi Biryani",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Delicately spiced and boiled eggs immersed in wholesome aromatic long grained ri...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a12d3933225459039e3ed8b780370752"
+         },
+         {
+          "id": "202168524",
+          "name": "Butter Chicken Boneless Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Medium Spicy One for the Punjabis in our heart. A perfect blend of our Butter Chicken and Hyderabadi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/d07a8325-5e55-4bb3-82b8-dd9e8e843634_b7b3acb4-5ca9-4d5a-ae2c-4bec4da69e84.jpg"
+         },
+         {
+          "id": "202168520",
+          "name": "Chicken Dum Hyderabadi Boneless Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita]A unique take on the classic Chicken Boneless Biryani.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e7ee613e95b22cfd207b3adcde1ffadc"
+         },
+         {
+          "id": "202168521",
+          "name": "Bangalore Chicken Kebab Biryani (bone)",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Bangalore style chicken kebab biryani",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a1f6fecced353908f67e8c82adf1bd1e"
+         },
+         {
+          "id": "205578630",
+          "name": "Double Masala Chicken Dum Hyderabadi Biryani",
+          "price": 419,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Extra masala and Raita] signature Chicken Biryani with tastefully marinated and succule...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/25/f2328fe8-aa65-4a3a-b1c1-d722d8e98ce8_703b9358-463e-47e1-8ca0-05c7bcfd3292.jpg_compressed"
+         }
+        ],
+        "totalItems": 9,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg Biryani",
+        "categoryId": "77140981",
+        "items": [
+         {
+          "id": "202168513",
+          "name": "Special Paneer Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Fragrant long grain Basmati rice steamed with delicately spiced cottage cheese a...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c910dcc1ab700ae8c52e327ff66fda9c"
+         },
+         {
+          "id": "202168510",
+          "name": "Veg Dum Hyderabadi Biryani",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] A handpicked selection of garden fresh vegetables, layered with aromatic saffron...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/29c4d2b5ae25edc43d940bed008d1e28"
+         },
+         {
+          "id": "202168515",
+          "name": "Pepper Mushroom Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Classic fusion of our lipsmacking Pepper Mushroom and famous Hyderabadi Biryani ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/8f967575-473c-4cbc-9e98-45143c30e055_95b86014-31a2-476f-bb33-f433a08f9ca3.jpg"
+         },
+         {
+          "id": "202168512",
+          "name": "Aloo 65 Hyderabadi Biryani",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Boiled potato marinated with magic of Indian spices and herbs, slowly cooked Bet...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/adce27c04e2601468828a6614ee89fbf"
+         },
+         {
+          "id": "202168516",
+          "name": "Paneer 65 Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita]Fresh cottage cheese marinated with all the spices and ground masala, layered, sl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4fee2a0e3053485dfe408c77a40dba87"
+         },
+         {
+          "id": "202168511",
+          "name": "Kathal Dum Hyderabadi Biryani",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Savor the exquisite Kathal Dum Biryani, featuring tender jackfruit marinated in ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/329f9594-51b0-431f-9426-ee4cc755074e_783e4c55-440c-478a-84ff-47584b973756.jpg"
+         },
+         {
+          "id": "202168514",
+          "name": "Pepper Paneer Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Classic fusion of our lipsmacking Pepper Panner and famous Hyderabadi Biryani Ri...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/26ce265596ef885c250456a4137d5a25"
+         },
+         {
+          "id": "205578629",
+          "name": "Special Mushroom Hyderabadi Biryani",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves With Raita] Flavorful Dum Biryani Prepared With Basmati Rice, Juicy Mushrooms, And Aromatic ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/db466b5d-61f1-465c-88a0-49088cbb6cfb_644fef46-9417-442e-a7a1-49e2b7eb36e4.jpg"
+         },
+         {
+          "id": "202168508",
+          "name": "Special Kathal Hyderabadi Biryani",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves With Raita] A Unique Dum Biryani Made With Tender Jackfruit Pieces, Fragrant Basmati Rice, A...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/ec348199-a13a-448f-b937-b305ade37b59_5273ae2d-38c7-48f8-a513-19855c3bcebc.jpg"
+         }
+        ],
+        "totalItems": 9,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Mutton Biryani",
+        "categoryId": "77620396",
+        "items": [
+         {
+          "id": "203828259",
+          "name": "Mutton Dum Hyderabadi Biryani",
+          "price": 419,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Tenderly cooked pieces of mutton mixed with fragrant rice and tangy herbs to giv...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/179c5460349115fc832e8b464a5fe3b6"
+         },
+         {
+          "id": "201552316",
+          "name": "Extra Masala Mutton Dum Hyderabadi Biryani",
+          "price": 589,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Extra masala and Raita] Tenderly cooked pieces of mutton mixed with fragrant rice and t...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/179c5460349115fc832e8b464a5fe3b6"
+         },
+         {
+          "id": "202168484",
+          "name": "Keema Hyderabadi Biryani",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "[Serves with Raita] Keema Hyderabadi Biryani is a fragrant, spiced rice dish layered with flavorful ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/52f7f181e5bd15b015248a33a8920b0c"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Value Biryani Bowl- 500ml",
+      "categoryId": "75578508",
+      "items": [
+       {
+        "id": "202168479",
+        "name": "Pepper Chicken Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and half Egg] Classic fusion of our lipsmacking fresh grounded Peppe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/1608f840-7cfd-427a-bab0-158b01d8a723_bf7eb6bb-02a6-46b3-bbd5-ec37fa4749c3.jpg"
+       },
+       {
+        "id": "202168476",
+        "name": "Chicken Dum Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and Half Egg] signature Chicken Biryani with tastefully marinated an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecf6dbe7d880fbbc19a2d3ef3b79e021"
+       },
+       {
+        "id": "202168477",
+        "name": "Chicken 65 Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and Half Egg]Chicken cubes marinated with all the south spices and g...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/b40d8f4a-934b-4ec3-8c9f-597bae1a66f8_1a932546-bb9a-4bfa-8de8-c98895f9475e.jpg"
+       },
+       {
+        "id": "202168478",
+        "name": "Special Chicken Boneless Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and Half Egg] Coated Chicken Cubes tossed in inhouse spices serves w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/24/2ee851a6-db99-4cc2-8145-d53c49c50002_cabb9b56-caec-4ed9-8467-58ad23fb503e.jpg"
+       },
+       {
+        "id": "202168483",
+        "name": "Kolkata Chicken Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and half Egg] Kolkata style chicken Biryani with a long grain rice E...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8cbe4e80c31d2eada31f7b9c3a2cf09e"
+       },
+       {
+        "id": "202168482",
+        "name": "Lucknowi Chicken Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and half Egg] Lucknowi style chicken Biryani with a long grain rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fb0216ca1bd34d15ba8419362da3e57e"
+       },
+       {
+        "id": "203828282",
+        "name": "Mutton Dum Biryani Bowl - 500ml",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Half Egg] Tenderly cooked pieces of mutton mixed with fragrant rice and tangy h...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/179c5460349115fc832e8b464a5fe3b6"
+       },
+       {
+        "id": "202168475",
+        "name": "Egg Biryani Bowl - 500ml",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita] Delicately spiced and boiled eggs immersed in wholesome aromatic lo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a12d3933225459039e3ed8b780370752"
+       },
+       {
+        "id": "202168469",
+        "name": "Veg Dum Biryani Bowl - 500ml",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita] A handpicked selection of garden fresh vegetables, layered with aro...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/29c4d2b5ae25edc43d940bed008d1e28"
+       },
+       {
+        "id": "202168480",
+        "name": "Andhra Chicken Biryani Bowl - 500ml",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1 value bowl with Raita and half Egg] A layered, aromatic, culinary masterpiece created with...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e839a25c9202a4ae3ff294c7f3eea0f8"
+       }
+      ],
+      "totalItems": 30,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Starters",
+      "categoryId": "77140979",
+      "subcategories": [
+       {
+        "title": "Non-veg Starters",
+        "categoryId": "77140988",
+        "items": [
+         {
+          "id": "202168537",
+          "name": "Chilli Chicken",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A south-east Asian staple of crispy batter friend chicken chunks tossed in a spicy mix of garlic, ch...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/9/a76dffb3-bb42-4fd4-a854-da51b0a0ae56_88721ac0-7710-464a-a749-2d5592d888b5.jpg"
+         },
+         {
+          "id": "205578633",
+          "name": "Chicken 65 (boneless)",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Boneless chicken tossed in a bold, spicy 65 masala with curry leaves and a hint of tang. A classic S...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/guuyrrllgd0aoksiuvtd"
+         },
+         {
+          "id": "202168538",
+          "name": "Chicken Dry Roast",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Diced cubes of chicken cooked with a traditional, spicy and fresh mix of spices and herbs - fried in...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/3b0ec306-5663-4c09-99bc-ad9d20c5cc6e_dd689223-e7f6-43c6-bab7-613bb832a03d.jpg"
+         },
+         {
+          "id": "202168539",
+          "name": "Andhra Chicken Fry",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A peppery fried preparation with diced cubes of chicken, flavoursome blended spices, and fresh whole...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/9/b69d403d-4400-440b-9400-7747c191f27a_7ed338d3-9e1c-43d1-9583-cc69d875c422.jpg_compressed"
+         },
+         {
+          "id": "202168540",
+          "name": "Chicken Lolipop (6 Pcs)",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Juicy batter friend chicken winglets cooked to perfection in a traditional mix of spices, all ready ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/9/85fdc4c9-5010-42e9-82b4-a1f9a2f31f15_a1e03890-63fb-4a0f-99f8-8ab2d10ec423.jpg"
+         },
+         {
+          "id": "202168535",
+          "name": "Chicken Seekh Kebab",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Skewered minced chicken roll cooked into perfection in a tandoor.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ajcour6pkf0hxakxunom"
+         },
+         {
+          "id": "202168542",
+          "name": "Andhra Mutton Fry",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A peppery fried preparation with tender diced cubes of mutton, flavoursome blended spices, and fresh...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/n8kifvrevu4uf2ne4kou"
+         },
+         {
+          "id": "202168536",
+          "name": "Chicken 65",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Delicious and succulent chunks of chicken marinated in yoghurt and stir fried in a traditional mix o...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/guuyrrllgd0aoksiuvtd"
+         },
+         {
+          "id": "205578638",
+          "name": "Crispy Mutton Keema Balls – 4 Pcs",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Soft and flavorful minced mutton balls, perfectly seasoned and cooked.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/0074e0eb-ddf2-4e20-b80e-5dafcfcc06aa_1e401b19-cbbf-44eb-9af2-5639e6f8b784.jpg"
+         },
+         {
+          "id": "205578634",
+          "name": "Pepper Chicken (boneless)",
+          "price": 269,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Boneless chicken tossed in a bold black pepper masala, delivering a strong, spicy kick with authenti...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/817a1576-11a0-46a4-911e-a3a3d8fff8da_1ea61181-8397-483b-a246-ce6cd993cb21.jpg"
+         }
+        ],
+        "totalItems": 15,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Veg Starters",
+        "categoryId": "77140989",
+        "items": [
+         {
+          "id": "202168531",
+          "name": "Chilli Paneer",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Chilli Paneer is a popular Indo-Chinese dish where cubes of fried crispy paneer are tossed in a spic...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a96f1daeac6bdd758ba3d09e43983ef4"
+         },
+         {
+          "id": "202168533",
+          "name": "Paneer 65",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Crispy fried cottage cheese chunks stir fried with freshly chopped chillies and curry leaves, season...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/d4f1faf5-1524-4aff-8ff3-c2a7745aa81a_2558cbf8-2947-43b4-b064-5f46e8c6111b.jpg"
+         },
+         {
+          "id": "202168532",
+          "name": "Pepper Mushroom",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A delectable combination of earthy mushrooms and vibrant peppers, sauteed to perfection with aromati...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/8fa810f4-d038-4100-a665-0d83468542b9_3b8fa9fc-54a5-412a-a927-6e57a174401d.jpg"
+         },
+         {
+          "id": "202168530",
+          "name": "Aloo 65",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Crispy fried chunks of potato, stir fried with freshly chopped chillies and curry leaves, seasoned w...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/1232d31e-7eb6-458b-8c5c-bee6b2f70fc3_b5184fb6-d53a-4133-b3e6-fa625be04076.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Crazy Biryani Box (1 Kg Serves 2)",
+      "categoryId": "76757080",
+      "items": [
+       {
+        "id": "201552314",
+        "name": "Mutton Dum Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 1299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] Tenderly cooked pieces of mutton mixed with fragrant rice and tangy herbs ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/ecbaeda2-8d2a-4903-ba93-d479948e1260_a3cbac5b-812b-4d95-8f83-2936d84f893c.jpg"
+       },
+       {
+        "id": "201552308",
+        "name": "Chicken Dum Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] signature Chicken Biryani with tastefully marinated and succulent pieces o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/1a04ee45-b96f-4bfe-8869-484c3a1dd56a_4ae59168-7d9f-4f97-868d-d9847cae8c58.jpg"
+       },
+       {
+        "id": "201552309",
+        "name": "Special Chicken Hyderabadi Boneless Biryani (1 Kg Serves 2-3)",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] A unique take on the classic Chicken Biryani.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/cb508fb2-fe9d-4b5d-9437-d145a900f730_0f7ce549-2a0c-4f38-bb15-864bc57261c0.jpg"
+       },
+       {
+        "id": "201552312",
+        "name": "Kolkata Chicken Biryani (1 Kg Serves 2-3)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] Kolkata style chicken Biryani with a long grain rice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/a767eaa5-0912-434c-8c58-d2c5fac64f6c_45a3424e-9dea-46d5-a711-8bba3ae5bae4.jpg"
+       },
+       {
+        "id": "201552307",
+        "name": "Chicken 65 Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] Classic fusion of our lipsmacking chicken 65 and famous Hyderabadi Biryani...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/8948ad15-58c5-4cc2-a48b-41ba4d47feb5_bae47371-820c-437d-ba62-71e3939613ae.jpg"
+       },
+       {
+        "id": "201552310",
+        "name": "Pepper Chicken Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] Classic fusion of our lipsmacking Pepper Chicken and famous Hyderabadi Bir...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/800b385b-7418-48ac-9885-fe056f181f40_21b432fd-6016-408e-9055-0bc503fa77d9.jpg"
+       },
+       {
+        "id": "201552306",
+        "name": "Paneer 65 Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita]Fresh cottage cheese marinated with all the spices and ground masala, layered, sl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/c7ae6e90-821c-4034-9042-87c3424f01e8_4ffa360c-8e2d-40cc-9aa2-f29483b798a2.jpg"
+       },
+       {
+        "id": "201552313",
+        "name": "Andhra Chicken Biryani (1 Kg Serves 2-3)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] A layered, aromatic, culinary masterpiece created with slow-cooked on the ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/f2ad5b9a-40f2-4ecb-bc15-13a1093a8d49_fd524f72-6f71-4672-86f4-5b6b864f1e7c.jpg"
+       },
+       {
+        "id": "201552311",
+        "name": "Lucknowi Chicken Biryani (1 Kg Serves 2-3)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Egg] Lucknowi style chicken Biryani with a long grain rice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/cea2f6f6-46d0-404c-8323-c806730ae148_97206cc0-1dfc-4583-b5b6-e01c74324187.jpg"
+       },
+       {
+        "id": "205578623",
+        "name": "Special Paneer Hyderabadi Biryani (1 Kg Serves 2-3)",
+        "price": 749,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita] Fragrant long grain Basmati rice steamed with delicately spiced cottage cheese a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/3c66f89d-3e80-4ca4-ad3b-0b9bf71d6f6d_c85d9645-587b-4871-adf3-46927506b658.jpeg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Saver Sides & Combos",
+      "categoryId": "75578506",
+      "items": [
+       {
+        "id": "204462865",
+        "name": "Mutton Dum Hyderabadi Biryani (1 Kg Serves 2 To 3)",
+        "price": 2299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/0b36d958-bc82-4148-ab8c-ddf1d4a3c59a_0fdf2182-3ace-47ff-8565-392e2ab08fb8.jpg"
+       },
+       {
+        "id": "204462863",
+        "name": "Special Chicken Hyderabadi Boneless Biryani (1 Kg Serves 2 To 3)",
+        "price": 1899,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/b1bc6efa-e562-48c6-b278-2a59d45ae369_863313a8-d8da-4f77-9ef8-6f0e179a2f55.jpg"
+       },
+       {
+        "id": "204462864",
+        "name": "Kolkata Chicken Biryani (1 Kg Serves 2 To 3)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/e8746a94-5bb9-4105-a849-b3d194fc1155_6c7dd540-0c6a-45d8-9f20-faec29f8e61b.jpg"
+       },
+       {
+        "id": "204462862",
+        "name": "Chicken Dum Hyderabadi Biryani (1 Kg Serves 2 To 3)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/4777bb5c-c913-4008-8231-2cb08fc86714_7e1172d8-803a-4b42-9b3d-12fa96cfb3c7.jpg"
+       },
+       {
+        "id": "204462861",
+        "name": "Veg Dum Hyderabadi Biryani (1 Kg Serves 2 To 3)",
+        "price": 1299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/26811a5c-7c83-4802-9b73-f83417cb0626_2df3fe5f-8f13-4a9e-94fa-b6b5f7f4fde8.jpg"
+       },
+       {
+        "id": "204462857",
+        "name": "Special Mutton Keema Biryani Bowl (500ml)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita & Half Egg] Keema Hyderabadi Biryani is a fragrant, spiced rice dish layered with...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/13/eca5d72c-d938-4e1b-8472-71927c6d8541_dc8c3f1a-63c2-458a-8f16-1a92bfa39799.jpeg"
+       },
+       {
+        "id": "204462859",
+        "name": "Special Mutton Keema Fry",
+        "price": 549,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spiced minced mutton stir-fried to perfection with bold flavors.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/13/8e030556-220b-4741-adcf-55fc2efbbe4d_2bf1835e-a22a-4e11-9295-b2fcd4ca0c54.jpeg"
+       },
+       {
+        "id": "204462860",
+        "name": "Special Mutton Keema Curry",
+        "price": 549,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spiced minced mutton stir-fried to perfection with bold flavors.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/13/fe61541d-5b9e-4c70-9dd0-d424cc6be00f_6061462a-8c7e-419f-832c-8bdf72987753.jpeg"
+       },
+       {
+        "id": "204462858",
+        "name": "Crispy Mutton Keema Balls ??4 Pcs",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and flavorful minced mutton balls, perfectly seasoned and cooked.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/13/cb3ea187-1892-4930-8c1e-1895ee3e0fd8_53c5a357-9399-4367-b0d5-d2887cbad85a.jpeg"
+       },
+       {
+        "id": "202168462",
+        "name": "Biryani Rice",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Long grain Basmati Biryani Rice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/21/9b6e22f3-7b8f-4e8b-8c77-c19d4df64719_38a20062-3bfa-4e34-abbf-97fd1ea32bdb.jpeg"
+       }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Bucket For Family : 3200ml Serves 6",
+      "categoryId": "77620395",
+      "items": [
+       {
+        "id": "205578628",
+        "name": "Mutton Dum Family Bucket Biryani  (3200ml : Serves 6)",
+        "price": 2299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita]  Tenderly cooked pieces of mutton mixed with fragrant rice and tangy herbs to gi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/179c5460349115fc832e8b464a5fe3b6"
+       },
+       {
+        "id": "205578627",
+        "name": "Chicken 65 Family Bucket Biryani  (3200ml : Serves 6)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita]  Classic fusion of our lipsmacking chicken 65 and famous Hyderabadi Biryani.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/13036b97aff0ae30115ea2ed3094d7fb"
+       },
+       {
+        "id": "205578625",
+        "name": "Paneer 65 Family Bucket Biryani  (3200ml : Serves 6)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita]Fresh cottage cheese marinated with all the spices and ground masala, layered, sl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4fee2a0e3053485dfe408c77a40dba87"
+       },
+       {
+        "id": "205578626",
+        "name": "Chicken Dum Family Bucket Biryani  (3200ml : Serves 6)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita] signature Chicken Biryani with tastefully marinated and succulent pieces of chic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ecf6dbe7d880fbbc19a2d3ef3b79e021"
+       },
+       {
+        "id": "205578624",
+        "name": "Paneer Family Bucket Biryani  (3200ml : Serves 6)",
+        "price": 1499,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita] Fragrant long grain Basmati rice steamed with delicately spiced cottage cheese a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c910dcc1ab700ae8c52e327ff66fda9c"
+       },
+       {
+        "id": "202168493",
+        "name": "Veg Dum Family Bucket Biryani (3200ml : Serves 6)",
+        "price": 1159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves with Raita] A handpicked selection of garden fresh vegetables, layered with aromatic saffron...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/29c4d2b5ae25edc43d940bed008d1e28"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Handi Biryani",
+      "categoryId": "75578513",
+      "items": [
+       {
+        "id": "202168492",
+        "name": "Handi Mutton Dum Hyderabadi Biryani",
+        "price": 649,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tenderly cooked pieces of mutton mixed with fragrant rice and traditional herbs to give you an absol...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2d15990d29ecd5a505d5c15d07660934"
+       },
+       {
+        "id": "202168491",
+        "name": "Handi Chicken Dum Boneless Hyderabadi Biryani",
+        "price": 609,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A unique take on the classic Chicken Biryani cooked in earthern pot Energy (kcal) 1052, Carbohydrate...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/dc8dfa470054bdc1a5ad5cd48cd7e581"
+       },
+       {
+        "id": "201552326",
+        "name": "Handi Chicken Dum Hyderabadi Biryani",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Lucknowi style chicken Biryani with a long grain rice cooked in earthern pot. Energy (kcal) 923, Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/df93d0a05e17f8ccc66c1dce0178ccbe"
+       },
+       {
+        "id": "201552325",
+        "name": "Handi Special Paneer Hyderabadi Biryani",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Fragrant long grain Basmati rice steamed with delicately spiced cottage cheese a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/84eec123-3a64-4b1f-ae9a-e463c21b7566_234464e0-e9ad-44b5-a835-9053480083bd.jpg"
+       },
+       {
+        "id": "201552328",
+        "name": "Handi Lucknowi Chicken Biryani",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Lucknowi style chicken Biryani with a long grain rice cooked in earthern pot. Energy (kcal) 923, Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/228d4efc4f222b9dbb6fffbd57508eff"
+       },
+       {
+        "id": "205578622",
+        "name": "Handi Kolkata Chicken Biryani",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Kolkata style chicken Biryani with a long grain rice Energy (kcal) 1081, Carbohy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/eac90b4bbadd9f6db6f1edbddd5f8584"
+       },
+       {
+        "id": "201552324",
+        "name": "Handi Veg Dum Hyderabadi Biryani",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A handpicked selection of garden fresh vegetables, layered with aromatic saffron rice; delicately fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/506ff790ea8715a8618e396959fa1287"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 18,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1378549",
+     "name": "Bikkgane Biryani",
+     "city": "Dehradun",
+     "areaName": "Dharampur",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "325 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 46,
+     "slaString": "40-45 MINS",
+     "address": "Second Floor, GG Tower, 295/275, Dharampur 1, Dharampur, Dehradun, 248001, Ajabpur Kalan, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/5/27/7a286338-c2eb-4d8b-90f8-bba664a3c51f_1378549.jpg"
+    },
+    "categories": [
+     {
+      "title": "Main Course",
+      "categoryId": "77140976",
+      "subcategories": [
+       {
+        "title": "Mains Course",
+        "categoryId": "77140982",
+        "items": [
+         {
+          "id": "202168546",
+          "name": "Andhra Chicken Curry (full)",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Chicken braised in yoghurt and cream, cooked in meaty stock, and seasoned to taste - all to produce ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/9/3f3f68fd-7527-4286-885e-ab8f46e71d0f_b14994f7-bf02-400a-b2ff-5bf33cafbc1e.jpg_compressed"
+         },
+         {
+          "id": "201552345",
+          "name": "Andhra Mutton Curry (full)",
+          "price": 529,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Mutton pieces braised in yoghurt and cream, cooked in meaty stock, and seasoned to taste - all to pr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/9/823dbef1-fcb1-401c-8fc6-6c360576b454_5de33383-02b1-450f-adaa-be0b3ef9175f.jpg"
+         },
+         {
+          "id": "202168545",
+          "name": "Chicken Chettinadu (full)",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Simple and spicy chicken curry prepared as per South India?? popular Chettinad cuisine. Tender piece...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cpfxcrlbgyepq0jdp8iz"
+         },
+         {
+          "id": "205578631",
+          "name": "Keema Curry (full)",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/21dc7089-393e-41aa-85c5-abf85275c902_a6363957-014f-425d-917a-2f581ef00387.jpg"
+         },
+         {
+          "id": "202168543",
+          "name": "Paneer Butter Masala (full)",
+          "price": 409,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Fresh cottage cheese cooked in tomato puree and cream finished with butter in indian thick masala.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/23/00ba5b15-1391-4419-b262-4289c2d7f904_d67ae58d-c1ee-476b-97da-76d581cb5083.jpg"
+         },
+         {
+          "id": "202168544",
+          "name": "Egg Curry (full)",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A traditional curry with delicate boiled eggs with crispy skin immersed in a spicy onion and tomato ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/23/c483e46e-e891-46ef-b1cb-111b624eead7_f99629d3-e776-426d-8023-3f82befb7e86.jpg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Andhra Biryani",
+      "categoryId": "75578510",
+      "items": [
+       {
+        "id": "202168490",
+        "name": "Andhra Chicken Fry Piece Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] A rich variant of Andhra Biryani first served in Vijayawada, this flavoursome di...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/9cf7accaff86d60e2a42509fd019a1d3"
+       },
+       {
+        "id": "201552319",
+        "name": "Andhra Mutton Fry Piece Biryani",
+        "price": 569,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] A rich variant of Andhra Biryani first served in Vijayawada, this flavoursome di...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f55759ae35f665c5c15a2cb224274f54"
+       },
+       {
+        "id": "202168489",
+        "name": "Andhra Chicken Boneless Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] A unique take on the classic Andhra Chicken Boneless Biryani. Energy (kcal) 1087...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/207cbd478acabb4c60295ac2e0e0df62"
+       },
+       {
+        "id": "202168488",
+        "name": "Andhra Chicken Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] A layered, aromatic, culinary masterpiece created with slow-cooked on the bone c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e839a25c9202a4ae3ff294c7f3eea0f8"
+       },
+       {
+        "id": "202168486",
+        "name": "Andhra Special Paneer Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves With Raita] Delicious Basmati Rice Cooked With Soft Paneer Cubes, Whole Spices, And Andhra-S...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/9d944dcf-f0e4-44fe-93c4-eecd8abb705c_281cade9-87e4-40a6-829c-be8bb73783e1.jpg"
+       },
+       {
+        "id": "202168485",
+        "name": "Andhra Special Mushroom Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves With Raita] Fragrant Basmati Rice Cooked With Tender Mushrooms And Traditional Andhra Spices...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/13d12989-2d2d-47f2-b9d9-6f2259bcf4c9_73d0480a-17bf-41dc-bc97-0c397bc57eae.jpg"
+       },
+       {
+        "id": "202168487",
+        "name": "Andhra Special Veg Biryani",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves With Raita] Aromatic Basmati Rice Cooked With Fresh Vegetables And Authentic Andhra Spices, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/59d756c2-1c54-4608-bedb-1767094899eb_176863ce-9ba5-4d81-856e-13d4cd0d3fa1.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combos",
+      "categoryId": "77627318",
+      "items": [
+       {
+        "id": "202168505",
+        "name": "Chicken Biryani Combo (serves 1)",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Biryani(500ml) + Chicken 65 (150ml)+ Gulab Jamun (1pcs)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/18/4348599a-4388-483a-b0e0-7910239040c6_c2bf15e7-061c-4bf2-b5a5-67d953d68a82.jpg_compressed"
+       },
+       {
+        "id": "202168507",
+        "name": "Chicken 65 Biryani Combo (serves 1)",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken 65 Biryani (500ml) + Andhra Chicken Fry(150ml) + Gulab Jamun (1pcs)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/18/9e3fa754-88c5-46f3-b51f-264ba664253c_aa2fec9f-dfac-4839-9ec7-1f8929d387e1.jpg_compressed"
+       },
+       {
+        "id": "202168503",
+        "name": "Paneer Biryani Combo (serves 1)",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer Biryani (500ml)+ Paneer 65 (150ml)+ Gulab Jamun (1pcs)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/18/d58d3d90-67a1-47c7-9244-e99ea6f09760_72bc7bd9-82b2-48bb-91f3-16bd095e2d20.jpg_compressed"
+       },
+       {
+        "id": "202168504",
+        "name": "Pepper Paneer Biryani Combo (serves 1)",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Pepper Paneer Biryani (500ml) + Paneer 65 (150ml)+ Gulab Jamun (1pcs)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/18/a0288d70-1124-474f-a722-28915add6560_64c18bac-50e8-4093-be28-5afd78e972f3.jpg_compressed"
+       },
+       {
+        "id": "202168502",
+        "name": "Veg Biryani Combo (serves 1)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Veg Biryani (500ml)+ Paneer 65 (150ml)+ Gulab Jamun (1pcs)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/18/bc9a0a70-a62a-44b6-94dd-8f1e37a158e2_ad1dfb8d-dfc3-47f1-bb9b-767784b37b91.jpg_compressed"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Kolkata Biryani",
+      "categoryId": "75578512",
+      "items": [
+       {
+        "id": "201552323",
+        "name": "Kolkata Chicken Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita and Egg] Kolkata style chicken Biryani with a long grain rice Energy (kcal) 1046,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8cbe4e80c31d2eada31f7b9c3a2cf09e"
+       },
+       {
+        "id": "201552322",
+        "name": "Kolkata Mutton Biryani",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves With Raita And Egg] Fragrant Basmati Rice Layered With Tender Mutton, Slow-Cooked With Aroma...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/0569118a-d150-4405-9c41-bc3218e6ee11_a4f43162-30c5-4774-98cd-0dc35c7a5848.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "75578516",
+      "items": [
+       {
+        "id": "201552331",
+        "name": "Double Ka Meetha",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft milk bread soaked in a luscious saffron syrup, sprinkled with an array of dry fruits and a pinc...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/9/c5470654-cff3-4db3-afb8-7603162dbaf7_d5fc6b28-464e-40cc-b949-cb43ef47b21b.jpg_compressed"
+       },
+       {
+        "id": "201552332",
+        "name": "Gulab Jamun (1 Piece)",
+        "price": 49,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft delicious berry sized balls made of milk solids, flour & a leavening agent.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/aaf101d44f85f91a56e1153b3f1b0244"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Lucknowi Biryani",
+      "categoryId": "75578511",
+      "items": [
+       {
+        "id": "201552321",
+        "name": "Lucknowi Chicken Biryani",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves with Raita] Lucknowi style chicken Biryani with a long grain rice Energy (kcal) 1099, Carboh...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fb0216ca1bd34d15ba8419362da3e57e"
+       },
+       {
+        "id": "201552320",
+        "name": "Lucknowi Mutton Biryani",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "[Serves With Raita] Authentic Awadhi-Style Biryani Made With Long-Grain Basmati Rice And Succulent M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/24/dbb8ee8d-3ad2-4a66-baec-38f2276a14b9_90722a06-7cae-4f40-928c-92ba52d377be.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Accompaniments",
+      "categoryId": "75578518",
+      "items": [
+       {
+        "id": "201552336",
+        "name": "Salan",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A thin gravy,made with ingredients like peanuts, sesame seeds, coconut to form the base.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/14/06656abc-0684-44dd-9202-34d148589993_b6d4c21a-f08c-4e77-97f6-5f1db37bd057.png"
+       },
+       {
+        "id": "201552334",
+        "name": "Onion Salad",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/14/11a23f96-242a-4450-a9b1-2b4a53511aa8_f6294912-d1f2-422d-85bb-e929fffb50f6.png"
+       },
+       {
+        "id": "201552335",
+        "name": "Raita",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fusion of yogurt with spice powders, herbs & veggies like onions, cucumbers & carrots, usually accom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/14/285ecd74-9a9c-47a9-8d37-756cd45ecaee_d8b8d457-3292-46cb-b39b-ce25ce1b6213.png"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Roti & Rice",
+      "categoryId": "75578515",
+      "items": [
+       {
+        "id": "202168499",
+        "name": "Basmati Biryani Rice (400 Grams)",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Long grain Basmati Biryani Rice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/tkuxkdrhav6sxqhrx0vi"
+       },
+       {
+        "id": "201552330",
+        "name": "Malabar Paratha",
+        "price": 49,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Heavy layered levened bread made from flat wheat.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/23/079e8e0c-f0c0-4610-a978-09f1589604ec_c5d6f1b9-a33e-4050-a391-d8160749f9fb.jpg_compressed"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 18,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1378549",
+     "name": "Bikkgane Biryani",
+     "city": "Dehradun",
+     "areaName": "Dharampur",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "325 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 46,
+     "slaString": "40-45 MINS",
+     "address": "Second Floor, GG Tower, 295/275, Dharampur 1, Dharampur, Dehradun, 248001, Ajabpur Kalan, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/5/27/7a286338-c2eb-4d8b-90f8-bba664a3c51f_1378549.jpg"
+    },
+    "categories": [
+     {
+      "title": "Beverages",
+      "categoryId": "75578517",
+      "items": [
+       {
+        "id": "201552333",
+        "name": "Pepsi (475 Ml)",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/7/6362162e-0167-4f11-af2d-b97da81d9d8c_fca1da6c-75b3-4198-8a2b-1b4c5baeac78.png"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "202168535",
+        "name": "Chicken Seekh Kebab",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Skewered minced chicken roll cooked into perfection in a tandoor.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ajcour6pkf0hxakxunom"
+       },
+       {
+        "id": "202168541",
+        "name": "Mutton Seekh Kebab",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Zestful, fresh green chilli and secret spice infused,mutton mince kabab of the finest quality.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/z3dxcavp8ymh9ik1a747"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 18,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

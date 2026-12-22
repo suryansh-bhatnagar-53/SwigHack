@@ -1,0 +1,204 @@
+{
+ "kind": "search",
+ "key": "manchurian",
+ "recorded_at": "2026-12-20 15:54",
+ "data": {
+  "restaurants": [
+   {
+    "id": "549748",
+    "name": "Sky High Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Tandoor",
+     "Snacks",
+     "Desserts"
+    ],
+    "avgRating": 4,
+    "totalRatings": "647",
+    "costForTwo": "₹300 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 42,
+    "deliveryTimeRange": "35-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/55714f6e-8972-48ad-9c2d-fa52049ee2d9_87a95342-a05f-455d-a5ee-920aeb054ae6.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "109521",
+    "name": "The Pizzeria Castle",
+    "cuisines": [
+     "Pizzas",
+     "Pastas",
+     "Chinese"
+    ],
+    "avgRating": 4,
+    "totalRatings": "13K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Ranipur",
+    "distanceKm": 3.7,
+    "deliveryTimeMinutes": 29,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/979fd1fbef219ec5add6af047660d766",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "223238",
+    "name": "Down Town (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Continental",
+     "North Indian"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "365",
+    "costForTwo": "₹200 for two",
+    "areaName": "Jwalapur",
+    "distanceKm": 4.8,
+    "deliveryTimeMinutes": 31,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/16/b62a733c-dfdd-4c22-8bca-e3e1fd0d384c_3ec44d43-a047-49bb-b856-88c590f55858.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "519807",
+    "name": "Hungry Oven",
+    "cuisines": [
+     "Pizzas",
+     "Italian",
+     "Burger",
+     "Chinese",
+     "North Indian",
+     "Fast Food"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "2.9K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Panchwati Colony",
+    "distanceKm": 2.7,
+    "deliveryTimeMinutes": 28,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/93f6981e25f8ad7b32f094d8b4197d66",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "110573",
+    "name": "Om Fast Food (Ad)",
+    "cuisines": [
+     "Snacks",
+     "Chinese",
+     "North Indian"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "2.7K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Ranipur Mode",
+    "distanceKm": 3.9,
+    "deliveryTimeMinutes": 34,
+    "deliveryTimeRange": "30-35 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/25dc9795-2a8b-4859-9e46-4a42dd03e42c_81e658c7-ab8d-4223-9737-f8527589f802.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "702761",
+    "name": "The Heights Kitchen",
+    "cuisines": [
+     "North Indian"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "866",
+    "costForTwo": "₹250 for two",
+    "areaName": "Shivalik Nagar",
+    "distanceKm": 9.3,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-45 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/31c0bf41b5f50be4fc9ced90038d6c35",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1316261",
+    "name": "Downtown 2.0 (Ad)",
+    "cuisines": [
+     "North Indian",
+     "Indian",
+     "Chinese",
+     "Continental"
+    ],
+    "avgRating": 3.6,
+    "totalRatings": "39",
+    "costForTwo": "₹300 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9.3,
+    "deliveryTimeMinutes": 41,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/23/466a54d4-3daa-4a98-9da5-33d002bb3b3c_6fb02958-e02b-4d51-b6b6-52c2fda1f909.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1203164",
+    "name": "Shivanshi Fast Food",
+    "cuisines": [
+     "Cafe"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "196",
+    "costForTwo": "₹400 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9.2,
+    "deliveryTimeMinutes": 40,
+    "deliveryTimeRange": "35-40 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/28/6cc7234e-c15f-493c-b619-f2cf9e7ade06_69f3dce5-a2a8-4686-8d41-61ad0538cc7c.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "223240",
+    "name": "Fun N Food (Ad)",
+    "cuisines": [
+     "Chinese",
+     "North Indian",
+     "Pizzas"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "845",
+    "costForTwo": "₹200 for two",
+    "areaName": "Devpura",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 30,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/b92bdc87-9fe6-417d-beb9-86a92d32c62c_42bde56a-1c57-4a32-b245-1cac89a7ec23.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "918004",
+    "name": "Elite's Diner Multi Cuisine Restaurant",
+    "cuisines": [
+     "Indian",
+     "Continental",
+     "Snacks",
+     "Beverages"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.3K+",
+    "costForTwo": "₹400 for two",
+    "areaName": "Sidcul",
+    "distanceKm": 9.5,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-50 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/18/b95458da-c8cd-4b41-b652-c122489b259a_834fe64f-4511-4817-9099-2820180ca945.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 102,
+  "totalDishes": 0,
+  "query": "manchurian",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

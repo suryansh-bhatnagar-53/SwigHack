@@ -1,0 +1,2382 @@
+{
+ "kind": "menu",
+ "key": "926801",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "926801",
+     "name": "La Pino'z Pizza",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Pizzas",
+      "Pastas"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 20,
+     "slaString": "15-20 MINS",
+     "address": "Beside Supertown,Graphic era chowk, Subhash nagar Dehradun Uttarakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/7/19/b263d54a-9ee1-459a-9f4d-c3342b7eec17_926801.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "146533707",
+        "name": "Sweet Corns Pizza",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sweet and juicy golden corn with our in house sauce. [Fat-5 per 100 g, Protein-10.1 per 100 g, Carbo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/95506742-c426-4505-bbb3-eac24f35ff47_63f3f0ca-d9b5-4a87-914f-c8f0a1dd2045.jpg"
+       },
+       {
+        "id": "146533715",
+        "name": "Bbq Chicken Pizza",
+        "price": 144,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "BBQ chicken on a pizza base with loads of cheese & in house BBQ Sauce. [Fat-9.7 per 100 g, Protein-1...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/fe664fe5-6338-43f5-a060-f31e5537df94_d02418e6-42b5-43d9-abcb-c95e4de5754c.jpg"
+       },
+       {
+        "id": "146533704",
+        "name": "Tomatoes Pizza",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Thinly cut fresh tomatoes on a cheesy base with in house sauce. [Fat-6.9 per 100 g, Protein-5.1 per ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b6809cd2-a425-45ea-b99b-055707f42b30_81826a02-9e08-45f9-a5c2-e3895e45f77c.jpg"
+       },
+       {
+        "id": "146533745",
+        "name": "Chicken Seekh Kebab & Chicken Bbq Taco's",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Truly Delicous! Taco Stuffed with Chicken Seekh Kebab & Chicken BBQ",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1d868e01-563a-4cc0-a81b-90d57d9f63bd_e105dfe0-d8dd-4fcf-a934-4e9a0f236a42.jpg"
+       },
+       {
+        "id": "146533713",
+        "name": "Capsicum, Paneer & Red Paprika Pizza",
+        "price": 167,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flavorful trio of Juicy Paneer, Crisp Capsicum with Spicy Red Paprika. [Fat-10.2 per 100 g, Protein-...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ac21c266-7089-4844-a7ba-08a463f1843c_6750c7a2-680f-47d5-ae26-1689d939bc02.jpg"
+       },
+       {
+        "id": "146533637",
+        "name": "Margherita Pizza",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A classic cheesy Margherita. Cant go wrong. [Fat-14.3 per 100 g, Protein-12.6 per 100 g, Carbohydrat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/d8a749e7-a7e3-42b5-963c-0aa779d010ae_1d428a45-9dd0-42aa-97a9-b7959d5b253c.jpg"
+       },
+       {
+        "id": "146533705",
+        "name": "Onions Pizza",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onions on a cheesy base with in house sauce. [Fat-7 per 100 g, Protein-12.2 per 100 g, Carbohydrate-...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/aaade908-1194-4fcb-b39b-98f2dd8f5ef9_aaaa205e-f581-4075-b622-fd3d2704051f.jpg"
+       },
+       {
+        "id": "164827167",
+        "name": "Cheese & Herb Pizza",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious pizza topped with a blend of savory cheese and aromatic herbs, offering a flavorful and sa...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/4195caa4-e9d6-4003-af43-c3544e831083_7d8237ec-4494-47eb-8f9d-e04988fd9baf.jpg"
+       },
+       {
+        "id": "146533712",
+        "name": "Onions & Paneer Pizza",
+        "price": 144,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable combination of freshly cooked onions & paneer with our in house sauce. [Fat-21.2 per 10...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b19065ee-9169-4407-bae9-d9e2754c6cd8_8e13f927-ebe6-49d6-beea-079500888697.jpg"
+       },
+       {
+        "id": "146533791",
+        "name": "Choco Lava",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Small muffin infused with warm chocolate! Vintage Dessert",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ad63d0dd-c0a0-4a89-9511-a08d565b3438_12307809-a814-49e4-a37c-6111fe753609.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Classic Pizzas For Classic Maniacs",
+      "categoryId": "50934336",
+      "subcategories": [
+       {
+        "title": "Classic Pizzas - Veg.",
+        "categoryId": "66474368",
+        "items": [
+         {
+          "id": "146533707",
+          "name": "Sweet Corns Pizza",
+          "price": 129,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Sweet and juicy golden corn with our in house sauce. [Fat-5 per 100 g, Protein-10.1 per 100 g, Carbo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/95506742-c426-4505-bbb3-eac24f35ff47_63f3f0ca-d9b5-4a87-914f-c8f0a1dd2045.jpg"
+         },
+         {
+          "id": "146533713",
+          "name": "Capsicum, Paneer & Red Paprika Pizza",
+          "price": 167,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Flavorful trio of Juicy Paneer, Crisp Capsicum with Spicy Red Paprika. [Fat-10.2 per 100 g, Protein-...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ac21c266-7089-4844-a7ba-08a463f1843c_6750c7a2-680f-47d5-ae26-1689d939bc02.jpg"
+         },
+         {
+          "id": "146533705",
+          "name": "Onions Pizza",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Onions on a cheesy base with in house sauce. [Fat-7 per 100 g, Protein-12.2 per 100 g, Carbohydrate-...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/aaade908-1194-4fcb-b39b-98f2dd8f5ef9_aaaa205e-f581-4075-b622-fd3d2704051f.jpg"
+         },
+         {
+          "id": "146533712",
+          "name": "Onions & Paneer Pizza",
+          "price": 144,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A delectable combination of freshly cooked onions & paneer with our in house sauce. [Fat-21.2 per 10...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b19065ee-9169-4407-bae9-d9e2754c6cd8_8e13f927-ebe6-49d6-beea-079500888697.jpg"
+         },
+         {
+          "id": "146533704",
+          "name": "Tomatoes Pizza",
+          "price": 79,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Thinly cut fresh tomatoes on a cheesy base with in house sauce. [Fat-6.9 per 100 g, Protein-5.1 per ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b6809cd2-a425-45ea-b99b-055707f42b30_81826a02-9e08-45f9-a5c2-e3895e45f77c.jpg"
+         },
+         {
+          "id": "164827167",
+          "name": "Cheese & Herb Pizza",
+          "price": 69,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Delicious pizza topped with a blend of savory cheese and aromatic herbs, offering a flavorful and sa...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/4195caa4-e9d6-4003-af43-c3544e831083_7d8237ec-4494-47eb-8f9d-e04988fd9baf.jpg"
+         },
+         {
+          "id": "146533709",
+          "name": "Onions & Capsicum Pizza",
+          "price": 132,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A delectable combination of freshly cooked onions & capsicum with our in house sauce. [Fat-5.7 per 1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/a4f19937-50da-4a18-ab11-588e2d891aae_aed35e8e-585d-4550-84e1-5f1a31e4d1c4.jpg"
+         },
+         {
+          "id": "146533714",
+          "name": "Jalapenos, Sweet Corns & Paneer Pizza",
+          "price": 155,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Appetizing Combination of Juicy Paneer, Sweet Corn and Jalapeno in our in House Sauce. [Fat-9.8 per ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7ff77d46-286e-4c96-bc64-a32df4104128_5202f129-c043-4a70-a726-a9d169cf3069.jpg"
+         },
+         {
+          "id": "146533710",
+          "name": "Capsicum & Paneer Pizza",
+          "price": 144,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.6",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A delectable combination of freshly cooked capsicum & paneer with our in house sauce. [Fat-7.6 per 1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7a2dfd20-a0ea-4ada-ba81-7257d6377255_edcad0b0-e72c-465c-8945-5cfcf1dcb35e.jpg"
+         },
+         {
+          "id": "146533708",
+          "name": "Veg Loaded",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Sweet Corn, Tomatoes, Capsicum & Mushrooms",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/119f68fe-e7e9-4803-815e-5720e4a7e0d9_5761809e-94b4-4aa9-9b7e-73cb149ba468.jpg"
+         }
+        ],
+        "totalItems": 13,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Classic Pizzas - Non-veg.",
+        "categoryId": "66474369",
+        "items": [
+         {
+          "id": "146533715",
+          "name": "Bbq Chicken Pizza",
+          "price": 144,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "BBQ chicken on a pizza base with loads of cheese & in house BBQ Sauce. [Fat-9.7 per 100 g, Protein-1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/fe664fe5-6338-43f5-a060-f31e5537df94_d02418e6-42b5-43d9-abcb-c95e4de5754c.jpg"
+         },
+         {
+          "id": "146533719",
+          "name": "Chicken Tikka & Chicken Salami Pizza",
+          "price": 167,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Classic Combination of Chicken Tikka & Chicken Salami. [Fat-12.8 per 100 g, Protein-30.6 per 100 g, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/bb15f8be-e397-43b6-92cd-2205a2250caa_0e7dadd1-13bc-4deb-8bc4-eca84c3484e8.jpg"
+         },
+         {
+          "id": "146533718",
+          "name": "Chicken Seekh & Chicken Salami Pizza",
+          "price": 167,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Smokey Chicken Sheekh & Chicken Salami Topped on Fresh Pan Crust Pizza. [Fat-10.6 per 100 g, Protein...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7c378b0a-12fc-4edc-a6ba-33f4e6e0170d_d6b546c2-0fc5-4d81-ab56-b497165aa58a.jpg"
+         },
+         {
+          "id": "146533716",
+          "name": "Non Veg Loaded",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Onion BBQ, Chicken Salami & Chicken Seekh",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/27/9af0b1b2-a73b-449b-82be-1f07f3b0de76_f776da1e-a4b0-4455-a8f6-418b0e053931.jpeg"
+         },
+         {
+          "id": "146533717",
+          "name": "Capsicum & Chicken Tikka Pizza",
+          "price": 155,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Crispy Capsicum with Delicious Chicken in a Fresh Pan Crust. [Fat-7.2 per 100 g, Protein-8.3 per 100...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/3e7d1fbd-463e-4738-b7de-1b7b5072f901_13dba2a1-7a7f-4405-b0a6-c053485ea0d2.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Classic Pizza Pack Of 4",
+        "categoryId": "50934351",
+        "items": [
+         {
+          "id": "146533703",
+          "name": "Classic Pizzas Pack Of 4 - Non-veg.",
+          "price": 629,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Capsicum & Chicken Tikka Pizza + Chicken Tikka & Chicken Salami Pizza + Chicken Seekh & Chicken Sala...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/67e4d469-284f-43bd-b6b8-f530709032e9_13d0161b-2cc7-4104-9742-97e8aadaf631.jpg"
+         },
+         {
+          "id": "146533702",
+          "name": "Classic Pizzas Pack Of 4 - Veg. (premium)",
+          "price": 539,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onions & Capsicum Pizza + Capsicum & Paneer Pizza + Onions & Paneer Pizza + Jalapenos & Olives Pizza",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/8d9d05c8-13f7-48c8-9a9a-998ec3daea44_a11e1a6c-3a38-4e8a-a345-b2f03185ff80.jpg"
+         },
+         {
+          "id": "146533701",
+          "name": "Classic Pizzas Pack Of 4 - Veg.",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onions Pizza + Tomatoes Pizza + Caspsicum Pizza + Sweet Corn Pizza",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/6933da10-46dc-4a8d-a7fb-1e8489ba4d07_28bb7d0f-7557-4a47-a809-5f53c2e03ce8.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Veg Pizza",
+      "categoryId": "66474366",
+      "subcategories": [
+       {
+        "title": "Classic Pizzas Veg",
+        "categoryId": "66474375",
+        "items": [
+         {
+          "id": "146533637",
+          "name": "Margherita Pizza",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A classic cheesy Margherita. Cant go wrong. [Fat-14.3 per 100 g, Protein-12.6 per 100 g, Carbohydrat...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/d8a749e7-a7e3-42b5-963c-0aa779d010ae_1d428a45-9dd0-42aa-97a9-b7959d5b253c.jpg"
+         },
+         {
+          "id": "146533640",
+          "name": "My Mac",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheesy Macroni, Swirl of Jalpapenos Dip & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/be9ea507-a70a-44d8-b128-f38a371744da_a9303724-e13d-4928-826f-f8f03f65f909.jpg"
+         },
+         {
+          "id": "146533636",
+          "name": "Cheesy Margherita",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheesy Dip With Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/24/e2ffa8a5-fa12-4daf-be55-e2c833decc1f_6759d143-a74d-4590-8e33-e8bd9ddeb9f9.jpeg"
+         },
+         {
+          "id": "146533642",
+          "name": "Sweet Corns Delight",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A combination of juicy Sweet Corns & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/byjkpajvtxaptaxofj1l"
+         },
+         {
+          "id": "146533639",
+          "name": "Makhani Do Pyaza",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Makhani Gravy, Onion & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1fa9dd13-fd70-4d01-b015-091dfb429f33_b1b46083-cf6b-4fa7-9fbb-d8aea31098e4.jpg"
+         },
+         {
+          "id": "146533641",
+          "name": "Onion Twist",
+          "price": 178,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Twisted combination of Onion & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7148686b-a681-4389-8e40-2c9b28ee2079_9dd3b745-8775-4cc0-82b5-5b60c632d9f5.jpg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Simply Pizza Veg",
+        "categoryId": "66474376",
+        "items": [
+         {
+          "id": "146533648",
+          "name": "Veg.hawaiian Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Nothing says Hawaiian like pineapple, paneer, and sweet corn with extra cheese. [Fat-20.3 per 10 g, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/v7bcn7w4kdfjcfzzftpw"
+         },
+         {
+          "id": "146533644",
+          "name": "Garden Delight Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A classic veg pizza that combines the zing and freshness of onions, tomatoes and capsicum. [Fat-7.2 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/f31d467d-53df-4d9d-9721-f9d0253d73b2_ae34c0ee-4c98-474c-9ab9-61cedc13a68d.jpg"
+         },
+         {
+          "id": "146533647",
+          "name": "Spring Fling Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Quintessentially veg with capsicum, sweet corn and flavoured chunks of paneer. [Fat-12.1 per 100 g, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d55f3644-b16e-4827-aa89-5cea66ee10a3_7b932a52-6e36-4b99-af76-ec6b425dadaf.jpeg"
+         },
+         {
+          "id": "146533645",
+          "name": "Lovers Bite Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A wholesome combination of tossed mushrooms, olives and juicy sweet corn. [Fat-9 per 100 g, Protein-...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/fbfd0351-6eeb-49fe-bb20-db6fce2ac950_1c2d7807-bea0-4834-a43d-7bbcf26f263b.jpg"
+         },
+         {
+          "id": "146533643",
+          "name": "Country Side Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A country side mood goes well with capsicum, Jalapeno & Olives. [Fat-12.3 per 100 g, Protein-12.3 pe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/82aa9024-669a-4714-8915-a1c38bae1e81_8950d2f0-b316-426e-85b2-9315d0b69c73.jpg"
+         },
+         {
+          "id": "146533646",
+          "name": "Macaroni Special Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A special fusion Cheesy mac pizza with Onions,Olives,Sweet Corns and Mushrooms. [Fat-17.4 per 100 g,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/jvrsoi1gmvl6bzqcrwxc"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Exotic Pizza Veg",
+        "categoryId": "66474377",
+        "items": [
+         {
+          "id": "146533653",
+          "name": "Paneer Tikka Butter Masala Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "An indian Speciality on a La Pinoz Pizza. Exotic Paneer Tikka, Onion, Capsicum & Red Paprika. [Fat-1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/6171f701-4d59-46aa-a5c4-ed4841f70347_83d84282-5dd5-41de-b50f-47d8da1ce0e4.jpg"
+         },
+         {
+          "id": "146533650",
+          "name": "Farm Villa Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "The freshness of capsicum, tomatoes, with the flavour of paneer and red paprika topped with a korma ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/92531755-b297-4bc9-aeff-02ab669f86e8_32ba00b0-1215-406f-bf36-77646c65038a.jpg"
+         },
+         {
+          "id": "146533651",
+          "name": "Garden Special Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A close cousin of the gardne delight. Capsicum,Mushrooms,Onion, and Fresh Tomatoes. [Fat-18.8 per 10...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/98a91145-b60b-44f0-ac58-d034825b150c_e7e3e83f-f057-421e-b64a-3b56c70eae37.jpg"
+         },
+         {
+          "id": "146533652",
+          "name": "Paneer 65 Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A combination of Onion, capsicum, red paprika, paneer 65 with extra cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/de51230c-958f-4ad0-b607-03b3582246d3_ad050520-d9bc-4cb4-9b40-831aaab105f5.jpg"
+         },
+         {
+          "id": "146533649",
+          "name": "Burn To Hell Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A fiery and lethal combination of hot & garlic dip, jalapenos, mushrooms, olives and capsicum. [Fat-...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d6a49674-8ac3-499f-b36d-8e0798e02982_c952d7dd-7cc0-489c-8f45-6e4953b7ac68.jpeg"
+         },
+         {
+          "id": "146533654",
+          "name": "Sweet Heat Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A combination of Jalapenos, Pineapples, Sweet Corns & Red Paprika",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/de0440eb-9dbe-4251-b380-dbf5ccf5e18b_df7178a3-3a68-44c0-8c2a-3b01d3ee53a9.jpg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Speciality Pizza Veg",
+        "categoryId": "66474378",
+        "items": [
+         {
+          "id": "146533656",
+          "name": "Cheezy-7 Pizza",
+          "price": 1340,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "An Exotic Combination of White Mozzarilla, Cream White Cheese, Cheddar, Monterey Jack, Cream Orange ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/pf5pjfn9ein2xyqvrpor"
+         },
+         {
+          "id": "146533661",
+          "name": "English Retreat Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Olives,Red Paprika, Tomatoes, Paneer, Capsicum, Cheese, Jalapeno Dip. An English special. [Fat-11.9 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/6cd29bfb-05f0-44e8-8ded-4479ad3d25e1_d2c1950c-d3a4-437c-a271-35c4068db455.jpg"
+         },
+         {
+          "id": "146533670",
+          "name": "Peri Peri Veg Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Milder, but just as tasty. Onion, Capsicum, Mushroom, Paneer, Olives With Peri Peri Dip. [Fat-6.1 pe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/794e7041-c3ee-496a-868a-eeed17ee1cf4_11605ef9-ccdd-463f-92f3-a88da370a3ca.jpg"
+         },
+         {
+          "id": "146533667",
+          "name": "La Pino'z Paneer Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A La Pinoz special. Onion, Capsicum, Paneer, Sweet Corn & Olives With Cheese Dip. [Fat-8.4 per 100 g...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/c08e48af-e785-4a1d-b759-a831fe58098c_13a109ac-1164-4fa9-86a8-2849bbf88611.jpg"
+         },
+         {
+          "id": "146533669",
+          "name": "Las Vegas Treat Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Mushrooms, Jalapenos, Baby Corn, Capsicum, Tomatoes With Peri Peri Dip. [Fat-10.4 per 100 g, Protein...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/41928a68-d0db-4a7c-8340-ffc501b21ae4_b6ad2f35-47c3-480b-b5f5-74d447ac9da4.jpg"
+         },
+         {
+          "id": "146533655",
+          "name": "Cheese Lover Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Nothing says cheesy like the cheese lovers pizza accompanied with a cheese and jalapeno dip. [Fat-11...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ae34e607-5a4f-41ad-8577-5287f7dd091f_8287fcec-52c9-4173-b362-537d9dd472a2.jpg"
+         },
+         {
+          "id": "146533672",
+          "name": "Garlic-to-pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Hot & Garlic Dip with onions, Capsicum, Paneer, Mushroom, Jalapenos. [Fat-12 per 100 g, Protein-14.8...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2718f15f-5c11-4a8f-b1d0-442effe4427d_9916ee80-715d-46b9-a6b4-0b9321e6e578.jpg"
+         },
+         {
+          "id": "146533671",
+          "name": "Cheesy Macaroni Veg Pizza",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Paneer, Onions, Capsicum, Olives, Baby Corn With Loads Of Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1f7790bc-ed10-461b-a73c-2e0888ae95a5_be113667-8624-4df9-ba11-9ca3c10edac3.jpg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg International Pizza",
+        "categoryId": "76436215",
+        "items": [
+         {
+          "id": "181823128",
+          "name": "Nashville Veg Pizza",
+          "price": 305,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A fiery fusion pizza topped with Nashville sauce, vibrant capsicum, creamy paneer, sweet corn, and s...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/13/06a85cf6-c942-46dc-8d42-5e4a734ae146_4f44562d-fbc7-45ba-9902-d1676c6c889d.jpg"
+         },
+         {
+          "id": "181823126",
+          "name": "Korean Veg Pizza",
+          "price": 305,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A bold fusion pizza loaded with crunchy onions, vibrant capsicum, creamy paneer, sweetcorn, and a fi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ae8406f0-47c8-4d9f-9041-4b6f62def52d_80fc9d6a-32a8-4688-b13f-bb59a5c9841b.jpeg_compressed"
+         },
+         {
+          "id": "181823124",
+          "name": "Jamaican Jerk Veg Pizza",
+          "price": 305,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A vibrant fusion pizza topped with capsicum, creamy paneer, sweet corn and baby corn, spicy jalape",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/fa9bb173-deab-48a3-8d3a-1d82e55f0811_6ef7dbd3-0c8f-4b78-9ff1-5bd7ebb7d466.png_compressed"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 5
+     },
+     {
+      "title": "Non-veg Pizza",
+      "categoryId": "66474367",
+      "subcategories": [
+       {
+        "title": "Classic Pizza Non-veg",
+        "categoryId": "66474379",
+        "items": [
+         {
+          "id": "146533675",
+          "name": "Hawaiian Special",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Taste of hot & savoury Pineapple,Salami & Cheese. [Fat-4.6, Protein-8, Carbohydrate-33.7, Sugar-2.5,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/88148f9d-accd-46b1-844d-5badf7f9fbd4_4e14c546-b5b5-4092-829f-3733e6688890.jpg"
+         },
+         {
+          "id": "146533674",
+          "name": "Exotic Tikka Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Classic Combination of Onions & Chicken Tikka. [Fat-10.1 per 100 g, Protein-13 per 100 g, Carbohydra...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/c49816d6-4f40-4685-9d16-d68cfc6abdb4_52143175-ec66-4b6f-9ce0-93f62b4f1dca.jpg"
+         },
+         {
+          "id": "146533673",
+          "name": "Texas Bbq'ed Pizza",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Special Fusion of Onion,Capsicum & BBQ Chicken. [Fat-5.1 per 100 g, Protein-12.9 per 100 g, Carboh...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2027b89c-ced7-443c-80e0-ec85322b7025_b92c74f7-3e1c-42eb-acb8-d76e7da6c6aa.jpg"
+         },
+         {
+          "id": "146533676",
+          "name": "Seekh Special",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Blend of delicious Chicken Seekh Kabab, juicy Sweet Corns & Cheese. [Fat-7.4 per 100 g, Protein-12.6...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/08c57410-77a9-4ab2-94de-b611b41406e4_446af1d4-e667-4b6b-849e-236626fe110c.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Simply Pizza Non-veg",
+        "categoryId": "66474380",
+        "items": [
+         {
+          "id": "146533679",
+          "name": "Non-veg Hawaiian Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Nothing says Hawaiian like Double Chicken Salami,Smoked Chicken,Pineapple & Extra Cheese. [Fat-6.9 p...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/cbeccf50-7ed8-49f1-a20c-02c85dbcffc4_eb141767-0adc-4557-ab36-2febe1c7b337.jpg"
+         },
+         {
+          "id": "146533680",
+          "name": "Tandoori Chicken Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Our take on Tandoori Chicken! Pizza Infused with Onion,Capsicum, Chicken Tikka & Korma Dip. [Fat-5.9...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/15329bb1-e768-4cd6-8d9d-8b6ca217fc77_62e4d53e-e12a-4449-b1e8-bab173c1f16c.jpg"
+         },
+         {
+          "id": "146533677",
+          "name": "Chicago Delight Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Chicken Feast Pizza that has Chicken Tikka, Chicken Salami & Onions. [Fat-5.8 per 100 g, Protein-1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/29afaaf9-1c47-4772-b6fe-f5d7169a2e18_5afda6f4-1039-4b7e-a5a9-91fd77493c6a.jpg"
+         },
+         {
+          "id": "146533678",
+          "name": "Chicken De-light Pizza",
+          "price": 316,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Special Trip to Chicken Salami, Chicken Seekh & Mutton Keema. [Fat-6.2 per 100 g, Protein-10.8 per...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/720e8ee8-f232-49e4-baee-13e376aab089_a5a4c21c-60d0-48c8-afe8-63af585da4c9.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Exotic Pizza Non-veg",
+        "categoryId": "66474381",
+        "items": [
+         {
+          "id": "146533691",
+          "name": "La Pino'z Chicken Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Tri Fecta of Chicken. Chicken Tikka, BBQ Chicken & Smoked Chicken. [Fat-7.9 per 100 g, Protein-14....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/62dc85e0-9de9-4444-85b9-b1d1d1108372_0aeb6fd6-5249-4f43-bb61-d09c718c3cfe.jpg"
+         },
+         {
+          "id": "146533692",
+          "name": "Mixed Grill Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Special Mutton Feast with Mutton Keema,Chicken Tikka,Onions,Peri Peri Dip. [Fat-10 per 100 g, Prot...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1fcdccb6-1b86-4334-9e4b-176261b83061_93f0f7b2-3236-4fe4-98ae-964d2040dd99.jpg"
+         },
+         {
+          "id": "146533682",
+          "name": "Chicken 65 Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A combination of Onion, capsicum, Red paprika, chicken 65 with extra cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2a3d773e-4b5e-43c0-accd-03c7cf760d8d_ae23d0d3-ab9e-46d0-a899-cd8be2b441b3.jpg"
+         },
+         {
+          "id": "146533689",
+          "name": "Indian Chicken Special Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Our Indian Special Pizza Infused with Chicken Seekh Kebab,Chicken Tikka,Chicken Salami,Onions & Chee...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/26fa7713-fcbd-4ddf-a36e-d04bbc8530f9_23d7b3a4-b5fc-4522-a988-e5d163b1ff8a.jpg"
+         },
+         {
+          "id": "146533685",
+          "name": "Hot Tandoori Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Tandoor it up with Chicken Tikka, Chicken Seekh Kebab, Jalapenos & red paprika. [Fat-5.7 per 100 g, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/058f1338-9fb7-42d7-993f-057603c862ee_37e0eb1f-fa23-4863-adec-e46b36b30df5.jpg"
+         },
+         {
+          "id": "146533681",
+          "name": "Butter Chicken Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A combination of Onion, capsicum, Butter chicken with extra cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/023efdb2-8668-4bee-9660-ba3e3c7c60ea_bda365c0-ced8-4165-9d08-4dd3e7c9e5d4.jpg"
+         },
+         {
+          "id": "146533690",
+          "name": "Korma Chicken Pizza",
+          "price": 385,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Need some Indian Zing to your pizza? Top it up with Bbq Chicken,Sausages,Capsicum,Red Paprika & Korm...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/56b503b2-303c-497b-ade7-882ffff5ad98_38098da1-f03c-4cf4-bdea-c011497e111c.jpg"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Speciality Pizza Non-veg",
+        "categoryId": "66474382",
+        "items": [
+         {
+          "id": "146533698",
+          "name": "Meat Blast Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "An overload of meat with chicken tikka, double mutton keema, Jalapenos, Red paprika & extra cheese. ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/66ff934d-c8ac-4de2-83df-39af0d8baa3d_908a159a-056e-4e71-aad6-57dc70c1c0e3.jpg"
+         },
+         {
+          "id": "181814146",
+          "name": "Peri Peri - Chicken Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Spice it Up with Bbq Chicken,Chicken Sausages,Onion,Red Paprika,Smoked Chicken,Chicken Salami & Peri...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/30c730d0-adc1-44ea-8bd0-cecdf5e5daa5_9a996822-2420-48c3-aac6-968faf36a135.JPG"
+         },
+         {
+          "id": "146533693",
+          "name": "California Chicken Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Special Fusion of Smoked Chicken,Chicken Sheekh,Chicken BBQ,Chicken Salami With Extra Cheese. [Fat...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/198c4b12-62ae-4663-b004-d3464af61955_4af1ed94-50a2-4d25-aeaa-fc5d350c526b.jpg"
+         },
+         {
+          "id": "146533697",
+          "name": "Fire-e-chicken Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A spicy concoction of hot and garlic dip, Onion, Capsicum, Jalapenos with Chicken TIkka, Chicken See...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/9f5cad4b-0cc6-4bcf-89f6-123692cfc792_fac3d8d2-27f2-4a42-8b98-69ed11b6fdd5.png_compressed"
+         },
+         {
+          "id": "146533700",
+          "name": "Spanish Sizzles Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "An exotic combination of chicken tikka, chicken seekh kebab, chicken salami, BBQ chicken, Capsicum, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/5f23ee9f-e32c-4be9-afcf-e87d598ade75_2cc3335f-bafb-4743-982c-40eca55f125a.jpg"
+         },
+         {
+          "id": "146533696",
+          "name": "Chicken Tikka Lababdar Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A tangy Indian twist. Chicken TIkka, BBQ Chicken & mutton keema with a kadahi dip. [Fat-7.4 per 100 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b72cf293-fd4c-4de2-98ed-38a01cb2bf20_2386e3f3-280f-4eeb-8849-8c06f1af336a.jpg"
+         },
+         {
+          "id": "146533694",
+          "name": "Cheesy Chicken Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "When Cheese Meets Chicken! Onions,Olives,Chicken Bbq,Smoked Chicken,Chicken Salami & Cheesy Dip. [Fa...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/66ff196f-bcd5-407c-975c-5ffe42f075a8_0fb2070a-8300-456f-b749-b9a43e05c168.jpg"
+         },
+         {
+          "id": "146533695",
+          "name": "Cheesy Macaroni Non-veg Pizza",
+          "price": 374,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A Flavour Bomb of Chicken Tikka,Salami,Smoked Chicken With Loads Of Cheese. [Fat-11.7 per 100 g, Pro...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/462f2f35-eaaa-4618-b902-b1935543cc31_7b30402b-8b44-49bb-98cf-dc02568a5452.jpg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Non Veg International Pizza",
+        "categoryId": "76436216",
+        "items": [
+         {
+          "id": "181823127",
+          "name": "Nashville Chicken Pizza",
+          "price": 325,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A spicy, smoky sensation loaded with capsicum, sweet corn, red paprika, smoked seekh, and a fiery Na...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/e1cbafa1-345f-4667-b39b-dbce16d6188e_f6f70bbb-0397-44b5-8a87-ad0a1a6164ca.jpeg"
+         },
+         {
+          "id": "181823123",
+          "name": "Jamaican Jerk Chicken Pizza",
+          "price": 325,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A vibrant fusion of chicken pizza topped with capsicum, creamy paneer, sweet corn, jalapeno &  baby ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/fded31cc-d9c0-4673-aebd-4eca81127641_ffe3715a-1e9e-45c1-ba94-33a7126a4f91.jpg"
+         },
+         {
+          "id": "181823125",
+          "name": "Korean Chicken Pizza",
+          "price": 325,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "A fiery fusion topped with juicy Korean chicken, crunchy veggies, sweet corn, and seekh kebab, all d...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2de05628-bcc0-44aa-9695-8fb6a21fc228_464ef0fe-09ee-421f-8893-4906c1d185d0.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 5
+     },
+     {
+      "title": "Personal Pizza Slice ",
+      "categoryId": "71783124",
+      "subcategories": [
+       {
+        "title": "Personal Slice Veg Pizza.",
+        "categoryId": "71783125",
+        "items": [
+         {
+          "id": "146533588",
+          "name": "Margherita Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A classic cheesy Margherita. Cant go wrong. [Fat-14.3 per 100 g, Protein-12.6 per 100 g, Carbohydrat...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/9bbec9df-95d8-4bd5-b4f5-baff7279c7d9_e148f1cb-1e72-4110-9b8e-9fec75abc1c0.jpg"
+         },
+         {
+          "id": "146533592",
+          "name": "My Mac Personal Giant Slice (22.5 Cm)",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheesy Macroni, Swirl of Jalpapenos Dip & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/83476514-6435-4f39-b3de-dc9fcbf5ccd4_9b9d705b-aff6-41f5-a639-7a7dc1c5a222.jpg"
+         },
+         {
+          "id": "146533594",
+          "name": "Sweet Corns Delight Personal Giant Slice (22.5 Cm)",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A combination of juicy Sweet Corns & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7821d115-1e08-4cfb-a18f-6f6ed017a8ae_40f784b1-0cd2-48db-b6da-5010b67719ea.jpg"
+         },
+         {
+          "id": "146533591",
+          "name": "Makhani Do Pyaza Personal Giant Slice (22.5 Cm)",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Makhani Gravy, Onion & Cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/901e3ec5-d2d0-4c67-acf6-62afa5caaafe_dc6b014e-cf96-408c-8f98-bce5021d8fe8.jpg"
+         },
+         {
+          "id": "146533600",
+          "name": "Cheezy-7 Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 335,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "An Exotic Combination of White Mozzarilla, Cream White Cheese, Cheddar, Monterey Jack, Cream Orange ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/72c080bf-ea71-4fe1-b70e-89dfea5982fa_5038f58a-cb12-441b-add7-ceed93d47d56.jpg"
+         },
+         {
+          "id": "146533604",
+          "name": "Paneer Tikka Butter Masala Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "An indian Speciality on a La Pinoz Pizza. Exotic Paneer Tikka, Onion, Capsicum & Red Paprika. [Fat-1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/751e51f7-5fd0-4a69-98b8-a406d1e23e65_bc971a88-fec9-4663-abb7-f1a1a552f8b4.jpg"
+         },
+         {
+          "id": "146533607",
+          "name": "English Retreat Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 335,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Olives,Red Paprika, Tomatoes, Paneer, Capsicum, Cheese, Jalapeno Dip. An English special. [Fat-11.9 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/f8ff97eb-55ce-4e8b-9f2d-c0a45b532a39_8adf36a9-ded2-4270-bcc7-929534f11de8.jpg"
+         },
+         {
+          "id": "146533611",
+          "name": "Peri Peri Veg Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 335,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Milder, but just as tasty. Onion, Capsicum, Mushroom, Paneer, Olives With Peri Peri Dip. [Fat-6.1 pe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/80399522-b317-451d-af09-715ab6378880_1ceb58b8-c7b2-42c9-b3a4-dd4b3a41f3b0.jpg"
+         },
+         {
+          "id": "146533606",
+          "name": "Cheese Lover Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 335,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheese Dip, Jalapenos Dip, Onion Capsicum, Paneer, Mushroom & Sweet Corns [Fat-11.3 per 100 g, Prote...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/aa8dafb5-067c-4103-a168-4d831de1f43d_00a5d54a-528d-45cd-ab97-ba5166281418.jpg"
+         },
+         {
+          "id": "146533609",
+          "name": "La Pino'z Paneer Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 335,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A La Pinoz special. Onion, Capsicum, Paneer, Sweet Corn & Olives With Cheese Dip. [Fat-8.4 per 100 g...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/3de0f4c4-b312-48fd-b414-c1ec7c0076b3_571f0114-01db-4e41-ab9b-b77ef4205696.jpg"
+         }
+        ],
+        "totalItems": 29,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Personal Slice Non Veg Pizza.",
+        "categoryId": "71783126",
+        "items": [
+         {
+          "id": "146533614",
+          "name": "Exotic Tikka Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 225,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Classic Combination of Onions & Chicken Tikka. [Fat-10.1 per 100 g, Protein-13 per 100 g, Carbohydra...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7d8eec37-4661-4852-92d1-2da805c90d77_0bb939b9-8f06-4bf9-8137-62a955789684.jpg"
+         },
+         {
+          "id": "146533632",
+          "name": "Fire-e-chicken Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A spicy concoction of hot and garlic dip, Onion, Capsicum, Jalapenos with Chicken TIkka, Chicken See...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/be21556b-de7e-4792-96cc-ab9f5772b2a8_3b95480a-7f1c-4acb-95e7-49a6a807e989.jpg"
+         },
+         {
+          "id": "146533630",
+          "name": "Cheesy Macaroni Non-veg Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A Flavour Bomb of Chicken Tikka,Salami,Smoked Chicken With Loads Of Cheese. [Fat-11.7 per 100 g, Pro...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/63b14a1d-b582-45e9-b82e-511fcbb58d20_99e813a8-4fa9-4b73-bebd-bf21b4e07c78.jpg"
+         },
+         {
+          "id": "146533633",
+          "name": "Meat Blast Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "An overload of meat with chicken tikka, double mutton keema, Jalapenos, Red paprika & extra cheese. ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/52c3c22a-1025-4be5-9722-5181f551ea75_de053274-b95f-484a-9dc8-d95c1351a2b8.jpg"
+         },
+         {
+          "id": "146533629",
+          "name": "Cheesy Chicken Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "When Cheese Meets Chicken! Onions,Olives,Chicken Bbq,Smoked Chicken,Chicken Salami & Cheesy Dip. [Fa...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/d6fc34ed-400c-48b1-8930-314c3f470da0_5b5974e5-2900-456c-8743-9155d0f386b1.jpg"
+         },
+         {
+          "id": "146533634",
+          "name": "Peri Peri - Chicken Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Spice it Up with Bbq Chicken,Chicken Sausages,Onion,Red Paprika,Smoked Chicken,Chicken Salami & Peri...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/d0ec5057-b935-421d-aa7f-a6643ec58f3c_fa131862-fcd6-4041-b350-54134f01acfc.jpg"
+         },
+         {
+          "id": "146533631",
+          "name": "Chicken Tikka Lababdar Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A tangy Indian twist. Chicken TIkka, BBQ Chicken & mutton keema with a kadahi dip. [Fat-7.4 per 100 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/eb546d70-7108-48d5-b10c-701fd9fbd458_ce408c02-f324-4fba-9935-3f9d5d8f3d03.jpg"
+         },
+         {
+          "id": "146533628",
+          "name": "California Chicken Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A Special Fusion of Smoked Chicken,Chicken Sheekh,Chicken BBQ,Chicken Salami With Extra Cheese. [Fat...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b8f2ee6f-0252-466f-b8ba-69917438eed7_dd9bd8c2-12a8-44c7-bc29-c8927df97296.jpg"
+         },
+         {
+          "id": "146533635",
+          "name": "Spanish Sizzles Pizza Personal Giant Slice (22.5 Cm)",
+          "price": 355,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "An exotic combination of chicken tikka, chicken seekh kebab, chicken salami, BBQ chicken, Capsicum, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1f67b1c0-a54e-4fa7-8b78-9c2a2cb190dd_b52f81f3-b6c4-49e9-b032-525b04877ba4.jpg"
+         },
+         {
+          "id": "146533612",
+          "name": "Butter Chicken Personal Giant Slice (22.5 Cm)",
+          "price": 325,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A combination of Onion, capsicum, Butter chicken with extra cheese",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b58e0cb2-96f3-4758-a77f-55a007f445a1_b746ef3b-ecdc-4c88-8901-45a5deb5c7eb.jpg"
+         }
+        ],
+        "totalItems": 26,
+        "hasMoreItems": true
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Super Saver Combos",
+      "categoryId": "50934338",
+      "subcategories": [
+       {
+        "title": "Meal For One",
+        "categoryId": "66474363",
+        "items": [
+         {
+          "id": "181814129",
+          "name": "Cheesy 7 + Cheese Garlic Bread + Soft Drink",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Single Slice Cheesy 7 (22.5 CM) + Cheese Garlic Bread (3 Pcs) + Soft Drink (180 ML)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ghowms66wd6bibgir5re"
+         },
+         {
+          "id": "181814131",
+          "name": "Slice Chicago Delight + Cheese Garlic Bread + Soft Drink",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Single Slice Chicago Delight (22.5 CM) + Cheese Garlic Bread (3 Pcs) + Soft Drink (180 ML)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/dc2463ff-7442-4a32-83c4-29ee9bead977_3857b627-bbf5-4c60-b104-afc90f8ac579.jpg"
+         },
+         {
+          "id": "181814128",
+          "name": "Slice Spring Fling + Cheese Garlic Bread + Soft Drink",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Single Slice Spring Fling (22.5 CM) + Cheese Garlic Bread (3 Pcs) + Soft Drink (180 ML)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/b26b3a44-7b09-42f6-8a43-1f3634b244f7_0f056749-0d52-46c3-836f-004b77af3265.jpg"
+         },
+         {
+          "id": "181814130",
+          "name": "Slice Exotic Bbq+ Cheese Garlic Bread + Soft Drink",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Single Slice Exotic BBQ (22.5 CM) + Cheese Garlic Bread (3 Pcs) + Soft Drink (180 ML)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/jjugm3fmyktbz8e6a5b1"
+         },
+         {
+          "id": "181814127",
+          "name": "Regular Margherita + Cheese Garlic Bread + Soft Drink",
+          "price": 265,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Margherita (Serves 1, 17.7 CM) + Cheese Garlic Bread (3 Pcs) + Soft Drink (180 ML)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/5a0109cd-bb13-4937-8278-54fe8016120f_4fd7a561-d7f4-4a8b-81b4-e94228f9412d.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Meal For Two",
+        "categoryId": "66474364",
+        "items": [
+         {
+          "id": "181814136",
+          "name": "Onion Chicken Tikka Pizza + Mutton Keema + Garlic Bread + Soft Drink",
+          "price": 409,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Chicken Tikka Pizza (Serves 1, 17.7 CM) + Mutton Keema (Serves 1, 17.7 CM) + Cheese garlic Bre...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/b9f59930-d0bd-4cbb-b6ab-7f0c65e77cc2_cf27c415-19e7-4746-92a7-817796557347.jpg"
+         },
+         {
+          "id": "181814132",
+          "name": "Onion Pizza + Sweet Corn Pizza + Cheese Garlic Bread + Soft Drink",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Pizza (Serves 1, 17.7 CM) + Sweet Corn Pizza (Serves 1, 17.7 CM) + Cheese garlic Bread (3 Pcs)...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/01b181d4-4f53-466c-98fa-cd9688a8f4a6_f54d0e65-aae5-41b7-80ac-cde32594a693.jpg"
+         },
+         {
+          "id": "181814135",
+          "name": "Onion Chicken Tikka Pizza+sweet Corn Pizza+garlic Bread+soft Drink",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Chicken Tikka Pizza (Serves 1, 17.7 CM) + Sweet Corn Pizza (Serves 1, 17.7 CM) + Cheese garlic...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/df9eacf6-6477-4a11-8291-1536ffae898a_3094c7df-ffd2-4e07-ae93-d66ea05240c8.jpg"
+         },
+         {
+          "id": "181814134",
+          "name": "Onion Pizza + Sweet Corn Pizza + Choco Lava + Soft Drink",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Pizza (Serves 1, 17.7 CM) + Sweet Corn Pizza (Serves 1, 17.7 CM) + Choco Lava (100 GM) + Soft ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/wjsddubutpdc16svoor1"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Meal For Three",
+        "categoryId": "66474365",
+        "items": [
+         {
+          "id": "181814139",
+          "name": "Onion Chicken Tikka+mutton Keema+exotic BBQ Pizza+garlic Bread+bevg",
+          "price": 479,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Chicken Tikka Pizza (Serves 1, 17.7 CM) + Mutton Keema (Serves 1, 17.7 CM) + Exotic BBQ Pizza ..."
+         },
+         {
+          "id": "181814137",
+          "name": "Onion Pizza+sweet Corn Pizza+capsicum Pizza+garlic Bread+soft Drink",
+          "price": 439,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Pizza (Serves 1, 17.7 CM) + Sweet Corn Pizza (Serves 1, 17.7 CM) + Capsicum Pizza (Serves 1, 1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/26/4d5ad7c9-5cbf-493b-8d72-2f7f9e71e9dc_2c97b60e-5b57-4349-bef3-4609541d8080.jpg"
+         },
+         {
+          "id": "181814138",
+          "name": "Onion Pizza+sweet Corn Pizza+capsicum Pizza+choco Lava+soft Drink",
+          "price": 439,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Onion Pizza (Serves 1, 17.7 CM) + Sweet Corn Pizza (Serves 1, 17.7 CM) + Capsicum Pizza (Serves 1, 1..."
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Super Saver Trio",
+        "categoryId": "76436217",
+        "items": [
+         {
+          "id": "190696865",
+          "name": "Cheesy Chicken With Korean Rice+choco Lava+coke",
+          "price": 361,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A creamy cheesy chicken feast paired with flavorful Korean rice, a gooey choco lava dessert, and a r...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/22/4d8f0854-80b9-46c6-a862-ad1481203505_78495918-2c98-403a-91a0-f578a0b1eee2.jpeg"
+         },
+         {
+          "id": "190696864",
+          "name": "Cheesy Chicken With Korean Rice+1pc Non-veg Taco+coke",
+          "price": 327,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A hearty cheesy chicken combo paired with flavorful Korean rice, a crispy  taco, and a refreshing co...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/22/b67e7f6a-44da-4eae-b89f-7ec0d9751ad9_1ba3d854-44b7-4c25-8425-34362319701d.jpeg"
+         },
+         {
+          "id": "190696867",
+          "name": "Cheesy Paneer With Korean Rice+choco Lava+coke",
+          "price": 317,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "An indulgent meal featuring cheesy paneer with Korean-style rice, served with rich choco lava desser...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/19/07f8db95-5095-4ee9-ac0f-f8bcb43c9c71_ab110e87-396b-4742-b1c8-43f350108109.jpg"
+         },
+         {
+          "id": "190696866",
+          "name": "Cheesy Paneer With Korean Rice+1pc Veg Taco+coke",
+          "price": 269,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A wholesome combo of cheesy paneer with savory Korean rice, a crunchy veg taco, and a refreshing cok...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/19/bb1cfa7a-4ff4-44b3-87c6-46b150a8148d_641831f0-681a-46ff-b2c4-ccc9d0a577e6.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 4
+     },
+     {
+      "title": "Sides",
+      "categoryId": "50934337",
+      "subcategories": [
+       {
+        "title": "Garlic Bread",
+        "categoryId": "50934354",
+        "items": [
+         {
+          "id": "146533722",
+          "name": "Cheesy Garlic Bread",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Garlic bread baked to perfection with cheese. [Fat-16 per 100 g, Protein-9.7 per 100 g, Carbohydrate...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/9ccd49d4-bc02-4b0c-9384-a3721783a012_1792c256-cf62-4580-93e1-3be979b8c6fe.jpg"
+         },
+         {
+          "id": "146533724",
+          "name": "Paneer Tikka Garlic Bread",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheesy garlic bread topped with Chunks of juicy paneer & red paprika. [Fat-18.4 per 100 g, Protein-1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/4b69eb63-94af-4a5a-a697-e77a690b001f_9def98c5-98f5-4c62-884c-8d6784e12498.jpg"
+         },
+         {
+          "id": "146533721",
+          "name": "Plain Garlic Bread",
+          "price": 139,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "The quintessential garlic bread side for your pizza. [Fat-12.4 per 100 g, Protein-7.8  per 100 g, Ca...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/190777b3-bce4-4b34-a148-e9e158d513ae_76ac0ef3-e91b-4711-9017-a46823360f27.jpg"
+         },
+         {
+          "id": "146533726",
+          "name": "Chicken Tikka Garlic Bread",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheesy garlic bread topped with Chicken Tikka. [Fat-13.8 per 100 g, Protein-8.6 per 100 g, Carbohydr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/e17a9e27-3e71-49a2-8d32-a28f6fb82c35_30bc9976-41dd-4fb7-ac9e-3e8bb25c480b.jpg"
+         },
+         {
+          "id": "146533727",
+          "name": "Mutton Keema Garlic Bread",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheesy garlic bread topped with Mutton Keema & Jalapenos. [Fat-8.6 per 100 g, Protein-7.8 per 100 g,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/34fc2639-a978-45d1-9278-2ddb43aea15c_c4884807-9b95-4e9a-b8dd-03f1e01a025d.jpg"
+         },
+         {
+          "id": "146533723",
+          "name": "Supreme Garlic Bread",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Super cheesy garlic bread topped with onions, jalapinos, sweet corn & olives. [Fat-9.6 per 100 g, Pr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/39926ea0-b4fd-400f-8cd9-ccb21e2457ab_f80830f9-0391-4a2d-931f-6d9b867f84b8.jpg"
+         },
+         {
+          "id": "146533725",
+          "name": "English Chicken Garlic Bread",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Cheesy garlic bread topped with Smoked Chicken & BBQ Chicken. [Fat-12.78 per 100 g, Protein-7.8 per ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/905d5905-43c5-4053-9e3b-3fa3ac721450_da28661d-5228-4926-8925-63c12eb00948.jpg"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Garlic Sticks",
+        "categoryId": "50934355",
+        "items": [
+         {
+          "id": "146533728",
+          "name": "Garlic Bread Sticks",
+          "price": 135,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Crunch your way through our cheesy garlic sticks. [Fat-11.3 per 100 g, Protein-7.6 per 100 g, Carboh...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/r1l0u051jiekjiliyz2l"
+         },
+         {
+          "id": "146533730",
+          "name": "Paneer Tikka Stuffed Garlic Bread",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Paneer Tikka Butter Masala. [Fat-12.8 per 100 g, Protein-8.9 per 100 g, Carbohydrate-45.2 per 100 g,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/zsmf0nopofm1jjm2o6qp"
+         },
+         {
+          "id": "146533729",
+          "name": "Sweet Corn Stuffed Garlic Bread",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Sweet corns, Jalapenos With Cheese. [Fat-16.2 per 100 g, Protein-10.9 per 100 g, Carbohydrate-65.4 p...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bhyyxd6n7cczslghih4f"
+         },
+         {
+          "id": "181823146",
+          "name": "Stuffed Garlic Bread With Sweet Corn, Jalapeno With Jamaican Jerk",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A cheesy, flavor-packed Garlic Bread Stick loaded with sweet, spicy, and smoky  vibes.\"",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2842785d-965c-460f-b475-bd6accd7d795_1f28ce75-1e1b-4151-a88f-efe4fd152377.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Pasta",
+        "categoryId": "50934356",
+        "items": [
+         {
+          "id": "146533735",
+          "name": "Italiano Pasta Veg",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "An Italian classic with an india twist. Onion, capsicum, paneer, mushroom. [Fat-9.2 per 100 g, Prote...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/d03501c3-a5b8-4001-8efe-e4f485973650_7722b142-9d6a-414e-9ea0-d304a60d7955.jpg"
+         },
+         {
+          "id": "146533739",
+          "name": "Italiano Pasta Non-veg",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "An Italian classic. Onion, capsicum, BBQ chicken, mushroom. [Fat-10.5 per 100 g, Protein-3.2 per 100...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/bb4e959c-8b38-4a0d-b383-287408bbf1f4_0c5df34e-ba55-436c-a338-82438db4775d.jpg"
+         },
+         {
+          "id": "146533733",
+          "name": "Americano Pasta Veg",
+          "price": 195,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A blend of American Flavours in your Favorite Pasta Onion, capsicum, sweet corn, mushroom, olives wi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/twn38qgiwppbykfjhscq"
+         },
+         {
+          "id": "146533737",
+          "name": "Americano Pasta Non-veg",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A blend of American Flavours in your Favorite Pasta Onion, capsicum, sweet corn, mushrooms, olives, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kad2qnyuaqfoavs0tcxa"
+         },
+         {
+          "id": "146533732",
+          "name": "Mexicana Pasta Veg",
+          "price": 195,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Exotic red sauce with onion, capsicum, mushroom, olives and cheese. [Fat-10.1 per 100 g, Protein-12....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/jujsk3dbt5gdn9yx5uxj"
+         },
+         {
+          "id": "146533736",
+          "name": "Mexicana Pasta Non-veg",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Exotic Red Sauce With Onion, Capsicum, Mushroom, Olives, Cheese. Chicken Bbq & Chicken Salami. [Fat-...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/kt8cbhu3ijhv3ls66r2l"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Taco's",
+        "categoryId": "50934357",
+        "items": [
+         {
+          "id": "146533744",
+          "name": "Paneer Tikka Butter Masala & Red Paprika Taco's",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Truly Delicous! Taco Stuffed with Paneer Tikka Butter Masala & Red Paprika",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ba39e7f3-ad97-4e2e-97a7-4633052406e9_fb9b215b-d1e8-45b3-9b7f-5cb21287a0f2.jpg"
+         },
+         {
+          "id": "146533745",
+          "name": "Chicken Seekh Kebab & Chicken Bbq Taco's",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Truly Delicous! Taco Stuffed with Chicken Seekh Kebab & Chicken BBQ",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/1d868e01-563a-4cc0-a81b-90d57d9f63bd_e105dfe0-d8dd-4fcf-a934-4e9a0f236a42.jpg"
+         },
+         {
+          "id": "146533746",
+          "name": "Chicken Tikka & Chicken Salami Taco's",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Honestly Tempting! Crispy Taco Stuffed with Chicken Tikka & Salami & Creamy Sauce",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/4447e6ff-25b8-4dd3-af5b-332a30257cf4_37429288-5f9a-42b9-a133-97879b4fb7e7.jpg"
+         },
+         {
+          "id": "146533742",
+          "name": "Paneer & Corns Taco's",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Crispy Taco filled with Paneer & Corns & Creamy Sauce",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/0b2ccd6a-b1ac-4cf0-877f-3bcf8b7711f1_fb632bf1-12db-48fe-b4cf-7ed924e40ecf.jpg"
+         },
+         {
+          "id": "146533743",
+          "name": "Paneer 65 & Onion Taco's",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "A fusion that combines elements from Indian and Mexican cuisines, resulting in a flavorful and uniqu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2cd3cc0f-1454-4494-80fc-607ca87d3ce6_c9b8ccf8-e1b2-48b7-95ca-4f29d95f4f06.jpg"
+         },
+         {
+          "id": "146533740",
+          "name": "Chicken 65 & Sweet Corn Taco's",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.4",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "A fusion that combines Chicken 65 & Sweetcorn, resulting in a flavorful and unique combination",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/0fdb95d1-5c8f-42eb-bd76-94a7388a2e0a_45ae1561-ef53-4cd1-b45a-a91b2bf1cd6f.jpg"
+         },
+         {
+          "id": "181814151",
+          "name": "Mushrooms & Onion Taco's",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.9",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Honestly Tempting! Crispy Taco Stuffed with Mushrooms, Onion & Creamy Sauce",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/b673ece4-c44b-4361-b300-7823bd5db296_b094516e-a4fa-4f72-8eaa-140ec7a44ffe.jpg"
+         },
+         {
+          "id": "181823132",
+          "name": "Korean Veg Tacos",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Tacos filled with Korean-style spiced veggies for a fiery fusion flavor",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/cb572477-c0ad-408d-aee9-fb58d52cc8b8_8067a240-d83d-40bc-ac23-bfd2b49b2695.jpg"
+         },
+         {
+          "id": "181823131",
+          "name": "Korean Chicken Tacos",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Tacos filled with Korean-style spiced chicken for a fiery fusion flavor",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/08e860e3-7f61-4923-9a3e-e5a7b4dbd2b6_8d8d9b3c-6e04-4732-afa6-dede39e8cd46.jpg"
+         },
+         {
+          "id": "181823129",
+          "name": "Jamaican Jerk Chicken Tacos",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Fiery, flavorful bites packed with smoky jerk chicken in taco shell",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/69c28469-502b-4a59-a8bf-b0a0af486b0a_d03cbda8-0d36-4a7b-9bd6-a959794b3af7.jpg"
+         }
+        ],
+        "totalItems": 13,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Quesadillas",
+        "categoryId": "50934359",
+        "items": [
+         {
+          "id": "146533756",
+          "name": "Chicken Tikka, Jalapenos & Cheese Quesadillas",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft Shell Tortilla filled with Chicken Tikka, Jalapenos & Cheese. [Fat-19.2 per 100 g, Protein-20.1...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/imc9v9e8xyeglmjplq7b"
+         },
+         {
+          "id": "146533751",
+          "name": "Chicken 65 & Cheese Quesadillas",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Deliciously crispy and cheesy quesadilla with a spicy kick from the Chicken 65 filling",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/00ddcff4-9f80-4734-b620-948e1236d6b5_4910496d-0a9a-4e0b-bf33-4dc3cd4893f8.jpg"
+         },
+         {
+          "id": "146533755",
+          "name": "Bbq Chicken & Cheese Quesadillas",
+          "price": 109,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.9",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft Shell Tortilla filled with BBq chicken & cheese Quesadillas. [Fat-9.6 per 100 g, Protein-13.8 p...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/4ea4e747-2e8e-43e1-9a3f-727cd97c5d28_2ab0abc3-f181-4137-b7bb-2ffc1455adf5.jpg"
+         },
+         {
+          "id": "146533753",
+          "name": "Paneer, Sweet Corn & Cheese Quesadillas",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft Shell Tortilla filled with Paneer, Sweet Corn & Cheese. [Fat-8 per 100 g, Protein-9 per 100 g ,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/dffd5b62-1a64-411c-ae46-87a3c5744c98_cb40d42d-7fee-4fc6-8bce-c5497d2a7f92.jpg"
+         },
+         {
+          "id": "146533752",
+          "name": "Paneer 65 & Cheese Quesadillas",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Deliciously crispy and cheesy quesadilla with a spicy kick from the paneer 65 filling",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/7078dbc0-9072-4d11-aa9e-59f450bbfc1c_76e26460-f687-43d2-a36c-41c836c4456a.jpg"
+         },
+         {
+          "id": "181823136",
+          "name": "Jamaican Jerk Chicken Quesadilla",
+          "price": 115,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Fiery, flavorful bites packed with smoky jerk chicken in Quesadillas",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2dc88880-4690-4b65-a072-43eb45720374_bdbb161e-8c65-45b5-bf60-978ff290b3d7.jpg"
+         },
+         {
+          "id": "146533754",
+          "name": "Mushroom, Olives & Cheese Quesadillas",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Soft Shell Tortilla Stuffed with Mushroom, Olives & Cheese. [Fat-8.2 per 100 g, Protein-7.9 per 100 ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/e0e9ae27-58e1-45da-b981-9b01ca7803f0_2386c3c6-ef5c-485a-8ecf-ffe90b8e37b6.jpg"
+         },
+         {
+          "id": "181823138",
+          "name": "Korean Chicken Quesadilla",
+          "price": 115,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Quesadillas filled with Korean-style spiced chicken for a fiery fusion flavor",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/42f5c728-79f1-4431-81e9-e8b52067a2f2_e708a5f7-c452-41ed-b69f-cec88e82f2a4.jpg"
+         },
+         {
+          "id": "181823140",
+          "name": "Nashville Chicken Quesadilla",
+          "price": 115,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Fiery Quesadillas packed with Nashville hot sauce with  Chicken  twist",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/716dfd7c-8482-4a85-851f-04640f67ff0f_831b9234-dd8e-4b48-8dd8-c39db97693d8.jpg"
+         },
+         {
+          "id": "181823141",
+          "name": "Nashville Veg Quesadilla",
+          "price": 105,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Fiery Quesadillas packed with Nashville hot sauce for a bold Southern-style vegetarian twist",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/2744bcfe-aee4-42ab-b84d-79e59bf4f848_ad7ecb0b-c919-49d8-a240-c7397de6ebf6.jpg"
+         }
+        ],
+        "totalItems": 12,
+        "hasMoreItems": true
+       }
+      ],
+      "totalSubcategories": 10
+     },
+     {
+      "title": "Desserts And Beverages",
+      "categoryId": "66970995",
+      "subcategories": [
+       {
+        "title": "Dessert",
+        "categoryId": "76436220",
+        "items": [
+         {
+          "id": "146533791",
+          "name": "Choco Lava",
+          "price": 139,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Small muffin infused with warm chocolate! Vintage Dessert",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/ad63d0dd-c0a0-4a89-9511-a08d565b3438_12307809-a814-49e4-a37c-6111fe753609.jpg"
+         },
+         {
+          "id": "146533790",
+          "name": "Triple Chocolate Brownie",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Combination of Dark Chocolate & Milk Chocolate topped with Premium quality Chocolate Fudge",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/6ad5e579-c032-4cf8-bca8-3b448ce35a3f_5b6dc7f0-57b2-4961-ae44-9091a263d96d.jpg"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "76436219",
+        "items": [
+         {
+          "id": "182875759",
+          "name": "Thums Up 330 Ml",
+          "price": 66.5,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Indian cola classic, bold flavor."
+         },
+         {
+          "id": "182875758",
+          "name": "Sprite 330 Ml",
+          "price": 66.5,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Zesty lemon-lime fizzy delight."
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     }
+    ],
+    "totalCategories": 10,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "926801",
+     "name": "La Pino'z Pizza",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Pizzas",
+      "Pastas"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 20,
+     "slaString": "15-20 MINS",
+     "address": "Beside Supertown,Graphic era chowk, Subhash nagar Dehradun Uttarakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/7/19/b263d54a-9ee1-459a-9f4d-c3342b7eec17_926801.jpg"
+    },
+    "categories": [
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "146533730",
+        "name": "Paneer Tikka Stuffed Garlic Bread",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer Tikka Butter Masala. [Fat-12.8 per 100 g, Protein-8.9 per 100 g, Carbohydrate-45.2 per 100 g,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/zsmf0nopofm1jjm2o6qp"
+       },
+       {
+        "id": "146533747",
+        "name": "Macaroni & Cheese Veg",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Quintessential veg macaroni n cheese, la pinoz style. [Fat-5 per 100 g, Protein-7.2 per 100 g, Carbo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/40975f7b-fc22-42f9-84b1-18e3cec2e8c2_0b258610-356f-485a-bc4f-b8a8da94be97.jpg"
+       },
+       {
+        "id": "146533748",
+        "name": "Smoke Chilli Macaroni Veg",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "La Pinoz macaroni n cheese veg with a unique smoked chilli flavour. [Fat-8.6 per 100 g, Protein-7.6 ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/346a5063-449d-4c54-a934-3edc3f8e5184_74be5f08-c05d-421b-b9c4-0e092dc78df2.jpg"
+       },
+       {
+        "id": "181814147",
+        "name": "Non-veg Lasagna - Creamy White",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoked Chicken & Chicken Salami. [Fat-5.9 per 100 g, Protein-6.2 per 100 g, Carbohydrate-14.7 per 10...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5823a340e13628573e8d511a7b460850"
+       },
+       {
+        "id": "181814149",
+        "name": "Non-veg Lasagna - Rosy Red",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken Tikka & Chicken Salami. [Fat-5.6 per 100 g, Protein-9.9 per 100 g, Carbohydrate-18.3 per 100...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4a99be626006615a306c49aff40ba106"
+       },
+       {
+        "id": "146533759",
+        "name": "Veg Lasagna - Rosy Red",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onions, Capsicums, Sweet Corns, Paneer. [Fat-4.7 per 100 g, Protein-6.9 per 100 g, Carbohydrate-17.6...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/10b6ea63-78aa-4985-abe2-5ca6e313b38e_d2834e10-f44a-42ca-980c-233b94c567f6.jpg"
+       },
+       {
+        "id": "146533768",
+        "name": "Non-veg Spaghetti - Rosy Red",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tikka and Salami. [Fat-5.5 per 100 g, Protein-7.1 per 100 g, Carbohydrate-18.7 per 100 g, Sugar-4.1 ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/198218e2-d615-4a9f-a7ef-e62d563146f4_9fec0ad0-bc55-47bd-8a6a-47130a4f97ae.jpg"
+       },
+       {
+        "id": "146533766",
+        "name": "Non-veg Spaghetti - Creamy White",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Smoked HD Salami. [Fat-1.9 per 100 g, Protein-6.7per 100 g, Carbohydrate-16.2 per 100 g, Sugar-2.8 p...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/96b4b926-484f-4ecb-a1ca-8886c028db64_2c76c6c0-a1e0-4703-8758-c3d4b2a0b5b9.jpg"
+       },
+       {
+        "id": "146533756",
+        "name": "Chicken Tikka, Jalapenos & Cheese Quesadillas",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Soft Shell Tortilla filled with Chicken Tikka, Jalapenos & Cheese. [Fat-19.2 per 100 g, Protein-20.1...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/imc9v9e8xyeglmjplq7b"
+       },
+       {
+        "id": "146533765",
+        "name": "Veg Spaghetti - Rosy Red",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onions, Capsicums, Sweet Corns, Paneer. [Fat-2.4 per 100 g, Protein-8.1 per 100 g, Carbohydrate-43.2...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/99bfdded-b3ee-46c6-bcec-01c9a240401b_363c205e-3c00-44ad-b615-eb7037847b1d.jpg"
+       }
+      ],
+      "totalItems": 12,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "146533703",
+        "name": "Classic Pizzas Pack Of 4 - Non-veg.",
+        "price": 629,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Capsicum & Chicken Tikka Pizza + Chicken Tikka & Chicken Salami Pizza + Chicken Seekh & Chicken Sala...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/67e4d469-284f-43bd-b6b8-f530709032e9_13d0161b-2cc7-4104-9742-97e8aadaf631.jpg"
+       },
+       {
+        "id": "146533702",
+        "name": "Classic Pizzas Pack Of 4 - Veg. (premium)",
+        "price": 539,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onions & Capsicum Pizza + Capsicum & Paneer Pizza + Onions & Paneer Pizza + Jalapenos & Olives Pizza",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/19/8d9d05c8-13f7-48c8-9a9a-998ec3daea44_a11e1a6c-3a38-4e8a-a345-b2f03185ff80.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 10,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

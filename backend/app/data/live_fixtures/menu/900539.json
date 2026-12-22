@@ -1,0 +1,1149 @@
+{
+ "kind": "menu",
+ "key": "900539",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "900539",
+     "name": "Crusto's - Cheese Burst Pizza By Olio",
+     "city": "Dehradun",
+     "areaName": "Subhash Road",
+     "cuisines": [
+      "Pizzas",
+      "Pastas"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "504 ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 54,
+     "slaString": "50-60 MINS",
+     "address": "First floor, No.51-A, Subhash Road,Dehradun,Uttarakhand-248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/12/24/852dbfcc-43aa-4c10-8178-b2fd098a1968_900539.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "175113071",
+        "name": "Crusto's 4in1 Veg Cheesburst Pizza",
+        "price": 1199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Four veg favourites, one epic bite - Veg Mexicana, Paneer Zingy, Garden Fresh, and Corn E...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/47fa5347-79bf-471a-ad4e-a3de85716233_5339c161-b3ae-44c6-b26f-a35bba69145b.png"
+       },
+       {
+        "id": "167675626",
+        "name": "The Royal Garlic Knots with Cheesy Dip",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheer louder with the fan-favourite garlic knots with the flavours of Rajasthan infused in every bit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/4/dc570d25-1172-4261-8048-300e6d3b3004_5d64f88f-c2d3-42e6-a4be-4aeb28ecf228.png"
+       },
+       {
+        "id": "175113070",
+        "name": "Crusto's 4in1 Non Veg Cheesburst Pizza",
+        "price": 1399,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Get the best of all - Chicken Pepperoni, Fiery Peri Peri chicken, Smokey BBQ Chicken, and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/2b933bf0-1f15-4b10-8ac0-d66a372541f0_1e63d2e4-7076-4bb3-8922-240892b81b13.png"
+       },
+       {
+        "id": "141885954",
+        "name": "Classic Margherita Pizza",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Cheese burst Pizza topped with mozzarella cheese, cheddar cheese and our signature marinara sauce ma...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b331bddd-e8d1-4a51-9a0a-ff055fa3a1dd_cc428a03-91a9-4070-bb89-a9a415011aa9.png"
+       },
+       {
+        "id": "141885969",
+        "name": "Greek Style Chicken Pizza",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Cheese burst Pizza topped with herb and garlic chicken, olives, sundried tomatoes, mozzarella cheese...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/e5ee4b4b-555b-4a94-8fc4-bdc195ba95ae_587b8125-df44-470e-a71f-8ef57119881d.png"
+       },
+       {
+        "id": "141885991",
+        "name": "Veg Mexicana Pizza",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Cheese burst Pizza topped with onions, tomatoes, green bell peppers, jalapenos, red paprika, olives,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/e7fad152-431b-4f99-acd0-ee5d4340f98c_547e6fc2-3f40-4700-867e-57d2648f140e.png"
+       },
+       {
+        "id": "141885966",
+        "name": "Fiery Peri Peri Chicken Pizza",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Cheese burst Pizza topped with peri peri chicken, red paprika, jalapenos, mozzarella cheese, cheddar...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b3906c3e-6245-448a-acaa-aab83c8f516c_b2b966e6-14a1-4e47-bf63-56f9fe63ae2c.png"
+       },
+       {
+        "id": "190281208",
+        "name": "Italian Cheese Garlic Bread + Peri Peri Garlic Knots",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Italian Cheese Garlic Bread + 10 units of peri peri garlic knots - your combo just got better!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/23/97de2cd3-a390-4c3e-8298-9707f4649536_ad0332eb-9c7b-4585-8a1a-1a0b7b43fd2d.png"
+       },
+       {
+        "id": "141885980",
+        "name": "Paneer Zingy Spicy Pizza",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Peri peri paneer, onions, green bell peppers, jalapenos, corn, red paprika, mozzarella cheese, chedd...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b734dd32-c766-44d7-b56d-e20a3ae7072c_2d91719a-757c-4b6c-9710-272e3c1b3853.png"
+       },
+       {
+        "id": "160425277",
+        "name": "Chicken Extravaganza Pizza and Garlic Knots Combo",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/14e25432-a0c0-4f34-a65a-3e206b48f6f4_f7e5e6fd-54fb-446d-99b6-8b36831c5f91.png"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Large Pizzas - Bestsellers",
+      "categoryId": "70902098",
+      "items": [
+       {
+        "id": "190902942",
+        "name": "Large Crusto's  Ultimate Chicken Madness Pizza (12 Inch)",
+        "price": 999,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with barbeque chicken, Peri Peri chicken, herb and garlic chicken, tandoor...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/8db71ce8-d61f-4b84-b787-db97e4dcff0a_a7c3c19f-e111-41e6-b5c3-8101f74ba0cc.png"
+       },
+       {
+        "id": "190902944",
+        "name": "Large Veg Extravaganza Pizza (12 Inch)",
+        "price": 879,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with olives, yellow and red bell peppers, onion, jalapenos, red paprika, m...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/7a03ba4e-8ce6-4a79-bf7d-530fd6ee3f34_e3181f10-632b-4eca-89c4-a27790a8cee6.png"
+       },
+       {
+        "id": "190902941",
+        "name": "Large Chicken Mexicana Pizza (12 Inch)",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with herb and garlic chicken, corn, jalapenos, green bell peppers, mozzare...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/14f2a998-e74b-4282-9b8c-d5f32c9022bc_ce60910b-c21d-47fc-801b-e123820e3739.png"
+       },
+       {
+        "id": "190902943",
+        "name": "Large Fiery Peri Peri Chicken Pizza (12 Inch)",
+        "price": 879,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with peri peri chicken, red paprika, jalapenos, mozzarella cheese, cheddar...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b3906c3e-6245-448a-acaa-aab83c8f516c_b2b966e6-14a1-4e47-bf63-56f9fe63ae2c.png"
+       },
+       {
+        "id": "190902945",
+        "name": "Large Veg Mexicana Pizza (12 Inch)",
+        "price": 849,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with onions, tomatoes, green bell peppers, jalapenos, red paprika, olives,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/e7fad152-431b-4f99-acd0-ee5d4340f98c_547e6fc2-3f40-4700-867e-57d2648f140e.png"
+       },
+       {
+        "id": "190902940",
+        "name": "Large California Pizza (12 Inch)",
+        "price": 819,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Cheese burst Pizza topped with peri peri paneer, green, red, yellow bellpeppers,olives,onion,red pap...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/aba16306-4dbe-4d38-a057-d9801275eba0_ea64dded-b27d-4ca6-8d98-9f640453d90f.png"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Pizza (Crust oozing with cheese!)",
+      "categoryId": "48993270",
+      "subcategories": [
+       {
+        "title": "Classic",
+        "categoryId": "48993278",
+        "items": [
+         {
+          "id": "141885954",
+          "name": "Classic Margherita Pizza",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with mozzarella cheese, cheddar cheese and our signature marinara sauce ma...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b331bddd-e8d1-4a51-9a0a-ff055fa3a1dd_cc428a03-91a9-4070-bb89-a9a415011aa9.png"
+         },
+         {
+          "id": "141885968",
+          "name": "Golden Corn Pizza",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with corn, onion, mozzarella cheese, cheddar cheese and our signature mari...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/007903f0-b7b9-4d9e-aa31-4371f4e67814_2130b2df-eed5-45b5-ae57-9d6813feeb19.png"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Delight",
+        "categoryId": "48993279",
+        "items": [
+         {
+          "id": "141885967",
+          "name": "Garden Fresh Pizza",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with onion, tomato, green bell peppers, mozzarella cheese, cheddar cheese ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/5e767d6a-2cc8-4440-b3fb-25f6985e8f0c_502c5342-ac25-4232-b0bf-e35f8316ef57.png"
+         },
+         {
+          "id": "141885993",
+          "name": "Verdure Pizza",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with mushroom, baby corn, onion, broccoli, mozzarella cheese, cheddar chee...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/77c10570-2675-4569-bc9f-9d009cf4bc1a_2c15ac47-944c-4051-918e-e1640f1f7675.png"
+         },
+         {
+          "id": "141885987",
+          "name": "Texmex Delight Pizza",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with onion, green bellpepper, tomato, jalapeno, mozzarella cheese, cheddar...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/9bea3826-91d9-447b-987a-13bd99be3054_e1304714-f3e2-49e6-bbfc-f01b298020cc.png"
+         },
+         {
+          "id": "141885956",
+          "name": "Corn Exotica Pizza",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with corn, green bell peppers, onion, mozzarella cheese, cheddar cheese\n a...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/e07f0733-27b7-44cf-ade5-a37db48e36f4_d27f1c00-2dfb-4124-bc60-0647cd08c717.png"
+         },
+         {
+          "id": "141885964",
+          "name": "Exotic Feast",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with broccoli, baby corn, mozzarella cheese, cheddar cheese and our signat...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/cce7406c-b604-4975-85dc-f3f54afb44ea_e8b7ea17-2be2-40c5-bd26-3edc2cf57406.png"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Supreme",
+        "categoryId": "48993280",
+        "items": [
+         {
+          "id": "141885991",
+          "name": "Veg Mexicana Pizza",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with onions, tomatoes, green bell peppers, jalapenos, red paprika, olives,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/e7fad152-431b-4f99-acd0-ee5d4340f98c_547e6fc2-3f40-4700-867e-57d2648f140e.png"
+         },
+         {
+          "id": "141885980",
+          "name": "Paneer Zingy Spicy Pizza",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Peri peri paneer, onions, green bell peppers, jalapenos, corn, red paprika, mozzarella cheese, chedd...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b734dd32-c766-44d7-b56d-e20a3ae7072c_2d91719a-757c-4b6c-9710-272e3c1b3853.png"
+         },
+         {
+          "id": "141885965",
+          "name": "Farmville Pizza",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with olives, green, yellow and red bell peppers, onion, corn, mozzarella c...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/3dfd50fc-851a-4b25-bfb6-61f41f7156d5_81d1a721-0983-4c8b-9734-4ee047330059.png"
+         },
+         {
+          "id": "141885986",
+          "name": "Sunrise Pineapple Paneer Pizza",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with smoked peri peri pineapple, peri peri paneer, green bellpepper, red p...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b4c4846a-aa78-4591-a912-be7371746356_24292869-4757-481f-aa41-04828c685627.png"
+         },
+         {
+          "id": "141885989",
+          "name": "True Greek Feta Pizza",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with Creamy Spinach, Sundried tomatoes, feta cheese, mozzarella cheese, ch...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/5e8e966c-e697-41d2-997d-f672b8d71045_c53d9735-a734-4571-9964-ccfdd0ca7dcb.png"
+         },
+         {
+          "id": "142386571",
+          "name": "Hot Shot Pizza",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with green bell peppers, red paprika, corn, jalapenos, mozzarella cheese, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/3fcfe4ae261456ae85ff777773478c9b"
+         },
+         {
+          "id": "141885992",
+          "name": "Veg Paradise Pizza",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with broccoli, cherry tomatoes, baby corn, mushroom, mozzarella cheese, ch...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/06ead65e-eb74-411d-8fe7-ad688e36c51d_a890cf55-433f-4848-b065-6670d0af6b42.png"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Signature",
+        "categoryId": "48993277",
+        "items": [
+         {
+          "id": "141885945",
+          "name": "California Pizza",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri paneer, green, red, yellow bellpeppers,olives,onion,red pap...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/aba16306-4dbe-4d38-a057-d9801275eba0_ea64dded-b27d-4ca6-8d98-9f640453d90f.png"
+         },
+         {
+          "id": "141885990",
+          "name": "Veg Extravaganza Pizza",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with olives, yellow and red bell peppers, onion, jalapenos, red paprika, m...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/7a03ba4e-8ce6-4a79-bf7d-530fd6ee3f34_e3181f10-632b-4eca-89c4-a27790a8cee6.png"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 4
+     },
+     {
+      "title": "Non Veg Pizza (Crust oozing with cheese!)",
+      "categoryId": "48993271",
+      "subcategories": [
+       {
+        "title": "Classic.",
+        "categoryId": "48993285",
+        "items": [
+         {
+          "id": "141885984",
+          "name": "Smoky BBQ Pizza",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with barbeque chicken, onion, mozzarella cheese, cheddar cheese and our si...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/56d265d6-7be4-4bb1-96d2-e9df72fa0167_2d376e5b-0cee-4c44-82fc-909db7342efa.png"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Delight.",
+        "categoryId": "48993283",
+        "items": [
+         {
+          "id": "141885966",
+          "name": "Fiery Peri Peri Chicken Pizza",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, red paprika, jalapenos, mozzarella cheese, cheddar...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/b3906c3e-6245-448a-acaa-aab83c8f516c_b2b966e6-14a1-4e47-bf63-56f9fe63ae2c.png"
+         },
+         {
+          "id": "141885969",
+          "name": "Greek Style Chicken Pizza",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with herb and garlic chicken, olives, sundried tomatoes, mozzarella cheese...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/e5ee4b4b-555b-4a94-8fc4-bdc195ba95ae_587b8125-df44-470e-a71f-8ef57119881d.png"
+         },
+         {
+          "id": "141885949",
+          "name": "Chicken Mexicana Pizza",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with herb and garlic chicken, corn, jalapenos, green bell peppers, mozzare...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/14f2a998-e74b-4282-9b8c-d5f32c9022bc_ce60910b-c21d-47fc-801b-e123820e3739.png"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Supreme.",
+        "categoryId": "48993282",
+        "items": [
+         {
+          "id": "141885947",
+          "name": "Chicken Fiesta Pizza",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, barbeque chicken, chicken tikka, onion, green bell...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/fd5b38b3-62be-47af-8e3a-2a2e1a2cf8df_5f5c4a30-3a42-427b-a75e-f334a5b3d503.png"
+         },
+         {
+          "id": "141885948",
+          "name": "Chicken Hotshot Pizza",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, garlic and herb chicken, tandoori chicken, jalapen...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/58f15614-f38c-40a8-b3bc-5727fce1b32b_95cf73a2-df82-4d30-9b18-96948949a1b0.png"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Signature.",
+        "categoryId": "48993281",
+        "items": [
+         {
+          "id": "141885946",
+          "name": "Chicken Extravaganza Pizza",
+          "price": 449,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, garlic and herb chicken, tandoori chicken, chicken...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/11d64cb7-5450-4dd0-89c3-3a00a9518878_e64d96df-a968-438c-9750-3c3a40fbba6a.png"
+         },
+         {
+          "id": "141885950",
+          "name": "Chicken Overload Pizza",
+          "price": 449,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, barbeque chicken, tandoori chicken, chicken tikka,...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/c5c9395a-f92d-4dd4-9c00-221f60b3e5f0_d510044e-9596-4495-ab9d-9e2897dcb2a0.png"
+         },
+         {
+          "id": "141885951",
+          "name": "Chicken Tornado Pizza",
+          "price": 449,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with peri peri chicken, garlic and herb chicken, barbeque chicken, chicken...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/6f74effe-6893-492b-8af2-1f00da9e9d26_76ec4634-04ff-4045-8381-caec14a8630e.png"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Ultimate.",
+        "categoryId": "48993284",
+        "items": [
+         {
+          "id": "141885963",
+          "name": "Crustos Ultimate Chicken Madness Pizza",
+          "price": 489,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Cheese burst Pizza topped with barbeque chicken, Peri Peri chicken, herb and garlic chicken, tandoor...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/513385de-f2d1-447c-8994-805a1bc7fc67_f3fdc885-5bb3-4675-a554-2827fdf445a6.png"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 6
+     },
+     {
+      "title": "Chef's Special 4in1 Pizza",
+      "categoryId": "63672494",
+      "items": [
+       {
+        "id": "175113070",
+        "name": "Crusto's 4in1 Non Veg Cheesburst Pizza",
+        "price": 1399,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Get the best of all - Chicken Pepperoni, Fiery Peri Peri chicken, Smokey BBQ Chicken, and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/2b933bf0-1f15-4b10-8ac0-d66a372541f0_1e63d2e4-7076-4bb3-8922-240892b81b13.png"
+       },
+       {
+        "id": "175113071",
+        "name": "Crusto's 4in1 Veg Cheesburst Pizza",
+        "price": 1199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Four veg favourites, one epic bite - Veg Mexicana, Paneer Zingy, Garden Fresh, and Corn E...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/47fa5347-79bf-471a-ad4e-a3de85716233_5339c161-b3ae-44c6-b26f-a35bba69145b.png"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Half & Half Pizza",
+      "categoryId": "48993273",
+      "items": [
+       {
+        "id": "141885958",
+        "name": "Crusto's Half & Half Large Pizza",
+        "price": 799,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | Choose any two pizza flavours to make your Half & Half Pizza",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/f662adda-77e7-4d0a-a211-e42db49be9e0_06bf5ae3-76e9-4d19-ad49-36328f7a36b4.png"
+       },
+       {
+        "id": "141885959",
+        "name": "Crusto's Half & Half Medium Pizza",
+        "price": 559,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Serves 1 | Choose any two flavours of pizza to make your half and half medium pizza",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/1d7795c3-f8f5-46f7-aad6-7ccdb2070079_ace438fe-a334-4e5e-9888-f16d30e65d3a.png"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Signature Garlic Bread & Knots",
+      "categoryId": "69992720",
+      "subcategories": [
+       {
+        "title": "House Special Garlic Breads!",
+        "categoryId": "69992722",
+        "items": [
+         {
+          "id": "141885974",
+          "name": "Italian Cheese Garlic Bread",
+          "price": 225,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house! A perfect compliment to your pizza.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/12/b77533ca-bdb7-40ad-b707-c3acc43d09a9_52d0b41f-c2d5-47c1-803b-599f5b8997a3.jpg_compressed"
+         },
+         {
+          "id": "141885975",
+          "name": "Italian Chicken Pepperoni Cheese Garlic Bread",
+          "price": 275,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house, topped with chicken pepperoni! A perfect compliment to yo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/28/4e9f7c47-bce5-4d1a-bdee-4bdcbe872b31_2cf65df6-661d-42c8-b51d-cb4b1fec0240.png_compressed"
+         },
+         {
+          "id": "142386568",
+          "name": "Creamy Spinach & Mushroom Garlic Bread",
+          "price": 295,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Indulge in this garlic bread topped with a luscious blend of creamy spinach and saut?ed mushrooms, o...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/18/a66078f0-563b-446b-b40c-df533f469147_214e33c0-fe27-4db4-b74c-beab900d3501.png_compressed"
+         },
+         {
+          "id": "141885982",
+          "name": "Popeye's Spinach Garlic Bread",
+          "price": 285,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house, topped with creamy spinach, sundried tomatoes, feta chees...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/1d0813d3d4b254f242ab70e726499560"
+         },
+         {
+          "id": "141885970",
+          "name": "Hawaiian Pineapple Garlic Bread",
+          "price": 285,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house, topped with smoked pineapple, peri peri paneer",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/33f64bd11debff71c4c88165d2fb4161"
+         },
+         {
+          "id": "142386570",
+          "name": "Herbed Chicken Mushroom Spinach Garlic Bread",
+          "price": 295,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Garlic bread elevated with succulent herbed chicken, mushrooms, and spinach for a flavourful gourmet...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/12/97a8deeb-2170-4eea-bd89-8e9f561d8070_1e832d1c-ccbc-48bf-aad8-24518842e63e.png_compressed"
+         },
+         {
+          "id": "141885943",
+          "name": "Bacon Cheese Garlic Bread",
+          "price": 295,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house, topped with bacon! A perfect compliment to your pizza.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/12/4d779435-66ed-4aeb-8c49-c8d7c7fb37e9_442728d6-1695-4253-a28e-5cbf3053b867.jpg_compressed"
+         },
+         {
+          "id": "141885976",
+          "name": "Italian Pork Pepperoni Cheese Garlic Bread",
+          "price": 275,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Our signature garlic bread baked in-house, topped with pork pepperoni! A perfect compliment to your ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/12/c7d0ed70-d897-40a0-b1c2-d94c8761ac13_28fa5e92-24d7-4b9b-b642-b607c4e70e4a.jpg_compressed"
+         },
+         {
+          "id": "142386567",
+          "name": "Chicken Tikka Garlic Bread",
+          "price": 285,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A tantalizing fusion of tender chicken tikka, onions, and capsicums atop our garlic bread, deliverin...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/12/071395f9-1426-48ca-8cc2-1ce13913f90c_0290c628-3310-4795-becf-e6e00b79f4ad.png_compressed"
+         }
+        ],
+        "totalItems": 9,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Signature Garlic Knots",
+        "categoryId": "69992723",
+        "items": [
+         {
+          "id": "167675626",
+          "name": "The Royal Garlic Knots with Cheesy Dip",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Cheer louder with the fan-favourite garlic knots with the flavours of Rajasthan infused in every bit...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/4/dc570d25-1172-4261-8048-300e6d3b3004_5d64f88f-c2d3-42e6-a4be-4aeb28ecf228.png"
+         },
+         {
+          "id": "159520351",
+          "name": "Peri-Peri Garlic Knots with Cheesy Dip",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "We're bringing the heat with this collision of favourites - grab these buttery flavour bombs for the...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/18d21c14-df15-4c7c-a0fc-be1b204f5908_dfa94205-d125-496c-8d3b-aee364159aee.png"
+         },
+         {
+          "id": "156463637",
+          "name": "Signature Garlic Knots with Cheesy Dip",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Knot your average snack! Indulge in buttery garlic knots paired with cheese dip - a taste of perfect...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/0b7f097d-e484-4d21-91fa-b29fc2592a61_0d251111-353e-4a7e-bb02-9e49c22acd67.png"
+         },
+         {
+          "id": "160463425",
+          "name": "Garlic Knots  Infinity Bucket (35 units)",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Level-up your party game with the garlic Knots Party Bucket - Extra Large for Extra Vibes!",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/c97f485a-4183-4dda-882a-8341a3845ad7_6615d290-6388-409f-967b-2a08e14f5283.png"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Everyday Meal Combos @ 50% Off",
+      "categoryId": "70239443",
+      "items": [
+       {
+        "id": "160425277",
+        "name": "Chicken Extravaganza Pizza and Garlic Knots Combo",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/14e25432-a0c0-4f34-a65a-3e206b48f6f4_f7e5e6fd-54fb-446d-99b6-8b36831c5f91.png"
+       },
+       {
+        "id": "187247011",
+        "name": "Veg Extravaganza Pizza and Garlic Knots Combo",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/eafc0340-0ab0-4efc-826a-1bfbcd72faf6_c2e04876-fb90-4cdb-b99f-e6b0015533ef.png"
+       },
+       {
+        "id": "160425278",
+        "name": "Chicken Tornado Pizza and Garlic Knots Combo",
+        "price": 869,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/13340e1e-510d-4264-afa1-053150d529a7_47df13c2-7dd9-4249-bc3b-f086de886ff2.png"
+       },
+       {
+        "id": "160425276",
+        "name": "California Pizza and Garlic Knots Combo",
+        "price": 869,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/4a6481ca-93cc-4633-b91a-5e9164a491f4_73798e6a-ac7d-4559-b442-e8a278308dfe.png"
+       },
+       {
+        "id": "190281208",
+        "name": "Italian Cheese Garlic Bread + Peri Peri Garlic Knots",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Italian Cheese Garlic Bread + 10 units of peri peri garlic knots - your combo just got better!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/23/97de2cd3-a390-4c3e-8298-9707f4649536_ad0332eb-9c7b-4585-8a1a-1a0b7b43fd2d.png"
+       },
+       {
+        "id": "187247007",
+        "name": "Chicken Fiesta Pizza and Garlic Knots Combo",
+        "price": 929,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/8df2449c-f5de-420e-b773-8dd2341bcf2e_773ae682-cf2c-421e-9f24-961c0f2ff259.png"
+       },
+       {
+        "id": "187247008",
+        "name": "Chicken Hotshot Pizza and Garlic Knots Combo",
+        "price": 929,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/24149dcf-5285-42bb-970f-c303b69327b4_f90c83ae-923f-4d96-8074-7b345917c4a1.png"
+       },
+       {
+        "id": "187247009",
+        "name": "Farmville Pizza and Garlic Knots Combo",
+        "price": 869,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/16abd305-4522-4cac-892e-4226463f501c_23c799a9-5973-4f04-98d3-84a8d5ec41bb.png"
+       },
+       {
+        "id": "187247010",
+        "name": "Texmex Delight Pizza and Garlic Knots Combo",
+        "price": 849,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/07e5c7ed-0e44-49e6-9ae5-75f38e3289e9_57d9094d-5513-42b9-a76e-84fd019abcba.png"
+       },
+       {
+        "id": "160425279",
+        "name": "Sunrise Pineapple Paneer Pizza and Garlic Knots Combo",
+        "price": 739,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/9e2b0b98-d931-49c9-b916-de20bfc76127_249d6246-a6b0-48fe-8016-0054c5a11a32.png"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 10,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "900539",
+     "name": "Crusto's - Cheese Burst Pizza By Olio",
+     "city": "Dehradun",
+     "areaName": "Subhash Road",
+     "cuisines": [
+      "Pizzas",
+      "Pastas"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "504 ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 54,
+     "slaString": "50-60 MINS",
+     "address": "First floor, No.51-A, Subhash Road,Dehradun,Uttarakhand-248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/12/24/852dbfcc-43aa-4c10-8178-b2fd098a1968_900539.JPG"
+    },
+    "categories": [
+     {
+      "title": "Drinks & Desserts",
+      "categoryId": "69992719",
+      "subcategories": [
+       {
+        "title": "Beverages",
+        "categoryId": "69992721",
+        "items": [
+         {
+          "id": "142386569",
+          "name": "Diet Coke",
+          "price": 75,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/rh7dyjjbjkhvxsmfbeyy"
+         },
+         {
+          "id": "141885955",
+          "name": "Coke",
+          "price": 60,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mzftym4inhgdzq62rwdn"
+         },
+         {
+          "id": "141885988",
+          "name": "Thums Up",
+          "price": 60,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.5",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/x6kbfk1ne1udfxmmkma4"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Desserts",
+        "categoryId": "85655655",
+        "items": [
+         {
+          "id": "218451297",
+          "name": "Christmas Classic Tree Plum Cake (200gm)",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Experience the traditional taste of Christmas in a delightful tree-shaped plum cake. With its soft, ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/22/09a007ef-42ac-499b-accb-7e7a116f8c77_273883b7-0fc8-4fc7-a416-f2b843608417.png"
+         },
+         {
+          "id": "218451298",
+          "name": "Pack of 3 - Christmas Plum Muffins",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Soft and moist festive muffins loaded with delicious dried fruits and crunchy nuts, baked to golden ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/22/f128c70a-3f62-4b06-9bbc-51d6956157dc_69f3ac9d-b3db-4a80-8097-ba12d5871054.png"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "175113070",
+        "name": "Crusto's 4in1 Non Veg Cheesburst Pizza",
+        "price": 1399,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Get the best of all - Chicken Pepperoni, Fiery Peri Peri chicken, Smokey BBQ Chicken, and...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/2b933bf0-1f15-4b10-8ac0-d66a372541f0_1e63d2e4-7076-4bb3-8922-240892b81b13.png"
+       },
+       {
+        "id": "175113071",
+        "name": "Crusto's 4in1 Veg Cheesburst Pizza",
+        "price": 1199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "[Serves 4] Four veg favourites, one epic bite - Veg Mexicana, Paneer Zingy, Garden Fresh, and Corn E...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/20/47fa5347-79bf-471a-ad4e-a3de85716233_5339c161-b3ae-44c6-b26f-a35bba69145b.png"
+       },
+       {
+        "id": "160425276",
+        "name": "California Pizza and Garlic Knots Combo",
+        "price": 869,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 inch Cheeseburst Pizza + 10 Signature Garlic Knots with Cheesy Dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/4a6481ca-93cc-4633-b91a-5e9164a491f4_73798e6a-ac7d-4559-b442-e8a278308dfe.png"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 10,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

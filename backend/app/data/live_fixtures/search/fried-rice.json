@@ -1,0 +1,196 @@
+{
+ "kind": "search",
+ "key": "fried rice",
+ "recorded_at": "2026-12-19 19:55",
+ "data": {
+  "restaurants": [
+   {
+    "id": "258058",
+    "name": "Walk In Woods (Ad)",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "20K+",
+    "costForTwo": "₹500 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 4.5,
+    "deliveryTimeMinutes": 42,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/6/db790e29-47de-4ff1-8925-3dda47e16264_86178230-beed-4536-923b-f14470fdd6c1.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "89064",
+    "name": "Ahuja Chinese Food Court",
+    "cuisines": [
+     "Chinese"
+    ],
+    "avgRating": 3.6,
+    "totalRatings": "16K+",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dehradun Nagar Nigam",
+    "distanceKm": 5.7,
+    "deliveryTimeMinutes": 56,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/30/d3fa3da2-ae48-487e-baf9-5fcac5fadde7_ec206d21-3c52-425d-99fa-b18d1f8d2266.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "671903",
+    "name": "Wow! China (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "fastfood",
+     "Beverages",
+     "Snacks"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Hathibarkala Salwala",
+    "distanceKm": 8.9,
+    "deliveryTimeMinutes": 64,
+    "deliveryTimeRange": "60-70 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/1/da08a984-119f-4174-a890-e3a951a658d1_088c3187-70be-4d7b-9a04-d3839ac4deaf.png_compressed",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1361603",
+    "name": "Big Bowl",
+    "cuisines": [
+     "Chinese",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "206",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 6.4,
+    "deliveryTimeMinutes": 49,
+    "deliveryTimeRange": "45-50 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/6/28/dce7665d-9755-4f74-a376-964e0fbe0627_a7a4ae8c-55d8-462b-98e2-60d5195838cb.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "934",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 4.1,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/5a7da809-0478-4ce1-a884-49192ae3db99_993a2e62-0e13-4c18-a332-1cf934eb99a6.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1091924",
+    "name": "Handi Punjab Ki",
+    "cuisines": [
+     "Chinese",
+     "North Indian"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "4.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 6.1,
+    "deliveryTimeMinutes": 53,
+    "deliveryTimeRange": "50-60 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/grcu7xecjkuotyy2ycfl",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "75368",
+    "name": "Cafe Bmg (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Snacks"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "4.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Indira Nagar",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 51,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/5a6890f4-0b38-4bc1-a76e-d1dc4fd39701_19cb6b7b-0aef-4298-9860-9ddb81dfddf9.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "657142",
+    "name": "Punjabi Angithi (Delhi Wale)",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Tandoor"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "34K+",
+    "costForTwo": "₹400 for two",
+    "areaName": "Hathibarkala",
+    "distanceKm": 9.3,
+    "deliveryTimeMinutes": 51,
+    "deliveryTimeRange": "45-55 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/6/dd191d30-7567-4e6a-9f7c-d2bbc911355d_1a4eaf0d-7cc6-41b1-afa5-46cce81ed43b.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "489215",
+    "name": "Saino Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Fast Food",
+     "Snacks"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "318",
+    "costForTwo": "₹200 for two",
+    "areaName": "Subhash Nagar",
+    "distanceKm": 4.8,
+    "deliveryTimeMinutes": 35,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/31a4bdbb6fc053d0c5831145b0e4bf03",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1361602",
+    "name": "Chinese Wok",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "231",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 6.4,
+    "deliveryTimeMinutes": 47,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/12/298d1cad-9418-4de6-97ff-8f603aac8802_1f6411b8-8717-41f9-ac32-430c36edb933.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 108,
+  "totalDishes": 0,
+  "query": "fried rice",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

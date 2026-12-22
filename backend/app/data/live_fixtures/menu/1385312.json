@@ -1,0 +1,746 @@
+{
+ "kind": "menu",
+ "key": "1385312",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1385312",
+     "name": "Rama ki rasoi",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Thai",
+      "Thalis"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "383 ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 39,
+     "slaString": "35-40 MINS",
+     "address": "Shop No : 1,1 , Floor : 1st , 1,1 arkedia Grant near Gautam kund mandir cha , Sewla Khurd, Uttarakhand 248002, India 248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/11/18/b2dbf04b-b361-4e7b-a658-5a2f38080c83_1266097.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "203098732",
+        "name": "Veg Thali",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A vibrant assortment of flavors and textures, this colorful platter offers a delightful culinary jou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/c9606238-b5fc-449b-ad01-592a5685c291_d9e010e2-0def-4c50-a510-d079d5d3b3df.jpg"
+       },
+       {
+        "id": "203374265",
+        "name": "Special Thali",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A vibrant assortment of mouthwatering vegetarian delicacies, artfully presented to tantalize your ta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/18/6dc15045-3d75-4c5b-abf6-d55ae649d6e8_591b9e6b-c7ef-404a-9db5-a536e370fe85.jpg_compressed"
+       },
+       {
+        "id": "202099076",
+        "name": "Aloo Puri [Puri With Aloo Sabji]",
+        "price": 135,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delight in fluffy, golden puris paired with a comforting, flavorful potato curry that warms the soul...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/31/3f0b5427-9246-4a5a-9b16-02abcdfae18d_a1dfa361-ad29-4874-90e7-c204b4f2f198.jpg"
+       },
+       {
+        "id": "205042654",
+        "name": "Special Aloo Sandwich[4 Slices]",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy grilled bread stuffed with a flavorful spiced potato filling, served hot for a delicious and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/81ac7f9c-bd2f-48f0-a7a1-9a2042a6916d_3be5ee67-41f8-48b8-87dc-c1a7b4c44e88.jpg"
+       },
+       {
+        "id": "203368862",
+        "name": "Veg Poha",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious, light, and wholesome flattened rice flakes tossed with fresh vegetables and aromatic spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/f7b79e3b-06e3-4d7d-b469-ad176cffe2d1_5320e7b0-4807-48ff-bc85-febca928da59.jpg"
+       },
+       {
+        "id": "203679933",
+        "name": "Special Thali Paneer Burji Vale(With Paratha)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Special Daal+Paneer Burji+4 plain Paratha+Raita+Salad",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/28/ec656872-89e3-4aca-85c7-14bfd240a401_5ebf0219-1e68-4756-a240-c31689fd63e8.jpg"
+       },
+       {
+        "id": "202099077",
+        "name": "Panerr bhurji combo",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Special paneer burji with 2 plain paratha with a cold drink(pepsi/coke)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/3/51be68cd-0b81-4748-9f92-91f823750f63_633e6fd1-e31a-47de-bb8d-7b11566143a0.jpg"
+       },
+       {
+        "id": "203538479",
+        "name": "Special Paratha Thali",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Daal+Seasonal Veg+Raita+3 plain Paratha(Toing) Savor a delightful assortment of flaky, golden parath...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/19/de42af6a-70aa-4fac-bf80-f1f0b9cad5df_206036e5-e395-4b63-97d8-aa0fc92d9b6a.jpg"
+       },
+       {
+        "id": "202195874",
+        "name": "Paneer paratha combo",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2Delicious paneer pyaaz paratha with cold Drink(coke/pepsi)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/a923852b-012d-4d82-8f62-8cba631fd677_9d4b166b-3169-49cc-bc2b-9a582aca37bc.jpg"
+       },
+       {
+        "id": "203679986",
+        "name": "Special Aloo Jeera Paratha Combo",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Special Aloo jeera +. 4 plain paratha",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/4184d4bc-5be1-44ca-b2a0-01a6a8925c16_c8da527a-4902-4aec-a2d0-8cf51f947e09.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Today's special menu",
+      "categoryId": "75883659",
+      "items": [
+       {
+        "id": "202099077",
+        "name": "Panerr bhurji combo",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Special paneer burji with 2 plain paratha with a cold drink(pepsi/coke)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/3/51be68cd-0b81-4748-9f92-91f823750f63_633e6fd1-e31a-47de-bb8d-7b11566143a0.jpg"
+       },
+       {
+        "id": "202099076",
+        "name": "Aloo Puri [Puri With Aloo Sabji]",
+        "price": 135,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delight in fluffy, golden puris paired with a comforting, flavorful potato curry that warms the soul...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/31/3f0b5427-9246-4a5a-9b16-02abcdfae18d_a1dfa361-ad29-4874-90e7-c204b4f2f198.jpg"
+       },
+       {
+        "id": "202313300",
+        "name": "Special Fried Rice",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Special fried Rice with chopped vegitables",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/ab112689-518c-459f-a8b7-462c4f859ac2_e5acca71-1993-4bcd-92ec-d5550d7c2b2a.jpg"
+       },
+       {
+        "id": "202099068",
+        "name": "Special Masala Macaroni",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tossed in garlic,olive oil and chilli flakes",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/31/51114f84-5a56-42fc-b5ed-7ca49590ce21_de6e451f-b1b1-4851-8e41-b810a48eda97.jpg"
+       },
+       {
+        "id": "203368862",
+        "name": "Veg Poha",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious, light, and wholesome flattened rice flakes tossed with fresh vegetables and aromatic spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/f7b79e3b-06e3-4d7d-b469-ad176cffe2d1_5320e7b0-4807-48ff-bc85-febca928da59.jpg"
+       },
+       {
+        "id": "209648851",
+        "name": "Aloo Jeera+Puri[4 Puri]",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy, fluffy puris served with flavourful jeera aloo—simple, spicy and delicious.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/f52ea19c-0753-4142-93d3-a3a6f708004e_315dedce-32fb-47ae-8291-61b21e2da8f0.jpg"
+       },
+       {
+        "id": "202099074",
+        "name": "Aloo Pyaza Paratha",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in a warm, flaky flatbread stuffed with a delightful mix of potatoes and onions, offering a ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/31/6ef1402e-99c0-40c6-956d-03cf862b0d9a_667584ea-940c-4989-b4d8-3c9121c7f7fa.jpg"
+       },
+       {
+        "id": "202099070",
+        "name": "Special Paneer Burger",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in a mouthwatering delight featuring a flavorful patty, fresh toppings, and a perfectly toas...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/a461d778-4118-4e33-9ce6-a79aec73fee5_0c3bdcc8-a9a0-4298-950f-a6825ad4362a.jpg"
+       },
+       {
+        "id": "203098704",
+        "name": "Special Dal Rice Bowl",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Savor a comforting bowl of aromatic lentils paired with fluffy rice, creating a wholesome and satisf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/cc0d9b33-4da4-4b9e-b77a-072fe06095c0_dea61740-c77a-4c17-a8cd-267b2b45ad17.jpg"
+       },
+       {
+        "id": "203098753",
+        "name": "Aloo Paratha",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in golden-brown, flaky flatbreads filled with a savory potato mixture, offering comfort in e...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/5d3931c5-1aee-4a1b-a967-86b44adbe8b4_92a02544-bcf6-4ed4-814f-b74a374a5b9d.jpg"
+       }
+      ],
+      "totalItems": 21,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Thali",
+      "categoryId": "76395703",
+      "items": [
+       {
+        "id": "203374265",
+        "name": "Special Thali",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A vibrant assortment of mouthwatering vegetarian delicacies, artfully presented to tantalize your ta...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/18/6dc15045-3d75-4c5b-abf6-d55ae649d6e8_591b9e6b-c7ef-404a-9db5-a536e370fe85.jpg_compressed"
+       },
+       {
+        "id": "203098732",
+        "name": "Veg Thali",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A vibrant assortment of flavors and textures, this colorful platter offers a delightful culinary jou...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/c9606238-b5fc-449b-ad01-592a5685c291_d9e010e2-0def-4c50-a510-d079d5d3b3df.jpg"
+       },
+       {
+        "id": "203679933",
+        "name": "Special Thali Paneer Burji Vale(With Paratha)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Special Daal+Paneer Burji+4 plain Paratha+Raita+Salad",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/28/ec656872-89e3-4aca-85c7-14bfd240a401_5ebf0219-1e68-4756-a240-c31689fd63e8.jpg"
+       },
+       {
+        "id": "203538479",
+        "name": "Special Paratha Thali",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Daal+Seasonal Veg+Raita+3 plain Paratha(Toing) Savor a delightful assortment of flaky, golden parath...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/19/de42af6a-70aa-4fac-bf80-f1f0b9cad5df_206036e5-e395-4b63-97d8-aa0fc92d9b6a.jpg"
+       },
+       {
+        "id": "209729188",
+        "name": "Jain Thali",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delicious Jain Thali with Jeera Aloo, fresh Salad, creamy Raita & 4 Butter Rotis — wholesome, fresh ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/10/7bac81f8-4892-4e9f-bde0-b85c8de3312b_175fbdc9-b731-41ff-be7f-000724a6e446.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combo",
+      "categoryId": "75941277",
+      "items": [
+       {
+        "id": "202195874",
+        "name": "Paneer paratha combo",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2Delicious paneer pyaaz paratha with cold Drink(coke/pepsi)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/a923852b-012d-4d82-8f62-8cba631fd677_9d4b166b-3169-49cc-bc2b-9a582aca37bc.jpg"
+       },
+       {
+        "id": "203679986",
+        "name": "Special Aloo Jeera Paratha Combo",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Special Aloo jeera +. 4 plain paratha",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/4184d4bc-5be1-44ca-b2a0-01a6a8925c16_c8da527a-4902-4aec-a2d0-8cf51f947e09.jpg"
+       },
+       {
+        "id": "202195903",
+        "name": "Aloo Paratha combo",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 Delicious Aloo pyaz paratha with 250ml Cold Drink",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/50d5c437-51d7-47e7-94c2-7c1c762784c2_4f9dc08a-2cee-4686-92a3-bcd25e1ab5ed.jpg"
+       },
+       {
+        "id": "210861041",
+        "name": "Special Aloo Tamatar Masala+2 Paratha+cold Drink",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Delicious homestyle aloo tamatar masala cooked in aromatic spices, served with 2 soft and freshly pr..."
+       },
+       {
+        "id": "202195782",
+        "name": "Special Burger Combo",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Special Burger served with a chilled cold Drink 250ml(coke/pepsi)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/17/bc64845f-2c1e-483a-9084-b551fe33e792_1749908e-2c0f-48d5-b6f1-f6194b51be8b.jpg"
+       },
+       {
+        "id": "214218747",
+        "name": "Paneer Burji(250Ml)+Aloo Tamatar Masala (250Ml)+6 Roti+Raita",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy a hearty desi feast with spicy Aloo Tamatar Masala, rich and creamy Paneer Bhurji, 6 soft, fre..."
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "🌿 desi chai range",
+      "categoryId": "76898364",
+      "items": [
+       {
+        "id": "204130650",
+        "name": "Premium Masala Chai",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "\"Desi masalon ke swaad se bharpoor kadak chai.\" ☕✨",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/10/01834c82-37af-4534-a61c-2b8cd934863e_f6e559f7-b126-457d-93f6-7bc7e5929f2d.jpg"
+       },
+       {
+        "id": "204130643",
+        "name": "Kadak Adrak Chai",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "\"Fresh adrak ke swaad wali kadak desi chai.\" ??",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/f2c76f5d-7ce2-4dae-9710-e529d312e899_9190a3d6-7e50-4fb0-ba5a-9bf015089f2b.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "77190610",
+      "items": [
+       {
+        "id": "204787303",
+        "name": "Sewaiyan [Sweet Sewaiyan]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich, creamy, and traditional sweet loved by everyone.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/8/e0dac5a1-6f88-487c-ad0f-f8f4bf9f7cfb_87183a9f-d54a-4917-91f7-6a6be66cc82f.jpg"
+       },
+       {
+        "id": "212550898",
+        "name": "Special Kheer [250 Ml]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy, rich and delicious homemade kheer made with slow-cooked rice, milk and sugar, finished with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/8/47b8188f-e317-42dc-acc9-d4347c801384_d7e76623-9882-4c21-ba37-e53538b231a8.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Snacks",
+      "categoryId": "76701783",
+      "items": [
+       {
+        "id": "205024812",
+        "name": "Special Bread Roll [2 Piece]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy golden-fried bread rolls stuffed with flavorful spiced potato filling. Served hot with green ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/59d9b5f8-8cdc-4efa-81ea-d22f87c56c8f_e077b192-545b-43e9-8568-36c2b8390b98.jpg"
+       },
+       {
+        "id": "203732219",
+        "name": "Peanut Chat",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crunchy rosted peanuts mixed with onions,tomatos,green chilies,coriander and tangy lemon juice .A he...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/23/2830e48d-42fa-4405-b3af-016b5f8a8ed5_1ae5826a-df1a-49ef-b2ac-494bbedaa1f7.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Sandwich 🥪",
+      "categoryId": "77330906",
+      "items": [
+       {
+        "id": "205042654",
+        "name": "Special Aloo Sandwich[4 Slices]",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy grilled bread stuffed with a flavorful spiced potato filling, served hot for a delicious and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/81ac7f9c-bd2f-48f0-a7a1-9a2042a6916d_3be5ee67-41f8-48b8-87dc-c1a7b4c44e88.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 13,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1385312",
+     "name": "Rama ki rasoi",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Thai",
+      "Thalis"
+     ],
+     "avgRating": 4,
+     "avgRatingString": "4.0",
+     "totalRatingsString": "383 ratings",
+     "costForTwoMessage": "₹250 for two",
+     "isOpen": true,
+     "deliveryTime": 39,
+     "slaString": "35-40 MINS",
+     "address": "Shop No : 1,1 , Floor : 1st , 1,1 arkedia Grant near Gautam kund mandir cha , Sewla Khurd, Uttarakhand 248002, India 248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/11/18/b2dbf04b-b361-4e7b-a658-5a2f38080c83_1266097.jpg"
+    },
+    "categories": [
+     {
+      "title": "Paratha",
+      "categoryId": "77161672",
+      "items": [
+       {
+        "id": "204833981",
+        "name": "Paneer Paratha",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Special paneer paratha stuffed with paneer without Onion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/bbf044c4-07ae-437c-9684-66f3c4ba489c_4c59ef3a-a05e-4759-b649-801c9e5dbc3e.jpg"
+       },
+       {
+        "id": "204655195",
+        "name": "Onion Paratha [Pyaz Paratha]",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flaky and golden-brown, this stuffed flatbread bursts with the rich, savory flavor of caramelized on...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/a4747b95-bb26-4114-b022-7d6be3725333_98ae0355-143a-43ee-8068-1cbb7b965f67.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Sabzi/main course",
+      "categoryId": "81299535",
+      "items": [
+       {
+        "id": "213497048",
+        "name": "Paneer Burji[250 Ml]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh and soft paneer crumbled and cooked with juicy tomatoes, onions, and aromatic Indian spices fo..."
+       },
+       {
+        "id": "213497045",
+        "name": "Special Jeera Aloo",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Golden, tender potatoes tossed with aromatic roasted cumin seeds and Indian spices. A simple, flavor..."
+       },
+       {
+        "id": "213497301",
+        "name": "Special Paneer Burji [500 Ml]",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh and soft paneer crumbled and cooked with juicy tomatoes, onions, and aromatic Indian spices fo..."
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "🌿 vrat special",
+      "categoryId": "78526785",
+      "items": [
+       {
+        "id": "207383466",
+        "name": "Special Aalu Vrat(Fast) Vale With Curd",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Special sendha Namak(Rock salt) wale Jeera mai tadka lage hue aloo with Dahi"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Breads",
+      "categoryId": "82174988",
+      "items": [
+       {
+        "id": "215277992",
+        "name": "Plain Paratha",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly prepared, soft and flaky plain paratha, perfectly roasted on a tawa with a golden, crispy te..."
+       },
+       {
+        "id": "215277980",
+        "name": "Butter Tawa Roti",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly prepared soft tawa roti, lightly roasted on a hot tawa and generously brushed with butter fo..."
+       },
+       {
+        "id": "215277977",
+        "name": "Plain Roti",
+        "price": 15,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, fresh, and fluffy homemade roti, freshly prepared and served warm for a perfect meal."
+       },
+       {
+        "id": "215277985",
+        "name": "Ajwain Plain Paratha",
+        "price": 49,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy, flaky paratha infused with aromatic ajwain (carom seeds), freshly cooked on a tawa with a de..."
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Salad",
+      "categoryId": "83770762",
+      "items": [
+       {
+        "id": "218189789",
+        "name": "Onion Salad",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "218191044",
+        "name": "Salad",
+        "price": 20,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 13,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

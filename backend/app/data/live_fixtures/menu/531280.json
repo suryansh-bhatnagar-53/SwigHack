@@ -1,0 +1,1915 @@
+{
+ "kind": "menu",
+ "key": "531280",
+ "recorded_at": "2026-12-19 12:27",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "531280",
+     "name": "KFC",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Burgers",
+      "Fast Food"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "3.3K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 14,
+     "slaString": "10-15 MINS",
+     "address": "KFC Restaurant The N2 trade tower, Seth panna Lala Mittal chowk, Subhash Nagar, Saharanpur Road, Dehradun 248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/11/17/12186415-d7a8-47b8-bb14-02cdb1d7946d_531280.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "91376913",
+        "name": "Chicken Zinger Burger - Classic",
+        "price": 228.57,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature American Classic Chicken burger made with a crunchy chicken fillet, veggies & a delicious ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/4d00e8e8-76ca-4f7a-b02a-7264fbf28fbd_7eb6c478-f3a7-4f7a-be7a-e98058a63c62.jpg"
+       },
+       {
+        "id": "99615854",
+        "name": "Chicken Mingles Bucket Meal",
+        "price": 579.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 57 on this crowd favorite combo of 4 Hot Wings, 2 Chicken Peri Peri Boneless Strips, a Reg P...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/c38efde0-bf7c-4dc4-b1ed-1a7160599cd5_ce8a0cac-d953-42b4-ae40-861f588c79ce.jpg"
+       },
+       {
+        "id": "206512505",
+        "name": "Chicken Krisper With Reg Fries",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mega KFC Value Meals with our best seller Chicken Krisper and Reg Fries",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/1ac4d74c-7570-4dba-87aa-b9efd7dd4142_cf93de7c-ee59-4d9a-ae55-f76377368668.jpg"
+       },
+       {
+        "id": "91376893",
+        "name": "Hot Chicken Wings - 4pc",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Seasoned, signature KFC chicken wings",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/4248e39d-2e52-4399-9288-408b21ae05da_3c249232-715d-4ca9-85f6-6c88daa3e14b.jpg"
+       },
+       {
+        "id": "91376899",
+        "name": "Chicken Popcorn - Large",
+        "price": 268.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 36| Portion weight in gm 190| Kcal per serve 646| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/a9862cbe-4c80-45ef-9508-ef042b0f3e79_cad8ae71-4417-47c5-bf1a-2479bf26b11a.jpg"
+       },
+       {
+        "id": "91376914",
+        "name": "Chicken Zinger Burger - Tandoori",
+        "price": 239.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 25| Portion weight in gm 230| Kcal per serve 901| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/8/00a8f2cf-1d91-4894-970b-a8cbc50e8a87_e9f8aa1b-ed88-43b4-b285-15d39bcd6225.jpg"
+       },
+       {
+        "id": "206512504",
+        "name": "Chicken Krisper With 2 Hot Wings",
+        "price": 244,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Krisper served with 2 Hot Wings and a whole lot of Savings!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/19d837e8-7af3-4d22-96f3-a898aee491b3_639c377d-0bee-440a-ad67-9c9712c5f078.jpg"
+       },
+       {
+        "id": "147502137",
+        "name": "2 Classic Chicken Krisper Burgers",
+        "price": 518.1,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 units of delicious chicken value burgers filled with chicken boneless strips & delicious sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/17/6170613a-c811-4615-933d-7f0bb52a05b6_4e8b26a4-cbc5-4b4f-b945-602a3edb0bb3.jpg"
+       },
+       {
+        "id": "125823965",
+        "name": "Ultimate Savings Chicken Bucket",
+        "price": 1125.71,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save 35% on our signature bucket of 4pc Hot & crispy chicken, 6 Wings, 4 chicken Peri Peri Boneless ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/664e5b17-de8a-406a-a565-994f8e5ec68c_681bcdc9-ad3d-456f-b891-85b506155c4a.jpg"
+       },
+       {
+        "id": "120700761",
+        "name": "Chicken Mingles Bucket",
+        "price": 428.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mingle with 4 Chicken Hot Wings, 2 Chicken peri peri boneless strips & a Regular Popcorn at a deal p...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/ad79a3da-bc37-4951-89e3-3a324b6d8d7c_a4c8b74f-b4e4-411c-8311-3c65a9ae62f2.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "New Korean Dunked Range",
+      "categoryId": "82283103",
+      "items": [
+       {
+        "id": "215479716",
+        "name": "Korean Dunked Meal Box",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A complete Dunked meal with a Dunked Zinger, Hot Wings, crispy fries, and a refreshing Pepsi. (Servi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/27/d87ef787-0512-447e-8d46-7dbe1c872999_dcc85964-302f-4ff6-af07-e95f4aefc2a7.jpg"
+       },
+       {
+        "id": "215372378",
+        "name": "Korean Dunked Zinger",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The classic Zinger dunked in Korean sauce for a bold and flavourful twist. (Serving: 1 | Avg wt. 210...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/10/ae649feb-213a-4c00-9806-10b191bf2579_c5eba941-410a-4422-8a0a-c0282678919f.jpg"
+       },
+       {
+        "id": "215372377",
+        "name": "Korean Dunked 2pc Drums",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Two juicy chicken drums coated in Korean sauce and packed with flavour. (Serving: 1 | Avg wt. 180g |...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/10/3240a441-dac8-409f-b487-c5b076f60d8f_21e5e35e-bf84-48e1-9f67-67af31230555.jpg"
+       },
+       {
+        "id": "215372376",
+        "name": "Korean Dunked 3pc Strips",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Three crispy chicken strips dunked in Korean sauce for a bold, saucy bite. (Serving: 1 | Avg wt. 135...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/10/9172524d-da76-49ea-8c17-9bc79c0f1daf_122a25cc-fed7-459c-8e58-a9cbfa2b1db2.jpg"
+       },
+       {
+        "id": "215372379",
+        "name": "2 Pc Korean Dunked Hot & Crispy",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 pc Korean-style Hot & Crispy chicken, (Serve :1| Avg Wt:� 180g | 495 kcal | Contains: Wheat, Soya,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/10/b8d91aa9-979c-4582-adf7-56f439ebcf48_da91603b-9962-4eb5-b589-ff0e2d98c2f9.jpg"
+       },
+       {
+        "id": "215372380",
+        "name": "1 Pc Korean Dunked Hot & Crispy",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1 pc Crispy Korean-style Hot & Crispy chicken, (Serve :1| Avg Wt: 90g | 248 kcal |Contains: Wheat, S...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/10/47ba5e53-b43c-4f42-974d-f4cbe1457d70_f96b779e-43eb-4ab6-babb-3d66bebe7ee8.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Double Chicken Dynamite - Newly Launched",
+      "categoryId": "76905988",
+      "items": [
+       {
+        "id": "217339698",
+        "name": "Korean Dunked 2pc Hot Wings",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Two crispy Hot Wings dunked in Korean sauce for a flavourful kick. (Serving: 1 | Avg wt. 80g | 238 k...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/3/52846fc3-cf03-4c56-82b3-70e83753e31d_bb446aa1-4540-41c6-8798-a33e203d7387.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Krisper Value Meals (Upto 40% off)",
+      "categoryId": "78068614",
+      "items": [
+       {
+        "id": "206512505",
+        "name": "Chicken Krisper With Reg Fries",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mega KFC Value Meals with our best seller Chicken Krisper and Reg Fries",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/1ac4d74c-7570-4dba-87aa-b9efd7dd4142_cf93de7c-ee59-4d9a-ae55-f76377368668.jpg"
+       },
+       {
+        "id": "206512504",
+        "name": "Chicken Krisper With 2 Hot Wings",
+        "price": 244,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Krisper served with 2 Hot Wings and a whole lot of Savings!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/19d837e8-7af3-4d22-96f3-a898aee491b3_639c377d-0bee-440a-ad67-9c9712c5f078.jpg"
+       },
+       {
+        "id": "206512500",
+        "name": "Chicken Krisper With Reg Chicken Popcorn",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Krisper served with Chicken Popcorn and a whole lot of Savings!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/28/bb9fa82b-c0f5-4375-a9e8-b56c6a388ba8_47d83a73-b92c-4651-b325-f03024e2b01a.jpg"
+       },
+       {
+        "id": "206512501",
+        "name": "Chicken Krisper Meal",
+        "price": 343,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "True Value unlocked! Make it a meal and add to Chicken Krisper, 2 Hot Wings and refreshing Pepsi.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/9dd1e94b-2711-470e-994e-28276a47b1ff_70adbda4-c9fc-4c70-9ea3-7398604e4858.jpg"
+       },
+       {
+        "id": "206512502",
+        "name": "Chicken Krisper With 2 Chicken Strips",
+        "price": 276,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Krisper served with 2 Chicken Strips at a value offer!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/24/28e771f7-02f9-43df-992d-99a0d77b6b3b_a66617d5-1e41-4a72-8fcc-6ce39db02c84.jpg"
+       },
+       {
+        "id": "206512503",
+        "name": "Chicken Krisper With Med Fries",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mega KFC Value Meals with our best seller Chicken Krisper and Med Fries",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/26/1ac4d74c-7570-4dba-87aa-b9efd7dd4142_cf93de7c-ee59-4d9a-ae55-f76377368668.jpg"
+       },
+       {
+        "id": "206512507",
+        "name": "Chana Burger + Reg Fries",
+        "price": 184,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Vegetarian Delight! Chana burger with Fries on a deal price.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/28/e95beef2-a16f-4122-824e-c78330d5fedf_cf695761-ea0b-4c3e-86b2-4b90ff0afd0f.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Gourmet Burgers and Meals",
+      "categoryId": "72720843",
+      "items": [
+       {
+        "id": "137762822",
+        "name": "Spicy Zinger Burger",
+        "price": 248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 27| Portion weight in gm 215| Kcal per serve 438| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/8/eb53ca3a-ef2c-477d-beb0-84bde051b75e_b14b4a58-cca1-42f7-860b-37b2f2254054.jpg"
+       },
+       {
+        "id": "122147201",
+        "name": "Zinger Pro Burger",
+        "price": 268.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 29| Portion weight in gm 225| Kcal per serve 528| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/e90b31f2-28db-430d-b472-6b0cb8c9a348_4a2b4b35-cb0e-401f-b007-0bc5e9a8ffe6.jpg"
+       },
+       {
+        "id": "122147202",
+        "name": "Zinger Pro Burger & Popcorn Meal",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "New Zinger Pro premium Burger with Medium Popcorn and Pepsi PET 475ml at a deal price",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/f4aa70a2-3387-4b24-801b-d8f5f56ffad7_02fee681-49f0-4157-89c8-907b478ccb23.jpg"
+       },
+       {
+        "id": "122147195",
+        "name": "Chicken Zinger Burger - Classic with Cheese",
+        "price": 255,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature American Classic Burger with a crunchy chicken fillet, cheese slice, veggies & a delicious...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/1ebd7ee5-b4f6-4f99-9765-c8d3a3cb8f5f_599640ca-f2f6-4876-8658-1c6c28eab611.jpg"
+       },
+       {
+        "id": "137762821",
+        "name": "Spicy Zinger Burger and Popcorn Meal",
+        "price": 448.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Caribbean Spicy Zinger Burger with Medium Popcorn and Pepsi PET 475ml at a deal price",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/2/dbfe19b5-c57b-42e9-b05a-731edf2a961a_702a4cef-1881-4af3-b66d-0cec9048288c.jpg"
+       },
+       {
+        "id": "122147199",
+        "name": "Zinger Pro Burger & Chicken Meal",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "New Zinger Pro premium Burger with 1 Pc Hot & Crispy and Pepsi PET 475ml at a deal price",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/61d073b1-dd71-45f3-a375-6dada58c281f_5d5e6285-293e-441e-9fc4-b6b15614221f.jpg"
+       },
+       {
+        "id": "137762823",
+        "name": "Spicy Zinger Burger and Chicken Meal",
+        "price": 388.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "New Caribbean Spicy Zinger Burger with 1 Pc Hot & Crispy and Pepsi PET 475ml at a deal price",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/2/08525130-7eee-4d28-ad79-1fed23221d76_bceee9bc-a461-4001-bbd9-a8de73fe1f8a.jpg"
+       },
+       {
+        "id": "122147188",
+        "name": "Chicken Zinger Burger - Tandoori with Cheese",
+        "price": 263.81,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken zinger with delicious tandoori sauce & cheese slice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/f326bac5-656d-4e7f-b440-a978c2cd3491_2cae2d83-c8d9-4f5a-9536-88d9eb483140.jpg"
+       },
+       {
+        "id": "159814001",
+        "name": "Mexican Zinger Pro Pepsi Bottle Combo",
+        "price": 339.05,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Get Pepsi in a Reusable Bottle with Mexican Zinger Pro Burger.| Allergens: Wheat, Soya, Milk| Protei...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/1c84f63c-1d60-4b97-835c-317ebc9f166b_b3c38825-9135-4e50-a50d-4067e5b2457c.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Chicken Burgers and Meals",
+      "categoryId": "72720844",
+      "items": [
+       {
+        "id": "91376913",
+        "name": "Chicken Zinger Burger - Classic",
+        "price": 228.57,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature American Classic Chicken burger made with a crunchy chicken fillet, veggies & a delicious ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/4d00e8e8-76ca-4f7a-b02a-7264fbf28fbd_7eb6c478-f3a7-4f7a-be7a-e98058a63c62.jpg"
+       },
+       {
+        "id": "91376914",
+        "name": "Chicken Zinger Burger - Tandoori",
+        "price": 239.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 25| Portion weight in gm 230| Kcal per serve 901| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/8/00a8f2cf-1d91-4894-970b-a8cbc50e8a87_e9f8aa1b-ed88-43b4-b285-15d39bcd6225.jpg"
+       },
+       {
+        "id": "147502137",
+        "name": "2 Classic Chicken Krisper Burgers",
+        "price": 518.1,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 units of delicious chicken value burgers filled with chicken boneless strips & delicious sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/17/6170613a-c811-4615-933d-7f0bb52a05b6_4e8b26a4-cbc5-4b4f-b945-602a3edb0bb3.jpg"
+       },
+       {
+        "id": "91376916",
+        "name": "Mixed Chicken Zinger Burger Doubles",
+        "price": 408.57,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs.41 on Best-seller combo of American classic chicken Zinger & Indian Tandoori zinger burgers",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/e41803fd-995e-4309-8128-94a8eaf23bd1_1b236811-0911-4fc0-a1e8-85fdeedff288.jpg"
+       },
+       {
+        "id": "91376918",
+        "name": "Chicken Burger Buddy Meal",
+        "price": 568.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs. 28 & Share 2 American Classic Chicken Zinger Burgers & a Medium Chicken Popcorn in this del...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/2/d896942d-66e1-4ac1-80f9-949db041eb89_68c9fb9a-1b60-4b20-b55f-1b9d5012ff62.jpg"
+       },
+       {
+        "id": "159813999",
+        "name": "American Classic Zinger Mojito Combo",
+        "price": 307.62,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Get All New Mojito Reusable Bottle with American Classic Chicken Zinger Burger.| Allergens: Wheat, S...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/a30eb590-58f4-48c3-85bf-5e1913ec9afb_ad836b2e-4aaf-427d-81d6-f1855d1bd564.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Burgers and Meals",
+      "categoryId": "70195802",
+      "items": [
+       {
+        "id": "137762820",
+        "name": "Paneer Zinger Burger",
+        "price": 239.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 23| Portion weight in gm 215| Kcal per serve 642| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/ca8b5056-202e-41e4-9ed3-4cbccb557966_448fb712-1380-46f5-84ec-9ce408c04647.jpg"
+       },
+       {
+        "id": "122147187",
+        "name": "Veg Zinger Burger with Cheese",
+        "price": 243.81,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature veg burger with crispy patties, cheese slice, veggies & a tangy sauce.| Allergens: Wheat, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/2/2cded7e0-cf0d-4ffa-8a7f-ed976f06577f_537ba2e9-0f5b-42d7-b5d7-3495a9a4d783.jpg"
+       },
+       {
+        "id": "91376908",
+        "name": "Veg Zinger Burger",
+        "price": 219.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 13| Portion weight in gm 230| Kcal per serve 618| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/16/15622d75-88f9-41d4-ac0c-991430caa6f1_784fb5c5-a3f8-4ac1-a7fa-b0b368522d49.jpg"
+       },
+       {
+        "id": "172142288",
+        "name": "Gold Edition Veg Zinger Burger",
+        "price": 259.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Our Signature Veg Zinger Dunked in Cheese Sauce in the new Brioche Bun to get your tastebuds tinglin...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/16/cb6e9c4a-4de6-4cb4-b549-35db959bf077_e7a57bea-8111-4037-8963-7275075500d2.jpg"
+       },
+       {
+        "id": "177020693",
+        "name": "2 x Chatpata Chana Veg Burger Meal",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flat Rs 36 Off on 2 units of New Delicious Channa Burger with a unique Indian Chatpata Twist, Large ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/10/c94d0023-5eaa-44f3-84bc-95f100530d3d_66f681f9-56e3-4a2f-8cc9-9b7dcf63e145.jpg"
+       },
+       {
+        "id": "177020694",
+        "name": "2 x Chatpata Chana Veg Burger & Fries combo",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Try New 2 units of Delicious Channa Burger with a unique Indian Chatpata Twist.| Allergens: Wheat, S...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/10/da7b540b-4bcf-4fc5-b764-1d63d4a6e84d_75a88c2c-bc58-4052-ae2f-6eea7e252f1f.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rolls",
+      "categoryId": "39940651",
+      "items": [
+       {
+        "id": "145446732",
+        "name": "Indian Tandoori Chicken Roll",
+        "price": 148.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flavorful roll made with flaky lachha paratha, perfectly fried chicken strips in rich and creamy tan...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/9/4c966f38-c191-4d0e-a54c-c70b832e4de1_69ee13c1-f267-4385-ab98-6efbc811de33.jpg"
+       },
+       {
+        "id": "120700764",
+        "name": "Classic Chicken Roll",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Street style roll with single chicken strip, onions and two spicy sauce [1 unit of Classic Chicken R...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/12/98809656-a56f-400b-a5f4-85da2c373728_1f87888c-7eeb-4dfe-b233-0588c8c7a99b.jpg"
+       },
+       {
+        "id": "113963163",
+        "name": "Double Chicken Roll",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Double fun with double chicken strip filling, layerful parantha onions and two spicy sauce [1 unit o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/12/c51d83f6-4c85-477a-9262-204092ab3e91_d5f20a0c-8b5d-49a5-a178-ba8745b59ff1.jpg"
+       },
+       {
+        "id": "147821574",
+        "name": "Indian Tandoori Roll Chicken Meal",
+        "price": 439.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 85 on Indian Tandoori Roll, Classic Zinger Burger, Medium Fries & Pepsi PET 475ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/4b569b17-e2e9-4cc3-9c64-b19dce1ad9a6_9477413c-1e01-4757-be5a-c5e1ba427766.jpg"
+       },
+       {
+        "id": "113963165",
+        "name": "Classic Chicken Roll Meal for 2",
+        "price": 479.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "2 units of The classic KFC Chicken Roll with servings of 1 Large Fries, 2 delish dips and 1 Pepsi PE...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/13/d431fb50-4ce2-4f7a-a9f9-7f79c0ef94a2_0d9e311a-b0d5-4d9a-b217-69d91fc27bce.jpg"
+       },
+       {
+        "id": "147821572",
+        "name": "Thai Spicy Roll & Zinger Chicken Meal",
+        "price": 448.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 85 with Thai Spicy Roll with Classic Zinger Burger, Medium Fries and Pepsi PET 475ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/0ff7b3d4-228d-456c-af11-5e5a49158de2_1887a089-863c-4a49-8e73-82edd23f0219.jpg"
+       },
+       {
+        "id": "113963159",
+        "name": "Double Chicken Roll Meal for 1",
+        "price": 379.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs. 24 with a Double Chicken Roll with servings of 1 Large Fries, 2 delish dips and 1 Pepsi PET...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/bb4f7941-9d14-426e-b7cb-bdd4f0d227c0_0b3f53fb-ca81-471e-b8a5-a99d70547591.jpg"
+       },
+       {
+        "id": "147821571",
+        "name": "American Roll & Popcorn Chicken Meal",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 76 with American Nashville Chicken Roll, Medium Popcorn and Pepsi PET 475ml.| Allergens: Whe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/4/56496334-7f83-40e8-9f68-9704989cae08_52352651-3cf9-4a15-b14c-e7152c3f2583.jpg"
+       },
+       {
+        "id": "147821570",
+        "name": "Thai Spicy Roll & Popcorn Chicken Meal",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 76 with Thai Spicy Chicken Roll, Medium Popcorn and Pepsi PET 475ml.| Allergens: Wheat, Soya...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/e0ca1a46-a590-4418-9faa-5f0aa9579a35_61cb1cf8-f37a-4a45-9ddf-479179e19e3a.jpg"
+       },
+       {
+        "id": "145446731",
+        "name": "Indian Spicy Veg Roll",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Veg special spicy indian sauce and veggie roll.| Allergens: Wheat, Soya, Milk| Protein per gm 7| Por...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/c4241509-feed-4f71-a93d-93723583272d_8540d46a-2519-4c1f-bef6-19f357a89ee3.jpg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 20,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "531280",
+     "name": "KFC",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Burgers",
+      "Fast Food"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "3.3K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 14,
+     "slaString": "10-15 MINS",
+     "address": "KFC Restaurant The N2 trade tower, Seth panna Lala Mittal chowk, Subhash Nagar, Saharanpur Road, Dehradun 248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/11/17/12186415-d7a8-47b8-bb14-02cdb1d7946d_531280.JPG"
+    },
+    "categories": [
+     {
+      "title": "All Day Lunch Special Meal Box",
+      "categoryId": "47225051",
+      "items": [
+       {
+        "id": "137918616",
+        "name": "Classic Zinger Box",
+        "price": 399.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "All new special Zinger Box with savings of Rs 86 on Classic American Zinger Burger, 2 Pc Peri Peri S...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/15feea43-fd25-4fb1-912b-d53bd5cb9534_0f39c5a9-cfa1-4306-9214-5aba886c6575.jpg"
+       },
+       {
+        "id": "137918614",
+        "name": "Rice Box Meal",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 106 with special Rice Box Meal of a Popcorn Rice Bowl, 2 Pc Peri Peri Strips, Medium Fries &...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/b975bc5c-712c-449f-9e6c-61ab900576d7_7103e470-bd89-46df-957e-279873fbdb6b.jpg"
+       },
+       {
+        "id": "137918613",
+        "name": "Veg Box Meal",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Enjoy special Veg Box Meal with savings of Rs 111 on Veg Zinger Burger, 2 Pc Veg patty, Medium Fries...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/3/f910f891-ec48-4f38-9440-338d5f45c43a_cc9c3657-c277-4771-b526-d83ddf754622.jpg"
+       },
+       {
+        "id": "139006453",
+        "name": "Roll Meal Box",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 88 with special Roll Box Meal of a Classic Chicken Roll , 2 Pc Hot Wings, 2 Pc Peri Peri Str...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/b41a9259-7792-4711-935e-e010afed5318_bd942dca-048e-4aa7-bcd5-34646f8a54cd.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Peri Peri Chicken Strips & Leg Pc (up to 50% off)",
+      "categoryId": "72720842",
+      "items": [
+       {
+        "id": "99615816",
+        "name": "Peri Peri chicken strips - 6 Pc",
+        "price": 379.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Epic Deal on savouring 6 Spicy Peri Peri chicken boneless strips [serves 2].| Allergens: Wheat, Soya...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/931e8554-cd24-4ec8-aaa9-fbeac5f6aca2_c17ee2fb-9f22-4d25-bac4-796ba95c84ba.jpg"
+       },
+       {
+        "id": "113688509",
+        "name": "Peri Peri 10 Pc Chicken Strips & 2 Dips",
+        "price": 579.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 125 with the indulging 10 Piece Peri Peri Boneless Strips and 2 Dips [Serves 2-3]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/d7ce4004-86e4-4361-9dd6-8abe49db45a2_1ee59c9b-ae55-4b75-88e6-94869efd62fa.jpg"
+       },
+       {
+        "id": "159813995",
+        "name": "6 Pc Strips & Pepsi Bottle Combo",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 78 with Pepsi in a Reusable Bottle & 6 Pc Spicy Peri Peri Strips [serves 1-2].| Allergens: W...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/27/73a317da-c734-4f7e-a209-c95a2df43c04_a313ba1c-1dcb-451e-9baa-4fb204a625b4.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combo Meals for 1-2 (up to 22% off)",
+      "categoryId": "44099369",
+      "items": [
+       {
+        "id": "189273741",
+        "name": "Mad Duo Meal",
+        "price": 998,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 Peri Peri Leg + 4 Boneless Wings + Large Chicken Popcorn+Tandoori DIP.| Allergens: Wheat, Soya, Mi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/24/f8eaf25a-f309-49db-bd2e-2c1dc1c97889_465aa16e-2dfc-496f-bed6-20571978d83e.jpg"
+       },
+       {
+        "id": "189273738",
+        "name": "Peri Peri Grand Feast",
+        "price": 1298,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 Peri Peri Leg + 4 Chicken Strip + 4 Wings + 1 Medium Popcorn + 1 Pepsi Pet + 2 Tandoori DIP",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/26/4fb2deec-954c-4714-ac2e-ebc50350714f_8ee0def8-b084-4103-84ba-245ac960b8f6.jpg"
+       },
+       {
+        "id": "189273740",
+        "name": "Thrice As Nice",
+        "price": 1298,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "3 Hot and Crispy + 3 Chicken Strip + 3 Wings + Large Chicken Popcorn.| Allergens: Wheat, Soya, Milk|...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/24/c85e26ed-57d7-45f9-92cf-20a6dfd53725_51e739a3-bfe4-4c11-9b72-61aa83879813.jpg"
+       },
+       {
+        "id": "189273739",
+        "name": "Jumbo Zinger Meal",
+        "price": 1398,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 Classic Zinger + 2 Pepsi Resuable + 4 Peri Peri Strip + Large Fries+2 Tandoori DIP.| Allergens: Wh...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/24/53451ecd-2528-456f-a621-43d767ac3d1e_48fa9871-41b1-487e-ad8e-b58a140d08ca.jpg"
+       },
+       {
+        "id": "120700761",
+        "name": "Chicken Mingles Bucket",
+        "price": 428.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Mingle with 4 Chicken Hot Wings, 2 Chicken peri peri boneless strips & a Regular Popcorn at a deal p...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/ad79a3da-bc37-4951-89e3-3a324b6d8d7c_a4c8b74f-b4e4-411c-8311-3c65a9ae62f2.jpg"
+       },
+       {
+        "id": "99615854",
+        "name": "Chicken Mingles Bucket Meal",
+        "price": 579.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 57 on this crowd favorite combo of 4 Hot Wings, 2 Chicken Peri Peri Boneless Strips, a Reg P...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/c38efde0-bf7c-4dc4-b1ed-1a7160599cd5_ce8a0cac-d953-42b4-ae40-861f588c79ce.jpg"
+       },
+       {
+        "id": "91376900",
+        "name": "Chicken Popcorn & French Fries Bucket",
+        "price": 328.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Large Chicken Popcorn with Med French Fries - at a deal price",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/795b2426-bf70-48dd-8218-d28bed9c9f70_2e11c2dd-6612-43c6-935d-c32d7263b2df.jpg"
+       },
+       {
+        "id": "172839350",
+        "name": "Trio Zinger Chicken Burgers Deal",
+        "price": 686.67,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Flat 35% Deal on Epic Trio Zinger Burgers of Indian Tandoori Zinger Burger,  Caribbean Spicy Chicken...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/28/437b7f3b-14f3-4739-b525-5bed2c59b10c_70cf56ab-73f4-4f58-be6a-f2a4473ab981.jpg"
+       },
+       {
+        "id": "172839351",
+        "name": "Gold Veg & Paneer Zinger Burger Meal",
+        "price": 648,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Savings of 35% on Gold Veg Cheese Dunked Signature Burger, Paneer Zinger Burger and 2 Masala Pepsi R...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/28/b9401448-4e89-4915-8242-39157f64880e_ed6e7074-32ac-4b05-889f-ff67beb663a9.jpg"
+       },
+       {
+        "id": "91376902",
+        "name": "Chicken & French Fries Bucket",
+        "price": 299.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Crowd-favorite combo of 2pc Hot & Crispy Chicken with Medium French Fries .| Allergens: Wheat, Soya,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/fe73f177-65b1-471d-92b9-dc886905a538_00002930-7750-47f8-8a00-1b0d42b0163d.jpg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Big Big Chicken Buckets",
+      "categoryId": "72720840",
+      "items": [
+       {
+        "id": "125823965",
+        "name": "Ultimate Savings Chicken Bucket",
+        "price": 1125.71,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save 35% on our signature bucket of 4pc Hot & crispy chicken, 6 Wings, 4 chicken Peri Peri Boneless ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/664e5b17-de8a-406a-a565-994f8e5ec68c_681bcdc9-ad3d-456f-b891-85b506155c4a.jpg"
+       },
+       {
+        "id": "91376941",
+        "name": "Stay Home Chicken Bucket",
+        "price": 848.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 247 & enjoy 4pc Hot & Crispy Chicken, 4 Hot Wings, 6 chicken peri peri boneless strips & 2 d...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/459ed7b6-f306-4873-8cd4-b10a49829f56_f01a763f-d2c6-4ad6-9de0-e8fcc882fbba.jpg"
+       },
+       {
+        "id": "216148612",
+        "name": "Ultimate Chicken & Popcorn Feast",
+        "price": 1348.57,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Our iconic Hot & Crispy chicken, cooked golden brown and packed with flavour - 12 pieces of pure joy..."
+       },
+       {
+        "id": "216148611",
+        "name": "Big 12 Chicken Feast Bucket",
+        "price": 1248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "8 Hot & Crispy Chicken, 2 Large chicken popcorn - the ultimate indulgence."
+       },
+       {
+        "id": "177131581",
+        "name": "Full House Popcorn Chicken Bucket",
+        "price": 1200,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Shareable Popcorn bucket perfect for your family feast or group hangouts [Serves 4-6].| Allergens: W...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/22/fbea5902-7c16-4adc-a223-032d0838eca6_6cf9f1d6-b7f2-42ab-9a56-31dc6f6daf6f.jpg"
+       },
+       {
+        "id": "95992880",
+        "name": "Big 12 - Chicken Bucket",
+        "price": 828.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save on 6pc Hot & Crispy Chicken, 6 Boneless Wings & 2 dips (20gm each) [serves 2- 3] .| Allergens: ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/d30bb5e5-359f-4a34-abb8-f0c384ecc0f4_d44ed5c4-ad36-411d-ae8b-aace07ce5bf6.jpg"
+       },
+       {
+        "id": "91376930",
+        "name": "Big 8 - Chicken Bucket",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 107 on this variety bucket of 2pc Hot & Crispy chicken, 2 Pc Strips & 4pc Smoky Red chicken ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/d66e9848-1867-4bcd-957b-6f67a4c94220_8a748fc3-08dc-4e22-ab5e-54731259b4eb.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rice Bowlz",
+      "categoryId": "77150599",
+      "items": [
+       {
+        "id": "204625650",
+        "name": "Popcorn Chicken Rice Bowl - Biryani Style",
+        "price": 248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 23| Portion weight in gm 340| Kcal per serve 615| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/35b458d7-a5fe-4af3-9a1d-7591831f275a_525d2736-ad0e-43ff-8dc5-2647a7eaae7f.jpg"
+       },
+       {
+        "id": "204625655",
+        "name": "Popcorn Chicken Rice Bowlz & Wings Meal",
+        "price": 699.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Deal Savings of Rs. 118 on 2 units of Popcorn Chicken Rice Bowlz and 8 Pc Hot Wings [Serves 3-4]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/21/e5f53a2d-c72e-4e90-b0d6-752816b3e0ea_fa8728f5-c069-4f8b-8f37-f7d7095fd8b5.jpg"
+       },
+       {
+        "id": "204625649",
+        "name": "Veg Rice Bowl - Biryani Style",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 9| Portion weight in gm 305| Kcal per serve 417| Carb...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/b49636f2-af49-4ed9-bbc7-6d6a005972e4_1f8a8f2a-4bc6-4bb6-97d8-873a6f4c0faf.jpg"
+       },
+       {
+        "id": "204625652",
+        "name": "Classic Chicken Rice Bowl - Biryani Style",
+        "price": 248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 36| Portion weight in gm 360| Kcal per serve 547| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/35405b04-9bbf-4cb0-9a58-bf13491cbef6_fca9bc1d-46c8-4d9a-89f0-521271bc48aa.jpg"
+       },
+       {
+        "id": "204625651",
+        "name": "Smoky Red Chicken Rice Bowl - Biryani Style",
+        "price": 248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Soya, Milk| Protein per gm 23| Portion weight in gm 340| Kcal per serve 418| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/33c8b0c1-2ffa-4531-90ba-708b5f06287d_b01ff2ff-24f5-4989-aa7d-6fcc616bba69.jpg"
+       },
+       {
+        "id": "204625653",
+        "name": "Duo Popcorn Chicken Rice Bowl - Biryani Style",
+        "price": 428.57,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 35| Portion weight in gm 740| Kcal per serve 1000| Ca...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/35b458d7-a5fe-4af3-9a1d-7591831f275a_525d2736-ad0e-43ff-8dc5-2647a7eaae7f.jpg"
+       },
+       {
+        "id": "204625654",
+        "name": "Popcorn Rice & Pepsi Bottle Combo",
+        "price": 309.52,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Get Pepsi in a Reusable Bottle with delicious Popcorn Rice Bowl [Serves 1]"
+       },
+       {
+        "id": "130118574",
+        "name": "Plain Rice Bowl",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 10| Portion weight in gm 250| Kcal per serve 417| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/e6efd002-69bf-497f-a2c0-7dc788c8027a_e634c745-f24d-4086-808b-b45a7c4ac7e5.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Hot & Crispy Chicken & Wings",
+      "categoryId": "44099365",
+      "items": [
+       {
+        "id": "91376893",
+        "name": "Hot Chicken Wings - 4pc",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Seasoned, signature KFC chicken wings",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/4248e39d-2e52-4399-9288-408b21ae05da_3c249232-715d-4ca9-85f6-6c88daa3e14b.jpg"
+       },
+       {
+        "id": "91376929",
+        "name": "Hot & Crispy Chicken - 8 pcs",
+        "price": 848.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs. 123 & get 8pc signature Hot & crispy chicken [serves 3-4]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/26d8cc3f-2562-4093-9be0-f1fdbec46a78_a0468cab-eb6a-4305-9faa-63ebc60133f7.jpg"
+       },
+       {
+        "id": "91376896",
+        "name": "Hot & Crispy Chicken -2pc",
+        "price": 228.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature Hot & crispy chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/fd52c74d-7c9e-44d6-8dcb-a392db6b90bd_e7e46d07-a637-472f-8940-f4f8cfad5b36.jpg"
+       },
+       {
+        "id": "91376928",
+        "name": "Hot & Crispy Chicken -6pc",
+        "price": 714.29,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 75 on 6pc signature Hot & crispy chicken [serves 2-3]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/dfe4b410-ef00-40d5-9fb1-2a87c9c8be7a_f8f62dda-dc24-487f-aacd-ecace04b6031.jpg"
+       },
+       {
+        "id": "91376901",
+        "name": "Hot & Crispy Chicken-4pc",
+        "price": 448.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Hot & Crispy Chicken-4pc",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/259d9aa7-bd76-47b8-867a-49591d14afed_366e4030-02aa-4765-b236-d634087e373d.jpg"
+       },
+       {
+        "id": "91376892",
+        "name": "Hot & Crispy Chicken-1pc",
+        "price": 119.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Signature Hot & crispy chicken| Allergens: Wheat, Soya, Milk| Protein per gm 19| Portion weight in g...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/6ee8a778-f7bc-4e40-825b-c23e325553d8_9e375ef9-0417-4d2d-ae42-c6f8a7041480.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Boneless Chicken Popcorn",
+      "categoryId": "72720839",
+      "items": [
+       {
+        "id": "91376899",
+        "name": "Chicken Popcorn - Large",
+        "price": 268.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 36| Portion weight in gm 190| Kcal per serve 646| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/a9862cbe-4c80-45ef-9508-ef042b0f3e79_cad8ae71-4417-47c5-bf1a-2479bf26b11a.jpg"
+       },
+       {
+        "id": "91376897",
+        "name": "Chicken Popcorn - Regular",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 17| Portion weight in gm 90| Kcal per serve 306| Carb...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/4bcee0d5-d92f-4788-be34-7bf1e881cc68_bf9a8b30-29ef-4d57-bc05-9fbad2111f9a.jpg"
+       },
+       {
+        "id": "91376898",
+        "name": "Chicken Popcorn - Medium",
+        "price": 199.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 26| Portion weight in gm 140| Kcal per serve 476| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/28/f51c2536-9379-48f8-9c84-5eaa938bab27_a924b689-13a2-493f-b20b-8b7a9f6c3cc3.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Grilled Chicken",
+      "categoryId": "83493828",
+      "items": [
+       {
+        "id": "91376895",
+        "name": "Smoky Red Grilled Chicken - 2 pc",
+        "price": 248.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy, red, grilled chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/87f62860-7db2-4fa0-aa17-7ff68d83d623_cff623d2-f2f0-43f5-a2af-20b0e7459648.jpg"
+       },
+       {
+        "id": "91376926",
+        "name": "Smoky Red Grilled Chicken - 5 pc",
+        "price": 579.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 85 on 5pc Smoky red grilled chicken [serves 2].| Allergens: Soya, Milk| Protein per gm 52| P...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/1dc15656-003e-4a9a-abf0-7e58359c7a8e_e02455cf-fdf8-45ac-803c-9ee20012cca9.jpg"
+       },
+       {
+        "id": "159813991",
+        "name": "5 Pc Smoky Chicken Mojito Combo",
+        "price": 627.66,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Get All New Mojito Reusable Bottle with 5 Pc Smoky Red Grilled Chicken.| Allergens: Soya, Milk| Prot...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/0ef9d388-ef5d-4e00-8f03-71148f4c5bad_8efeaeb3-73b6-47ca-bebc-ad2aedf9ed1b.jpg"
+       },
+       {
+        "id": "208356551",
+        "name": "Grilled Chicken Full Leg 4 Pc",
+        "price": 628.57,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Soya, Milk| Protein per gm 34| Portion weight in gm 340| Kcal per serve 338| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/286dfdb0-171f-4158-83a5-c4258ae7c12d_5c44dd59-25db-4f43-8ba2-312a37d16102.jpg"
+       },
+       {
+        "id": "208356552",
+        "name": "Grilled Chicken Full Leg 3 Pc",
+        "price": 498.1,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Soya, Milk| Protein per gm 34| Portion weight in gm 340| Kcal per serve 338| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/9237f274-967c-4b40-87ed-e717168c5eb1_48e589e2-3d32-4c10-806c-3ec4e742caf3.jpg"
+       },
+       {
+        "id": "208356553",
+        "name": "Grilled Chicken Full Leg 2 Pc",
+        "price": 348.8,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Soya, Milk| Protein per gm 68| Portion weight in gm 340| Kcal per serve 676| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/d6090b54-c2ec-475d-b40c-1e1649e0a540_02b028f8-6114-45d6-bf89-c8ef1570322b.jpg"
+       },
+       {
+        "id": "208356550",
+        "name": "Grilled Chicken Full Leg Pc Rice Bowl",
+        "price": 308.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Allergens: Soya, Milk| Protein per gm 23| Portion weight in gm 340| Kcal per serve 418| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/f28e28d3-3f65-4314-b631-91cee8cd35b3_845a5771-168e-44af-9dfb-6d18e00d5978.jpg"
+       },
+       {
+        "id": "208356554",
+        "name": "Grilled Chicken Full Leg 1 Pc",
+        "price": 188.8,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Soya, Milk| Protein per gm 34| Portion weight in gm 170| Kcal per serve 338| Carbohydra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/89f34e00-f7c8-474b-b750-104dd7e3532d_2837246b-948c-4c55-86e1-6725469aebc2.jpg"
+       },
+       {
+        "id": "91376891",
+        "name": "Smoky Red Grilled Chicken - 1 pc",
+        "price": 128.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "0",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/bbdc9d18-581a-4648-83a8-e9e27468aaf0_1a664d89-9b8c-42ad-835a-fcd9d56a405a.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 20,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "531280",
+     "name": "KFC",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Burgers",
+      "Fast Food"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "3.3K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 14,
+     "slaString": "10-15 MINS",
+     "address": "KFC Restaurant The N2 trade tower, Seth panna Lala Mittal chowk, Subhash Nagar, Saharanpur Road, Dehradun 248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/11/17/12186415-d7a8-47b8-bb14-02cdb1d7946d_531280.JPG"
+    },
+    "categories": [
+     {
+      "title": "Sides and Dips",
+      "categoryId": "44099363",
+      "items": [
+       {
+        "id": "91376883",
+        "name": "French Fries - Large",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 36| Portion weight in gm 190| Kcal per serve 646| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/b777e299-5015-438f-be10-d5105b78d0c8_3d845be4-ebb0-4184-859f-e20551964346.jpg"
+       },
+       {
+        "id": "99615771",
+        "name": "Peri Peri chicken strips - 3 pc",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 27| Portion weight in gm 135| Kcal per serve 403| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/b2d3aa8f-feba-457d-9562-a66b1470a660_b4cb9eeb-3b16-46bd-8f9d-660ea23d720a.jpg"
+       },
+       {
+        "id": "91376882",
+        "name": "French Fries - Medium",
+        "price": 128.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 26| Portion weight in gm 140| Kcal per serve 476| Car...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/9ef48a46-7a20-4725-9389-17090081f62f_901e0b64-9669-450d-905e-d3de4a96e812.jpg"
+       },
+       {
+        "id": "216548393",
+        "name": "Peri Peri Chicken Strips - 2 Pc",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "0",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/328803e0-7372-4ed2-a42c-76023cdb60c4_38186f9c-96d8-4fd0-942b-5bcfe27a17a0.jpg"
+       },
+       {
+        "id": "172142287",
+        "name": "Gold Edition Regular Fries",
+        "price": 168.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy our Regular Fries Dipped in Cheesy Sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/539c277d-f43c-4f16-b522-097fd40e1f6e_d7a3f5d0-9226-4a73-9677-70a4008b481d.jpg"
+       },
+       {
+        "id": "91376889",
+        "name": "2 pc Veg Patty",
+        "price": 159.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Allergens: Wheat, Soya, Milk| Protein per gm 7| Portion weight in gm 110| Kcal per serve 266| Carb...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/1029085f-b9b3-42a6-9752-c7ae162c1ab1_c4f6961f-2058-42e2-8d92-3ece164578b6.jpg"
+       },
+       {
+        "id": "216548394",
+        "name": "Hot Chicken Wings - 2pc",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "0",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/13/c2d84395-be8b-4a8b-9d9b-4aa5222791e6_75cc1887-dfae-41b1-b48e-286ca68e1f2a.jpg"
+       },
+       {
+        "id": "95992787",
+        "name": "Spicy Mix French Fries - Large",
+        "price": 139.05,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy french fries with a spicy chilli lime sprinkle",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/c5c0c3tmnchhiqmizxsx"
+       },
+       {
+        "id": "95992786",
+        "name": "Spicy Mix French Fries - Medium",
+        "price": 114.29,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy french fries with a spicy chilli lime sprinkle",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/wrh1fdjs1uynfefykyok"
+       },
+       {
+        "id": "91376885",
+        "name": "Pack of 4 Dips -20gm each",
+        "price": 109.52,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Allergens: Wheat, Soya, Milk| Portion weight in gm 80| Kcal per serve 295| Carbohydrate per gm 11|...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/72d9ffe7-f77f-4a4f-a2d1-c2df03ca9130_ecd22a4f-2959-488b-8ad5-734c2d796954.jpg"
+       }
+      ],
+      "totalItems": 12,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Desserts & Beverages",
+      "categoryId": "80385552",
+      "items": [
+       {
+        "id": "155566862",
+        "name": "Cold Coffee Reusable Bottle",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Classic coffee just the way you like it",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/4e7078e9-d42b-4b50-b535-59dd26c15901_aa58d51e-247e-47c9-a265-99d76a76b947.jpg"
+       },
+       {
+        "id": "171706051",
+        "name": "Hazelnut Iced Cappuccino reusable",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Grab refreshing Hazelnut - Iced Cappuccino in reusable bottle",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/4/7ea0afd4-2493-4181-af24-2f2046195457_e883b3e0-e2f9-44ce-a59d-12e4a098e8ca.jpg"
+       },
+       {
+        "id": "171706050",
+        "name": "Hazelnut Iced Americano reusable",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Allergens: Milk| Protein per gm 12| Portion weight in gm 170| Kcal per serve 387| Carbohydrate per...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/620ae4c6-578c-4fcf-ab0b-907d95a3b891_d24878cf-5973-41ed-9ff6-7d16868c4185.jpg"
+       },
+       {
+        "id": "159813986",
+        "name": "Pepsi Reusable Bottle",
+        "price": 108.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 475| Kcal per serve 340| Carbohydrate per gm 86| Sodium per serve 14|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/39591fe4-e594-4a1a-8b90-197ea5314c79_fefd37e3-48f8-4f71-b16d-908749a40a4c.jpg"
+       },
+       {
+        "id": "159813990",
+        "name": "Virgin Mojito Reusable Bottle",
+        "price": 108.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Protein per gm 21| Portion weight in gm 220| Kcal per serve 85| Carbohydrate per gm 4|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/13/e8622afb-6ba9-42a0-8b81-752b6e32178d_64470db7-f715-48ab-aec3-9cb3ed64dcae.jpg"
+       },
+       {
+        "id": "159813987",
+        "name": "Dew Mojito Reusable Bottle",
+        "price": 108.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 220| Kcal per serve 190| Carbohydrate per gm 52| Sodium per serve 1|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/9/5317553a-e734-4573-aef3-98062b605f08_0c42a855-0102-445c-ae24-78c21e1b509e.jpg"
+       },
+       {
+        "id": "159813989",
+        "name": "Masala Pepsi Reusable Bottle",
+        "price": 108.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 220| Kcal per serve 184| Carbohydrate per gm 44| Total Fat per gm 1| Sodium p...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/242f35e5-33d2-4af9-9246-cce058da8e76_b4a1455e-5024-46fc-b864-24f9b2fd2db7.jpg"
+       },
+       {
+        "id": "159813984",
+        "name": "Mirinda Reusable Bottle",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 300| Kcal per serve 165| Carbohydrate per gm 41| Sodium per serve 9|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/9/aceb4f26-7e0b-4c1c-940f-8b3f731efebe_606b5305-f6eb-49d8-9d77-895303d72fa9.jpg"
+       },
+       {
+        "id": "159813985",
+        "name": "7Up Reusable Bottle",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 300| Kcal per serve 138| Carbohydrate per gm 35| Sodium per serve 9|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/9/896bf2b6-0c88-4225-843d-8db8b187c3c2_5716c158-58bb-48d3-88ec-671b97da8aa3.jpg"
+       },
+       {
+        "id": "159813983",
+        "name": "Mountain Dew Reusable Bottle",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "| Portion weight in gm 450| Kcal per serve 220| Carbohydrate per gm 52|",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/9/14571d11-acd1-4670-abdb-1944d220c4a4_a4ce2314-81e3-48af-adf4-72f0efb0a33c.jpg"
+       }
+      ],
+      "totalItems": 17,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Late Night Specials (Starting at 199)",
+      "categoryId": "53158016",
+      "items": [
+       {
+        "id": "151077660",
+        "name": "Lazy BFF Rice combo",
+        "price": 799,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "BFF deal savings of Rs 99 on 2 units of Popcorn Rice Bowl and 4 Leg Pc [Serves 2]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/cc0d9c3c-b038-4aac-a447-271b40202bcf_c6b525e2-333f-44ac-947d-18877bfc3249.jpg"
+       },
+       {
+        "id": "151077649",
+        "name": "Craving Saving meal",
+        "price": 779,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crave & Save whooping Rs 249 on 4 Pc Hot & Crispy, 4 Pc Peri Peri Strips, Medium Popcorn, 2 Dips & a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/11/9e5902f5-c942-4371-99cf-433bee88b8db_5463d28f-6503-4666-af67-419ebe262289.jpg"
+       },
+       {
+        "id": "151077650",
+        "name": "Party Bucket Meal",
+        "price": 649,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Party time Savings of Rs 92 on 4 Pc Peri Peri Chicken Leg Pc, 2 Pc Peri Peri Strips, Regular Popcorn...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/11/6c1b2981-60c2-4bcf-8566-002519dccca1_67401533-ea91-49bd-9320-e55d22ae31f3.jpg"
+       },
+       {
+        "id": "151077655",
+        "name": "Thai Roll Dream meal",
+        "price": 649,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dream deal of Rs 145 on 2 units of Thai Spicy Chicken Roll, 2 units of Popcorn Rice Bowl and a Pepsi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/11/de2a7280-a059-40b1-9fda-8fef1a6b7660_e839fa2f-4777-4245-b109-2b7e8af9b997.jpg"
+       },
+       {
+        "id": "188586498",
+        "name": "Chicken Zinger Meal With Fries & Pepsi",
+        "price": 447,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy, juicy Chicken Zinger Burger served with Large Fries and chilled Pepsi Reusable - your perfec...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/16/3e3325ae-b50f-4b92-87ff-d7884839469e_6a24ec98-39db-4337-afb5-89acce0cf590.jpg"
+       },
+       {
+        "id": "151077654",
+        "name": "Peri Peri Binge Watch combo",
+        "price": 599,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Binge & Save Rs 85 on 4 Pc Peri Peri Leg pc, 2 Pc Peri Peri Strips & Regular Popcorn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/11/5399c2df-c3d8-4d02-b45b-97d662ac7a57_84ef2049-345c-4aa4-ac20-92b3e5f32b61.jpg"
+       },
+       {
+        "id": "188586499",
+        "name": "Veg Zinger Meal With Fries & Pepsi",
+        "price": 437,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crunchy Veg Zinger Burger, Large Fries, and Pepsi Reusable - the ultimate vegetarian comfort combo f...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/16/de2f4442-6af3-454f-8a90-7e7f98a99b9b_416d0e00-3231-482a-8b59-47eff2f964c5.jpg"
+       },
+       {
+        "id": "151077656",
+        "name": "Night Shift Zinger Pro Meal",
+        "price": 489,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Relax in Night shift and save Rs 75 on Zinger Pro Burger, Large Popocorn and 7Up Zero Sugar Can 330m...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/11/286a5a97-6656-42c9-aaa2-1ec3767be7f9_ed0959c9-9b5b-40e5-af19-fef57b4d822a.jpg"
+       },
+       {
+        "id": "188586500",
+        "name": "Chicken Roll Meal With Fries & Pepsi",
+        "price": 374,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft wrap loaded with spicy chicken and creamy sauce, paired with Large Fries and Pepsi Reusable for...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/16/1fd01a64-e52c-4b4f-b9d5-adc21476f765_af3fe33f-f78c-4be6-98f4-1971c60853d7.jpg"
+       },
+       {
+        "id": "151077658",
+        "name": "Midnight Spicy Zinger & Popcorn Meal",
+        "price": 459,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Midnight special savings of Rs 85 on Spicy Zinger, Large Popcorn and Pepsi Black Can 330ml [Serves 1...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/16592baf-6ae0-472e-a9eb-4f38924c184d_310b9165-84d4-4274-99c0-95b46f1a2d60.jpg"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "125823965",
+        "name": "Ultimate Savings Chicken Bucket",
+        "price": 1125.71,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save 35% on our signature bucket of 4pc Hot & crispy chicken, 6 Wings, 4 chicken Peri Peri Boneless ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/664e5b17-de8a-406a-a565-994f8e5ec68c_681bcdc9-ad3d-456f-b891-85b506155c4a.jpg"
+       },
+       {
+        "id": "95992880",
+        "name": "Big 12 - Chicken Bucket",
+        "price": 828.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save on 6pc Hot & Crispy Chicken, 6 Boneless Wings & 2 dips (20gm each) [serves 2- 3] .| Allergens: ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/d30bb5e5-359f-4a34-abb8-f0c384ecc0f4_d44ed5c4-ad36-411d-ae8b-aace07ce5bf6.jpg"
+       },
+       {
+        "id": "91376930",
+        "name": "Big 8 - Chicken Bucket",
+        "price": 769,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 107 on this variety bucket of 2pc Hot & Crispy chicken, 2 Pc Strips & 4pc Smoky Red chicken ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/8/d66e9848-1867-4bcd-957b-6f67a4c94220_8a748fc3-08dc-4e22-ab5e-54731259b4eb.jpg"
+       },
+       {
+        "id": "91376929",
+        "name": "Hot & Crispy Chicken - 8 pcs",
+        "price": 848.57,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs. 123 & get 8pc signature Hot & crispy chicken [serves 3-4]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/26d8cc3f-2562-4093-9be0-f1fdbec46a78_a0468cab-eb6a-4305-9faa-63ebc60133f7.jpg"
+       },
+       {
+        "id": "91376928",
+        "name": "Hot & Crispy Chicken -6pc",
+        "price": 714.29,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 75 on 6pc signature Hot & crispy chicken [serves 2-3]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/29/dfe4b410-ef00-40d5-9fb1-2a87c9c8be7a_f8f62dda-dc24-487f-aacd-ecace04b6031.jpg"
+       },
+       {
+        "id": "113688509",
+        "name": "Peri Peri 10 Pc Chicken Strips & 2 Dips",
+        "price": 579.05,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Save Rs 125 with the indulging 10 Piece Peri Peri Boneless Strips and 2 Dips [Serves 2-3]",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/12/d7ce4004-86e4-4361-9dd6-8abe49db45a2_1ee59c9b-ae55-4b75-88e6-94869efd62fa.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 20,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

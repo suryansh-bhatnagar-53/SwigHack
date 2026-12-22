@@ -1,0 +1,1499 @@
+{
+ "kind": "menu",
+ "key": "1030988",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1030988",
+     "name": "Thalaiva Biryani",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "676 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 43,
+     "slaString": "40-50 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/9/9/16e77be3-0d95-47c1-8936-2cf3f423cd12_1030988.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "161285998",
+        "name": "OG Thalaiva Chicken Biryani Bowl (Boneless)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/ee77c307-6835-40a1-b039-c79d3427e8ad_749b066a-61e1-45ae-bde6-19ce48a2de39.jpeg"
+       },
+       {
+        "id": "166973179",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 1 - 530gms)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/c51d0dca-053c-4358-9e31-b3a40320068a_611db78e-e0c4-4ea2-8e3e-bffb06075922.jpeg"
+       },
+       {
+        "id": "161597009",
+        "name": "2 Non-Veg Chinna Biryani Bowls at 175 each",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Double the meat, double the happi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/3/eed549e3-3a09-43a9-af8b-35295fe1facd_f2b0ed12-a6c8-4971-b399-a16c49a2b6c6.jpeg"
+       },
+       {
+        "id": "166973206",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 2) 1 Kg",
+        "price": 609,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7e1bd96c-f075-47f4-b056-e73a35c52d45_5dc885b2-71d7-4513-85ca-952feb5fedc0.jpeg"
+       },
+       {
+        "id": "193164860",
+        "name": "Oova Superstar Egg Biryani (Serves 2) 1 Kg",
+        "price": 609,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Spicy Eggs. Masala-packed. One bi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/f6d17126-2d9b-408a-967a-85376a69d09d_8ad72b73-583b-4bc9-b3a4-8cbb463716d9.jpeg"
+       },
+       {
+        "id": "166973224",
+        "name": "Massu Legend Mutton Biryani (Boneless) (Serves 3-4) 2 Kgs",
+        "price": 1299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/ba9b79b0-5018-4d0b-8d0b-c28d7231e1d7_a5e9d307-efb4-4c86-8ba4-6251a321b533.jpeg"
+       },
+       {
+        "id": "161286003",
+        "name": "Massu Legend Mutton Biryani Bowl (Boneless)",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/72e55a44-106d-4bee-b68e-796391698627_ad758e38-daba-4600-b0df-5f87199a2283.jpeg"
+       },
+       {
+        "id": "161286078",
+        "name": "Chicken Tikka Masala (Serves 1)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk. Juicy chicken tikka pieces simmered in a creamy, mildly spiced tomato gravy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/26/3c0fa17e-7284-4599-ab27-247abea6f500_8b388070-6ab4-45d0-90ba-9c9ec1ef02f3.jpeg"
+       },
+       {
+        "id": "194390448",
+        "name": "Chicken Haleem Bread Thali",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Haleem. Slow-cooked. Flavour on.Rumali Roti. Onion Lemon Salad.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/8c8e6fad-76d2-4fa1-b277-ab46a271045e_fdd5bf56-b027-4e5c-b507-b68094441bb5.jpeg"
+       },
+       {
+        "id": "194267199",
+        "name": "Mutton Haleem (300 Gm)",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Slow-cooked mutton and grains. Spiced. Smooth.Hard entr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/80d1cd4e-a333-4b9d-bcc3-63a30e5f4892_8bfc1fff-2c97-409b-b352-348269e50ea8.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Christmas Specials",
+      "categoryId": "83487302",
+      "items": [
+       {
+        "id": "188888346",
+        "name": "Plum Cake (100 gm)",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft, flavour-packed slice of classic plum cake rich with fruits, subtly spiced, and perfectly moi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/d3763c69-81de-461f-b456-b27f5dba67ba_11860e2a-ea0e-461d-8e84-87c151e7d810.jpeg"
+       },
+       {
+        "id": "218123517",
+        "name": "Strawberry Choco Mousse - Jar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Silky chocolate mousse layered with sweet strawberry, so every spoonful has a bit of both. Creamy, i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/287c3b8f-d9e0-4b75-8ec7-7a1e8affcd25_52d5ec12-c4a0-42d2-8c65-1e4794a03224.jpeg"
+       },
+       {
+        "id": "218123518",
+        "name": "Strawberry Tres Leches - Jar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, airy sponge soaked in a creamy milk mixture until lusciously moist, topped with cream and stra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/9/fba8e813-d2f9-4a94-839d-b824465a2375_34afc63d-e897-45f6-952b-e066bc892b63.jpeg"
+       },
+       {
+        "id": "218462275",
+        "name": "Christmas Tree-Shaped Plum Cake (250gm)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich, moist plum cake made with a generous blend of fruits and warm spices, baked slow for deep fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/0dbc98c8-b5f3-46ce-9123-e6387a5629ce_4ba370a3-cafd-4eed-9eed-b23d85cbd439.png"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani Bowl - 380 gms Biryani",
+      "categoryId": "57965235",
+      "items": [
+       {
+        "id": "161285998",
+        "name": "OG Thalaiva Chicken Biryani Bowl (Boneless)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/ee77c307-6835-40a1-b039-c79d3427e8ad_749b066a-61e1-45ae-bde6-19ce48a2de39.jpeg"
+       },
+       {
+        "id": "161286003",
+        "name": "Massu Legend Mutton Biryani Bowl (Boneless)",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/72e55a44-106d-4bee-b68e-796391698627_ad758e38-daba-4600-b0df-5f87199a2283.jpeg"
+       },
+       {
+        "id": "161286009",
+        "name": "Style Mannan Paneer Biryani Bowl",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Paneer with attitude. Dum sealed. Styl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/723a39bc-1bf2-4989-95f8-8a73abd97027_f637e96e-8813-4d50-b9c9-17730e6e771d.jpeg"
+       },
+       {
+        "id": "208843272",
+        "name": "Soodu Showman Chicken Tikka Mini Biryani (Boneless)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Smoky chicken tikka. Bold masala....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/bc1485f5-dd4e-4c09-9cd5-bb360a64a423_2ac51891-5081-4902-ba4d-6300adc6e627.jpeg"
+       },
+       {
+        "id": "161286015",
+        "name": "Climax Raja Vegetable Biryani Bowl",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Loaded Veg. Ghee. Masala hit. Vera lev...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/2d4126e5-21f7-4a90-8928-ccafb2d74904_273973c9-2c1b-4d32-ac2e-6fdafae7ad9e.jpeg"
+       },
+       {
+        "id": "208843273",
+        "name": "Smooth Arasan Chicken Mini Biryani (Boneless)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Silky chicken. Creamy masala. Smo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/0df965a4-a56a-42c6-a945-9361a0c4666e_974c94b9-9951-4eae-8555-a58bb38033bf.jpeg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani & Rice",
+      "categoryId": "57965237",
+      "subcategories": [
+       {
+        "title": "Serves 1 - 530 gms Biryani",
+        "categoryId": "59949356",
+        "items": [
+         {
+          "id": "166973179",
+          "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/c51d0dca-053c-4358-9e31-b3a40320068a_611db78e-e0c4-4ea2-8e3e-bffb06075922.jpeg"
+         },
+         {
+          "id": "166973202",
+          "name": "Mushroom Biryani (Serves 1 - 530 gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. This dish combines tender mush...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/31e67414-d664-4484-8dd9-e5b4d7630ef7_5aabbd5c-2524-4bf7-b258-b306ebf1272c.jpeg"
+         },
+         {
+          "id": "166973184",
+          "name": "Massu Legend Mutton Biryani (Boneless) (Serves 1 - 530gms)",
+          "price": 509,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/5817cad8-5112-4a7a-8289-1853c919615c_a56001bd-b0cd-43d5-88c9-5cd39ebc250b.jpeg"
+         },
+         {
+          "id": "166973198",
+          "name": "Oova Superstar Egg Biryani (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Spicy Eggs. Masala-packed. One bi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/809002c1-d8ae-41dc-b795-151fd0c926bf_19f636fb-b8bd-4f57-92f7-0a7010647c16.jpeg"
+         },
+         {
+          "id": "166973190",
+          "name": "Style Mannan Paneer Biryani (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Paneer with attitude. Dum sealed. Styl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/f823b011-9cf1-4532-80dd-7d1b5a8270f8_4fe54546-0df2-4768-a5ed-994cbe2f05d5.jpeg"
+         },
+         {
+          "id": "208843275",
+          "name": "Soodu Showman Chicken Tikka Biryani (Boneless) (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Smoky chicken tikka. Bold masala....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/85be03d6-0114-4865-aa0e-a7801700698f_96cdc585-8adb-460d-8c2c-4d18c1d43986.jpeg"
+         },
+         {
+          "id": "208843277",
+          "name": "Smooth Arasan Chicken Biryani (Boneless) (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Silky chicken. Creamy masala. Smo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/023f9873-3181-4ac6-ab7d-d52bd34b0d23_509ac6bb-f03d-42a9-bc9b-b9c18e0eca5e.jpeg"
+         },
+         {
+          "id": "166973194",
+          "name": "Climax Raja Vegetable Biryani (Serves 1 - 530gms)",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Loaded Veg. Ghee. Masala hit. Vera lev...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/93051e3c-0c8d-42dd-acf1-eba1f3710a50_8277c929-12f6-4fa2-a2ac-3c0ee34fc296.jpeg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Serves 2 - Kilo Biryani",
+        "categoryId": "59949357",
+        "items": [
+         {
+          "id": "166973219",
+          "name": "Swag Annan Mutton Meatballs Biryani (Boneless) (Serves 2) 1 Kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Mutton Keftas Full Dum. Quiet Ann...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/db550bc2-7351-4a65-b68c-d7de6ca59361_bf2290c2-88a3-4b77-b8f6-2206f3e5a4c3.jpeg"
+         },
+         {
+          "id": "166973206",
+          "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 2) 1 Kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7e1bd96c-f075-47f4-b056-e73a35c52d45_5dc885b2-71d7-4513-85ca-952feb5fedc0.jpeg"
+         },
+         {
+          "id": "193164860",
+          "name": "Oova Superstar Egg Biryani (Serves 2) 1 Kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Spicy Eggs. Masala-packed. One bi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/f6d17126-2d9b-408a-967a-85376a69d09d_8ad72b73-583b-4bc9-b3a4-8cbb463716d9.jpeg"
+         },
+         {
+          "id": "166973208",
+          "name": "Massu Legend Mutton Biryani (Boneless) (Serves 2) 1 Kg",
+          "price": 819,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/52c5850b-4f94-4414-99d7-b51eceef23af_ec484bb6-30ff-4571-bc2d-735e37a726fb.jpeg"
+         },
+         {
+          "id": "166973212",
+          "name": "Style Mannan Paneer Biryani (Serves 2) 1 Kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Paneer with attitude. Dum sealed. Styl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/a13fbbd7-c4a4-4235-b39e-893d88bd9807_252dc76a-f1d2-46bc-bcae-598857ee4401.jpeg"
+         },
+         {
+          "id": "208843280",
+          "name": "Soodu Showman Chicken Tikka Biryani (Boneless) (Serves 2) 1kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Smoky chicken tikka. Bold masala....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/9a59ef16-c9a5-48c0-a319-053087080f8b_821e3233-a561-4a2c-91b7-63d0801f0b3e.jpeg"
+         },
+         {
+          "id": "208843283",
+          "name": "Smooth Arasan Chicken Biryani (Boneless) (Serves 2) 1kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Silky chicken. Creamy masala. Smo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/8a189b23-88bb-4e0d-a2da-b2eb4298032c_b88fe381-04a4-4a01-a496-9470c1bb0766.jpeg"
+         },
+         {
+          "id": "166973215",
+          "name": "Climax Raja Vegetable Biryani (Serves 2) 1 Kg",
+          "price": 609,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Loaded Veg. Ghee. Masala hit. Vera lev...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/2b827f16-15bc-4a66-bdd7-0e12a4e9cfa1_a3179031-fa51-47df-8a66-6dda09b2e294.jpeg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Serves 3 to 4 - 2 Kgs Biryani",
+        "categoryId": "59949358",
+        "items": [
+         {
+          "id": "166973224",
+          "name": "Massu Legend Mutton Biryani (Boneless) (Serves 3-4) 2 Kgs",
+          "price": 1299,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/ba9b79b0-5018-4d0b-8d0b-c28d7231e1d7_a5e9d307-efb4-4c86-8ba4-6251a321b533.jpeg"
+         },
+         {
+          "id": "166973221",
+          "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 3-4) 2 Kgs",
+          "price": 919,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7542b9dc-d653-4544-a389-cde02b7c409d_2a0f5da4-0926-41b9-90ea-b4c6ea33cd2c.jpeg"
+         },
+         {
+          "id": "166973231",
+          "name": "Climax Raja Vegetable Biryani (Serves 3-4) 2 Kgs",
+          "price": 919,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Loaded Veg. Ghee. Masala hit. Vera lev...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7b36da35-6706-4db1-a64e-ef0919a80da1_38b9ebbb-ac84-4afe-aaa7-e669ad61c90c.jpeg"
+         },
+         {
+          "id": "166973228",
+          "name": "Style Mannan Paneer Biryani (Serves 3-4) 2 Kgs",
+          "price": 919,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Paneer with attitude. Dum sealed. Styl...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/82a1a654-3176-49ac-b09c-66e03c5b21b8_7c874012-86d8-48df-842c-805c162251ac.jpeg"
+         },
+         {
+          "id": "208843286",
+          "name": "Soodu Showman Chicken Tikka Biryani (Boneless) (Serves 4) 2kg",
+          "price": 889,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Smoky chicken tikka. Bold masala....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/e2ae25b4-39e2-4459-8db7-33c027305036_1c5cdf7c-0e6a-4f3b-8424-32e9c53a6416.jpeg"
+         },
+         {
+          "id": "166973237",
+          "name": "Mushroom Biryani (Serves 3 to 4 - 2Kgs)",
+          "price": 919,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. This dish combines tender mush...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/5efd8b87-2045-4caa-98ba-8bbf54d02734_70a48584-e198-41fc-a70e-ba33a1e756bd.jpeg"
+         },
+         {
+          "id": "208843289",
+          "name": "Smooth Arasan Chicken Biryani (Boneless) (Serves 4) 2kg",
+          "price": 889,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Silky chicken. Creamy masala. Smo...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/48693a0b-c98b-4c98-b853-3dfc8247a91f_49a71a60-d286-4b75-b6bc-d6f921602bda.jpeg"
+         },
+         {
+          "id": "166973235",
+          "name": "Oova Superstar Egg Biryani (Serves 3-4) 2 Kgs",
+          "price": 919,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Spicy Eggs. Masala-packed. One bi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/f38c3a2d-4116-44b9-b04f-c8ef40412e8e_59cb1198-5368-4dc9-be4f-9a4c90281dea.jpeg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Thalaiva Mild Spicy Biryanis",
+      "categoryId": "79130495",
+      "items": [
+       {
+        "id": "208546566",
+        "name": "Massu Legend Mutton Biryani (Boneless) - Mild Spicy",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Boneless Mutton. Fiery Masala. Pure mass-u appeal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/25/a9862fc3-cfcc-49fc-81d9-03f8c0241e6b_d14c98c8-60e8-4455-9ccf-91b34fea8019.jpeg"
+       },
+       {
+        "id": "208546567",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) - Mild Spicy",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Boneless Chicken. Dum cooked. Full-on Thalaiva flavour.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/25/a43d805a-b271-4dd3-8346-24f3d1d90c2e_f3ddb430-57ed-452b-b909-2b239a06659a.jpeg"
+       },
+       {
+        "id": "208647354",
+        "name": "Oova Superstar Egg Biryani - Mild Spicy",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Spicy Eggs. Masala-packed. One bite, thaaru maaru.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/26/14f634e1-ac13-46ff-b7ad-3e2bb716f704_47e917b4-5342-4a02-9798-112773531f48.jpeg"
+       },
+       {
+        "id": "208546568",
+        "name": "Style Mannan Paneer Biryani - Mild Spicy",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat). Paneer with attitude. Dum sealed. Style-u in every bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/25/7d71ed05-9b98-41c3-bfbe-886b0aed14e7_87b991bd-b9af-417a-b131-1c0627ad9e69.jpeg"
+       },
+       {
+        "id": "208546569",
+        "name": "Swag Annan Mutton Kefta Biryani (Boneless) - Mild Spicy",
+        "price": 629,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Mutton Koftas. Full dum. Quiet annan swagger.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/25/da695986-58c1-4775-ad99-e50636b48dd0_a26b5f2c-fca1-41a2-a83b-a729a8edd169.jpeg"
+       },
+       {
+        "id": "208546565",
+        "name": "Climax Raja Vegetable Biryani - Mild Spicy",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat). Loaded Veg. Ghee. Masala hit. Vera level climax.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/25/8697ef68-2cf4-415f-b156-86d01588ee60_17f16cb0-aa6b-4dd2-ae78-5688c3fee249.jpeg"
+       },
+       {
+        "id": "208843294",
+        "name": "Smooth Arasan Chicken Biryani (Boneless) - Mild Spicy",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Silky chicken. Creamy masala. Smooth flavour fit for an Arasan.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/8ee9b960-eb5b-4bf0-9b00-848f6b0e55ff_918aef38-4f2d-48d9-941e-4090eb446da3.jpeg"
+       },
+       {
+        "id": "208843291",
+        "name": "Soodu Showman Chicken Tikka Biryani (Boneless) - Mild Spicy",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat). Smoky chicken tikka. Bold masala. A showstopper in every bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/28/f3319e7d-c966-4e01-ab31-4f085d60d080_fa1556eb-a0e5-4f55-88a1-94eade924608.jpeg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Chinna Biryani Bowls Combos",
+      "categoryId": "58111659",
+      "items": [
+       {
+        "id": "161597009",
+        "name": "2 Non-Veg Chinna Biryani Bowls at 175 each",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Double the meat, double the happi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/3/eed549e3-3a09-43a9-af8b-35295fe1facd_f2b0ed12-a6c8-4971-b399-a16c49a2b6c6.jpeg"
+       },
+       {
+        "id": "161597012",
+        "name": "1 Veg and 1 Non-Veg Chinna Biryani Bowls at 155 each",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Get the best of both worlds! Pair...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/3/4204554a-9f2c-4786-a26f-e503dd0b4094_b0628728-5a4f-41a3-8834-c53f66bbf8d5.jpeg"
+       },
+       {
+        "id": "161597005",
+        "name": "2 Veg Chinna Biryani Bowls at 155 each",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Who said veg cant be exciting ! Choose...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/3/c64fe913-0bf5-40f8-96d1-ba1c471a0556_fb839031-bb1a-41d4-8f50-81fa3bc2c14e.jpeg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Thalaiva Biryani & Kebab Combo",
+      "categoryId": "78029320",
+      "items": [
+       {
+        "id": "206444348",
+        "name": "Non-Veg Biryani & Non-Veg Kebab Combo (Serves 1-2)",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Pick any one non-veg biryani & ke...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/18ac1b1e-d1db-44da-9308-3bb2f7837dbe_8af6abba-6769-4f30-b929-229abe78efc9.jpeg"
+       },
+       {
+        "id": "206444346",
+        "name": "Veg Biryani & Veg Kebab Combo (Serves 1-2)",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. Who said veg cannot be excitin...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/29/681d2cad-0a0b-4dcc-87b9-3dbfafad113e_06dfb352-ade2-4325-b621-f21d7bcc81b2.jpeg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani Combo Meals",
+      "categoryId": "72048669",
+      "items": [
+       {
+        "id": "194349098",
+        "name": "Chicken Biryani and Chicken Patti Samosa Combo",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken Biryani. Spicy and flavour Chicken Patti Samosa. Crisp shell. Hot filling.A power pairing, s...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/13/ac757533-4476-4058-8467-9b770ff884fe_0fe04abf-39c4-4563-8fc1-0009b05bad55.jpeg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 16,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1030988",
+     "name": "Thalaiva Biryani",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "676 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 43,
+     "slaString": "40-50 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/9/9/16e77be3-0d95-47c1-8936-2cf3f423cd12_1030988.JPG"
+    },
+    "categories": [
+     {
+      "title": "Haleem Specials",
+      "categoryId": "75849278",
+      "items": [
+       {
+        "id": "205044386",
+        "name": "Massu Legend Mutton Biryani (Boneless) (Serves 1) with Mutton Haleem (300 Gm)",
+        "price": 619,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fiery boneless mutton biryani served with smooth, slow-cooked mutton haleem for the ultimate indulge...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/a6966c91-9c13-4004-865a-24f8a8aa5712_68754a49-f09e-495f-baed-4f3ccbd2ef77.jpeg"
+       },
+       {
+        "id": "194267199",
+        "name": "Mutton Haleem (300 Gm)",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Slow-cooked mutton and grains. Spiced. Smooth.Hard entr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/80d1cd4e-a333-4b9d-bcc3-63a30e5f4892_8bfc1fff-2c97-409b-b352-348269e50ea8.jpeg"
+       },
+       {
+        "id": "205044387",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 1) with Chicken Haleem (300 Gm)",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Dum-cooked boneless chicken biryani paired with rich, slow-cooked chicken haleem for a hearty, flavo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/bf72025c-3e45-419e-92db-244f6219e084_bc7e4610-10fb-4e7b-a09a-34cce62b9bc1.jpeg"
+       },
+       {
+        "id": "194390449",
+        "name": "Mutton Kheema Bread Thali",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Mutton Kheema. Slow-cooked. Super delish.Rumali Roti. Onion Lemon Salad. Mind it macha.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/57b2890f-4570-4b26-bb3e-8fa9729532a3_268ae763-ad83-4006-9b29-448a476f102f.jpeg"
+       },
+       {
+        "id": "194267207",
+        "name": "Chicken Haleem (300 Gm)",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Slow-cooked chicken and grains. Rich. Full-bodied.Full ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/6d7864a6-362c-4cca-b2b5-c60f75ba6485_7dd35d52-7675-4257-b2fd-aa402b24a464.jpeg"
+       },
+       {
+        "id": "194390450",
+        "name": "Chicken Kheema Bread Thali",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Kheema. Slow-cooked. Bold.Rumali Roti. Onion Lemon Salad.Powerful feast. Super impact da.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/89f0cb7b-6ea0-4880-b144-8ce4d5e2490b_a2263985-4e7d-46f1-aee9-99aa89445f0f.jpeg"
+       },
+       {
+        "id": "194390447",
+        "name": "Mutton Haleem Bread Thali",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Mutton Haleem. Slow-cooked. Mouthwatering.Rumali Roti. Onion Lemon Salad.Hard launch.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/e5cdb2a6-9684-42a4-90e7-9e23a8e84270_503a6293-82ff-4d2a-a8a8-274fce67b528.jpeg"
+       },
+       {
+        "id": "194390448",
+        "name": "Chicken Haleem Bread Thali",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken Haleem. Slow-cooked. Flavour on.Rumali Roti. Onion Lemon Salad.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/12/8c8e6fad-76d2-4fa1-b277-ab46a271045e_fdd5bf56-b027-4e5c-b507-b68094441bb5.jpeg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Starter",
+      "categoryId": "57965239",
+      "items": [
+       {
+        "id": "205719915",
+        "name": "Turbo Star Chicken Seekh Kebab (6Pc)",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. One of the most revered kebab delicacies,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/c4fda974-d4a3-42f5-9f14-712a3e7aee9c_84a7db27-33c4-4233-b078-62c51a5c4ec1.jpeg"
+       },
+       {
+        "id": "200861066",
+        "name": "Golden Star Dahi Kebab (6Pc)",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Creamy dahi kebabs. Golden crisp. Richness in every bit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/12/e1860f6b-80cc-4fc8-96eb-833ce08bf65e_f5864e35-d90c-4d5c-9ad0-116ae673de80.jpeg"
+       },
+       {
+        "id": "200861060",
+        "name": "Shining Star Aloo Chaap Kebab (6Pc)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, peanut and tree nuts. Crispy aloo chaap. Soft inside. Always the crowds favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/12/d9205b82-6f32-4b24-adff-1d63f7f7d4a1_011e90c5-3b33-414a-b3d3-76bf932385a0.jpeg"
+       },
+       {
+        "id": "205719914",
+        "name": "Turbo Star Chicken Seekh Kebab (3Pc)",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. One of the most revered kebab delicacies,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/20/a9696722-f84a-4446-beda-df5747c2b679_831cd0fc-87a9-47c5-8d9a-3eb8fba81a72.jpeg"
+       },
+       {
+        "id": "196276172",
+        "name": "Action Star Angara Kebab",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Smoky chicken kebabs. Spicy kick. Made for rule-breakers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/6/6ae5385c-7e49-4ae2-87e8-ab181ff87eaf_783bc7cf-bb8c-4322-8043-10e2e974fa98.jpeg"
+       },
+       {
+        "id": "194267241",
+        "name": "Chicken Hyderabadi Samosa (4 Pcs)",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Crispy samosa. Spiced chicken filling.Drama in...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/9/8d4dcb41-1d94-43b2-8702-07dff0194362_f969f52a-a4e2-44bc-aeea-b672c83fa819.jpeg"
+       },
+       {
+        "id": "196276171",
+        "name": "Superstar Chicken Tikki Kebab",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken tikkis. Masala hit. Bite made for a superstar.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/6/608d1888-7bc9-4d66-b328-f942c639f9d1_ca09d4da-1765-4d92-877f-923fc7c0f0d2.jpeg"
+       },
+       {
+        "id": "200861065",
+        "name": "Golden Star Dahi Kebab (3Pc)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Creamy dahi kebabs. Golden crisp. Richness in every bit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/12/f15dbb3f-dad6-48f6-95c8-d824d2369ce3_ae209af2-8e90-4951-970b-ce0acc6a47c2.jpeg"
+       },
+       {
+        "id": "200861059",
+        "name": "Shining Star Aloo Chaap Kebab (3Pc)",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, peanut and tree nuts. Crispy aloo chaap. Soft inside. Always the crowds favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/12/754bb457-7f0b-400f-b4f6-5e54865b984f_24d8dd3f-62d1-4836-b387-f5e1185973be.jpeg"
+       },
+       {
+        "id": "183552791",
+        "name": "Vibe Star Falafel Kebab Shots (12 Pcs)",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, soybean and sesame. Mediterranean inspired crispy falafel- made from the finest soake...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/6/26b8b6ae-c96e-4c03-bfa2-fca1fc2eb689_81f2a409-9702-4082-8986-a46efb6d6276.jpeg"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Breads & Curries",
+      "categoryId": "57965241",
+      "items": [
+       {
+        "id": "161286078",
+        "name": "Chicken Tikka Masala (Serves 1)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk. Juicy chicken tikka pieces simmered in a creamy, mildly spiced tomato gravy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/26/3c0fa17e-7284-4599-ab27-247abea6f500_8b388070-6ab4-45d0-90ba-9c9ec1ef02f3.jpeg"
+       },
+       {
+        "id": "214200729",
+        "name": "Paneer Hariyali (500gm)",
+        "price": 509,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+       },
+       {
+        "id": "161286086",
+        "name": "Chicken Lababdar (Serves 1)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, soybean, peanut and tree nuts. Tender chicken pieces in a creamy, mildly spiced gravy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/26/948d9d28-7e70-4c24-bbce-42c2a3bb5b46_1cafba1d-234f-48d1-bae8-b6e1d1fed5b1.jpeg"
+       },
+       {
+        "id": "161286074",
+        "name": "Paneer Tikka Masala (Serves 1)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk. Soft paneer pieces cooked in a thick tomato-based gravy, with just the right amount o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/26/5ba5fb2a-5a0a-4e67-a212-d0778af13865_67fe7ccd-476e-4132-b274-1e64f3bce4e7.jpeg"
+       },
+       {
+        "id": "214200728",
+        "name": "Paneer Hariyali (300gm)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender paneer tossed in a vibrant hariyali chutney-style gravy for a warm indulgent bite. A wholesom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/23/8423dc07-82a8-4b88-9a5f-4fbe87539095_52009338-0468-4fb0-8d18-4dcafc9e25e7.jpeg"
+       },
+       {
+        "id": "161286082",
+        "name": "Paneer Lababdar (Serves 1)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, peanut and tree nuts. Paneer cooked in a rich and creamy onion-tomato gravy, lightly ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/26/68b87f51-cf2a-419f-bbff-d1cf9de5119f_a9f0fa8a-492b-4eaa-ac9d-48087f482f69.jpeg"
+       },
+       {
+        "id": "194779295",
+        "name": "Dal Makhani",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A rich and creamy dal makhani simmered to perfection in a buttery gravy infused with aromatic spices...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/18/3cf3a5e2-0982-4084-b0b5-a150abddf5ce_2dd47258-ad64-41c4-96f8-a17571da1cfb.jpeg"
+       },
+       {
+        "id": "194779297",
+        "name": "Pindi Chole",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Pindi Chole cooked in thick & tangy masala gravy gives the perfect spicy smack on the tongue!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/18/99e9bd9b-b0f6-4341-b1e1-a6d665192d68_c11482ca-98c7-4b51-b2ad-f06809e0826a.jpeg"
+       },
+       {
+        "id": "194779296",
+        "name": "Rajma Masala",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Home-style rajma cooked in thick & mildly spiced tomato gravy will surely make you nostalgic for hom...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/18/3600ad69-8097-4c5d-8b58-f7006658ab60_89abc6fe-a169-428f-8cab-58b1da53c4be.jpeg"
+       },
+       {
+        "id": "161286090",
+        "name": "Chapati (6 pc)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains gluten (wheat). Warm & soft homestyle Chapatis.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/ed3217fd-8f92-406e-a47d-d16cd583cb4a_e005bba3-f5b9-4462-93fd-0f73f26dd66c.jpeg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "57920184",
+      "items": [
+       {
+        "id": "161164905",
+        "name": "Coca Cola Bottle (475 mL)",
+        "price": 66.5,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "475 mL Coca Cola Bottle.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/74fe8967-82b8-4185-8f79-94fb8bc3ec31_2505aede-4b8f-4dca-9879-e9c7d968e6d6.jpeg"
+       },
+       {
+        "id": "161164913",
+        "name": "Lemon Ice Tea (250 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sip on this refreshing drink for a citrusy lemon punch, infused with brewed tea. This iced tea is a ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/28f5f24c-4d2b-45ac-9d8f-503dd6218911_e15bbad4-c81a-404a-b202-a55e3a462374.jpeg"
+       },
+       {
+        "id": "161164910",
+        "name": "Masala Lemonade (200 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing classic drink with combined goodness of fresh lime , himalayan pink salt & infused spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/69816644-1260-45f9-9eab-734f32b25ceb_1990a3cb-ae63-4eb7-99e0-ce1dd9df385b.jpeg"
+       },
+       {
+        "id": "178404511",
+        "name": "Jeera Masala Cola (250 ml)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Experience a twisty take on the classic bubbly cola, infused with cumin that makes for a refreshing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/1be5791b-e3da-4a0d-836b-67d9550eb46f_345b9b24-1a3a-45b6-a5fe-4afef6fce9c6.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Shawarmas",
+      "categoryId": "72008538",
+      "items": [
+       {
+        "id": "194168532",
+        "name": "Spicy Chicken Kuboos Shawarma - Special (8 inch)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Double the toppings, double the fun! Spiced chicken, juicy fillings, and double sauces stuffed into ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/3aa4213d-824e-4934-99c0-0f4188efb09e_d1aa3cfd-d72b-4c4b-b3bd-12b130b2b4a0.jpeg"
+       },
+       {
+        "id": "194168535",
+        "name": "Spicy Chicken Kuboos Shawarma - Classic (8 inch)",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chicken with creamy garlic mayo and cabbage, wrapped in a soft 8\" kuboos for the perfect spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/d8cdf0fd-e8b1-412b-bc36-79eb699df098_a1d570cd-9be4-4b61-936a-785b22ffae28.jpeg"
+       },
+       {
+        "id": "194168533",
+        "name": "Paneer Tikka Kuboos Shawarma (8 inch)",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer tikka, crunchy salad, and a dollop of sauces, all wrapped up in a fluffy kuboos for vibes tha...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/4fe5af14-c36a-4e41-a273-c88cacd54519_56b99b26-c52b-4af0-b4e4-65b433141eef.jpeg"
+       },
+       {
+        "id": "194168530",
+        "name": "Falafel Kuboos Shawarma (8 inch)",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy falafels, creamy sauces, and crunchy toppings, all wrapped in a fluffy kuboos that is loaded ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/45a500f9-c5c6-404b-adc4-4798e419c71f_f0cf8446-6d97-4343-b50f-d01c3e996e97.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dessert",
+      "categoryId": "57920185",
+      "items": [
+       {
+        "id": "168484471",
+        "name": "Gulab Jamun Box (Pack of 10)",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk and gluten (wheat). Gulab Jamun. Soft. Plump and the way we are used to. There is noth...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/56b09ced-f114-48f3-a810-67473981dc45_4c1b911e-e737-4b68-a370-15496b0a7e36.jpeg"
+       },
+       {
+        "id": "161164922",
+        "name": "Mango Cheesecake",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "This New York Style Mango Cheesecake, made with premium quality mango infused cream cheese with the ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/54b8405e-1296-4c1b-8033-9ee273f3055e_19886108-2594-419b-86e5-dd5323531bf4.jpeg"
+       },
+       {
+        "id": "161164920",
+        "name": "New York Cheesecake",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The classic, melt-in-your-mouth New York cheesecake is the perfect combination of cream cheese and a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/dcf5e4ca-6789-4450-b29d-cdbfe93f7d4a_5ec8a5ef-4e17-44be-83ea-e1c9ce0cdb1e.jpeg"
+       },
+       {
+        "id": "161164924",
+        "name": "Choco Chip Brownie",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Get ready for a chocolate explosion! Our Choco Chip Brownie is packed with chocolate chips and a sof...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/4d2ae37a-3411-4f79-bb41-504031a37dae_2c1a8cd3-793f-45d7-ba6c-e74ffc7deed3.jpeg"
+       },
+       {
+        "id": "161164916",
+        "name": "Choco Lava Cake",
+        "price": 109,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A perfect match of Chocolate Cake on the outside and molten Chocolate on the inside, our Choco Lava ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/bdf5dba9-4b22-4ec8-8415-cc07a62762e1_a2b8667a-0be5-467a-a25e-ceff9011a420.jpeg"
+       },
+       {
+        "id": "168484470",
+        "name": "Gulab Jamun (Pack Of 2)",
+        "price": 65,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk and gluten (wheat). Gulab Jamun. Soft. Plump and the way we are used to. There is noth...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/369fb893-7f02-4186-96e9-0229cc57a2ab_321e8038-47fb-4107-bbce-6fbcaf8b0865.jpeg"
+       },
+       {
+        "id": "168484469",
+        "name": "Gulab Jamun - Pack of 1",
+        "price": 39,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk and gluten (wheat). These melt in mouth sweet dumplings are the one dessert which can ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3ae1c9fa-8a03-48d0-959f-4619718d6561_998eac2b-cce3-4003-b53a-4504258f3636.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "166973202",
+        "name": "Mushroom Biryani (Serves 1 - 530 gms)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. This dish combines tender mush...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/31e67414-d664-4484-8dd9-e5b4d7630ef7_5aabbd5c-2524-4bf7-b258-b306ebf1272c.jpeg"
+       },
+       {
+        "id": "194168533",
+        "name": "Paneer Tikka Kuboos Shawarma (8 inch)",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer tikka, crunchy salad, and a dollop of sauces, all wrapped up in a fluffy kuboos for vibes tha...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/4fe5af14-c36a-4e41-a273-c88cacd54519_56b99b26-c52b-4af0-b4e4-65b433141eef.jpeg"
+       },
+       {
+        "id": "194168532",
+        "name": "Spicy Chicken Kuboos Shawarma - Special (8 inch)",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Double the toppings, double the fun! Spiced chicken, juicy fillings, and double sauces stuffed into ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/3aa4213d-824e-4934-99c0-0f4188efb09e_d1aa3cfd-d72b-4c4b-b3bd-12b130b2b4a0.jpeg"
+       },
+       {
+        "id": "194168530",
+        "name": "Falafel Kuboos Shawarma (8 inch)",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy falafels, creamy sauces, and crunchy toppings, all wrapped in a fluffy kuboos that is loaded ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/45a500f9-c5c6-404b-adc4-4798e419c71f_f0cf8446-6d97-4343-b50f-d01c3e996e97.jpeg"
+       },
+       {
+        "id": "194168535",
+        "name": "Spicy Chicken Kuboos Shawarma - Classic (8 inch)",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chicken with creamy garlic mayo and cabbage, wrapped in a soft 8\" kuboos for the perfect spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/21/d8cdf0fd-e8b1-412b-bc36-79eb699df098_a1d570cd-9be4-4b61-936a-785b22ffae28.jpeg"
+       },
+       {
+        "id": "183552791",
+        "name": "Vibe Star Falafel Kebab Shots (12 Pcs)",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, soybean and sesame. Mediterranean inspired crispy falafel- made from the finest soake...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/6/26b8b6ae-c96e-4c03-bfa2-fca1fc2eb689_81f2a409-9702-4082-8986-a46efb6d6276.jpeg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "166973221",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 3-4) 2 Kgs",
+        "price": 919,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7542b9dc-d653-4544-a389-cde02b7c409d_2a0f5da4-0926-41b9-90ea-b4c6ea33cd2c.jpeg"
+       },
+       {
+        "id": "166973206",
+        "name": "OG Thalaiva Chicken Biryani (Boneless) (Serves 2) 1 Kg",
+        "price": 609,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless Chicken. Dum cooked. Ful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/7e1bd96c-f075-47f4-b056-e73a35c52d45_5dc885b2-71d7-4513-85ca-952feb5fedc0.jpeg"
+       },
+       {
+        "id": "166973228",
+        "name": "Style Mannan Paneer Biryani (Serves 3-4) 2 Kgs",
+        "price": 919,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Paneer with attitude. Dum sealed. Styl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/82a1a654-3176-49ac-b09c-66e03c5b21b8_7c874012-86d8-48df-842c-805c162251ac.jpeg"
+       },
+       {
+        "id": "166973224",
+        "name": "Massu Legend Mutton Biryani (Boneless) (Serves 3-4) 2 Kgs",
+        "price": 1299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Boneless mutton. Fiery masala. Fu...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/ba9b79b0-5018-4d0b-8d0b-c28d7231e1d7_a5e9d307-efb4-4c86-8ba4-6251a321b533.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 16,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

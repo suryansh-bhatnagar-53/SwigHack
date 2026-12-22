@@ -1,0 +1,512 @@
+{
+ "kind": "menu",
+ "key": "949690",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "949690",
+     "name": "Zorain Biryani Point",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "718 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 42,
+     "slaString": "35-40 MINS",
+     "address": "MEHUWALA MAFI SHIMLA BYPASS NEAR BADI MASJID DEHRADUN ,Dehradun Nagar Nigam,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/8/29/760faf72-d82f-4497-8e54-d96f86acceff_949690.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "149525375",
+        "name": "Moradabadi Chicken Biryani [4 Pieces, 500 g]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/7/7f066afb-44a8-4e8a-9977-3841ebf363b3_6c0bf5e5-2226-4619-a0ba-d294c46d1d01.jpg"
+       },
+       {
+        "id": "150331403",
+        "name": "Hyderabadi Chicken Biryani [2 Pieces, 250 G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/28/9e06bdce-5531-406c-8b3b-6fe837094656_4e6d0841-16b7-4c87-8893-795e9fba7c0d.jpg"
+       },
+       {
+        "id": "149525374",
+        "name": "Hyderabadi Chicken Biryani [4 Pieces, 500 G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/bb9c9b96-b0fd-41f3-99e6-7b738b06d400_15c35247-fae6-495a-ad69-d16c452c0a6e.jpg"
+       },
+       {
+        "id": "150329945",
+        "name": "Moradabadi Chicken Biryani [2 Pieces, 250 g]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/8/d49f97de-ed36-43e1-aec8-07294dd0daa3_79c72178-170b-4a0a-afff-c23720878385.jpg"
+       },
+       {
+        "id": "152149747",
+        "name": "Hyderabadi Chicken Biryani [ 3 Pieces 300 g ]",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/2/3bf1bab0-7d6e-4d4a-be5f-321d16deb902_bea908f9-35ee-4cf8-b5d7-953d8326ba50.jpg"
+       },
+       {
+        "id": "152149157",
+        "name": "Moradabadi Chickn Biryani [ 3 Pieces 300 g ]",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with vegetable and slow-cooked in traditional biryani spice...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/2/2d58766f-0bda-4f86-b2c2-19610fa90732_9747d051-1361-4966-b88f-16772a9da3e8.jpg"
+       },
+       {
+        "id": "164822873",
+        "name": "Chicken Popcorn",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Bite-sized chicken nuggets with a crispy, golden crust, perfect for snacking or sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/482f7c4f-b323-428d-b835-55e565354dee_33bc1495-8016-4925-8ab2-7a56198db474.JPG"
+       },
+       {
+        "id": "191749628",
+        "name": "Chicken Wings [9 Piece ]",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/da5e7729-8227-490d-9faf-b64ee4fc5bb4_933193cb-304c-4cc4-9726-3a3775df08d7.jpg"
+       },
+       {
+        "id": "164822041",
+        "name": "Chicken Leg [1 Piece]",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent chicken leg marinated in a special spice blend and slow roasted for flavor",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/0a13d255-0226-4b77-9a39-b27b72a0497c_2d256e8b-c7b3-44de-8188-14e30b7f6e90.jpg"
+       },
+       {
+        "id": "164821950",
+        "name": "Chicken Lollipop [9 Pieces]",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/398a65bd-b914-4102-88dd-c49fece0b491_d94f173c-e934-42df-9413-b7e83255db80.jpg"
+       }
+      ],
+      "totalItems": 19,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Biryani",
+      "categoryId": "52400987",
+      "items": [
+       {
+        "id": "149525375",
+        "name": "Moradabadi Chicken Biryani [4 Pieces, 500 g]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/7/7f066afb-44a8-4e8a-9977-3841ebf363b3_6c0bf5e5-2226-4619-a0ba-d294c46d1d01.jpg"
+       },
+       {
+        "id": "171466439",
+        "name": "Moradabadi Chicken Biryani [4 Pieces 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/d6f947a4-179d-4716-801d-2a31273c1e5c_93ab10f0-97a3-4463-9659-ae73c116daf8.jpg"
+       },
+       {
+        "id": "150331403",
+        "name": "Hyderabadi Chicken Biryani [2 Pieces, 250 G]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/28/9e06bdce-5531-406c-8b3b-6fe837094656_4e6d0841-16b7-4c87-8893-795e9fba7c0d.jpg"
+       },
+       {
+        "id": "150329945",
+        "name": "Moradabadi Chicken Biryani [2 Pieces, 250 g]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/8/d49f97de-ed36-43e1-aec8-07294dd0daa3_79c72178-170b-4a0a-afff-c23720878385.jpg"
+       },
+       {
+        "id": "149525374",
+        "name": "Hyderabadi Chicken Biryani [4 Pieces, 500 G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/20/bb9c9b96-b0fd-41f3-99e6-7b738b06d400_15c35247-fae6-495a-ad69-d16c452c0a6e.jpg"
+       },
+       {
+        "id": "171466451",
+        "name": "Hyderabadi Chicken Biryani [4 Pieces 500G]",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/1b234a38-441c-4442-bcf1-0fdd0853efef_7ddcf411-83f3-4145-aa3f-a89b2c51f974.jpg"
+       },
+       {
+        "id": "152149747",
+        "name": "Hyderabadi Chicken Biryani [ 3 Pieces 300 g ]",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with chicken and slow-cooked in traditional biryani spices,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/2/3bf1bab0-7d6e-4d4a-be5f-321d16deb902_bea908f9-35ee-4cf8-b5d7-953d8326ba50.jpg"
+       },
+       {
+        "id": "152149157",
+        "name": "Moradabadi Chickn Biryani [ 3 Pieces 300 g ]",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with vegetable and slow-cooked in traditional biryani spice...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/2/2d58766f-0bda-4f86-b2c2-19610fa90732_9747d051-1361-4966-b88f-16772a9da3e8.jpg"
+       },
+       {
+        "id": "152149734",
+        "name": "Moradabadi Chicken Biryani [8 Pieces 1 Kg + 500 ML Campa Cold Drink",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/2/4cb3666b-b331-433b-938f-64a4b7c97d31_c3f21c8b-9025-4853-99b2-08db783b8c01.jpg"
+       },
+       {
+        "id": "152149833",
+        "name": "Hyderabadi Chicken Biryani [8 Pieces 1 Kg + Campa Cold Drink",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/12/e7023e85-a7ce-4bc9-b678-2a9560b7a418_a91ee0f1-20f8-43b3-bda0-200c2ec0b702.jpg"
+       }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Pasta",
+      "categoryId": "83273422",
+      "items": [
+       {
+        "id": "217185459",
+        "name": "Veg Penne Pasta (White Sauce)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "217185464",
+        "name": "Chicken Penne Pasta (Mix Sauce)",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Penne pasta with a mix of sauces and chicken"
+       },
+       {
+        "id": "217185460",
+        "name": "Veg Penne Pasta (Red Sauce)",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "217185461",
+        "name": "Veg Penne Pasta (Mix Sauce)",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "217185462",
+        "name": "Chicken Penne Pasta (White Sauce)",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "217185463",
+        "name": "Chicken Penne Pasta (Red Sauce)",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Al-Baik Crispy Chicken",
+      "categoryId": "58964569",
+      "items": [
+       {
+        "id": "164822873",
+        "name": "Chicken Popcorn",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Bite-sized chicken nuggets with a crispy, golden crust, perfect for snacking or sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/482f7c4f-b323-428d-b835-55e565354dee_33bc1495-8016-4925-8ab2-7a56198db474.JPG"
+       },
+       {
+        "id": "191751032",
+        "name": "Chicken Popcorn.",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/b7d30951-6773-46dd-a8b0-65d15e5947c2_7a07e380-c301-414d-8594-6939b9d9e6a2.JPG"
+       },
+       {
+        "id": "191749628",
+        "name": "Chicken Wings [9 Piece ]",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/da5e7729-8227-490d-9faf-b64ee4fc5bb4_933193cb-304c-4cc4-9726-3a3775df08d7.jpg"
+       },
+       {
+        "id": "164822041",
+        "name": "Chicken Leg [1 Piece]",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent chicken leg marinated in a special spice blend and slow roasted for flavor",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/0a13d255-0226-4b77-9a39-b27b72a0497c_2d256e8b-c7b3-44de-8188-14e30b7f6e90.jpg"
+       },
+       {
+        "id": "164821950",
+        "name": "Chicken Lollipop [9 Pieces]",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/398a65bd-b914-4102-88dd-c49fece0b491_d94f173c-e934-42df-9413-b7e83255db80.jpg"
+       },
+       {
+        "id": "164821934",
+        "name": "Chicken Wings [9 Pieces]",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/56f3f31b-2162-4be6-a429-63296bf86244_f82fc634-e4f3-43bd-b681-bdca6c0b7cd5.jpg"
+       },
+       {
+        "id": "191749743",
+        "name": "Chicken Lillipop [9 Pieces]",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/9/1b6ebdd5-506d-445d-86b9-43a2acc862df_6b8e54d9-4c7f-4772-8df0-20135d742bde.jpg"
+       },
+       {
+        "id": "191749909",
+        "name": "Chicken Nuggets [9 Pieces",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/4d49c794-e121-4cf7-93c0-94e7d92fe916_ff5ddbeb-68f7-48a1-b3b7-e39ad0be0842.JPG"
+       },
+       {
+        "id": "164822035",
+        "name": "Chicken Nuggets [9 Pieces]",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy and golden chicken nuggets, a tasty snack perfect for sharing or quick bites.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/4d49c794-e121-4cf7-93c0-94e7d92fe916_ff5ddbeb-68f7-48a1-b3b7-e39ad0be0842.JPG"
+       },
+       {
+        "id": "164823000",
+        "name": "Chicken Burger",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic chicken burger with a juicy patty, perfect for a quick and tasty bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/0b791ecf-d133-47ea-9429-d9410294aaf0_1c118c24-2116-4dec-8b0d-5d4a7a35dce6.JPG"
+       }
+      ],
+      "totalItems": 18,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Sandwich",
+      "categoryId": "83273423",
+      "items": [
+       {
+        "id": "217185465",
+        "name": "Veg Sandwich",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Classic Fresh Vegetable Sandwich That Is Crunchy Healthy And Utterly Satisfying",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/21/b1019942-3e50-479b-b1c8-6a816bf37c9a_24ec597a-1b5c-497e-8f8a-dd5bca578ebf.jpg"
+       },
+       {
+        "id": "217185466",
+        "name": "Chicken Sandwich",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "creamy crunchy filling with perfect chunks"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 5,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

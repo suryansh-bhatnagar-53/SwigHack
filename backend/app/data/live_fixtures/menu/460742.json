@@ -1,0 +1,1726 @@
+{
+ "kind": "menu",
+ "key": "460742",
+ "recorded_at": "2026-12-22 18:10",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "460742",
+     "name": "Da Mexican Pizza",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Italian",
+      "Pizzas"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 34,
+     "slaString": "30-40 MINS",
+     "address": "22/3,Subhash Nagar, Saharanpur Road, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/il4axtslasfkvnaejzmn"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "192417969",
+        "name": "Aloo Tikki Burger Combo",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "burger + fries + cold drink 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/f0b23c98-bb05-46f5-95a5-795fd183bb80_85c3df6f-0c53-41a4-8084-af43b368275a.jpg"
+       },
+       {
+        "id": "192418218",
+        "name": "Onion + Capsicum",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A hearty combo bringing together your favourite items in one satisfying meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/5/58b54503-1ee6-4437-9edd-96714e3c9a1d_cb80586e-3fd0-4677-adf5-95079616a4dd.jpg"
+       },
+       {
+        "id": "192418396",
+        "name": "Double Cheese Margherita",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Loaded With Extra Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/1b8cef56-6f07-410b-9ae5-879f90b60924_1c17cc27-1ca2-448c-b32a-201a093bbb05.jpg"
+       },
+       {
+        "id": "192418114",
+        "name": "Golden Corn",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/2cbcf038-b9a9-4156-b51d-2e770e8bf133_fb69765c-a585-43a2-b816-3626f31e135d.JPG"
+       },
+       {
+        "id": "192425216",
+        "name": "Bbq [Chicken]",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken delicacy prepared with fresh ingredients and authentic spices a a flavourful favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/91d312de-2f5d-4e6a-945d-9e7315116250_4420494b-cbe0-43f8-8554-deeaf8687c8f.jpg"
+       },
+       {
+        "id": "192425160",
+        "name": "Veg White Sauce Pasta [Penne]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Pasta tossed in a creamy white sauce with herbs, garlic and a generous layer of cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/b4d42528-c041-4152-82c5-c33379e19be3_1fdc19f6-5c1b-47d4-9acb-8f612c29b243.jpg"
+       },
+       {
+        "id": "192418200",
+        "name": "Onion + Golden Corn",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A combo serving of onion and golden corn, with a rich textured base.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/0beb88da-2f9e-4eca-80bd-4c4d9ce4b1c8_a9b06df0-603f-4287-982c-613c302b7ad7.jpg"
+       },
+       {
+        "id": "192418522",
+        "name": "Wheat Veggie Pizza Regular Size 7 Inches",
+        "price": 268.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toping Onion,Corn,Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/530ba693-aa86-42b6-b8e3-47b1555fdf56_3bd96033-f73b-48c7-aafc-7def7ee70a78.jpg"
+       },
+       {
+        "id": "192418264",
+        "name": "Makhani Paneer",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum, Mushroom, Paneer, Jalepeno, Red Pepper & Olive",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/82ec624e-b13e-4a84-9bc3-694e7ec6a696_402cccf5-dbb9-4e65-ad05-4786b7c555e3.JPG"
+       },
+       {
+        "id": "192418425",
+        "name": "Favorite Deluxe Veggie",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum, Mushroom, Con, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/7/34ecad88-83f9-4062-8ef7-ba4037a3546f_73fa56db-fb32-4acc-8290-0e450cf1f399.jpg_compressed"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Burgers",
+      "categoryId": "71246693",
+      "items": [
+       {
+        "id": "192417929",
+        "name": "Tandoori Burger",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toasted bun layered with a juicy veggie patty, fresh lettuce, onion, tomato and a creamy house sauce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/voccuichtesqhp1rqgi4"
+       },
+       {
+        "id": "81338030",
+        "name": "Veg Burger",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toasted bun layered with a juicy veggie patty, fresh lettuce, onion, tomato and a creamy house sauce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/xrii40lkrymzfeyeexxy"
+       },
+       {
+        "id": "81338024",
+        "name": "Paneer Burger",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toasted bun layered with a juicy paneer patty, fresh lettuce, onion, tomato and a creamy house sauce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/rkbpccj6w2qmzxpuegml"
+       },
+       {
+        "id": "154727063",
+        "name": "Veg King Burger",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A big, filling veg burger with tasty layers, perfect for burger lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bxnrvtjmpizujtxpcu49"
+       },
+       {
+        "id": "81338027",
+        "name": "Veg Cheese Burger",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toasted bun layered with a juicy veggie patty, fresh lettuce, onion, tomato and a creamy house sauce...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ebu4rulvzemmzi919nof"
+       },
+       {
+        "id": "154726578",
+        "name": "Aloo Tikki Burger",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic aloo burger with tasty tikki, perfect as a quick snack or filling bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cgiulesqqrxg2o0wsyyj"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Double Pizza",
+      "categoryId": "71246695",
+      "items": [
+       {
+        "id": "192418218",
+        "name": "Onion + Capsicum",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A hearty combo bringing together your favourite items in one satisfying meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/5/58b54503-1ee6-4437-9edd-96714e3c9a1d_cb80586e-3fd0-4677-adf5-95079616a4dd.jpg"
+       },
+       {
+        "id": "192418196",
+        "name": "Capsicum + Tomato",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A hearty combo bringing together your favourite items in one satisfying meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/facbd5ca-e28c-491d-a1b6-fb3913509ef0_4ddcbd32-a22a-4066-8f94-7bf546d86d27.jpg"
+       },
+       {
+        "id": "81338008",
+        "name": "Veg Double Combo",
+        "price": 480,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "1, Onion + Capsicum 2, Onion +Red Papper 3, Onion + Golden Corn 4, Capsicum + Tomato"
+       },
+       {
+        "id": "192418200",
+        "name": "Onion + Golden Corn",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A combo serving of onion and golden corn, with a rich textured base.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/0beb88da-2f9e-4eca-80bd-4c4d9ce4b1c8_a9b06df0-603f-4287-982c-613c302b7ad7.jpg"
+       },
+       {
+        "id": "192418206",
+        "name": "Onion+Red Papper",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A combo serving of onion and red papper, coated in spiced masala.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/62e69d9b-1be7-4198-ab46-c3730ff5d514_0e9220d0-e782-416c-8c1a-e771bba9fc6d.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Burgers Combo",
+      "categoryId": "71246782",
+      "items": [
+       {
+        "id": "192417969",
+        "name": "Aloo Tikki Burger Combo",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "burger + fries + cold drink 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/f0b23c98-bb05-46f5-95a5-795fd183bb80_85c3df6f-0c53-41a4-8084-af43b368275a.jpg"
+       },
+       {
+        "id": "192417963",
+        "name": "Paneer Burger Combo",
+        "price": 185,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "paneer burger + Fries + any cold drink 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/d3e018e5-5d4c-43f8-90b2-c1c3cffa68cd_62f63d30-0b56-4d57-8241-132a010ad910.jpg"
+       },
+       {
+        "id": "192417982",
+        "name": "Veg King Burger Combo",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "king burger + Fries + any cold drink 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/95155aa6-3d20-4cef-9c22-21ea749ce80e_b8a700d2-030a-4926-8c64-13828f453ff4.jpg"
+       },
+       {
+        "id": "192417959",
+        "name": "Cheese Burger Combo",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "cheese burger + Fries + any cold drink 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/855790a1-3461-4c51-a93e-ffd6f03f263c_db69e1d0-1e06-48cc-be8a-35dc2cc0acff.jpg"
+       },
+       {
+        "id": "81338012",
+        "name": "Veg Burger Combo",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "veg burger + fries + any cold drnik 150 ml",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/c59ecd64-7b91-470e-890a-87923e91f675_39fb2bc0-8eab-4ddd-9d20-49105483ca1c.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Non Veg Single Pizza",
+      "categoryId": "71246860",
+      "items": [
+       {
+        "id": "192425139",
+        "name": "Fun Meal Non Veg Combo [Chicken]",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "1, Bbq 2, Spicy 3, Chunky 4, Zesty"
+       },
+       {
+        "id": "192425216",
+        "name": "Bbq [Chicken]",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken delicacy prepared with fresh ingredients and authentic spices a a flavourful favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/91d312de-2f5d-4e6a-945d-9e7315116250_4420494b-cbe0-43f8-8554-deeaf8687c8f.jpg"
+       },
+       {
+        "id": "192425212",
+        "name": "Spicy [Chicken] pizza",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/4/4eee9a1f-2e64-4007-a1ae-12c8e5264dba_984968de-e730-43b6-a8b6-1a3f7bb84e09.jpg_compressed"
+       },
+       {
+        "id": "192425200",
+        "name": "Zesty [Chicken]",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chicken preparation, freshly made in the kitchen, made fresh to order.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/1e1f75f3-6f44-461d-8f8d-24ab9c145e82_352a66cc-805f-4ed3-8180-faf8962aa785.jpg"
+       },
+       {
+        "id": "192425207",
+        "name": "Chunky [Chicken]",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chicken preparation, freshly made in the kitchen, a popular menu pick."
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Side Orders",
+      "categoryId": "71246786",
+      "items": [
+       {
+        "id": "192418095",
+        "name": "Stuffed Garlic Bread",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh bread baked with chunks of zesty garlic with a delectable stuffing.(serve 1)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/19/de04565f-aa2c-4cde-9b9a-be359660407d_a2499dd3-8398-49aa-90d1-fe88091fddf0.JPG"
+       },
+       {
+        "id": "81337992",
+        "name": "Cheese Garlic Bread",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheesy delicacy prepared with fresh ingredients and authentic spices a a flavourful favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mjuurvgisyjmm6jvlfcp"
+       },
+       {
+        "id": "193397713",
+        "name": "Stuffed Garlic Chicken",
+        "price": 178,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chicken dish, cooked to order with warm spices, lightly spiced throughout.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/7/7f691ab5-6ee2-416f-a4e6-2197cdb71444_b86e9c2b-a658-4f83-b0c6-75c64596c3fd.jpg"
+       },
+       {
+        "id": "192425094",
+        "name": "Choco Lava Cake Eggless [50 Gram]",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, moist house-special cake with rich frosting a a perfect sweet treat for any occasion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/qi4jvqymcnqbp6zlopwj"
+       },
+       {
+        "id": "81337994",
+        "name": "Calzone Veg",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and stuffed, this veg calzone makes for a tasty and filling snack or quick bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/x80tw1k5uacxxoot97uo"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Pasta",
+      "categoryId": "71246784",
+      "items": [
+       {
+        "id": "192425160",
+        "name": "Veg White Sauce Pasta [Penne]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Pasta tossed in a creamy white sauce with herbs, garlic and a generous layer of cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/b4d42528-c041-4152-82c5-c33379e19be3_1fdc19f6-5c1b-47d4-9acb-8f612c29b243.jpg"
+       },
+       {
+        "id": "192425170",
+        "name": "Veg Red Sauce Pasta [Penne]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Penne tossed in a tangy red sauce with herbs, simply delicious, served fresh.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/5b4e200f-8b72-42a5-9c14-15223c4ff3c7_4520e7fa-2e5f-4b2d-9b87-0779cb39693b.jpg"
+       },
+       {
+        "id": "192425090",
+        "name": "Chicken White Sauce Pasta [Penne]",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Creamy pasta with succulent chicken pieces in garlic infused white sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/29/242fb89d-d553-454a-b6e5-60a17810915c_ee846b14-8066-4e92-9a27-ebbabd1d4f2a.jpg"
+       },
+       {
+        "id": "192425169",
+        "name": "Veg Tandoori Sauce Pasta [Penne]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Classic veg tandoori a marinated in yoghurt, ginger-garlic and aromatic spices, then char-roasted in...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/66a723d0-5888-49ed-af62-553c3f053ace_b22a3ea4-79bc-433c-b40e-3f8b5927e843.jpg"
+       },
+       {
+        "id": "192425153",
+        "name": "Chicken Tandoori Sauce Pasta [Penne]",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Penne tossed in a tandoori-spiced sauce with herbs, made fresh to order.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/16/544310bc-e421-4a06-bc85-1e53597ae87e_93bf0913-f498-4437-8c5b-fd3c43bae5b1.jpg"
+       },
+       {
+        "id": "192425157",
+        "name": "Chicken Red Sauce Pasta [Penne]",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken chunks in aromatic tomato sauce with italian herbs and parmesan",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/c52beb11-ffb0-4ae8-8f9c-0d6551770ff8_2881c837-0d10-4916-b215-5a95409bf05d.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Non Veg Favorite",
+      "categoryId": "71246878",
+      "items": [
+       {
+        "id": "192418283",
+        "name": "Favorite Chicken Lovers",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Double Bbq, Double Corn, Jalapeno, Olive Onion"
+       },
+       {
+        "id": "192418160",
+        "name": "Chicken Tandoori",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tandoori Sauce, Tandoori Chicken, Onion Capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/a0b15315-4086-47f7-845c-b27104a5287b_35941d68-fa41-4798-b350-9bf63a62852a.jpg"
+       },
+       {
+        "id": "192425185",
+        "name": "Favorite Golden Delight [Chicken]",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Golden Corn, Double Bbq, Extra Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/7/77a2e17c-cc35-4460-847c-bc8809a0797c_70e65726-08be-450a-bda8-48d5402754b9.jpg"
+       },
+       {
+        "id": "192418294",
+        "name": "Favorite Magic Chicken",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Bbq, Chicken, Onion Tomato, Capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/7/f34384c6-a8ad-487e-aa5c-7ffcee5e1983_4c116a5c-40b8-421f-9efa-649c35a2845a.jpg"
+       },
+       {
+        "id": "193397739",
+        "name": "Red Wave Mexicana [Chicken]",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Fresh Tomato, Red Pepper, Double Spc"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 28,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "460742",
+     "name": "Da Mexican Pizza",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Italian",
+      "Pizzas"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 34,
+     "slaString": "30-40 MINS",
+     "address": "22/3,Subhash Nagar, Saharanpur Road, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/il4axtslasfkvnaejzmn"
+    },
+    "categories": [
+     {
+      "title": "Veg Single Pizza",
+      "categoryId": "71246691",
+      "items": [
+       {
+        "id": "192418114",
+        "name": "Golden Corn",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/2cbcf038-b9a9-4156-b51d-2e770e8bf133_fb69765c-a585-43a2-b816-3626f31e135d.JPG"
+       },
+       {
+        "id": "154727335",
+        "name": "Fun Meal Veg Single Combo",
+        "price": 420,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1, Onion 2, Cap, 3, Tomato 4, Golden Corn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/8/eaf177ae-880e-4861-a145-2665d9556188_1a43bbac-bfc7-4561-b097-bc4c6fc3129c.jpg"
+       },
+       {
+        "id": "192418104",
+        "name": "Paneer",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A fizzy, refreshing soda with a unique paneer twist for a fun and quirkier sip.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/cd4825d1-0018-40c8-9ce7-7d08ce6d5c47_4e59a436-1d00-4dde-a808-976672aead29.jpg"
+       },
+       {
+        "id": "192418137",
+        "name": "Onion",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic pizza topped with flavourful onion, perfect for a simple and tasty bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/8ec08fb7-eeb8-43dd-b49f-5e292be9f87b_112dcc87-6022-42fd-956d-d9369f22e298.JPG"
+       },
+       {
+        "id": "192418120",
+        "name": "Tomato",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A hot and tasty bowl of soup made with the goodness of fresh tomatoes.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/9/96e82892-7afc-4f2d-9dbf-d5b0843b141d_f5614e0f-3614-4b89-a6f3-5acd2b015d42.jpg"
+       },
+       {
+        "id": "192418129",
+        "name": "Capsicum",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and cheesy pizza topped with capsicum for a simple and tasty bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/20e416ea-b176-46c0-a373-da0233cf1c58_bb68d76a-0b8a-4669-a6d9-8b89875d3620.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Classic",
+      "categoryId": "71247024",
+      "items": [
+       {
+        "id": "192418506",
+        "name": "Margherita",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mozzarella Cheese, Blended Cheese And Cheddar Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/29/f0a25d1b-f88d-4afc-88ee-bcfc9d595a5b_1c4182e3-3c47-436b-806b-08bb47d51cbc.JPG"
+       },
+       {
+        "id": "192418499",
+        "name": "Cheese Onion",
+        "price": 209.99,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Mozzarella Cheese, Blended Cheese And Cheddar Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/755f815f-05e8-454a-b5dd-51aa2c6d2ef3_7af52baf-a7ea-4ac2-b651-f7704f10230b.JPG"
+       },
+       {
+        "id": "192418406",
+        "name": "Cheese Tomato",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheese & Tomato",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/47dccf68-02be-4674-bfcb-aa2b0f919870_e3a6acc6-157f-4956-b081-2c329e7eff69.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Favorite",
+      "categoryId": "71247026",
+      "items": [
+       {
+        "id": "192418432",
+        "name": "Favorite Tandoori Paneer",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tandoori Sauce, Onion, Capsicum, Red Pepper, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/ca351c2c-c459-4f73-933c-c4c10c26a628_347a214e-0fba-479f-9e96-f8c5901f25a0.jpg"
+       },
+       {
+        "id": "192418463",
+        "name": "Favorite Farm House",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Fresh Tomato, Mushroom",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/7/156a9b66-2112-406e-b7e8-5ae6d93b65e7_7b1b67dc-639f-41e8-bee3-9fca26fc505a.jpg"
+       },
+       {
+        "id": "192418439",
+        "name": "Favorite Spicy Paneer",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Capsicum, Red Papper, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/ca351c2c-c459-4f73-933c-c4c10c26a628_347a214e-0fba-479f-9e96-f8c5901f25a0.jpg"
+       },
+       {
+        "id": "192418425",
+        "name": "Favorite Deluxe Veggie",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum, Mushroom, Con, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/7/34ecad88-83f9-4062-8ef7-ba4037a3546f_73fa56db-fb32-4acc-8290-0e450cf1f399.jpg_compressed"
+       },
+       {
+        "id": "192418454",
+        "name": "Special Punjabi Paneer",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Capsicum, Red Paper, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/86135b94-7375-49f6-8d12-2012d2acf369_811cc611-274f-40c7-aef2-faa2daa0af1f.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Fun Meal Non Veg Double Pizza",
+      "categoryId": "71246858",
+      "items": [
+       {
+        "id": "192418006",
+        "name": "Fun Meal Non Veg Double Combo",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "1, Onion +Zesty Chicken 2, Onion + Chicken Sausage 3, Onion + Barbeque 4, Capsicum + Chunky Chicken"
+       },
+       {
+        "id": "192418042",
+        "name": "Onion + Zesty Chicken",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A combo serving of onion and zesty chicken, a truly satisfying choice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/6ab831b7-73ef-472f-8c82-9af67a3ba8a2_c646f7e5-3d08-4c44-95f5-e30f67c231c0.jpg"
+       },
+       {
+        "id": "192425110",
+        "name": "Onion + Barbeque [Chicken]",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion & Barbeque Chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/27/893e5bf1-53ca-4226-b732-c8287b5e5ec2_b62b193d-d281-4955-a13c-b35e373266c0.jpg"
+       },
+       {
+        "id": "192418015",
+        "name": "Capsicum + Chunky Chicken",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A combo serving of capsicum and chunky chicken, served fresh and hot.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/d85f2b68-bde5-4ac4-86e8-ccb37c92bab6_611cea71-5d1c-4c92-b76c-cf994a923c21.jpg"
+       },
+       {
+        "id": "192418033",
+        "name": "Onion + Chicken Sausage",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A combo serving of onion and chicken sausage, a truly satisfying choice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/27/893e5bf1-53ca-4226-b732-c8287b5e5ec2_b62b193d-d281-4955-a13c-b35e373266c0.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Da Mexican Pizza",
+      "categoryId": "71247046",
+      "items": [
+       {
+        "id": "192418512",
+        "name": "Wheat Lover Pizza Large Size 13 Inches",
+        "price": 520,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toping Onion,Corn,Jalopino,Mushrrom,Olive",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/530ba693-aa86-42b6-b8e3-47b1555fdf56_3bd96033-f73b-48c7-aafc-7def7ee70a78.jpg"
+       },
+       {
+        "id": "193397726",
+        "name": "Wheat Tandoori Paneer Medium Size 10 Inches",
+        "price": 479,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toping Onion,Capsicum,Red Pepper,Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/ca351c2c-c459-4f73-933c-c4c10c26a628_347a214e-0fba-479f-9e96-f8c5901f25a0.jpg"
+       },
+       {
+        "id": "192418522",
+        "name": "Wheat Veggie Pizza Regular Size 7 Inches",
+        "price": 268.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Toping Onion,Corn,Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/530ba693-aa86-42b6-b8e3-47b1555fdf56_3bd96033-f73b-48c7-aafc-7def7ee70a78.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg King",
+      "categoryId": "71246932",
+      "items": [
+       {
+        "id": "192418417",
+        "name": "Veg Extra Supreme",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum, Tomato, Mushroom, Olive, Jalapeno, Golden",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/898278cc-07fe-46bb-88f4-caaa0a48376f_5da980bc-4d7e-4b8b-9ebe-496ef12cd4bc.jpg"
+       },
+       {
+        "id": "193397735",
+        "name": "Da Mexican Spl",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "All Toping",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/da338d90-77b9-417d-b180-04f6f3e91514_9597ba53-a512-44f3-a7d7-b00c6bee91cd.jpg"
+       },
+       {
+        "id": "192418264",
+        "name": "Makhani Paneer",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum, Mushroom, Paneer, Jalepeno, Red Pepper & Olive",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/82ec624e-b13e-4a84-9bc3-694e7ec6a696_402cccf5-dbb9-4e65-ad05-4786b7c555e3.JPG"
+       },
+       {
+        "id": "193397736",
+        "name": "King's 9 Wonder",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Paneer, Onion, Capsicum, Jalanpenos, Olive Red Pepper Com",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/82275d62-a5e4-4e45-bf5d-76550dba46a6_b6894a67-ccf2-46ad-89c5-c72dad00a948.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Enjoy Sandwich And Shakes",
+      "categoryId": "71246688",
+      "items": [
+       {
+        "id": "192418527",
+        "name": "Cold Coffee",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chill glass of cold coffee, perfect for a quick refreshment any time of day.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/7da80431-aa57-4681-b58d-287d4eb0e9e4_ec561837-7bb0-46d0-abcc-ebf4b46d6826.JPG"
+       },
+       {
+        "id": "193395066",
+        "name": "Chocolate Shake",
+        "price": 148.99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy blend with the rich taste of chocolate, perfect for shake lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/067e2f72-fa66-4b3a-8d30-6ce0c373e4b9_b157aac8-e1cf-42a1-89b1-ffbcd349bce3.JPG"
+       },
+       {
+        "id": "154726389",
+        "name": "Oreo Shake",
+        "price": 138.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chilled and creamy shake blended with the classic cookie crunch of Oreo.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/8/386fc82a-5c4f-465f-9a83-d9f47b1544f4_d6228484-e62f-4882-afed-b59a915ab176.JPG"
+       },
+       {
+        "id": "192417880",
+        "name": "Mango Shake",
+        "price": 145.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy drink packed with the sweet and juicy taste of ripe mangoes.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/10/d53aec82-74d6-4435-ae94-388f96a1ff8a_ea0554d9-4ec0-40eb-8779-825a9d4a132b.jpg"
+       },
+       {
+        "id": "192418472",
+        "name": "Banana Shake",
+        "price": 138.99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy banana blend, perfect for a refreshing shake break anytime.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/4e223a80-de9b-4fdf-ac64-f61ddc34e5e8_1a36f169-3e44-4dad-a8b8-22598ecbdd2d.JPG"
+       },
+       {
+        "id": "192418528",
+        "name": "Strawberry Shake",
+        "price": 148.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chilled and creamy drink bursting with fruity strawberry flavor.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/13/e3c68f05-2c9a-4f46-ab9c-81c28a89ae66_43cdaef5-d95c-419d-99ea-0e18036722b7.jpg"
+       },
+       {
+        "id": "192418319",
+        "name": "Butterscotch Shake",
+        "price": 138.99,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy butterscotch shake thats perfect for a sweet treat any time.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/01468737-9c04-411f-94bf-5ab10d7ea8f0_aee7dfed-bd3f-461c-82fd-a6ca8042f1ec.JPG"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Delight",
+      "categoryId": "71247020",
+      "items": [
+       {
+        "id": "192418396",
+        "name": "Double Cheese Margherita",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Loaded With Extra Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/1b8cef56-6f07-410b-9ae5-879f90b60924_1c17cc27-1ca2-448c-b32a-201a093bbb05.jpg"
+       },
+       {
+        "id": "192418388",
+        "name": "Fresh Veggie",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/6ecab2f0-3e15-423b-a189-b0574dba3cee_cf702a66-43b0-402f-8325-10fd1a74b1d8.JPG"
+       },
+       {
+        "id": "192418380",
+        "name": "Golden Lover",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Golden Corn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/3/61f56c9c-fc1e-41a4-875b-a3ad4a6b7a0c_66601c22-4eeb-44df-83cf-c98ea5679bf8.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 28,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "460742",
+     "name": "Da Mexican Pizza",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Italian",
+      "Pizzas"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 34,
+     "slaString": "30-40 MINS",
+     "address": "22/3,Subhash Nagar, Saharanpur Road, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/il4axtslasfkvnaejzmn"
+    },
+    "categories": [
+     {
+      "title": "Non Veg King",
+      "categoryId": "71246697",
+      "items": [
+       {
+        "id": "192418147",
+        "name": "Chicken Supreme",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Hot & Spicy Chicken, Bbq Chicken, Chunky Chicken, Chicken Sausages",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/8797d78f-d233-47b6-9391-e050ea0ad751_561f5bac-a7b0-40e4-be02-543a4fbde140.jpg"
+       },
+       {
+        "id": "193397740",
+        "name": "King's Non Veg Supreme",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Olive, Capsicum, Zesty, Chunky Bbq, Spicy Chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/8/21/b1028b56-2f9c-4301-8d8b-98f9cf9096ee_ef970723-33f2-43d6-8af3-8701e0c43d63.jpg"
+       },
+       {
+        "id": "193397741",
+        "name": "King's Chicken Wonder",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Zesty, Chunky, Bbq, Olive Spicy Chicken"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Non Veg Special",
+      "categoryId": "71246974",
+      "items": [
+       {
+        "id": "192418331",
+        "name": "Special Chicken Fiesta",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Churky Chicken, Spicy Chicken, Onion Capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/f02c3d97-785b-459b-ab01-58a73554696c_a173dfab-7c89-45e1-aa7d-f6bbc76fe7d4.jpg"
+       },
+       {
+        "id": "192418311",
+        "name": "Special Zesty Chicken",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Zesty Chicken Sausage, Bbq, Capsicum, Red Pepper",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/0c0eb2f4-6b37-4589-9b91-85f6c24111a3_73c19b88-72a7-4de1-8ca7-557b88c469b3.jpg"
+       },
+       {
+        "id": "192418323",
+        "name": "Achari Chicken",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Jalapeno & Chicken Salami",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/8/21/b1028b56-2f9c-4301-8d8b-98f9cf9096ee_ef970723-33f2-43d6-8af3-8701e0c43d63.jpg"
+       },
+       {
+        "id": "192418338",
+        "name": "Spicy Non Veg Tango",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spicy Chicken, Jalapeno & Red Peprika",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/860066d9-9d04-4388-b851-ea64aec2acc4_1f7cef3f-97d9-4b85-89f6-25a62fe2b414.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Special",
+      "categoryId": "71246978",
+      "items": [
+       {
+        "id": "193395067",
+        "name": "Spicy Tango Special",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Golden Corn, Jalapeno & Red Peprika"
+       },
+       {
+        "id": "192418353",
+        "name": "Achari Masti Pizza",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion Capsicum, Jalapeno, Olive",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/17/530ba693-aa86-42b6-b8e3-47b1555fdf56_3bd96033-f73b-48c7-aafc-7def7ee70a78.jpg"
+       },
+       {
+        "id": "192418346",
+        "name": "Mexican Veggie Special",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Onion, Jalapeno, Tomato, Extra Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/31/d6b8915e-bafe-41c3-842d-272ee73c23d8_73586f7b-21f4-415d-bb31-1ab089564dab.jpg"
+       },
+       {
+        "id": "192418364",
+        "name": "Farm Fresh Special",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion, Capsicum, Tomato",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/8/f96552f8-7dce-4e63-a7b5-d349ee0c312d_d1cafa4c-dac4-4cf4-a85c-b751af8b0676.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Non Veg Delight",
+      "categoryId": "71246922",
+      "items": [
+       {
+        "id": "192418233",
+        "name": "Spicy Chicken pizza",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Red Peprika & Spicy Chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/30/799f1974-7928-439d-b62e-cc0ff2ba7f94_e33c3c4f-0d41-436c-bac1-210173db08be.jpg"
+       },
+       {
+        "id": "192418224",
+        "name": "Onion Barbeque Chicken",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Onion & Barbeque Chicken",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/27/893e5bf1-53ca-4226-b732-c8287b5e5ec2_b62b193d-d281-4955-a13c-b35e373266c0.jpg"
+       },
+       {
+        "id": "192418241",
+        "name": "Chicken Pepperoni",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken Pepperoni, Extra Cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/e455e4de-fe39-4fda-9d98-53a906b73cb2_0dbc40eb-2b49-4773-bb0a-1df281da33d7.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Non Veg Classic",
+      "categoryId": "71246929",
+      "items": [
+       {
+        "id": "192418257",
+        "name": "Cheese & Barbeque Chicken",
+        "price": 215,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Cheesy chicken delicacy prepared with fresh ingredients and authentic spices a a flavourful favourit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/0a46da03-0f29-4c1d-b06d-dab777192c96_62b9400d-32e1-4678-9e24-3cf3d299d06c.jpg"
+       },
+       {
+        "id": "192418248",
+        "name": "Cheese & Chicken Sausage",
+        "price": 215,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chicken preparation, freshly made in the kitchen, a filling everyday choice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/0aa0be3f-e4b5-412b-995b-de69dbe3adaa_da56ff10-f30f-481d-af37-79eab71e4411.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combo",
+      "categoryId": "71246851",
+      "items": [
+       {
+        "id": "192425101",
+        "name": "Fun Meal Mix Combo [Chicken]",
+        "price": 430,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "1, Onion 2, Capsicum 3, Barbeque 4, Chunky"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "French Fries",
+      "categoryId": "71246778",
+      "items": [
+       {
+        "id": "81337993",
+        "name": "French Fries",
+        "price": 89,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy, golden potato fries a lightly salted and perfectly crunchy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/1db59281-e4e3-4b61-83fe-232d4a16f1dc_ab486e7d-1e27-4475-974a-c9fa787e207b.JPG"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combos",
+      "categoryId": "77808775",
+      "items": [
+       {
+        "id": "205945769",
+        "name": "Pasta Pizza Special combo",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly baked pizza loaded with cheese, in a thick savoury spiced sauce."
+       },
+       {
+        "id": "205945796",
+        "name": "Chicken combo",
+        "price": 370,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A chicken preparation, freshly made in the kitchen, a filling everyday choice."
+       },
+       {
+        "id": "205945816",
+        "name": "Veg Pizza Combo",
+        "price": 480,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Hand-stretched pizza baked with cheese on top, best enjoyed fresh and hot."
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 28,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "460742",
+     "name": "Da Mexican Pizza",
+     "city": "Dehradun",
+     "areaName": "Subhash Nagar",
+     "cuisines": [
+      "Italian",
+      "Pizzas"
+     ],
+     "avgRating": 3.9,
+     "avgRatingString": "3.9",
+     "totalRatingsString": "1.9K+ ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 34,
+     "slaString": "30-40 MINS",
+     "address": "22/3,Subhash Nagar, Saharanpur Road, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/il4axtslasfkvnaejzmn"
+    },
+    "categories": [
+     {
+      "title": "Pizza",
+      "categoryId": "77808776",
+      "items": [
+       {
+        "id": "205945862",
+        "name": "Onion and Golden Corn Pizza [7 inches]",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Freshly baked pizza loaded with onion and golden corn, in a 7 inch size."
+       },
+       {
+        "id": "205945845",
+        "name": "Onion and Capsicum Pizza [7 inches]",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A delectable combination of freshly cooked onion and capsicum"
+       },
+       {
+        "id": "205945958",
+        "name": "Golden Corn Pizza [7 inches]",
+        "price": 157,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A flavorful pizza with a generous serving of sweet corn topped with a savary sauce and mozzarella ch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/995dc752-c823-4a62-a6e0-0294f902bec9_6e12eb62-28b4-4a57-bc52-39d515b59c36.jpg"
+       },
+       {
+        "id": "205945972",
+        "name": "Tomato Pizza [7 inches]",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Cheesy indian pizza topped with delicious onion and diced paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/d98e679a-109f-40fe-b556-a9315fe54d9a_22307f7a-2ef0-4687-bb38-de92ff2677c0.jpg"
+       },
+       {
+        "id": "205945880",
+        "name": "Capsicum and Tomato Pizza [7 inches]",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A crisp-crusted pizza topped with capsicum and tomato, in a 7 inch size."
+       },
+       {
+        "id": "205945902",
+        "name": "BBQ Pizza [7 inches]",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Hand-stretched pizza baked with cheese on top, in a 7 inch size."
+       },
+       {
+        "id": "205945946",
+        "name": "Capsicum Pizza [7 inches]",
+        "price": 148,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Capsicum pizza is a delicious treat featuring a crispy crust topped with tangy"
+       },
+       {
+        "id": "205945919",
+        "name": "Chunky Pizza [7 inches]",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Hand-stretched pizza baked with cheese on top, in a 7 inch size."
+       },
+       {
+        "id": "205945931",
+        "name": "Zesty Pizza [7 inches]",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Hand-stretched pizza baked with cheese on top, in a 7 inch size."
+       },
+       {
+        "id": "205945990",
+        "name": "Special Golden Delight Pizza",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A crisp-crusted pizza topped with cheese, popular with regulars for its taste."
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Large Order",
+      "categoryId": "85155462",
+      "items": [
+       {
+        "id": "218251463",
+        "name": "Make Your Own Group Meal ( Serves 3-5)",
+        "price": 1,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Customize Your Own Feast With Your Choice Of Burger, Starters, Drinks, And Desserts. Serves 3 To 5",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/18/7b66e0d4-5f99-492c-a7ce-d457143bda78_2cbc3460-7389-49b5-8002-711785cbdc3f.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Friendship Day Quick Bite Combo",
+      "categoryId": "78043525",
+      "items": [
+       {
+        "id": "206468320",
+        "name": "Tandoori Burger (x2) + Butterscotch Shake (x2) + Choco Lava Cake Eggless [50 Gram]",
+        "price": 665,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true
+       },
+       {
+        "id": "206621919",
+        "name": "Tandoori Burger (x2) + Banana Shake (x2) + Choco Lava Cake Eggless [50 Gram] (x1)",
+        "price": 555.98,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true
+       },
+       {
+        "id": "206468324",
+        "name": "Golden Corn (x2) + Chocolaty Shake (x2)",
+        "price": 654,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "192418432",
+        "name": "Favorite Tandoori Paneer",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tandoori Sauce, Onion, Capsicum, Red Pepper, Paneer",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/15/ca351c2c-c459-4f73-933c-c4c10c26a628_347a214e-0fba-479f-9e96-f8c5901f25a0.jpg"
+       },
+       {
+        "id": "192418160",
+        "name": "Chicken Tandoori",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Tandoori Sauce, Tandoori Chicken, Onion Capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/a0b15315-4086-47f7-845c-b27104a5287b_35941d68-fa41-4798-b350-9bf63a62852a.jpg"
+       },
+       {
+        "id": "192425216",
+        "name": "Bbq [Chicken]",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken delicacy prepared with fresh ingredients and authentic spices a a flavourful favourite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/26/91d312de-2f5d-4e6a-945d-9e7315116250_4420494b-cbe0-43f8-8554-deeaf8687c8f.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 28,
+    "page": 4,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

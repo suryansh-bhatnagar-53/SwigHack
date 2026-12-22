@@ -1,0 +1,1743 @@
+{
+ "kind": "menu",
+ "key": "864491",
+ "recorded_at": "2026-12-21 16:17",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "864491",
+     "name": "Domino's Pizza",
+     "city": "Haridwar",
+     "areaName": "Railway Station",
+     "cuisines": [
+      "Pizzas",
+      "Italian"
+     ],
+     "avgRating": 4.7,
+     "avgRatingString": "4.7",
+     "totalRatingsString": "797 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "address": "Ground floor, Isthara Food Court, ARIT Hotels Pvt. Ltd, Station Complex, Railway Station, Near Haridwar, Shikhu Pur, Devpura, Haridwar, Uttarakhand-249401",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/23/bb68e666-312f-4bbc-bee8-6af1b0e6daea_864491.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "categoryId": "-1",
+      "items": [
+       {
+        "id": "202212610",
+        "name": "Paneer Maxxx Tandoori Twist",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer and a minty twist of Tandoori sauce along with crust stuffed with mesmerizing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/02162328-5656-49ff-bafd-04be72ac6411_99f2a1c3-bebe-4678-9ddb-92b6fe514504.jpg"
+       },
+       {
+        "id": "202212612",
+        "name": "Paneer Maxxx Makhani Fusion",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer with fusion of sweet and spicy Makhani sauce along with crust stuffed with mes...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/992d0250-b427-4b8c-bdc1-e22d03c87022_5bce4ab3-75b2-4d55-880a-a3704f0701ef.jpg"
+       },
+       {
+        "id": "202212611",
+        "name": "Paneer Maxxx Garlic Ranch",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer and drizzled with bold Garlic Ranch sauce along with crust stuffed with mesmer...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/0da90510-48ba-4c64-b027-5ed103e6748c_86c99694-17cd-4aea-9227-f4ac63420b58.jpg"
+       },
+       {
+        "id": "137502826",
+        "name": "Paneer, Onion & Capsicum with Desi Makhani Sauce",
+        "price": 132,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Authentic Indian Flavor of Makhani Sauce loaded with juicy Paneer, crisp Capsicum and crunchy Onion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d3dcf25529b780071e99443e0fff16d2"
+       },
+       {
+        "id": "137502803",
+        "name": "Veg Loaded",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tomato, Jalapeno, Corn, Grilled Mushroom & crushed Aranchini Patty in a fresh pan crust",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/67f137415f266758203dea6e20d5ee66"
+       },
+       {
+        "id": "137502810",
+        "name": "Paneer & Capsicum with Videshi Hot Sauce",
+        "price": 104,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with juicy Paneer and crisp C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/19e473103f43185544a02acd6c842b94"
+       },
+       {
+        "id": "137502816",
+        "name": "Capsicum & Red Paprika with Videshi Hot Sauce",
+        "price": 91,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with crisp Capsicum and spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8a2543c260fc6d8f461de94481723cc6"
+       },
+       {
+        "id": "137502793",
+        "name": "Golden Corn",
+        "price": 84,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sweet & juicy golden corn for that lipsmacking taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a302da0d414837495c1576b64dd943e0"
+       },
+       {
+        "id": "137502795",
+        "name": "Onion",
+        "price": 73,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Our classic Pizza Mania topped with crunchy Onions",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2cdd0e3b01910393d5e9361822b1b02c"
+       },
+       {
+        "id": "137502825",
+        "name": "Classic",
+        "price": 53,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "A classic pizza topped with sprinkle of basil and parsley herbs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f05bf56a2943904aff5e4a8357a4c3c8"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Paneer Maxxx",
+      "categoryId": "75948564",
+      "items": [
+       {
+        "id": "202212610",
+        "name": "Paneer Maxxx Tandoori Twist",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer and a minty twist of Tandoori sauce along with crust stuffed with mesmerizing ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/02162328-5656-49ff-bafd-04be72ac6411_99f2a1c3-bebe-4678-9ddb-92b6fe514504.jpg"
+       },
+       {
+        "id": "202212612",
+        "name": "Paneer Maxxx Makhani Fusion",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer with fusion of sweet and spicy Makhani sauce along with crust stuffed with mes...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/992d0250-b427-4b8c-bdc1-e22d03c87022_5bce4ab3-75b2-4d55-880a-a3704f0701ef.jpg"
+       },
+       {
+        "id": "202212611",
+        "name": "Paneer Maxxx Garlic Ranch",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Loaded with 2x Paneer and drizzled with bold Garlic Ranch sauce along with crust stuffed with mesmer...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/2/0da90510-48ba-4c64-b027-5ed103e6748c_86c99694-17cd-4aea-9227-f4ac63420b58.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "PIZZA MANIA",
+      "categoryId": "47044124",
+      "items": [
+       {
+        "id": "137502826",
+        "name": "Paneer, Onion & Capsicum with Desi Makhani Sauce",
+        "price": 132,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Authentic Indian Flavor of Makhani Sauce loaded with juicy Paneer, crisp Capsicum and crunchy Onion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d3dcf25529b780071e99443e0fff16d2"
+       },
+       {
+        "id": "137502803",
+        "name": "Veg Loaded",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Tomato, Jalapeno, Corn, Grilled Mushroom & crushed Aranchini Patty in a fresh pan crust",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/67f137415f266758203dea6e20d5ee66"
+       },
+       {
+        "id": "137502810",
+        "name": "Paneer & Capsicum with Videshi Hot Sauce",
+        "price": 104,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with juicy Paneer and crisp C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/19e473103f43185544a02acd6c842b94"
+       },
+       {
+        "id": "137502816",
+        "name": "Capsicum & Red Paprika with Videshi Hot Sauce",
+        "price": 91,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with crisp Capsicum and spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8a2543c260fc6d8f461de94481723cc6"
+       },
+       {
+        "id": "137502793",
+        "name": "Golden Corn",
+        "price": 84,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sweet & juicy golden corn for that lipsmacking taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a302da0d414837495c1576b64dd943e0"
+       },
+       {
+        "id": "137502795",
+        "name": "Onion",
+        "price": 73,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Our classic Pizza Mania topped with crunchy Onions",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2cdd0e3b01910393d5e9361822b1b02c"
+       },
+       {
+        "id": "137502825",
+        "name": "Classic",
+        "price": 53,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "A classic pizza topped with sprinkle of basil and parsley herbs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f05bf56a2943904aff5e4a8357a4c3c8"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dominos Classics",
+      "categoryId": "47044121",
+      "items": [
+       {
+        "id": "137502829",
+        "name": "Margherita Pizza",
+        "price": 115,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Classic delight with 100% real mozzarella cheese. Available in Cheese Burst, Wheat Thin Crust and Pa...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/7850b115687ee8594f9d7f0a66c2ee84"
+       },
+       {
+        "id": "137502796",
+        "name": "Double Cheese Margherita Pizza",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A classic delight loaded with extra 100% real mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/15c3a34b64ec4298f2a0778d1b008919"
+       },
+       {
+        "id": "137502807",
+        "name": "Cheese n Corn Pizza",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A delectable combination of sweet & juicy golden corn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/25f8cd12a914066c7c9627d42eafd926"
+       },
+       {
+        "id": "137502824",
+        "name": "Peppy Paneer Pizza",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Flavorful trio of juicy paneer, crisp capsicum with spicy red paprika",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0581f2e3b7d0b3ede4b476c1d64a6434"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Cheese Burst - 3 New Flavours",
+      "categoryId": "54114681",
+      "items": [
+       {
+        "id": "153319431",
+        "name": "Peppy Paneer Cheese Burst",
+        "price": 351,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with Flavorful trio of juicy paneer, crisp capsicum...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/a85a5e4f-7a9a-4eb6-b491-dab24001e15c_b2d956ee-4518-4491-8c5a-99eab6db298e.jpg"
+       },
+       {
+        "id": "153319416",
+        "name": "Farmhouse Cheese Burst",
+        "price": 351,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with combination of onion, capsicum, tomato & grill...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/75e4a60b-8bec-47ab-90c9-b4e70df170d7_06d705be-4b9f-4e93-b1cb-5c97123bfb12.jpg"
+       },
+       {
+        "id": "153319441",
+        "name": "Veggie Paradise Cheese Burst",
+        "price": 361,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with Golden corn, black olives, capsicum & red papr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/64261820-53d1-4c02-83b7-3695fb145d8f_0878efe9-eb9a-4414-a5b8-869668e1ed3f.jpg"
+       },
+       {
+        "id": "153319446",
+        "name": "Margherita Cheese Burst",
+        "price": 197,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with delight of 100% real mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/ccc30e06-ab70-45b6-9825-adf3150441af_3f3d3a2e-855b-4158-bcec-7615525e44b0.jpg"
+       },
+       {
+        "id": "153319459",
+        "name": "Mexican Green Wave Cheese Burst",
+        "price": 361,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with Mexican herbs sprinkled on onion, capsicum, to...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/6aef4814-ce61-484e-a7d5-7f3e5d003288_be08f225-0fb1-498f-854a-1ba936aa8d60.jpg"
+       },
+       {
+        "id": "153319460",
+        "name": "Indi Tandoori Paneer Cheese Burst",
+        "price": 411,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with spicy tandoori paneer, capsicum, red paprika &...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/52268a6e-00c2-4a08-99b6-2ddee4f3bdd3_32c8ad06-4578-43da-9c45-e5848c1b9b43.jpg"
+       },
+       {
+        "id": "153319451",
+        "name": "Double Cheese Margherita Cheese Burst",
+        "price": 291,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with loaded delight of 100% real mozzarella cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/b07475c1-97a8-49d3-bba0-9696253d44ca_eb8e4fe6-f157-4e5e-ab8a-173ecb88d9c9.jpg"
+       },
+       {
+        "id": "153319422",
+        "name": "Cheese n Corn Cheese Burst",
+        "price": 291,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Molten Cheese Indulgence with a delectable combination of sweet & juicy golden corn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/00fb90e9-6c94-41b6-98d4-7812cca42c1c_1331e26c-c671-4caa-82c4-1fcf90c55696.jpg"
+       },
+       {
+        "id": "153319437",
+        "name": "Fresh Veggie Cheese Burst",
+        "price": 301,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Now in 3 New Flavours - Molten Cheese Indulgence with combination of onion & capsicum",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/9b5b0373-4569-416b-b289-6dd546a21a7f_3f47169f-7fc6-4a59-8ec9-afc5992542cc.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Big Big Pizza",
+      "categoryId": "59998218",
+      "items": [
+       {
+        "id": "166962629",
+        "name": "Big Big 6in1 Pizza - Veg",
+        "price": 1669,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "6 Veggie Blockbusters in 1 Epic Pan Pizza: Corn N Cheese, Peppy Paneer, Farmhouse, Mexican Green Wav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/11/c5476d2f-b09f-4c53-80b5-60cbdaf60a3b_80ff5967-9cf2-44fc-89a6-9c9350b1d736.jpg"
+       },
+       {
+        "id": "195844624",
+        "name": "Big Big 6in1 Cheeseburst - Veg",
+        "price": 2149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Big Big Pizza meets iconic Cheeseburst crust, bursting with gooey molten cheese and 6 bestseller veg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/2/701cbe47-aade-4faf-9dcb-da222f2967d4_9cca12ff-ea52-407e-b82a-a650e0893a47.jpg"
+       },
+       {
+        "id": "195844623",
+        "name": "Big Big 6in1 Lavaburst - Veg",
+        "price": 2379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Big Big crust oozing with molten cheddar cheese with six bestseller veg flavours.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/2/93e8d643-295f-492d-98e4-1e6327215282_32c6836c-22fe-4feb-b1d8-aa4dfc88b7ab.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Cheese Volcano",
+      "categoryId": "51036957",
+      "items": [
+       {
+        "id": "146776242",
+        "name": "Cheese Volcano Peppy Paneer",
+        "price": 355,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Centre loaded with Molten Cheese & topped with peppy Paneer, Capsicum & Red Paprika\n*Contains non-ed...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/4/3ab84285-8164-4447-b534-f371913491c6_f91a0f02-a155-4a2a-8567-ae9d56ec5b2b.jpg"
+       },
+       {
+        "id": "146776244",
+        "name": "Cheese Volcano Farmhouse",
+        "price": 355,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Centre loaded with Molten Cheese & topped with Onion, Capsicum, Tomato & Grilled Mushroom\n*Contains ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/4/4e30b1ff-dbe8-41d3-b083-d46b9d742ffc_636d161e-7f34-4371-b63c-bf9e3d091a0f.jpg"
+       },
+       {
+        "id": "146776245",
+        "name": "Cheese Volcano Veg Paradise",
+        "price": 355,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Centre loaded with Molten Cheese & topped with Golden Corn, Black Olives, Capsicum & Red Paprika\n*Co...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/4/3e08f33d-98b7-41d2-acca-182da98e80f4_dd0b2e67-2a47-4a5e-b906-63e1277e7fa2.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Garlic Breads & Dips",
+      "categoryId": "47044125",
+      "items": [
+       {
+        "id": "137502834",
+        "name": "Cheesy Dip",
+        "price": 28.57,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "An all-time favorite with your Garlic Breadsticks & Stuffed Garlic Bread for a Cheesy indulgence",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a325ca68cb886844e4864a43f7cdf48a"
+       },
+       {
+        "id": "137502830",
+        "name": "Tomato Ketchup",
+        "price": 2.19,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Goodness of Tomato Ketchup in mini sachets",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/84c5c43ae99bf786eb693b274194c9a0"
+       },
+       {
+        "id": "137502876",
+        "name": "Garlic Breadsticks + Beverage",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy the all time favourite Garlic Breadsticks with Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/66111e93-274c-4211-bd7e-9dbeea012be5_ac0983a9-1372-4162-8381-f3e022a189c1.jpg"
+       },
+       {
+        "id": "153319426",
+        "name": "Makhani Paneer Tikka Garlic Bread",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly Baked Stuffed Garlic Bread infused with Creamy Makhani Sauce, Molten Cheese, Onion and Panee...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/4acaeb70-60a1-42c2-a96b-6f6589066c0a_eb8c9567-ebe8-468b-abb4-194bccfd736f.jpg"
+       },
+       {
+        "id": "137502813",
+        "name": "Paneer Tikka Stuffed Garlic Bread",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly Baked Stuffed Garlic Bread with Cheese, Onion and Paneer Tikka fillings. Comes with a dash o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a3aea7aa78dad6063b9e58dffe137ad4"
+       },
+       {
+        "id": "137502804",
+        "name": "Garlic Breadsticks",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Baked to perfection. Your perfect pizza partner! Tastes best with dip",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/1633e1c6916141a456e5c4dbda6c0b4e"
+       },
+       {
+        "id": "153319430",
+        "name": "Korean Corn & Jalapeno Garlic Bread",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly baked garlic bread infused with Korean Sweet Chili Sauce, Molten cheese, juicy corn & tangy ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/35184d75-6f5c-41b3-8828-62bf49504081_cb9a47d7-033c-45ab-8d8e-1df1e10e7702.jpg"
+       },
+       {
+        "id": "153319456",
+        "name": "Korean Paneer Tikka Garlic Bread",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly Baked Stuffed Garlic Bread infused with Korean Sweet Chili Sauce, Molten Cheese, Onion and P...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/fc919fcc-93d6-4e06-9863-b156f17b3b5c_c3be0537-efb5-48b8-b9e3-2d8e953523c7.jpg"
+       },
+       {
+        "id": "153319463",
+        "name": "Makhani Corn & Jalapeno Garlic Bread",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly baked garlic bread infused with Creamy Makhani Sauce, Molten cheese, juicy corn & tangy jala...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/17/06e38828-8fb8-4c1a-9345-38ed7c870837_bf157858-e0d7-48c0-baeb-6268b4011ea9.jpg"
+       },
+       {
+        "id": "137502822",
+        "name": "Classic Stuffed Garlic Bread",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Freshly baked garlic bread with cheese, juicy corn & tangy jalapeno",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/676c42f9653340f8fec500bedbab2714"
+       }
+      ],
+      "totalItems": 14,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 23,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "864491",
+     "name": "Domino's Pizza",
+     "city": "Haridwar",
+     "areaName": "Railway Station",
+     "cuisines": [
+      "Pizzas",
+      "Italian"
+     ],
+     "avgRating": 4.7,
+     "avgRatingString": "4.7",
+     "totalRatingsString": "797 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "address": "Ground floor, Isthara Food Court, ARIT Hotels Pvt. Ltd, Station Complex, Railway Station, Near Haridwar, Shikhu Pur, Devpura, Haridwar, Uttarakhand-249401",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/23/bb68e666-312f-4bbc-bee8-6af1b0e6daea_864491.JPG"
+    },
+    "categories": [
+     {
+      "title": "Party Combo",
+      "categoryId": "47044119",
+      "items": [
+       {
+        "id": "137502867",
+        "name": "Pizza Party for 4 (Veg) @Rs. 180 Off",
+        "price": 1029,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Meal for 4: Regular Veg Extravaganza + Regular Indi Tandoori Paneer + Regular Farmhouse + Regular Ve...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/31/99380be1-e010-42b9-ac5f-18eca2c4df13_8817bc9d-8a29-4e7e-ab1f-2be79a8a3441.jpg"
+       },
+       {
+        "id": "137502862",
+        "name": "Special Party for 4 (Veg) @Rs. 180 off",
+        "price": 1031.28,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Medium Peppy Paneer + Medium Farmhouse + Garlic Bread + 2 Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/20/cc86a2c2-3b5a-4fc9-956d-777b5918b7d9_4aa8ee45-1d6f-44b1-9bc8-3cd66bc24b1b.jpg"
+       },
+       {
+        "id": "189713911",
+        "name": "Big Big Celebration Combo - Veg",
+        "price": 999,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Big Big 6in1 Pizza Veg  + 2 Coke 475ml + 4 Choco Bombs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/19/25a1c90f-d0b8-4b74-8542-00ef1f07f939_f610be2f-8b10-4d0b-8e3d-503e0fee7993.jpg"
+       },
+       {
+        "id": "137502861",
+        "name": "Party for 4 (Veg) @Rs. 130 off",
+        "price": 871,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Meal for 4: Medium Margherita + Medium Farmhouse with Garlic Bread & 2 Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/677321b4-295d-4939-9459-4ff97451b18b_6da0d02e-df71-4e0f-bde1-ad6efb705309.jpg"
+       },
+       {
+        "id": "137502849",
+        "name": "Extravaganza Party for 2 (Veg) @Rs. 110 off",
+        "price": 749.14,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Veg Extravaganza + Regular Indi Tandoori Paneer + Garlic Bread + Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/fb91790f-95b1-4346-adc6-69f86c3215d3_711eadeb-f7b6-4d38-9174-6b7afc94d8e3.jpg"
+       },
+       {
+        "id": "137502835",
+        "name": "Match Day Veg Combo @Rs. 110 off",
+        "price": 759.14,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Meal for 2: Regular Veg Extravaganza + Regular Indi Tandoori Paneer with Chocolava Cake & Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/9f5e6f2c-3041-49e0-8fea-e3c310f1b1ff_40805bd8-f48a-428c-aedd-04bbefd3f46f.jpg"
+       },
+       {
+        "id": "137502842",
+        "name": "Special Party for 2 (Veg) @Rs. 105 off",
+        "price": 629.3,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Meal for 2: Regular Farmhouse + Regular Peppy Paneer with Garlic Bread & Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/35d36c4e-170e-415f-84d9-5da4459bcb19_40f98445-cdd8-4467-9c13-20b39fd7fa40.jpg"
+       },
+       {
+        "id": "137502866",
+        "name": "Party for 2 (Veg) @Rs. 75 off",
+        "price": 505.14,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Margherita +Regular  Farmhouse + Garlic Bread + Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/6a7f6b78-7845-4499-8cd2-769836b5bd7b_4c74144d-086b-4275-ac23-17d74ee71807.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Value Meals",
+      "categoryId": "47044120",
+      "items": [
+       {
+        "id": "137502852",
+        "name": "Meal for 4: Veg Extravaganza & Indi Tandoori Paneer",
+        "price": 1200.8,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Medium Veg Extravaganza & Medium Indi Tandoori Paneer+Garlic Bread + 2 Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/727c2936-014f-493b-9b31-501a1bb70c15_01f60132-e68c-42cd-ab11-7d2531682379.jpg"
+       },
+       {
+        "id": "137502856",
+        "name": "Meal for 4: Veg Loaded Pizza",
+        "price": 999,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Veg Extravaganza + Regular Veg Paradise Pizza + Regular Indi Tandoori Paneer + Regular Farmh...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/cec2c497598bb14d08214e28b4beb672"
+       },
+       {
+        "id": "137502859",
+        "name": "Ultimate Cheese Burst Premium Combo (Veg)",
+        "price": 902,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Medium Veg Extravaganza Cheese Burst Pizza + Choco Lava Cake + Garlic Bread",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5804aa3408a2dbdb668b5b39b0794380"
+       },
+       {
+        "id": "137502872",
+        "name": "Meal for 4: Margherita & Peppy Paneer",
+        "price": 840.8,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Medium Margherita + Medium Peppy Paneer + Garlic Bread + 2 Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/a6810d82-66e6-4538-9cb1-9e95e81a19fd_7ebb12b3-0891-4a87-a741-da929f689bce.jpg"
+       },
+       {
+        "id": "137502869",
+        "name": "Meal for 4: Veg Cheesy Pizza",
+        "price": 829,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Fresh Veggie + Regular Peppy Paneer + Regular Corn n Cheese + Regular Farmhouse",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4fee651233047ae8a2f077c90c35cc33"
+       },
+       {
+        "id": "137502838",
+        "name": "Ultimate Cheese Burst Deluxe Combo (Veg)",
+        "price": 816,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Medium Farmhouse Cheese Burst Pizza + Choco Lava Cake + Garlic Bread",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/1c1edb15390427e60c6489dafee6eae6"
+       },
+       {
+        "id": "137502844",
+        "name": "Meal for 2: Farmhouse & Veg Extravaganza",
+        "price": 659.14,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Farmhouse & Regular Veg Extravaganza + Garlic Bread+ Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/20/c1e14811-b9f1-401d-af44-b815e59418ca_68482f02-023b-421d-90d8-324e7803e915.jpg"
+       },
+       {
+        "id": "137502847",
+        "name": "Meal for 2: Veg Paradise & Farmhouse",
+        "price": 639.14,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Regular Veg Paradise + Regular Farmhouse + Garlic Bread + Coke",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/20/78d21c16-f774-4ad6-953a-1f3efbc46109_68e7bce3-14f3-404e-9bcf-12a270abf207.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Loaded Pizza",
+      "categoryId": "47044122",
+      "items": [
+       {
+        "id": "137502802",
+        "name": "Farmhouse Pizza",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Delightful combination of onion, capsicum, tomato & grilled mushroom. Available in Cheese Burst, Whe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/740a92bd202ffd40813bc354b86005db"
+       },
+       {
+        "id": "137502818",
+        "name": "Veg Extravaganza Pizza",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Black olives, capsicum, onion, grilled mushroom, corn, tomato, jalapeno & extra cheese. Available in...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/80355befb12f52c22eb75c6f865ca328"
+       },
+       {
+        "id": "137502808",
+        "name": "Veggie Paradise Pizza",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "The awesome foursome! Golden corn, black olives, capsicum, red paprika",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2a8ea479040d62f82871e1be7470672a"
+       },
+       {
+        "id": "137502831",
+        "name": "Mexican Green Wave Pizza",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Mexican herbs sprinkled on onion, capsicum, tomato & jalapeno",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0d1949eef23c572096269d890e438efb"
+       },
+       {
+        "id": "137502817",
+        "name": "Cheese Overload",
+        "price": 695,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Cheese Overloaded Pizza with a medley of Mozzarella, Cheddar & Ghost Pepper flavoured Cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fd7f927d5acf2244f17ec2a5b2512773"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Tacos",
+      "categoryId": "66056219",
+      "items": [
+       {
+        "id": "179546360",
+        "name": "Tandoori Loaded Veg Taco",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Stuffed with tandoori-spiced paneer for a bold Indian twist. Double tacos for double fun",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/12/c2a925d0-684d-4c31-aa06-8e4d2718d852_64258417-74fd-463c-ac5e-aa5db67eb866.jpg"
+       },
+       {
+        "id": "137502805",
+        "name": "Taco Mexicana Veg (Single)",
+        "price": 85,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Truly irresistible! Crispy taco with veg patty & creamy harissa sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/50bf5f2488d4d147fbd6adf0c47b63b6"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Burgers & Parcels",
+      "categoryId": "66056220",
+      "items": [
+       {
+        "id": "179546358",
+        "name": "Tandoori Loaded Paneer Parcel",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious Parcel stuffed with smoky tandoori paneer and bold spices for a punch of Indian flavour.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/12/31fc0c74-8c3d-4e41-a03f-3e8a85452337_590d0c1b-d1d1-4761-b836-6181ba84f4c0.jpg"
+       },
+       {
+        "id": "137502797",
+        "name": "Burger Pizza - Classic Veg",
+        "price": 119,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Oven-baked buns with cheese, tomato & capsicum in creamy mayo",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/afe9096778a80464e5fe9e31ee4fa85d"
+       },
+       {
+        "id": "137502811",
+        "name": "Burger Pizza - Premium Veg",
+        "price": 151,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Oven-baked buns with cheese, paneer, tomato, capsicum & red paprika in creamy mayo",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a7781f70e2a27ec2cac3d95ffd7a7e71"
+       },
+       {
+        "id": "137502827",
+        "name": "Veg Parcel",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Snacky bites! Pizza rolls with paneer & creamy harissa sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8ba74a9b3310071b1d40233779a13e1e"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Flavours of India",
+      "categoryId": "47044123",
+      "items": [
+       {
+        "id": "137502812",
+        "name": "Indi Tandoori Paneer Pizza",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "It is hot. It is spicy. It is oh-so-Indian. Tandoori paneer with capsicum, red paprika & mint mayo. ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/010b29da595df93d828ca0dca935821a"
+       },
+       {
+        "id": "137502819",
+        "name": "Achari Do Pyaza Pizza",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tangy & spicy achari flavours on a super cheesy onion pizza- as desi as it gets!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/14d8197b31ae36df0b697ba52b204d17"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "47044126",
+      "items": [
+       {
+        "id": "137502806",
+        "name": "Choco Lava Cake",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chocolate lovers delight! Indulgent, gooey molten lava inside chocolate cake",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/517791a68253a9a5084664b470f6e115"
+       },
+       {
+        "id": "151986695",
+        "name": "Choco Lava Cake Gift Hamper",
+        "price": 357,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dive into the ultimate dessert experience with our Lavalicious Combo that’s Made to Share. \n*We don'...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/9b6dac94-69fc-4c5c-9d31-73c5d300abea_6dabc50d-f7a6-4b6f-92a2-7d627be22673.jpg"
+       },
+       {
+        "id": "137502814",
+        "name": "Butterscotch Mousse Cake",
+        "price": 113.33,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sweet temptation! Butterscotch flavored mousse",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/e91002ccf7239fffeceaab4956a15a3a"
+       },
+       {
+        "id": "137502840",
+        "name": "Choco Lava Cake + Beverage",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Get the indulgent Choco Lava Cake & Coke for just 149",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/5122144f-2fbd-4941-b938-482080cf683a_c170c0b3-8c78-4601-82ac-5fbcba96abde.jpg"
+       },
+       {
+        "id": "217855305",
+        "name": "Choco Bomb (Pack of 2)",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Two indulgent Chocolate Bombs, loaded with luscious molten chocolate in every bite!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/15/d8e7a2d1-ef56-494d-b748-5d3b0641686f_dcf13bce-8300-4970-88a7-108233fdeffc.jpg"
+       },
+       {
+        "id": "215943488",
+        "name": "Mousse Mania - Sweet Wonders (Pack of 4)",
+        "price": 317,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delightful pack of 4 Mousse featuring 2 Chocolate, 1 Blueberry and 1 Butterscotch Mousse. Rich, cr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/17/7d7e8185-8a0e-4657-a4a6-14cbc3a612ae_eb42a02a-1b7c-464a-8bdf-3f60a2666f72.jpg"
+       },
+       {
+        "id": "200222755",
+        "name": "Choco Mousse",
+        "price": 79,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich, velvety chocolate flavoured mousse that melts in your mouth. Pure indulgence in every spoon!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/25/50ec6c49-c631-4ef0-b78e-a3fed43957e5_66d10882-3fb2-45bf-8a2f-1591243b4c48.jpg"
+       },
+       {
+        "id": "200222753",
+        "name": "Blueberry Mousse",
+        "price": 79,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A light, creamy blueberry mousse bursting with fruity freshness. A perfectly smooth finish!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/25/585c4529-b987-4ff9-8862-bf2afc71ca22_06434bd2-9991-4f9f-9e75-94e07a765518.jpg"
+       },
+       {
+        "id": "200222754",
+        "name": "Butterscotch Mousse",
+        "price": 79,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A smooth, airy butterscotch flavoured mousse. Sweet, creamy, and irresistibly comforting!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/25/9f119565-1363-4e52-9b55-98a23ee66e26_ecb4d627-7cd3-444e-a8b8-f5ed7b54530f.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "BEVERAGES",
+      "categoryId": "47044127",
+      "items": [
+       {
+        "id": "203897822",
+        "name": "Classic Cold Coffee 300 ml",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in flavor of our Rich, Creamy Cold Coffee",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/3/594435cf-d50e-4a0d-94d1-7e0cc983a4fd_84c956c2-2ac8-4d52-828b-f86c8fb7e836.jpg"
+       },
+       {
+        "id": "169393075",
+        "name": "Coca Cola 475ml",
+        "price": 66.66,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Sparkling and Refreshing Beverage",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/10/0467acb7-e1e4-4332-8417-e2619ebf652e_afeef21f-4c2c-41f5-99e4-11f65ddfe3f6.jpg"
+       },
+       {
+        "id": "169822222",
+        "name": "Sprite 475ml",
+        "price": 66.66,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Refreshing clear drink with a natural lemon flavour",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/18/1b947b7a-44d7-459f-bc23-0c7e26f8c6f8_fc29933f-c9d9-4d24-bc10-5c6f00990133.jpg"
+       },
+       {
+        "id": "216996367",
+        "name": "Coca Cola Zero Sugar 330ml Can OR 475ml Bottle",
+        "price": 66.66,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "330 ml Can OR 475 ml PET Bottle - Pack may vary by store availability.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/13/ade0f865-b155-4d4e-bb2f-76b11e26c9cd_ded9434a-4d33-4054-ac82-12633654596b.jpg"
+       },
+       {
+        "id": "170846811",
+        "name": "Fanta 475ml",
+        "price": 66.66,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious Orange Flavoured Beverage",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/2/16b977d5-f935-4ad9-aaa9-a7929413a40c_3a9e52f2-7c9c-4a06-8da5-8ef15ce68a3f.jpg"
+       },
+       {
+        "id": "137502800",
+        "name": "B Natural Alphonsos from Ratnagiri (300 ml)",
+        "price": 66.67,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Alphonsos only from Ratnagiri with the Goodness of Fiber",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a44d305e21b475f5273b900300518208"
+       },
+       {
+        "id": "198910866",
+        "name": "Thums UP 330ml Can OR 475ml Bottle ",
+        "price": 66.66,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "330 ml Can OR 475 ml PET Bottle - Pack may vary by store availability.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/13/1f9ab4fa-f08c-4a27-9bf8-c3befbafaa04_5b9e0ec6-84cc-4063-85b6-0e2829864ff6.jpg"
+       },
+       {
+        "id": "155724546",
+        "name": "Packaged Water 500ml",
+        "price": 28.57,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Packaged Drinking Water",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/2/ba7285fe-cbed-4446-9991-952fa934abef_556d912e-1b23-420c-8740-9f5480cd4f86.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 23,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "864491",
+     "name": "Domino's Pizza",
+     "city": "Haridwar",
+     "areaName": "Railway Station",
+     "cuisines": [
+      "Pizzas",
+      "Italian"
+     ],
+     "avgRating": 4.7,
+     "avgRatingString": "4.7",
+     "totalRatingsString": "797 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "address": "Ground floor, Isthara Food Court, ARIT Hotels Pvt. Ltd, Station Complex, Railway Station, Near Haridwar, Shikhu Pur, Devpura, Haridwar, Uttarakhand-249401",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/23/bb68e666-312f-4bbc-bee8-6af1b0e6daea_864491.JPG"
+    },
+    "categories": [
+     {
+      "title": "Pizza & More",
+      "categoryId": "52986426",
+      "items": [
+       {
+        "id": "150741164",
+        "name": "Margherita Pizza Regular",
+        "price": 115,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Classic delight with 100% real mozzarella cheese.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/7850b115687ee8594f9d7f0a66c2ee84"
+       },
+       {
+        "id": "163983270",
+        "name": "Classic Pizza Mania",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic pizza topped with sprinkle of basil and parsley herbs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f05bf56a2943904aff5e4a8357a4c3c8"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Pizza Mania Deals",
+      "categoryId": "71089056",
+      "items": [
+       {
+        "id": "175909416",
+        "name": "Paneer & Capsicum Pizza Mania",
+        "price": 104,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with juicy Paneer and crisp C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/19e473103f43185544a02acd6c842b94"
+       },
+       {
+        "id": "175909414",
+        "name": "Golden Corn Pizza Mania",
+        "price": 84,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sweet & juicy golden corn for that lipsmacking taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/a302da0d414837495c1576b64dd943e0"
+       },
+       {
+        "id": "175909415",
+        "name": "Capsicum & Red Paprika Pizza Mania",
+        "price": 91,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.8",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Internationally inspired Hot sauce to cater your spice cravings loaded with crisp Capsicum and spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8a2543c260fc6d8f461de94481723cc6"
+       },
+       {
+        "id": "192047114",
+        "name": "Classic Fresh Pan",
+        "price": 83,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "A classic pizza topped with sprinkle of basil and parsley herbs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/f05bf56a2943904aff5e4a8357a4c3c8"
+       },
+       {
+        "id": "192047113",
+        "name": "Onion Fresh Pan",
+        "price": 103,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Our classic Pizza Mania topped with crunchy Onions",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/2cdd0e3b01910393d5e9361822b1b02c"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Cheese Lava",
+      "categoryId": "69120279",
+      "items": [
+       {
+        "id": "187642467",
+        "name": "Cheese Lava - Peppy Paneer",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "8 cheesy pull-aparts topped with paneer, capsicum & red paprika! Pull, dip & let the cheese take ove...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/7/2a3756e5-2fa6-44a2-a9ed-3313cba06951_5a538ed7-987d-4bba-8690-b5cd0a074ba8.jpg"
+       },
+       {
+        "id": "187642469",
+        "name": "Cheese Lava – Farmhouse",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "8 cheesy pull-aparts topped with onion, capsicum, tomato & mushrooms! Pull, dip & taste the cheesy c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/7/25657b92-a836-4213-b93c-ff99c13ff732_896fa294-587a-4456-a479-bed1e8ad46f6.jpg"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dominoid",
+      "categoryId": "81469317",
+      "items": [
+       {
+        "id": "213776743",
+        "name": "Dominoid - Italian Truffle Veg Pizza",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "That deep truffle aroma layered on melted cheese & veggies. Snack with luxe flavour in every bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/17/37e9b7c6-781e-4ed1-b8fe-89270a2cf358_7d3acb97-0ea4-488a-8712-a35c73d56a98.jpg"
+       },
+       {
+        "id": "213776744",
+        "name": "Dominoid - Mexican Sizzle Veg Pizza",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sweet meets spicy meets cheesy in this loaded slice. Bold flavour, crispy crust. Can't-stop-eating e...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/17/e95703a2-509e-4376-b676-0fe19b6301a6_436f640b-14c6-47c7-a92e-ad252e270b7f.jpg"
+       },
+       {
+        "id": "218221064",
+        "name": "2 Dominoid (Veg) + Choco Lava Combo",
+        "price": 359,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dominoid Lebanese Shawarma (veg) and Margherita, paired with our signature molten Choco Lava Cake",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/19/87a96b64-f936-45d1-b1eb-a84f54e5987c_2ffbe11c-84b5-40fc-a855-8ac55597f966.jpg"
+       },
+       {
+        "id": "213776747",
+        "name": "Dominoid - Margherita Pizza",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Molten mozzarella, tangy tomato sauce a crispy pan crust base. Simple, cheesy, chef's classic.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/12/7b1337a4-5419-4c07-b297-95932b742ace_2628c328-3e0a-49e3-8d9d-54f9eb181968.jpg"
+       },
+       {
+        "id": "213776746",
+        "name": "Dominoid - Lebanese Shawarma Veg Pizza",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Aromatic shawarma spice blend, melted cheese, veggie-loaded goodness. Flavour now impossible to resi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/12/8fca60c5-6d5f-4e6c-bb78-44ed3a8d41ea_b2551690-d78d-437b-95c9-e5ac5bd57f6e.jpg"
+       },
+       {
+        "id": "213776745",
+        "name": "Dominoid - Korean Heat Veg Pizza",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "That iconic korean glaze, melted cheese, loaded veggies on a crispy pan crust. Spicy enough to be a ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/17/403a6dc2-53cf-421e-824c-d1be340bd3d4_c5f5a3fc-da66-4994-85a4-2eba8e46bf1a.jpg"
+       },
+       {
+        "id": "218221063",
+        "name": "2 Dominoid (Veg) + 2 Mousse Combo",
+        "price": 359,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dominoid Lebanese Shawarma (Veg) + Margherita paired with 2 Mousse (Blueberry & Chocolate)",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/19/4759e71d-030a-48a8-81f5-0fa14cedd57d_5b0e3195-cdc3-483c-8e70-95c72593e4a1.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "2in1 Cheese Burst",
+      "categoryId": "78988017",
+      "items": [
+       {
+        "id": "208239149",
+        "name": "2in1 Cheese Burst Pizza - Peppy Paneer (Reg)",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Double the cheesy indulgence with juicy paneer, crisp capsicum & spicy red paprika.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/ab32f683-bd71-4bb7-836e-011e5c3b2841_beacedf1-3f03-4760-81d5-1460f36edb84.jpg"
+       },
+       {
+        "id": "208239145",
+        "name": "2in1 Cheese Burst Pizza - Peppy Paneer (Med)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Double the cheesy indulgence with juicy paneer, crisp capsicum & spicy red paprika.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/ab32f683-bd71-4bb7-836e-011e5c3b2841_beacedf1-3f03-4760-81d5-1460f36edb84.jpg"
+       },
+       {
+        "id": "208239131",
+        "name": "2in1 Cheese Burst Pizza - Farmhouse (Med)",
+        "price": 699,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Molten Cheddar & Mozzarella loaded with veggies & grilled mushroom",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/9c9e4adc-227e-4836-8d18-b4feece93a4c_8f8eb986-6ca1-4ac2-86fe-da41e31af866.jpg"
+       },
+       {
+        "id": "208239142",
+        "name": "2in1 Cheese Burst Pizza - Corn N Cheese (Med)",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Molten Cheddar & Mozzarella with sweet, juicy golden corn",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/afdc4f56-4cbb-43a0-a788-4f5445e9722d_9913d779-84ba-4150-9865-1cbb15cb7427.jpg"
+       },
+       {
+        "id": "208239140",
+        "name": "2in1 Cheese Burst Pizza - Farmhouse (Reg)",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Rich molten cheddar & cheesy melt loaded with veggies & grilled mushroom",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/9c9e4adc-227e-4836-8d18-b4feece93a4c_8f8eb986-6ca1-4ac2-86fe-da41e31af866.jpg"
+       },
+       {
+        "id": "208239130",
+        "name": "2in1 Cheese Burst Pizza - Margherita (Med)",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Classic delight with 100% Mozzarella & Cheddar cheese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/d8523543-bcb9-4e33-a035-b8fb898b313d_6c957e19-514e-4999-b25d-5c613bedcaab.jpg"
+       },
+       {
+        "id": "208239136",
+        "name": "2in1 Cheese Burst Pizza - Margherita (Reg)",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Loaded margherita with an unreal molten cheese-filled crust. Elite cheese pull. 10/10 vibes",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/d8523543-bcb9-4e33-a035-b8fb898b313d_6c957e19-514e-4999-b25d-5c613bedcaab.jpg"
+       },
+       {
+        "id": "208239143",
+        "name": "2in1 Cheese Burst Pizza - Corn N Cheese (Reg)",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sweet corn meets 2in1 molten gooey cheese for maximum cheese rush",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/20/afdc4f56-4cbb-43a0-a788-4f5445e9722d_9913d779-84ba-4150-9865-1cbb15cb7427.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Lunch Xtravaganza Meal",
+      "categoryId": "74905671",
+      "items": [
+       {
+        "id": "216531538",
+        "name": "Cheese Burst 4 Course Meal: Farmhouse",
+        "price": 586,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Reg. Cheese Burst Farmhouse, Loaded Paneer Parcel, Choco Mousse, Carbonated Beverage (Beverage varia...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/27/a57e320f-33d2-488c-b2ef-7ea3839e64d6_ee680f18-f551-424f-a679-52bfcce63c3f.jpg"
+       },
+       {
+        "id": "216531537",
+        "name": "Cheese Burst 4 Course Meal: Peppy Paneer",
+        "price": 586,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Reg. Cheese Burst Peppey Paneer, Loaded Paneer Parcel, Choco Mousse, Carbonated Beverage (Beverage v...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/27/bb81fab3-c03f-40be-a4e4-6e6ca8748eac_70adc61b-1e20-4748-9edd-fbf47ab3a3c1.jpg"
+       },
+       {
+        "id": "216531536",
+        "name": "Executive 4 Course Meal: Farmhouse",
+        "price": 507,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Reg. Farmhouse, Loaded Paneer Parcel, Choco Mousse, Carbonated Beverage (Beverage variant subject to...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/27/a02b4f5c-811b-49a0-8786-069fad980e89_d36cc466-937e-4ef1-ab01-ebf55650740e.jpg"
+       },
+       {
+        "id": "216531535",
+        "name": "Executive 4 Course Meal: Peppy Paneer",
+        "price": 507,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Reg. Peppey Paneer, Loaded Paneer Parcel, Choco Mousse, Carbonated Beverage (Beverage variant subjec...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/27/2e40deaf-937f-4d77-bad7-a188a5eb78c5_5cd7d72e-5e99-4ea3-8f85-3c0938473bb7.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "5 Course Pizza Feast",
+      "categoryId": "70634523",
+      "items": [
+       {
+        "id": "177541998",
+        "name": "5 Course Meal: Veg Loaded Pizza",
+        "price": 333,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pizza Mania Veg Loaded Pizza + Creamy Tomato Meltz + Crispy Veggie Bites + Choco Bomb + Carbonated B...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/23/316ac894-f35c-4fc8-b50c-b9d689eeda5b_35d728f4-460b-410f-a8fc-c318da996a07.jpg"
+       },
+       {
+        "id": "156695702",
+        "name": "5 Course Meal: Onion Pizza",
+        "price": 213.05,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pizza Mania Onion + Creamy Tomato Meltz + Crispy Veggie Bites + Choco Bomb + Carbonated Beverage (Be...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/dadd20a2-4fce-4da0-9ca0-5748465ab446_e6033e1d-2e3d-41b7-bd0b-0867fcba1cfb.jpg"
+       },
+       {
+        "id": "156695703",
+        "name": "5 Course Meal: Classic Pizza",
+        "price": 193.05,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Pizza Mania Classic + Creamy Tomato Meltz + Crispy Veggie Bites + Choco Bomb + Carbonated Beverage (...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/8/1dd856c2-8eb6-4d46-93f1-d7edca5040a0_53be400d-9c10-4447-821a-01333a07b8dc.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 23,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

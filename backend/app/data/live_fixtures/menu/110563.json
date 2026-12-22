@@ -1,0 +1,1665 @@
+{
+ "kind": "menu",
+ "key": "110563",
+ "recorded_at": "2026-12-20 15:55",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "110563",
+     "name": "Mohan Ji Puri Wale",
+     "city": "Haridwar",
+     "areaName": "Jwalapur",
+     "cuisines": [
+      "Indian",
+      "Fast Food"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "7.2K+ ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "address": "yogi vihar jawalapur haridwar uttharakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d1xpamtb78ypzdbf9wdy"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "categoryId": "-1",
+      "items": [
+       {
+        "id": "179208990",
+        "name": "Plain Dosa",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic South Indian crispy dosa, perfect for a simple and satisfying veg snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/52c3fa1f-ca2c-4fa0-974c-a756dae8d236_c3e22c58-9b59-43cf-92f2-45dc24b8aa1b.JPG"
+       },
+       {
+        "id": "179209043",
+        "name": "Mushroom Chilli",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chatpata mushroom snack, perfect for starting your meal or sharing with friends.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/53f73571-9848-4c91-b608-f020d02c8c7c_f0c4ba37-1411-4238-b2ae-c36980e4dcf6.jpg"
+       },
+       {
+        "id": "179254837",
+        "name": "Fried Momos (8pcs)",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/2d2501f9-d178-4f13-b854-f4f868194a6f_7cb6f97c-f259-43e2-9da2-e739bf4922cf.JPG"
+       },
+       {
+        "id": "179209053",
+        "name": "Chinese Platter",
+        "price": 430,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A filling veg platter with a variety of Chinese-style favorites, perfect for sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/6015ecbd-5a09-4b7c-b1d3-396ce4a5785d_fc32369b-b288-4c32-9ee9-7be0cfaba049.JPG"
+       },
+       {
+        "id": "179254769",
+        "name": "Sponge Rasgulla (1pcs)",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/7/738f1cd4-e475-4eb3-8e0a-933eb3594b30_83ab0ba2-e831-41a9-bc43-684cb4140dd1.jpg"
+       },
+       {
+        "id": "179275656",
+        "name": "Mung Dal Burfi    ",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Moong Dal Burfi Is Made With Roasted Moong Dal (Yellow Lentil), Ghee, Khoya (Mawa), Sugar Syrup That...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/7/83fa9df9-a9d5-4e6c-9231-f4bb8052a693_9f226d6c-2d64-4cc5-9172-5d3d9c8a0024.jpg"
+       },
+       {
+        "id": "179209075",
+        "name": "Namkeen Lassi",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy lassi, perfect for a quick refreshing sip anytime.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/b94be621-b303-45a0-98c0-a657d75747d6_008cc70b-21a3-4cd2-a251-79115a622be0.JPG"
+       },
+       {
+        "id": "179208997",
+        "name": "Palak Paneer",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Comforting And Flavorful Indian Specialty Featuring A Delightful Combination Of Spinach And Soft C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/11108b71-30af-496a-b521-049ba365fc93_128ce46b-6dfa-4026-ae7c-23e6adb0714b.JPG"
+       },
+       {
+        "id": "179209063",
+        "name": "Pav Bhaji",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spiced mashed-vegetable curry topped with butter, served with toasted buttery pav, onion and lemona ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/dfb6a7c3-f5a1-4a19-8ffe-263da8b4c60d_17bdf8e9-90cb-4657-beaf-f66f7bb9f553.JPG"
+       },
+       {
+        "id": "179209064",
+        "name": "Chole Kulche",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chickpea curry slow-cooked with onions, tomatoes and a robust North Indian masala.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/a4c42004-d693-4c6b-b60b-07277e53e765_f051e186-5291-41c8-b66c-ff887c16c8fe.JPG"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Meetha Maza",
+      "categoryId": "3850282",
+      "items": [
+       {
+        "id": "179275634",
+        "name": "Kaju Katli",
+        "price": 335,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Kaju Katli Is A Traditional Indian Dessert Characterized By Its Diamond Shape, Made With Cashew Nuts...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/8262e79d-276c-4a0d-a396-8e419e39baf6_533cbe95-94a8-4455-96e4-42822b399374.JPG"
+       },
+       {
+        "id": "179275606",
+        "name": "Dhokla    ",
+        "price": 70,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Remember Those Fluffy Yellow Bites With Sweet & Sour Flavour In Dhokla. Well, That'S Definitely Dhok...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/83d8143e-0ca0-4718-96c3-e9bb2e4595bc_82aa020e-c802-4dd8-a07d-e18d08dab95a.jpg"
+       },
+       {
+        "id": "179275677",
+        "name": "Kaju Anjeer Barfi    ",
+        "price": 383,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious Sweet Prepared With Kaju Made By Thickening Milk With Sugar , Anjeer And Other Ingredients..."
+       },
+       {
+        "id": "179275640",
+        "name": "Dry Fruit Laddu    ",
+        "price": 335,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Delightfully Flavorful Mastani Flavored With Wholesome Dry Fruit Laddu,Perfect To Refresh Your Sen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/2/5872fbd6-c522-4b4c-b621-bcb14eefff79_7267579c-66aa-4154-afb6-90ef85a0ae6e.jpg"
+       },
+       {
+        "id": "179275630",
+        "name": "Motichoor Laddu",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Motichur Ladoo Is A Round-Shaped Sweetmeat Made From Fine, Tiny Balls Of Besan.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/4448625d-619e-4b07-bcfb-6f229a1021a8_cdbb3f98-0dc7-4376-9bc4-e83ad38f13a9.JPG"
+       },
+       {
+        "id": "179275591",
+        "name": "Mewa Bite 250 Gm    ",
+        "price": 365.25,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Meva Bati Is A Delicious Sweet Made Of Dry Fruits. It Is Made Of Crushed Khoya And Dry Fruit, Make I..."
+       },
+       {
+        "id": "179275653",
+        "name": "Kalakand    ",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A luscious Indian sweet that irresistibly melts in your mouth, leaving a rich and creamy flavor behi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/48ccdd6c-2757-409f-8761-7d4be559aaa5_78f88145-b71a-442b-840f-fa069f783f1d.JPG"
+       },
+       {
+        "id": "179275646",
+        "name": "Milk Cake    ",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Grainy And Sweet, This Traditional Indian Milk Fudge Is An All-Time Hit.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/13/f8133a99-53ee-47f9-aee8-2d928ce369bb_a27139dc-de38-44ef-9e19-7a882432b4ff.jpg"
+       },
+       {
+        "id": "179275628",
+        "name": "Chandrakala    ",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "The Outer Covering Is Made Of Maida And The Filling Is A Mix Of Dry Fruits And Mava. It Is Fried And...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/14/9e8fcf70-3411-4add-af88-64537a3d7b02_6a2ba75c-fefb-4754-84e5-a8900f6efdda.JPG"
+       },
+       {
+        "id": "40757478",
+        "name": "Rabri",
+        "price": 185,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Delightfully Sweet Dish Made With Thick, Creamy Condensed Milk, Spices And Nuts, Served Chilled",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5d814144d86ee73d7b19aef694ead412"
+       }
+      ],
+      "totalItems": 33,
+      "hasMoreItems": true
+     },
+     {
+      "title": "China Sizzle",
+      "categoryId": "3850280",
+      "items": [
+       {
+        "id": "179209053",
+        "name": "Chinese Platter",
+        "price": 430,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A filling veg platter with a variety of Chinese-style favorites, perfect for sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/6015ecbd-5a09-4b7c-b1d3-396ce4a5785d_fc32369b-b288-4c32-9ee9-7be0cfaba049.JPG"
+       },
+       {
+        "id": "30489198",
+        "name": "Veg Fried Rice & Manchurian",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Wok tossed rice sauted with seasonal vegetables with vegetable manchurian is grated mixed vegetables...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/8/65447749-01c5-48c7-a72f-d6a7a28930d6_925ef043-96d7-4fbd-8377-afa5c88dbd07.jpg"
+       },
+       {
+        "id": "179209043",
+        "name": "Mushroom Chilli",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chatpata mushroom snack, perfect for starting your meal or sharing with friends.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/53f73571-9848-4c91-b608-f020d02c8c7c_f0c4ba37-1411-4238-b2ae-c36980e4dcf6.jpg"
+       },
+       {
+        "id": "179209028",
+        "name": "Chilli Paneer",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic paneer dish, perfect as a dry snack or a starter to share.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/775cb803-221b-4217-9248-cac79fae4e4c_cdd2bd5e-af80-4874-a07b-167f54e1d67c.JPG"
+       },
+       {
+        "id": "30132676",
+        "name": "Veg Manchurian & Noodles",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "An indulgent combo of perfectly cooked noodles paired with delicious veg manchurian gravy",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/7/51fa925a-95ad-48b7-adf8-74140ac84668_2fbb6ba8-9637-4518-b889-2f9073a43cd3.jpg"
+       },
+       {
+        "id": "179209041",
+        "name": "Honey Chilli Potato",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy and flavorful snack with a touch of sweet and zesty notes.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/7b00767a-dc73-4877-84a1-114509ad7187_cd8d6cbc-270c-4355-833a-15385b318520.JPG"
+       },
+       {
+        "id": "179209027",
+        "name": "Manchurian Plate",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crisp vegetable manchurian tossed in a tangy garlicky sauce, tossed in warm spices."
+       },
+       {
+        "id": "179209046",
+        "name": "Singapuri Noodles",
+        "price": 390,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A plate of tasty veg noodles cooked in a special Singapuri style full of flavor.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/8f99c776-aed5-4f9b-86ff-c501a3fb4593_97c2aadb-f59d-4fbd-bd57-c6fe43ed2964.JPG"
+       },
+       {
+        "id": "179209045",
+        "name": "Hakka Noodles",
+        "price": 320,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic veg noodle dish that's perfect for a quick meal or sharing with friends.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/c4ffbb12-be67-4be5-b913-0be631e3cd96_c9b9a30a-e979-4e82-a0db-e1dcb6a65d95.JPG"
+       },
+       {
+        "id": "179209035",
+        "name": "Spring Roll",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy and tasty snack, perfect for enjoying anytime.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/b908b3b9-ad94-4d2b-87d9-80aa993aa413_4126f661-928a-4c63-b1b5-0dc23e4fac3a.JPG"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Southern Spices",
+      "categoryId": "3850279",
+      "items": [
+       {
+        "id": "179208991",
+        "name": "Masala Dosa",
+        "price": 255,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crisp South Indian rice-and-lentil crepe stuffed with spiced potato masala. Served with sambar and a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/4acad49d-b71b-4058-aed3-b9b42a1205bf_d9f1121e-e014-4d34-84a0-98cc84a49bfc.jpg"
+       },
+       {
+        "id": "179209020",
+        "name": "South Indian Platter",
+        "price": 420,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty veg snack with South Indian flavors, perfect for enjoying and sharing."
+       },
+       {
+        "id": "30489190",
+        "name": "Idli Sambar",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, fluffy steamed rice-and-lentil cakesa light, healthy and served with sambar and chutney.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fou3v3yfrhfpxlw4hrx4"
+       },
+       {
+        "id": "179208996",
+        "name": "Paneer Masala Dosa",
+        "price": 340,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crisp dosa filled with tasty paneer masala, perfect for a hearty South Indian meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/23/dda20f27-5322-406a-978e-c5897f25bdbc_abc68616-91c9-47d3-87b4-8c9e796da803.jpg"
+       },
+       {
+        "id": "179254833",
+        "name": "Rawa Paneer Dosa",
+        "price": 365,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and crispy dosa made with rawa, filled with a tasty paneer twist.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/636da2c3-c677-43ca-b529-49f66131e7a7_a71d4155-91df-4b79-afe1-8dc4c17c2525.JPG"
+       },
+       {
+        "id": "179254832",
+        "name": "Mysore Paneer Dosa",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy dosa stuffed with soft paneer, perfect for a hearty South Indian snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/ccfab5e0-fd19-45fd-b641-4f2b079fc2e3_49cbb837-642c-43b4-86a7-1e31f1076cea.JPG"
+       },
+       {
+        "id": "179208993",
+        "name": "Onion Dosa",
+        "price": 255,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy dosa cooked with a generous layer of tasty onions for a simple, filling bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/6b7e53ca-66ea-4e0e-a079-a70799ff1d97_ecb80f69-b614-4885-ac3a-757f04e57223.JPG"
+       },
+       {
+        "id": "179208995",
+        "name": "Onion Masala Dosa",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crisp dosa filled with tasty onion masala, perfect for a satisfying snack or meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/a47f75f7-832b-44c5-adfc-b2fc050f48cd_0b9cc15c-35e6-4643-918a-514d4b343f46.JPG"
+       },
+       {
+        "id": "179209013",
+        "name": "Spring Roll Dosa",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crispy dosa rolled like a spring roll, perfect for a tasty veg snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/3a2c7b09-af5b-4a0d-a280-062a85f59a83_ccbd2581-bc66-41c8-968a-b42beca235b9.JPG"
+       },
+       {
+        "id": "179254822",
+        "name": "Rawa Masala Dosa",
+        "price": 295,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A crisp and tasty dosa with masala, made using rawa for a light and filling bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/e2bd705f-aac0-4bcd-b950-399b8c268493_8429e5cb-dcb5-4f5b-9748-42ece835b693.JPG"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Other Items",
+      "categoryId": "65285780",
+      "items": [
+       {
+        "id": "35742910",
+        "name": "Mutter Mushroom",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A comforting mushroom and green peas gravy, perfect with rotis or steamed rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/19/dd7c644d-e717-43ce-be4c-e7f90678fa7e_7a3d9d0c-132a-4f77-967d-3ab8a2d21816.JPG"
+       },
+       {
+        "id": "91226193",
+        "name": "Dal Punjabi",
+        "price": 400,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic Punjabi-style dal with rich and hearty gravy, perfect with rice or roti.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/21/22665f36-70e4-4163-858b-d81fd121965c_5a25991d-0edf-411f-9d73-28faf21b312a.jpg"
+       },
+       {
+        "id": "179209024",
+        "name": "Malai Kofta",
+        "price": 525,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A creamy and soft veg kofta curry cooked in rich and flavorful gravy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/8881c00d-ff8e-4676-b936-c113c52e3784_534d484b-8dd8-40d4-b3c2-24d080d262e9.JPG"
+       },
+       {
+        "id": "179209007",
+        "name": "Dal Makhani",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery and creamy dal gravy perfect for enjoying with rice or naan.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/be77fe2a-b63a-4324-bcb3-1dd704a4d353_d034a174-ec1a-4624-86c5-811adbe4a21e.jpg"
+       },
+       {
+        "id": "179209008",
+        "name": "Dal Tadka",
+        "price": 400,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery dal gravy perfect with rice or rotis, straight from the curry family favorites.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/46bcc4ad-445e-47bc-ba7f-2477b0427ddc_2b637ddd-0ebc-4723-9b79-0ff797b308d5.jpg"
+       },
+       {
+        "id": "35742911",
+        "name": "Mix Veg",
+        "price": 400,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic veg curry with a rich, flavorful gravy, perfect for your everyday meals.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/0b0dcb5b1a7d54e293461057b4259720"
+       },
+       {
+        "id": "179209010",
+        "name": "Rajma Masala",
+        "price": 390,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic Rajma gravy that pairs perfectly with rice or roti, full of homely curry flavors.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/8edcb2d3-9e62-4a4b-9817-c82ff2203780_d88e045f-d3ae-4aeb-9b8d-a49445fd02f5.JPG"
+       },
+       {
+        "id": "179254782",
+        "name": "Kadhai Pakoda",
+        "price": 390,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crisp fritters of onion in a spiced gram-flour batter, served piping hot.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/11/6968cc84-29d3-44a4-b86f-053dc1dab9fd_06fa69d8-ced4-47e7-8578-394e4477452b.jpg"
+       },
+       {
+        "id": "91226503",
+        "name": "Aloo Jeera",
+        "price": 365,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic Aloo dish cooked dry with jeera, perfect as a main course for your meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/49fb4d90-94ae-4f99-9b09-ce7681982d3c_def6ce82-002c-45d3-9a72-e2e0886377d4.JPG"
+       },
+       {
+        "id": "179254781",
+        "name": "Aloo Gobhi",
+        "price": 365,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic Aloo Gobhi dish that's dry and perfect as a main course for a wholesome meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/13/ea2e070b-6478-40ac-ad9e-5866bb3e6023_910641f3-586b-4ec5-84fc-7d33a920afb5.JPG"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Indian Main Course",
+      "categoryId": "65285779",
+      "items": [
+       {
+        "id": "179208989",
+        "name": "Paneer Lababdar",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery paneer curry with rich, flavorful gravy, perfect for enjoying with naan or rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/435be615-f900-40df-98d5-db050aaacb32_dddd917a-37e8-4f21-92a6-7366f5c6f413.JPG"
+       },
+       {
+        "id": "35742914",
+        "name": "Paneer Butter Masala",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery and creamy paneer curry that's perfect with naan or rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/67669ed1818487a2c33fc230cf0a016d"
+       },
+       {
+        "id": "179208992",
+        "name": "Shahi Paneer",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery paneer curry with rich gravy, perfect for pairing with naans or rice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/8/236445aa-ba5a-469a-b206-c3d133deb3be_5e626b53-177c-4632-8912-32ed2040e997.JPG"
+       },
+       {
+        "id": "35742915",
+        "name": "Kadhai Paneer",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Punjabi-style paneer curry with a thick, masala-packed gravy perfect for meals.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/dc725d49b17c453dc6899df89d42da03"
+       },
+       {
+        "id": "179208988",
+        "name": "Paneer Tikka Masala",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic paneer gravy with soft chunks of paneer in a tasty, masala-filled curry.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/d9fbc83a-c95e-4558-ad24-f7c788dd0f41_6b460ebb-de62-4190-9337-afead3636b2c.JPG"
+       },
+       {
+        "id": "179254777",
+        "name": "Paneer Do-Pyaza",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A hearty paneer curry with a rich, flavorful gravy, perfect for a satisfying meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/fc7f7356-aba2-434c-bcf1-c510356d2c5f_169583ef-d4a3-49f8-b883-69566a347b33.JPG"
+       },
+       {
+        "id": "179254779",
+        "name": "Mater Paneer",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer cooked in a tasty, rich gravy, perfect for your curry cravings.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/f105b3a8-6b41-421c-a8a0-5b2ab1a1a4c1_24c88efc-2f10-4658-a623-7bd6e06d0ea3.JPG"
+       },
+       {
+        "id": "179208997",
+        "name": "Palak Paneer",
+        "price": 435,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Comforting And Flavorful Indian Specialty Featuring A Delightful Combination Of Spinach And Soft C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/11108b71-30af-496a-b521-049ba365fc93_128ce46b-6dfa-4026-ae7c-23e6adb0714b.JPG"
+       },
+       {
+        "id": "179254778",
+        "name": "Paneer Bhujia",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic paneer dish cooked with simple bhujia-style flavors for a comforting meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/80e9c157-9683-4b4f-b783-a36db55311cc_18ba09a0-af31-4a1a-99e3-48362d2b06a2.JPG"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combo Meals",
+      "categoryId": "3850275",
+      "items": [
+       {
+        "id": "179208986",
+        "name": "Rajma Chawal",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Red kidney beans simmered in a thick, spiced onion-tomato gravya Punjabi comfort food at its best.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/7995d05f-5cb3-42f6-bcb2-90645ad186f7_b789bc45-bf40-4c2d-a7b3-0806b9141823.jpg"
+       },
+       {
+        "id": "179208981",
+        "name": "Veg Thali",
+        "price": 425,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Dal Makhani+ Matar Paneer+ Mix Veg Rice+ Raita+ Sweet+ 1 Lachha Paratha+ 1 Butter",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/23/2c32f9d3-610e-45b7-8b50-cc58fb5d92c6_bf7d47ac-bc08-48b1-ad0c-114737c5a578.jpeg"
+       },
+       {
+        "id": "179208984",
+        "name": "Kadi Chawal",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/ff5683f5-4286-484d-898c-c7784303df3a_90a9af42-321d-451d-8e95-f85ac9273b72.jpg"
+       },
+       {
+        "id": "179208982",
+        "name": "Kadi Rajma Thali",
+        "price": 365,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Kadi+ Rajma+ Rice+ Salad+ Sweet+ 1 Lachha Paratha+ 1 Butter Naan",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/23/b2bcb7ae-26fb-4a4c-8c5b-8e223a9dfe04_d064fa4f-efc1-4634-b0bd-89e908cd8217.jpeg"
+       },
+       {
+        "id": "179208987",
+        "name": "Dal Makhani Chawal",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Slow-cooked black lentils and kidney beans in a rich, creamy tomato-butter gravya Punjabi-style comf...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/18/4cdf0fdb-15ae-4c74-90ef-df91400d92a7_e01f5b97-6288-421f-aefb-f7b704e663e7.jpg"
+       },
+       {
+        "id": "179254820",
+        "name": "Chole Chawal",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Spicy chickpea curry slow-cooked with onions, tomatoes and a robust North Indian masala.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/144df475-a248-456b-ac17-cc5e96d09e4c_d934d9c7-d272-4167-be67-7d60a9ed6c2a.JPG"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Munchies",
+      "categoryId": "65285789",
+      "items": [
+       {
+        "id": "179209063",
+        "name": "Pav Bhaji",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spiced mashed-vegetable curry topped with butter, served with toasted buttery pav, onion and lemona ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/dfb6a7c3-f5a1-4a19-8ffe-263da8b4c60d_17bdf8e9-90cb-4657-beaf-f66f7bb9f553.JPG"
+       },
+       {
+        "id": "179209064",
+        "name": "Chole Kulche",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Spicy chickpea curry slow-cooked with onions, tomatoes and a robust North Indian masala.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/a4c42004-d693-4c6b-b60b-07277e53e765_f051e186-5291-41c8-b66c-ff887c16c8fe.JPG"
+       },
+       {
+        "id": "179209070",
+        "name": "Raj Kachauri Plate",
+        "price": 185,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour..."
+       },
+       {
+        "id": "179209073",
+        "name": "Special Dahi Bhalla",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and tangy dahi bhalla soaked in curd, a classic treat for chaat lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c3e31051-fb5f-4c71-9b6c-6fbcf73e1475_1c86da94-5ca5-4168-a823-175f18416abc.jpg"
+       },
+       {
+        "id": "30132689",
+        "name": "Chaat Papdi Bhalla",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "179254764",
+        "name": "Dahi Gol Gappe",
+        "price": 125,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fresh set curd, cool and creamy, chilled with a smooth frothy texture."
+       },
+       {
+        "id": "179254761",
+        "name": "Aloo Tikki Plate (1pcs)",
+        "price": 90,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Golden, pan-fried potato patties spiced with herbs and served with tangy chutneys."
+       },
+       {
+        "id": "179254762",
+        "name": "Aloo Tikki Chole (1 Pcs)",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "179254763",
+        "name": "Gol Gappe (8pcs)",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour..."
+       },
+       {
+        "id": "179254760",
+        "name": "Samosa With Chole & Dahi",
+        "price": 70,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 12,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 21,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "110563",
+     "name": "Mohan Ji Puri Wale",
+     "city": "Haridwar",
+     "areaName": "Jwalapur",
+     "cuisines": [
+      "Indian",
+      "Fast Food"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "7.2K+ ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "address": "yogi vihar jawalapur haridwar uttharakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d1xpamtb78ypzdbf9wdy"
+    },
+    "categories": [
+     {
+      "title": "Our Speciality",
+      "categoryId": "3850277",
+      "items": [
+       {
+        "id": "179209059",
+        "name": "Chole Puri Plate (4 Piece)",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "4Pcs bedwi puri served with chole,tari aloo,sukhe aloo,kaddu and suji halwa(100gm)[ without onion ga...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/23/0c8253b1-2986-4938-aa44-c9a86a22a2cf_f42ddf3c-3793-4650-9308-06877d187408.jpeg"
+       },
+       {
+        "id": "179254785",
+        "name": "Chole Bhature Plate (2pcs)",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fluffy, deep-fried leavened bread served piping hot with spicy cholea a North Indian classic.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/f757b491-1ade-4839-b605-5999cc8a5ae0_0123b9eb-97e0-43da-a83a-45d30950aadb.jpg"
+       },
+       {
+        "id": "179254786",
+        "name": "Khasta Kachori Plate (2pcs)",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/d2063bce-2b13-42d0-946b-1b7396f49ad6_88a4021f-19ed-46a1-a04d-e747af064238.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Winter Special",
+      "categoryId": "18164437",
+      "items": [
+       {
+        "id": "158146654",
+        "name": "Pinni ( 1 Kg )",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "179275629",
+        "name": "Mung Dal Halwa    ",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Indulge in a delectable and comforting Winter Special treat that is rich, smooth, and perfect to war...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/f09b62f2-e6cc-494e-9454-4a657829b14b_a3a25b89-2c10-4de0-b246-ffaa7f8d670d.jpg"
+       },
+       {
+        "id": "179275635",
+        "name": "Jalabi",
+        "price": 165,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A delectable treat perfect for winter, this vegetarian delight is sure to warm both body and soul.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/9d2ccf04-f32e-48bc-8a72-b15c00f84365_f2ba09fb-6b43-4b40-bfe4-73e5f47bb7c1.jpg"
+       },
+       {
+        "id": "157096713",
+        "name": "Sarson Ka Saag",
+        "price": 370,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Vegetarian Dish Which Is Made Using Seasonal Mustard Leaves Along With Other Leafy Veggies"
+       },
+       {
+        "id": "82095754",
+        "name": "Makki Ki Roti Aur Sarson Ka Saag",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "2 Roti + Sarson Ka Saag + Plain Rice + White Butter + Gud"
+       },
+       {
+        "id": "80169672",
+        "name": "Till Ladu",
+        "price": 185,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "179275665",
+        "name": "Mooli Ka Paratha    ",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Delicious tandoori paratha served with dahi and achar"
+       },
+       {
+        "id": "157096714",
+        "name": "Makke Ki Roti",
+        "price": 45,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft whole wheat roti cooked on a griddle served fresh and warm"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Basmati Ka Khazana",
+      "categoryId": "65301382",
+      "items": [
+       {
+        "id": "179209042",
+        "name": "Veg Biryani",
+        "price": 375,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic Veg Biryani made with flavorful rice, perfect for a wholesome meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/ee09ae03-46c6-447e-81aa-ccc16bf3e3ff_ddfe66a2-6467-43b0-87c5-5730dab704db.JPG"
+       },
+       {
+        "id": "179209040",
+        "name": "Veg Pulao",
+        "price": 375,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A bowl of flavourful rice cooked with fresh veggies, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/14/ccb219c6-1d6b-4ee5-9455-a902f33f4d65_8efb10b0-0df0-40d8-830e-c20ff57ebb12.JPG"
+       },
+       {
+        "id": "179209038",
+        "name": "Jeera Rice",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A bowl of simple, tasty rice cooked with jeera, perfect with curries or on its own.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/80f53272-8fe5-43af-a49a-14b7cd8ce11c_dd1e37f6-bc9e-4f37-8a18-a12df98e561e.JPG"
+       },
+       {
+        "id": "179209036",
+        "name": "Plain Rice",
+        "price": 225,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A simple and comforting rice dish, perfect on its own or as a base for curries.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/16/4baa35ae-cfd3-4436-88c9-306a8c5933ff_affadbbf-e696-4c25-8ca6-4a527badfa7c.JPG"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Snacks",
+      "categoryId": "65285781",
+      "items": [
+       {
+        "id": "179209032",
+        "name": "Achari Paneer Tikka",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A tangy and tasty paneer tikka full of achari flavours, perfect for a hearty snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/cd74787e-3201-49ba-bcdf-c4eae8ff92c0_8b4a4978-db78-4511-987e-f593afd37c86.JPG"
+       },
+       {
+        "id": "179209029",
+        "name": "Paneer Tikka",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A classic paneer tikka, grilled to tasty perfection for a quick snack or sharing bite.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/d0e1746e-26c9-48bc-becc-f41b78988dc2_7548e983-e1ae-411e-ad1f-83938c790a1a.JPG"
+       },
+       {
+        "id": "35743017",
+        "name": "Mushroom Tikka",
+        "price": 425,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A smoky and tasty mushroom snack cooked in classic tikka style.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/4b657c869f656987d6ae81f00fead27a"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Tandoor Se",
+      "categoryId": "65285786",
+      "items": [
+       {
+        "id": "30132700",
+        "name": "Paneer Naan With Gravy",
+        "price": 240,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft naan stuffed with paneer, paired perfectly with a hearty serving of flavorful gravy."
+       },
+       {
+        "id": "125588655",
+        "name": "Aloo Paratha",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A soft and buttery flatbread stuffed with tasty aloo, perfect for a hearty desi meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/c8f2d1f3-1003-4fd7-85c7-c4cd5ca006b3_5cb968ce-5754-4077-a44e-b9f46fef2091.jpg"
+       },
+       {
+        "id": "125588658",
+        "name": "Paneer Paratha",
+        "price": 185,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and buttery Paneer Paratha for a filling meal or a satisfying snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/b0622b54-db9b-4aeb-a12b-0e7aef1eaaf4_015dc668-ab12-48e4-a44e-1a2a82bd5baf.jpg"
+       },
+       {
+        "id": "179254787",
+        "name": "Gobhi Paratha",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and crispy paratha stuffed with tasty gobhi filling, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/b3daef6f-5264-4d4d-b3b5-251e230fdbf1_46c2ff1d-4798-4999-8e18-5c5184ce7239.JPG"
+       },
+       {
+        "id": "179254819",
+        "name": "Mix Paratha",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A tasty mix of veggie parathas, crisp outside and soft inside, perfect for sharing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/b79fa1e3-526e-4fe6-90ef-2a5da50da3ac_3179b5b2-7e64-4107-953c-16ab4d8dd5e7.JPG"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Continental",
+      "categoryId": "3850281",
+      "items": [
+       {
+        "id": "158146655",
+        "name": "Veg Cheese Pizza",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A cheesy and loaded veg pizza that's perfect for sharing or satisfying cravings.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/ee242b5b-482b-47db-ab6a-a90a2e5305e6_ad05e86e-7a15-4f4e-9a0e-572bbce66217.JPG"
+       },
+       {
+        "id": "179209077",
+        "name": "Grilled Cheese Sandwich",
+        "price": 205,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery and crispy veg sandwich with a rich cheese filling, perfect for a quick snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/2ae28fa3-232c-4d60-a027-94dfae404a36_10876796-d961-4983-af55-a3c6287f44ba.JPG"
+       },
+       {
+        "id": "179209079",
+        "name": "French Fries",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Classic fries cooked to a golden crisp, perfect as a veg-friendly snack or to share.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/f93e86a3-e3ac-45d5-b75d-18118cb8b4e1_4e1deec4-7fe1-4d2b-b95c-840ae3798aeb.JPG"
+       },
+       {
+        "id": "179209078",
+        "name": "Veg Sandwich",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A buttery and filling veg snack packed between soft toasted bread slices.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/c97363f9-8f85-4e73-96db-608da042558e_1fa14def-b7d8-4a9d-9c2f-14c41c4ae325.JPG"
+       },
+       {
+        "id": "179209076",
+        "name": "Veg Burger",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic snack with a tasty veggie patty tucked inside soft, fresh buns.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/15/ef4378a2-8f4c-4b63-83e3-38aff35b93fc_5a2c013e-f753-4169-afe9-3387bad2d6fc.JPG"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Sweets",
+      "categoryId": "77808679",
+      "subcategories": [
+       {
+        "title": "Nota",
+        "categoryId": "80447154",
+        "items": [
+         {
+          "id": "130549971",
+          "name": "Gajar Halwa",
+          "price": 200,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A Classic Indian Sweet Dish Made With Carrot And Sugar In Ghee",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/9/4b28cd33-4592-4c2f-a8dd-20432419a28f_481101aa-1a00-49dd-adc6-39b3d186f6c7.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Others",
+        "categoryId": "77809694",
+        "items": [
+         {
+          "id": "205945729",
+          "name": "Anjeer Burfi (suger free)",
+          "price": 375,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "205945712",
+          "name": "Pinni",
+          "price": 195,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Urad dal pinni loaded with dry fruits and gond"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Naan",
+      "categoryId": "65285784",
+      "items": [
+       {
+        "id": "179209057",
+        "name": "Paneer Stuffed Naan",
+        "price": 135,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and buttery naan stuffed with flavorful paneer, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/dffdd766-bdd8-4b72-b215-f2399da64d80_929173af-e079-4a3b-a632-5bd95f84e69d.JPG"
+       },
+       {
+        "id": "179209056",
+        "name": "Stuffed Naan",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft Naan stuffed with tasty fillings, perfect as a hearty veg snack or meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/211ff972-7f4f-4243-90e4-0806f2415cd0_4b8dd281-f8bd-4437-a134-7af71732188b.JPG"
+       },
+       {
+        "id": "35743022",
+        "name": "Garlic Naan",
+        "price": 125,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and buttery Indian bread with a hint of garlic, perfect to pair with your favorite curries.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/303fba1c34dbfeb7f3450d70196f69af"
+       },
+       {
+        "id": "179209055",
+        "name": "Butter Naan",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft and buttery naan, perfect for pairing with your favorite veg curries or gravies.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/8815f4c2-b7a7-4d7d-a57f-3966688ea026_e8ee3cc3-ca7b-436e-bea0-1122c9a6a130.JPG"
+       },
+       {
+        "id": "179209054",
+        "name": "Plain Naan",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft and fluffy veg naan, perfect for pairing with your favorite curries or gravies.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/374a5b23-f8e6-46c7-b5ea-672d625e88d4_e4b11de8-e2f0-4bd9-9206-108caf0dd0af.JPG"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 21,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "110563",
+     "name": "Mohan Ji Puri Wale",
+     "city": "Haridwar",
+     "areaName": "Jwalapur",
+     "cuisines": [
+      "Indian",
+      "Fast Food"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "7.2K+ ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "address": "yogi vihar jawalapur haridwar uttharakhand",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d1xpamtb78ypzdbf9wdy"
+    },
+    "categories": [
+     {
+      "title": "Salad And Raita",
+      "categoryId": "65285778",
+      "items": [
+       {
+        "id": "35742906",
+        "name": "Mix Raita",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A bowl of creamy curd mixed with fresh veggies, perfect as a veg raita side.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/e87e8e6e-8180-4925-b9dc-92fa4d2ea61c_82a13ed2-b5be-435c-8b25-ea022f7b8ce4.JPG"
+       },
+       {
+        "id": "179208980",
+        "name": "Boondi Raita",
+        "price": 200,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A bowl of chilled curd mixed with soft and tasty boondi, perfect to pair with your meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/8/c0116b1f-149a-42a3-9b22-6ae1fe4910bf_2413d28f-5cf4-4ca6-8fcc-dff5955d3a9a.JPG"
+       },
+       {
+        "id": "179208978",
+        "name": "Green Salad",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A bowl of fresh and crisp veggie goodness, perfect for light and simple meals.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/a8bc5ff4-35f0-4cdb-a81a-279c93e01b23_e3a992bf-0105-4bf1-b3fc-ef45e5ad55a4.JPG"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Roti",
+      "categoryId": "65285783",
+      "items": [
+       {
+        "id": "179209051",
+        "name": "Missi Roti",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Punjabi-style roti made with seasoned flour, perfect with a curry or for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/f9ef48b9-d5de-44d5-976a-9a193d51844b_5e5d0170-b5cd-4ee6-bdf3-e4ce5857b929.JPG"
+       },
+       {
+        "id": "91185985",
+        "name": "Butter Roti",
+        "price": 45,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft Indian bread with a buttery finish, perfect for pairing with your favorite veg curries.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/70a63d9df0296ca5a7132ed7f2ba0a66"
+       },
+       {
+        "id": "179209047",
+        "name": "Plain Roti",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft and simple Indian bread, perfect to pair with any veg curry or dal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/cf54d87b-62bc-4a19-8cb7-18a0d5ae79f7_42317877-bd12-4324-85bb-5f570fd16c80.JPG"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Sugar And Ice",
+      "categoryId": "65285790",
+      "items": [
+       {
+        "id": "30489174",
+        "name": "Lassi",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Thick, creamy yoghurt-based lassi blended coola sweet, salty or fruit-flavoured to taste.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ntajbyrzw7o0vkbgvxbd"
+       },
+       {
+        "id": "179209075",
+        "name": "Namkeen Lassi",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A chilled and creamy lassi, perfect for a quick refreshing sip anytime.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/b94be621-b303-45a0-98c0-a657d75747d6_008cc70b-21a3-4cd2-a251-79115a622be0.JPG"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Paratha",
+      "categoryId": "65301383",
+      "items": [
+       {
+        "id": "125588654",
+        "name": "Paneer Stuffed Paratha",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and buttery paratha packed with a tasty paneer filling, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/dfe28a43-23bc-4eb2-8440-a07dfbcb9014_a63280e2-4c1e-4a42-b13d-fd22560ac366.JPG"
+       },
+       {
+        "id": "179254784",
+        "name": "Lachha Paratha",
+        "price": 90,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy and flaky layers make this veg paratha a satisfying choice for any meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/10/14/083badf6-7427-4a94-b68d-58c449c6e0ad_4d5729e3-997c-4d39-a806-eed8b748ed04.JPG"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Starters & Kebabs",
+      "categoryId": "83417690",
+      "items": [
+       {
+        "id": "217465790",
+        "name": "Manchurian Dry",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Dry Spicy Chinese Style Vegetable Manchurian"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 21,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

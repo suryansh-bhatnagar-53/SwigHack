@@ -1,0 +1,195 @@
+{
+ "kind": "search",
+ "key": "momos",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "restaurants": [
+   {
+    "id": "1361602",
+    "name": "Chinese Wok (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "234",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/22/c316b70b-c96c-4ce1-9d53-80dfe8fd8c95_6db08aa3-e543-4198-98ed-37d382f6a3f0.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "944007",
+    "name": "Angeethi by Gaurav",
+    "cuisines": [
+     "North Indian"
+    ],
+    "avgRating": 4,
+    "totalRatings": "243",
+    "costForTwo": "₹350 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 6.5,
+    "deliveryTimeMinutes": 41,
+    "deliveryTimeRange": "35-40 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/8/20/a87cc6ae-a5b0-477a-87ba-57e0204b7828_b5a10c79-7d8d-4992-adc8-15db28936077.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "74373",
+    "name": "Walk In Woods (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "32K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 8.2,
+    "deliveryTimeMinutes": 52,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/4/552f6040-9cb8-45f2-9e2e-8ba8021df16a_10f85d43-7bd3-4a22-b12b-13aa60b793d7.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "648510",
+    "name": "Bharawan Di Hatti",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Snacks"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "1.7K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Chukkuwala",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 36,
+    "deliveryTimeRange": "30-35 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/8ea75aad-8ec4-4cbf-955e-41e2ffc247f7_ce03e9de-551b-49af-afcb-8f107fabd267.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "936",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 8.4,
+    "deliveryTimeMinutes": 54,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/9f367f6842d9a20c41acf4ee4be1bdb8",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "78098",
+    "name": "Hot Drive Angithi (By Fateh)",
+    "cuisines": [
+     "Chinese",
+     "Tandoor"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "5.9K+",
+    "costForTwo": "₹270 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 8.9,
+    "deliveryTimeMinutes": 47,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/30469aa3e74bdf4451565d40b3f68eb6",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1361603",
+    "name": "Big Bowl (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "210",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/7be5a5bde35cdf9f2bf3ecff1095f8e7",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "299515",
+    "name": "Khopche",
+    "cuisines": [
+     "Indian",
+     "Snacks",
+     "Beverages"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "897",
+    "costForTwo": "₹300 for two",
+    "areaName": "Balliwala",
+    "distanceKm": 8.9,
+    "deliveryTimeMinutes": 54,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/cc3fce49-6601-4f32-89ec-80601811fe82_930b2b60-1e6e-4180-bd4a-1bd8b5a248fe.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "75368",
+    "name": "Cafe Bmg (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Snacks"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "4.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Indira Nagar",
+    "distanceKm": 7.6,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/26/6748e676-f862-4548-8c28-577fa80f9afc_b30a7bf4-b048-47da-b047-9ad3964a0b67.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "671902",
+    "name": "Wow! Momo",
+    "cuisines": [
+     "Momos",
+     "Chinese",
+     "fastfood",
+     "Asian",
+     "Beverages"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "1.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Hathibarkala Salwala",
+    "distanceKm": 11.6,
+    "deliveryTimeMinutes": 62,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/13/319d02fc-2e11-4b8d-942b-02b83ac38075_6b3716cb-bcba-44dc-85e6-d22fb42bc079.png",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 322,
+  "totalDishes": 0,
+  "query": "momos",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

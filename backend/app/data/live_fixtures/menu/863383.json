@@ -1,0 +1,1240 @@
+{
+ "kind": "menu",
+ "key": "863383",
+ "recorded_at": "2026-12-20 15:54",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "863383",
+     "name": "Silver Spoon",
+     "city": "Haridwar",
+     "areaName": "Jwalapur",
+     "cuisines": [
+      "Snacks",
+      "Fast Food"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "225 ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "address": "Shop No : Na , Floor : 0 , silver spoon , ",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/3/29/c8a011a9-608d-41bf-9a91-3b4b99e7577c_863383.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "categoryId": "-1",
+      "items": [
+       {
+        "id": "137276441",
+        "name": "Chilli paneer dry",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy paneer strips tossed in bold flavors, a perfect pick from our dry starter range.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/f31fbf6d-75d7-4bee-8f97-52acb8cdfdd7_24ce391b-0196-43eb-b019-d788d4e4b84e.jpg"
+       },
+       {
+        "id": "137276452",
+        "name": "Veg in hot garlic sauce",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A creamy dish prepared by cooking black lentil and red kidney beans in a delicious gravy",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/bcc3406a-c110-40bc-8522-e93d4cab704e_f22748fc-a61a-4cf0-bcbd-f729b41cdc12.JPG"
+       },
+       {
+        "id": "137276453",
+        "name": "Veg machurian dry",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Assorted Minced Vegetable And Cottage Cheese Dumplings Tossed With Manchurian Sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/14/d5e4daa2-ac8b-4a83-801f-2f56008eb7b2_6ebf3706-2134-4df6-afd7-bee2027ded59.JPG"
+       },
+       {
+        "id": "137276442",
+        "name": "Chilli paneer gravy",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cubes in a rich, flavorful gravy perfect to pair with rice or rotis.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/481f9969-f89e-4f4b-9d58-8bdb3ebd28b5_dd99246e-9666-46af-8e40-e1b9179d671c.JPG"
+       },
+       {
+        "id": "137276444",
+        "name": "Schezwan fried rice",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Slightly Spicy Dish Made By Tossing Vegetables And Rice In A Garlic And Chilli Flavoured Schezwan",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/19/a1b1da9f-6359-4202-ad3c-7e548541da48_6f714b1a-f146-45ac-ac98-43f40428d733.JPG"
+       },
+       {
+        "id": "137276445",
+        "name": "Chilli garlic rice",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Boiled veggies and fried garlic with chilli in flavourful rice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/3229812f-838f-4f9f-97eb-56cc79ff9f7c_9fb2dcf1-6ee7-4df8-966c-5617cc06eec5.JPG"
+       },
+       {
+        "id": "137276446",
+        "name": "Hakka noodles",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and tasty veg noodles cooked with a hint of desi-style Hakka flair.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/c01ffec6-0c59-489a-bda3-5761aec20703_5778cbb9-0b4f-453e-b12f-940ab2867177.jpg"
+       },
+       {
+        "id": "137276447",
+        "name": "Chilli garlic noodles",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and tasty noodles tossed with garlic and chilli, perfect for veg lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/8c8dd1b7-4b0d-461c-87b2-e0d8d1ecf751_90d27066-8e77-47fe-a090-055053a8f7be.JPG"
+       },
+       {
+        "id": "137276448",
+        "name": "Schezwan noodles",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A plate of tasty veg noodles with a kick of bold schezwan flavors, perfect for noodle lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/19/2975bf7d-0321-4f5d-b01c-2b2dc060ad2c_dd45c703-72b7-4c4a-8e74-646c33eb5f8f.JPG"
+       },
+       {
+        "id": "137276450",
+        "name": "Sweet and sour veg",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavourful vegetable dish cooked with aromatic spices and fresh seasonal ingredients",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/8609364f-59fd-486b-9a68-c11c51fd1f0c_ff880753-bf8a-4e36-a213-33586abf0e8e.JPG"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Main Course",
+      "categoryId": "46941829",
+      "items": [
+       {
+        "id": "137276543",
+        "name": "Paneer lababdar ",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer in a velvety, mildly spiced tomato-onion gravy enriched with cream and cashews.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/13/e09f95dc-f6b3-42d1-b845-140a556f4a3f_1d0e19d2-7010-4516-8af4-128aa85bc454.jpg_compressed"
+       },
+       {
+        "id": "137276525",
+        "name": "Dal makhani      ",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A rich and creamy Indian specialty made with lentils and a velvety tomato and butter sauce.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/086dfbcc-5154-42e2-9d07-f17b6fe740bf_ba89f371-f724-4e25-a0d1-de24fbffc9f4.jpg"
+       },
+       {
+        "id": "137276496",
+        "name": "Paneer tikka masala   ",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Cheese Cottages Shallow Fried And Mix With Spices And Herbs",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/03dad5c3-d98d-495d-b5be-88d1985bada5_19b318f0-cffd-4e9b-a4b8-ad7f96a8bb25.jpg"
+       },
+       {
+        "id": "137276495",
+        "name": "Paneer butter masala    ",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cubes simmered in a rich, creamy tomato-and-cashew gravy with butter and aromatic spices...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/3ca785d1-0c88-468f-baff-5bc14681162d_6628dc94-4bc5-439a-9fc3-af7c962c438a.jpg"
+       },
+       {
+        "id": "137276498",
+        "name": "Paneer khurchan",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich and flavourful paneer dish cooked with aromatic spices and a creamy texture",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/14/8e28e937-a31e-4914-b6d2-4da3ffcfa0c3_a2661221-c488-4b83-8726-911db3c6ffa3.JPG"
+       },
+       {
+        "id": "137276499",
+        "name": "Handi paneer",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft paneer cooked in a hearty gravy, perfect for curry lovers.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/10732ffc-3be9-44ad-b77b-f6cdcbe6ef96_855e16a8-48dc-497f-9edb-60e089595903.JPG"
+       },
+       {
+        "id": "137276542",
+        "name": "Paneer malai meethi",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/7aed2a9e-f80e-4095-9595-3a83cd586927_0e904f5b-025e-4e9e-93ed-f5f1741940f9.JPG"
+       },
+       {
+        "id": "137276500",
+        "name": "Palak paneer  ",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Comforting And Flavorful Indian Specialty Featuring A Delightful Combination Of Spinach And Soft C...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/cbace88d-acca-4dad-a7c8-18ba4a3d0360_6090b470-ea83-4e7a-8b45-f3f5359a49d6.jpg"
+       },
+       {
+        "id": "137276493",
+        "name": "Shahi paneer  ",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.9",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Creamy Dish With Pre Cooked Tandoor Style Soft Paneer Peices Cooked In A Rich Tomato Gravy Seasone...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/cf1407a5-be92-4885-9177-c90b40137a5f_23901828-5c9b-4771-98f9-9fa5986ff2d0.jpg"
+       },
+       {
+        "id": "137276492",
+        "name": "Paneer bhujiya",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Scrumbled Paneer Chunks Stir Fried With Tomatoes And Onins With Exotic Indian Spices",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/30/be09fa0f-65a9-4dc3-a068-07630ee6e203_aba7ee1b-1994-42aa-af61-28052bed9674.JPG"
+       }
+      ],
+      "totalItems": 34,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Chinese",
+      "categoryId": "46941825",
+      "items": [
+       {
+        "id": "137276446",
+        "name": "Hakka noodles",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and tasty veg noodles cooked with a hint of desi-style Hakka flair.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/c01ffec6-0c59-489a-bda3-5761aec20703_5778cbb9-0b4f-453e-b12f-940ab2867177.jpg"
+       },
+       {
+        "id": "137276443",
+        "name": "Veg fried rice",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A comforting plate of fried rice with tasty veggies, perfect for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/8f9b6138-7c21-48f6-b0c7-8382c9866be2_a23c43a4-7928-4408-9c61-d60c584b7975.JPG"
+       },
+       {
+        "id": "137276442",
+        "name": "Chilli paneer gravy",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cubes in a rich, flavorful gravy perfect to pair with rice or rotis.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/481f9969-f89e-4f4b-9d58-8bdb3ebd28b5_dd99246e-9666-46af-8e40-e1b9179d671c.JPG"
+       },
+       {
+        "id": "137276441",
+        "name": "Chilli paneer dry",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Crispy paneer strips tossed in bold flavors, a perfect pick from our dry starter range.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/f31fbf6d-75d7-4bee-8f97-52acb8cdfdd7_24ce391b-0196-43eb-b019-d788d4e4b84e.jpg"
+       },
+       {
+        "id": "137276439",
+        "name": "Chilli mushroom dry",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy fried buztes mackresin stic fried wich ovias and capelaun in hot sxace",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/a7e4f476-dc6f-4270-be7b-6bf5e81ae8dc_6b9e1ce1-ebb0-471c-9a68-556f3cd3b98b.JPG"
+       },
+       {
+        "id": "137276440",
+        "name": "Chilli mushroom gravy",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy mushroom pieces tossed in a bold chilli sauce with peppers and onions",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/566a0a6e-0170-4fb6-aea8-858bcc286a60_edd06ff4-0ac3-4697-b050-7b33f0925abc.JPG"
+       },
+       {
+        "id": "137276453",
+        "name": "Veg machurian dry",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Assorted Minced Vegetable And Cottage Cheese Dumplings Tossed With Manchurian Sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/14/d5e4daa2-ac8b-4a83-801f-2f56008eb7b2_6ebf3706-2134-4df6-afd7-bee2027ded59.JPG"
+       },
+       {
+        "id": "137276452",
+        "name": "Veg in hot garlic sauce",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A creamy dish prepared by cooking black lentil and red kidney beans in a delicious gravy",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/bcc3406a-c110-40bc-8522-e93d4cab704e_f22748fc-a61a-4cf0-bcbd-f729b41cdc12.JPG"
+       },
+       {
+        "id": "137276454",
+        "name": "Veg manchurian gravy",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Flavorful Chinese Creation With A Delightful Blend Of Vegetables Gently Simmered In A Luscious Sav...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/9/53c8bfec-23d3-4190-9631-32210737b54e_353af192-0657-4b7c-85c2-c445ea99f990.jpg"
+       },
+       {
+        "id": "137276450",
+        "name": "Sweet and sour veg",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavourful vegetable dish cooked with aromatic spices and fresh seasonal ingredients",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/8609364f-59fd-486b-9a68-c11c51fd1f0c_ff880753-bf8a-4e36-a213-33586abf0e8e.JPG"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Tandoor Se",
+      "categoryId": "46941831",
+      "items": [
+       {
+        "id": "137276512",
+        "name": "Paneer malai tikka ",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Spicy And Tasty Dish Prepared With Marinated Cottage Cheese Pieces Grilled To Perfection",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/efaf735b-206a-4260-b420-4cd0fe1b8260_7559ea56-64fd-4f44-963d-bb3b871c39aa.JPG"
+       },
+       {
+        "id": "137276509",
+        "name": "Paneer tikka",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and juicy paneer roasted with flavourful spices, a timeless tikka classic.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/eebf60de-6cec-456c-adfc-814e3e1d44ec_5986ae38-0037-416e-babb-a50d2ca140e2.JPG"
+       },
+       {
+        "id": "137276513",
+        "name": "Achari paneer tikka",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Achari paneer tikka is delicious starter made with paneer marinated in achari masala",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/1f8ebafd-d772-4078-9022-3e655493f79a_34770a9b-8821-4d8d-86b9-232572c77db4.JPG"
+       },
+       {
+        "id": "137276514",
+        "name": "Lehsuni paneer tikka",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft paneer tikka cubes marinated in spiced yoghurt and grilled until lightly charred",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/28c41b60-a3f4-4c05-8bfa-b91d52f91276_9103d0b8-a324-44eb-bb14-4d92ad79f149.JPG"
+       },
+       {
+        "id": "137276510",
+        "name": "Paneer kesari tikka",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chunks of special cottage cheese marinated with India spices with keshar flavor",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/a3ca38d7-2978-488d-a11d-7a6eeabe3dc8_7c3f9014-c395-4b41-ab80-a30eaed406e4.jpg"
+       },
+       {
+        "id": "137276521",
+        "name": "Stuffed tadoori mushroom",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/4d5f7bea-b995-4ceb-b9ce-e43033e7fc7b_573eb1d2-3ab1-4fef-8f32-f092320a870c.JPG"
+       },
+       {
+        "id": "137276511",
+        "name": "Haryali paneer tikka",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chunks Of Cottage Cheese in A Fragment Coriander and Mint Marinade Grilled Cooked",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/664c8c8e-c0b0-4b71-bc55-fdadab165e65_f4251d58-7f42-47a7-9620-0d49a3f58602.jpg"
+       },
+       {
+        "id": "137276517",
+        "name": "Afgani soya chaap",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Marinated Creamy Style Soya Chaap Finished In Clay Oven Served With Mint Chutney",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/c056725e-7b0e-4a36-b6ad-8c84fbf083a9_53574b1c-2d96-464e-8560-eb9e3908b07a.JPG"
+       },
+       {
+        "id": "137276519",
+        "name": "Mushroom tikka",
+        "price": 310,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and smoky mushroom chunks grilled to perfection, a tasty take on classic tikka.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/4c78bd20-e9ee-4f6f-9aec-cc86ca937a2c_bc405b14-4ec8-4d3e-82a2-c5f34db21cef.JPG"
+       },
+       {
+        "id": "137276518",
+        "name": "Tadoori soya chaap",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 13,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Pasta And Salads",
+      "categoryId": "46941828",
+      "items": [
+       {
+        "id": "137276481",
+        "name": "Paprica sauce pasta",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/4bbe306d-5f1d-43f8-a0f2-89cfd08ccff9_a32131ca-7b0b-46de-a9a2-1651a5bff2a9.JPG"
+       },
+       {
+        "id": "137276479",
+        "name": "White sauce pasta  ",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Pasta prepared in a creamy white sauce, ideal for a comforting dish.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/d953909e-7ac9-4a5c-a2f4-1999320227d0_73050703-616c-4141-874c-ef8e62862975.jpg"
+       },
+       {
+        "id": "137276482",
+        "name": "Mix sauce pasta",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Delectable Combination Of Both Red And White Sauces For A Balanced Flavor",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/2fcb9245-6152-4456-b613-ba26439ca57b_84192135-6d03-463e-a593-24763638bfa1.JPG"
+       },
+       {
+        "id": "137276480",
+        "name": "Red sauce pasta  ",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Al dente pasta tossed with seasonal vegetables in a tangy tomato red sauce",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/5a1c9cfd-4eed-46b2-aa2b-ef3587e0394d_c8cadada-2f85-41ee-a030-21182cdfb341.jpg"
+       },
+       {
+        "id": "137276491",
+        "name": "Mexican taco salad",
+        "price": 240,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/ca9ca635-4db3-4559-a7a2-5c632417df24_c0844cc9-1af3-4f4a-a62b-ba4e81e0f4e8.jpg"
+       },
+       {
+        "id": "137276488",
+        "name": "Caesar salad",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Crunchy Combination Of Ice Berg Vegetable Grilled Paneer Crotons Lemon Dressing Olive Oil Cheese A...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/4f7a6a8b-7ddc-450b-b14c-cb5e2a74c2de_3f00ac31-ab1c-40b5-9794-67b9b87eff42.JPG"
+       },
+       {
+        "id": "137276489",
+        "name": "Lebanese fattoush salad ",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Salad Made From Toasted Pita Combined With Lots Of Mixed Greens And A Tangy Zesty Dressing",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/990c6391-3b42-42f3-b9dd-5e5fd32381b7_a6760a59-e352-46f5-8b95-2b47ae1e57e3.JPG"
+       },
+       {
+        "id": "137276486",
+        "name": "Kimchi salad",
+        "price": 180,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A fresh and crunchy salad made with seasonal vegetables and a light dressing",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/6a579045-06d5-48be-922e-843bcecbf551_7c35c23c-d4fe-4cd5-951e-8e6992ea3f05.JPG"
+       },
+       {
+        "id": "137276487",
+        "name": "Russian salad",
+        "price": 190,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mixed veg salad mayonnaise based dressing.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/b133ec87-8512-45c7-8d6b-dabe6c88fe13_8066112e-e7e3-42d7-b59f-b3ec153dad54.JPG"
+       },
+       {
+        "id": "137276478",
+        "name": "Peri peri fries",
+        "price": 170,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Batonnet cut deep fried potatoes served with peri peri masala and tomato ketchup",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/1334f5a5-99fd-44be-a0ad-3ac1bd66e598_b0672085-8dc5-48c4-a97f-4c56368e8255.JPG"
+       }
+      ],
+      "totalItems": 14,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Breads",
+      "categoryId": "46941827",
+      "items": [
+       {
+        "id": "137276475",
+        "name": "Stuffed pratha mix",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "137276474",
+        "name": "Paneer pratha ",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "whole wheat flour or multigrain flour instead of all purpose flour",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/ae80ff08-fbc5-43e3-9c4f-2d8648620db5_d2c69e0d-d461-4244-876d-de4662371661.JPG"
+       },
+       {
+        "id": "137276472",
+        "name": "Stuffed naan aloo pyaj",
+        "price": 90,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/09a5b085-250d-4b8d-b504-dfc741816d3d_a433277d-e000-4a4a-9e25-891dc66fb1d5.jpg"
+       },
+       {
+        "id": "137276471",
+        "name": "Stuffed naan aloo",
+        "price": 85,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft tandoor-baked naan, fresh from the clay oven, a filling everyday choice.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/d86e205d-ccd7-4750-b45b-72cf870a078a_c7fb37e0-56d6-4b83-b360-6cfa9440d7dc.jpg"
+       },
+       {
+        "id": "137276470",
+        "name": "Garlic naan",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Delicious combination of naan topped with garlic pieces and chutney with a smokey flavour",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/1/24/ec883fc2-65b0-43f3-b630-2e339f57dc3c_33be5769-c0f5-4a9b-86cc-231b16e5f507.jpg"
+       },
+       {
+        "id": "137276469",
+        "name": "Butter naan",
+        "price": 70,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft, pillowy tandoor-baked naan brushed generously with butter.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/329f8195a751ca91de12177604599f17"
+       },
+       {
+        "id": "137276473",
+        "name": "Lachha pratha",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "House-special preparation made with fresh ingredients and authentic spices for a satisfying, flavour...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/9b8c2370-2ef6-4e24-9809-6d70e20dbaf4_7bf22b45-1640-4f6d-a56a-69e0b741a72a.JPG"
+       },
+       {
+        "id": "137276464",
+        "name": "Missi roti",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and filling, this classic veg roti is perfect for pairing with your favorite gravy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/8a3bca40-f947-4ebd-801f-5bb191fa67cd_2e19a030-f8d2-4dd2-a3b0-3d415e5c8794.jpg"
+       },
+       {
+        "id": "137276466",
+        "name": "Garlic roti",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A whole wheat roti infused with fresh garlic and a touch of butter",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/8/4507f824-fa03-4e99-a204-ebd80630424e_a2cef43d-fefe-407c-9889-a4fa901fc6f6.JPG"
+       },
+       {
+        "id": "137276468",
+        "name": "Plain naan",
+        "price": 60,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft and fluffy naan, perfect for pairing with any curry or dal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/3/17/069478d6-8acd-445c-baff-d663e9ad8e03_675029a4-2275-4a1b-b152-75c9407cead6.JPG"
+       }
+      ],
+      "totalItems": 15,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Rice Delicacies",
+      "categoryId": "46941826",
+      "items": [
+       {
+        "id": "137276460",
+        "name": "Dum biryani",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fragrant long-grain basmati rice layered with vegetable and slow-cooked in traditional biryani spice...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/8abfd7fd-7057-4729-a8d3-b332e4fd3819_68a9dec6-641e-4b51-b262-5fbe3e92a616.jpg"
+       },
+       {
+        "id": "137276461",
+        "name": "Hyderabadi Veg biryani",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A popular spice and vegetables mixed flavoured rice dish which is typically prepared by layering the...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/7bd29fcc-25cf-45c8-843c-f5cf758bb09c_7f272025-909d-4946-8709-3cfd451cb67e.jpg"
+       },
+       {
+        "id": "137276458",
+        "name": "Kashmiri pulao ",
+        "price": 270,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A flavorful and aromatic rice dish inspired by the rich flavors of Kashmir, guaranteed to tantalize ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/28/17fdabbd-98c3-472b-868c-0b4edf96e127_17db60bd-0a37-4217-8f9c-1235b4b57229.JPG"
+       },
+       {
+        "id": "137276457",
+        "name": "Veg pulao    ",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Colorful Wholesome Rice Dish Loaded with Healthy Garden Vegetables and Cooked Gently with Aromatic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/17/71f933b0-581f-45f2-b094-62047e2be376_37def9b6-a646-406c-a163-d4adf63a9ebd.JPG"
+       },
+       {
+        "id": "137276459",
+        "name": "Peas pulao",
+        "price": 250,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Basmati rice cooked in different styles and flavours of your choice",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/e666d2a6-fed9-4763-9e87-f193b059f3ac_ebfa329b-7dc3-4ba9-a30a-97629b80fd23.JPG"
+       },
+       {
+        "id": "137276456",
+        "name": "Jeera rice",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Fluffy rice cooked with a touch of cumin, perfect as a simple and tasty meal or side.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/11/6/5d2a01ad-7d75-41e3-895c-747008314e1e_a5cfd311-3c0c-4d45-bfde-912395d36984.jpg"
+       },
+       {
+        "id": "137276455",
+        "name": "Steamed rice  ",
+        "price": 190,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Partially cooked rice before further processing and milling",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/8/6cdcded6-f00c-4d5b-b555-193386275ae0_bd3e55d8-66ce-4977-9cbe-21233f4c838c.JPG"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Soup",
+      "categoryId": "46941832",
+      "items": [
+       {
+        "id": "137276544",
+        "name": "Manchow soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Soup popular in Indochinese cuisine due to its ease of preparation and hot spicy taste",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/12/9/4b110bde-05a0-40a6-b4b0-9b94deaf07cb_d640aa5b-a413-49cf-9a8e-9763d1d501c3.JPG"
+       },
+       {
+        "id": "137276554",
+        "name": "Cream of almond soup",
+        "price": 170,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A creamy butter consistency thick soup flavoured with garlic and choice of vegetable",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/f108e2e9-d42a-4d25-a87b-63adce416534_1737aa73-1a96-4448-b83b-ff606fd965ec.JPG"
+       },
+       {
+        "id": "137276553",
+        "name": "Cream of mushroom soup",
+        "price": 170,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A Simple Type Of Soup Where A Basic Roux Is Thinned With Cream Or Milk And Then Mushrooms Or Mushroo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/da6079a0-6e0e-4429-bd82-9fc9761f3cc3_e1b9fbf8-8555-467c-9be4-c724cf9744cf.jpg"
+       },
+       {
+        "id": "137276552",
+        "name": "Lemon coriander soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Clear Often Vegan Or Vegetarian Soup That Originates From Indo Chinese",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/fbb5f6b2-6c71-4054-b258-f40ec970d507_9858377b-bb29-4cd3-b844-87f581b2c9b9.jpg"
+       },
+       {
+        "id": "137276546",
+        "name": "Tomato soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A warm and comforting bowl of classic tomato soup, perfect for a light and tasty start.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/2/10/7a810f53-c49c-492c-b7f5-6cd3261da04f_71a36357-42eb-4629-8cc1-c6e625540617.jpg"
+       },
+       {
+        "id": "137276545",
+        "name": "Hot and sour soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A tangy and zesty veg soup, perfect for warming up or starting a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/afc3357b-94cc-46b4-adb4-ce37ef07988e_bdaf0254-26ce-427a-bf34-c011d851ec17.JPG"
+       },
+       {
+        "id": "137276548",
+        "name": "Talumein soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Warm and hearty veg soup with a touch of classic Talumein flavors.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/d083b061-efc7-47b5-952e-da93fa9fc779_4b101ae4-999d-419e-9301-8e2590ef69b0.JPG"
+       },
+       {
+        "id": "137276551",
+        "name": "Lung fung soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A warm and comforting soup crafted with fresh ingredients and gentle seasoning",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/cfa339e4-bddd-4934-8595-99774272c46e_79eded08-e3c4-4bf8-b63b-00fa1d0287e0.JPG"
+       },
+       {
+        "id": "137276549",
+        "name": "Sweet corn soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A comforting and mildly sweet soup made with creamy corn kernels and finely chopped vegetables for a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/4f25489d-e086-4371-b0fc-1ed01a4c3041_3775b797-ccb0-4597-bcf2-cd3f1f3fba3d.JPG"
+       },
+       {
+        "id": "137276547",
+        "name": "Ministrone soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A traditional Italian clear soup with pieces of fresh vegetables"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 11,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "863383",
+     "name": "Silver Spoon",
+     "city": "Haridwar",
+     "areaName": "Jwalapur",
+     "cuisines": [
+      "Snacks",
+      "Fast Food"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "225 ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "address": "Shop No : Na , Floor : 0 , silver spoon , ",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/3/29/c8a011a9-608d-41bf-9a91-3b4b99e7577c_863383.jpg"
+    },
+    "categories": [
+     {
+      "title": "Papad And Raita",
+      "categoryId": "46941830",
+      "items": [
+       {
+        "id": "137276507",
+        "name": "Pineapple raita",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A cool and creamy raita made with fresh yoghurt and mild seasoning",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/a2391e87-b3c0-4d92-ac58-103e7a314f24_cd344a71-6fa1-463c-93f6-cdc8e1f7121a.JPG"
+       },
+       {
+        "id": "137276508",
+        "name": "Aloo raita ",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A cool and creamy raita made with fresh yoghurt and mild seasoning",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/2c263224-0d2e-4d37-9a9c-02b9f7ec3dd7_08bed494-4b43-4f51-82fb-66558a917cfe.JPG"
+       },
+       {
+        "id": "137276505",
+        "name": "Mix raita ",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A Wholesome Blend Of Curd Grated Vegetables And Light Spices Creamy Cooling And Made",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/23/ada1e469-f7cf-4613-92aa-a06d4b19041f_34e341e4-1308-45d0-ab7b-03cb89b82a9f.JPG"
+       },
+       {
+        "id": "137276506",
+        "name": "Boondi raita",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A lip smacking yoghurt made with crunchy boondi.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/18adf29b-7724-4bcc-8691-15743ba479d9_ce056773-cb29-454b-a4b1-7fa14179f4c2.JPG"
+       },
+       {
+        "id": "137276504",
+        "name": "Plain raita",
+        "price": 110,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A cool and creamy raita made with fresh yoghurt and mild seasoning",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/a3e3fbfa-118f-4ac0-bbe1-df61cbf13663_383a7d42-bf8f-4852-af1f-29d36619a3e3.JPG"
+       },
+       {
+        "id": "137276503",
+        "name": "Plain papad",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Crispy and light, this veg papad is a perfect snack or side for your meals.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/f1c9ada0-279d-4330-b126-df3cb088747a_4ba26eff-e3a2-497a-92e3-53a988e90d57.JPG"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Large Order",
+      "categoryId": "70388599",
+      "subcategories": [
+       {
+        "title": "Starters",
+        "categoryId": "70388975",
+        "items": [
+         {
+          "id": "190539009",
+          "name": "Veg machurian dry (Pack of 2) (2)                                           ",
+          "price": 640,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190538970",
+          "name": "Achari paneer tikka (Pack of 2) (41)                                           ",
+          "price": 660,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190538978",
+          "name": "Paneer kesari tikka (Pack of 2)                                           ",
+          "price": 660,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190538987",
+          "name": "Paneer malai tikka (Pack of 2) (52)                                           ",
+          "price": 700,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190538993",
+          "name": "Paneer tikka (Pack of 2) (108)                                           ",
+          "price": 640,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190539000",
+          "name": "Seekh kebab (Pack of 2) (2)                                           ",
+          "price": 580,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Others",
+        "categoryId": "73127771",
+        "items": [
+         {
+          "id": "196742193",
+          "name": "Hyderabadi Veg Biryani( Pack Of 4)",
+          "price": 1256.4,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Fragrant basmati rice slow-cooked with vegetables and whole spices, in a pack of 4.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/27/33e4b3e1-2285-4b72-b528-99b2ee48965d_bc9deca1-1c5b-4d63-8b1b-05110ead26b2.JPG"
+         },
+         {
+          "id": "196742195",
+          "name": "Paneer Malai Tikka( Pack Of 4)",
+          "price": 1188,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Tender paneer tikka in a mild creamy marinade, char-grilled, in a pack of 4."
+         },
+         {
+          "id": "208275002",
+          "name": "3x Dum biryani + 2x Chilli paneer dry",
+          "price": 1707,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "208275007",
+          "name": "3x Hyderabadi Veg biryani + 2x Chilli mushroom dry",
+          "price": 1707,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "208275009",
+          "name": "3x Dum biryani (Pack of 4) (5) + 2x Seekh kebab",
+          "price": 4768,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Biriyani",
+        "categoryId": "70392185",
+        "items": [
+         {
+          "id": "190557821",
+          "name": "Dum biryani (Pack of 4) (5)                                             ",
+          "price": 1396,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "190557823",
+          "name": "Hyderabadi Veg biryani (Pack of 4) (8)                                             ",
+          "price": 1396,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "North Indian",
+      "categoryId": "83418348",
+      "items": [
+       {
+        "id": "217465766",
+        "name": "Bisleri (1.0 L)",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 11,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

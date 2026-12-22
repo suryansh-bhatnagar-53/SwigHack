@@ -1,0 +1,200 @@
+{
+ "kind": "search",
+ "key": "chinese",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "restaurants": [
+   {
+    "id": "1361602",
+    "name": "Chinese Wok (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "234",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/12/bf777955-b3bd-4454-8e32-fdc1cc1a0f36_4fd1f81b-40b6-4e3a-8431-9a7c2e09ba45.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1380642",
+    "name": "Yo Chang",
+    "cuisines": [
+     "Chinese",
+     "Momos",
+     "Asian",
+     "Indian"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "49",
+    "costForTwo": "₹250 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 34,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/24/494e0daf-6d0a-42bd-a72c-9d30ddaa7ccf_420250b4-3dcb-4621-af1b-0d2053495ba0.png",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1361603",
+    "name": "Big Bowl (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Tibetan",
+     "Desserts"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "210",
+    "costForTwo": "₹250 for two",
+    "areaName": "Chakrata Road, Dehradun",
+    "distanceKm": 9,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/12/9e258856-eb59-4f5e-9401-e3e978a8392d_bc100373-3edc-4cc3-a316-8d58576755f7.jpeg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "671903",
+    "name": "Wow! China",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "fastfood",
+     "Beverages",
+     "Snacks"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Hathibarkala Salwala",
+    "distanceKm": 11.6,
+    "deliveryTimeMinutes": 64,
+    "deliveryTimeRange": "60-70 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/11/88af74da-26f4-44d5-bcfd-be4c42382be7_9daf4166-a2cd-47fe-93cf-0d676afee995.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "74373",
+    "name": "Walk In Woods (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "32K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 8.2,
+    "deliveryTimeMinutes": 52,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/6/9b9a4ca0-74dd-4e80-a831-5d8af5df07cf_65f68819-2055-44db-b465-c8540781e2f1.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "923230",
+    "name": "Hong's Kitchen - Hearty! Tasty! Chinese!",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "Tibetan"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "529",
+    "costForTwo": "₹250 for two",
+    "areaName": "MALL OF DEHRADUN",
+    "distanceKm": 14,
+    "deliveryTimeMinutes": 69,
+    "deliveryTimeRange": "65-75 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/10/13/6d61b142-644a-4ffc-8281-f009d79a8883_fad5c546-9ff0-4b6a-b764-ab57cc910d87.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "936",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 8.4,
+    "deliveryTimeMinutes": 54,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/31/8706149d-1644-41c4-b3a4-fa21d20db7d7_40eacf40-db4a-4b3d-8abb-b5ba4525c016.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "69447",
+    "name": "Gaylord Express",
+    "cuisines": [
+     "Bakery",
+     "Chinese",
+     "Beverages",
+     "Italian",
+     "Continental"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "85K+",
+    "costForTwo": "₹250 for two",
+    "areaName": "Paltan Bazaar",
+    "distanceKm": 8.6,
+    "deliveryTimeMinutes": 61,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/21/0bda31d6-45fe-4ba1-930e-242bd2b29442_a89e9ae3-9526-41a3-911f-dfe1f93663fc.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "75368",
+    "name": "Cafe Bmg (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Snacks"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "4.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Indira Nagar",
+    "distanceKm": 7.6,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/77d69611-cc32-4859-9fd0-c93df6fa8111_9158e851-ca8f-4ad9-b538-26ff876db3cc.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "532213",
+    "name": "Chilli'Z Restro (Pure Veg)",
+    "cuisines": [
+     "Indian",
+     "Chinese",
+     "Mughlai"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "5.5K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Patel Nagar",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 40,
+    "deliveryTimeRange": "35-40 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/gpqsrbfssjghdh5rfddv",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 190,
+  "totalDishes": 0,
+  "query": "chinese",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

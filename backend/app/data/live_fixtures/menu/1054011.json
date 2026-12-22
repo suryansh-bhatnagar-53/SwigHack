@@ -1,0 +1,957 @@
+{
+ "kind": "menu",
+ "key": "1054011",
+ "recorded_at": "2026-12-20 15:38",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1054011",
+     "name": "Truth Bowl",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "North Indian",
+      "High Protein"
+     ],
+     "avgRating": 4.4,
+     "avgRatingString": "4.4",
+     "totalRatingsString": "547 ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "deliveryTime": 32,
+     "slaString": "25-30 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/2/9ec6296e-bb76-4e12-84ff-f4006a7e335a_1054011.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "167691807",
+        "name": "Butter Chicken Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken in rich, buttery gravy that pairs perfectly with a hearty base. Go classic with rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/81a5f24d-8cba-4836-9d7d-92e1bf52b14e_eb773c67-6650-46f4-a429-cf06fd456c2e.jpeg"
+       },
+       {
+        "id": "166323607",
+        "name": "Chicken Kheema Masala Bowl",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken kheema cooked in a spicy, flavourful masala. Pair it with spicy Hyderabadi rice or keep it h...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/443832a0-f8b9-4c88-8b0e-eb5d39ba5a3d_113fc3e7-08d6-4b79-a6ae-753f7240677b.jpeg"
+       },
+       {
+        "id": "167691765",
+        "name": "Bhuna Chicken Rice Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken cooked in a rich bhuna masala. Pick spicy Hyderabadi rice for extra flavour or switch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/209e91c6-14fe-46f3-9c80-467c37401ccf_6779f8b5-5ff0-4775-a863-cbabfbd12182.jpeg"
+       },
+       {
+        "id": "166324215",
+        "name": "Dal Makhani Bowl",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Creamy, buttery dal makhani with rice, made for those simple, comforting cravings. Keep it classic w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/3556ad19-1d88-4f55-8f9c-39aaa5d1f465_94bf034e-b83d-4e9d-b592-97d3dfca9f05.jpeg"
+       },
+       {
+        "id": "166323692",
+        "name": "Smoked Tandoori Chicken Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky tandoori chicken packed with flavour, served with base of your choice: spicy Hyderabadi rice o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/25be320f-0885-4f5b-8dca-bfc5a7ec4fa8_cb681af1-bda8-44ea-a8ea-115b22217f38.jpeg"
+       },
+       {
+        "id": "167691782",
+        "name": "Rajma Chawal Bowl",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Soft, comforting rajma with rice, just like the kind of meal you crave on a lazy day. Stick to the c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/e9c923c0-ebf9-4ae3-91ee-c23843a35a52_54f43328-7f8d-4ffb-bc23-a8016ab63d2e.jpeg"
+       },
+       {
+        "id": "209126977",
+        "name": "Hyderabadi Chicken Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy, spice-marinated chicken cooked to perfection in a traditional Hyderabadi dum biryani. (Allerg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/15/45688fae-7d14-4379-b824-99e6a232eecd_afa2a527-9038-47be-9980-ee962a6496d0.jpeg"
+       },
+       {
+        "id": "166324021",
+        "name": "Lucknowi Chicken Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken layered into long-grain rice with balanced Awadhi spices. (Allergen info : Gluten, Mi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/d0438b11-305f-4b68-bdf7-6bbb8427abe4_8d168e61-aa90-4950-ae49-dd2da9d86c17.jpeg"
+       },
+       {
+        "id": "166323985",
+        "name": "Grilled Mughlai Chicken Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy grilled chicken with rich Mughlai flavours over your choice of rice or supergrains. Smoky, cre...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/be1acb36-41c0-44dc-a3db-d6d59a0997dd_fa4724ef-cfec-4c12-9bec-ad17e6e71103.jpeg"
+       },
+       {
+        "id": "195610075",
+        "name": "Make Your Own Bowl - Non Veg",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Build it, devour it, power it up! Pick your base, non-veg gravy, and protein, then boost it with OWN...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/17/57add8e8-bf48-4a80-abb8-7d92fd859d2e_10e837b8-a705-4833-9b64-c24cc75257aa.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Make your Own Bowl",
+      "categoryId": "72643790",
+      "items": [
+       {
+        "id": "195610075",
+        "name": "Make Your Own Bowl - Non Veg",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Build it, devour it, power it up! Pick your base, non-veg gravy, and protein, then boost it with OWN...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/17/57add8e8-bf48-4a80-abb8-7d92fd859d2e_10e837b8-a705-4833-9b64-c24cc75257aa.jpeg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "30g+ Protein Bowls",
+      "categoryId": "75734339",
+      "items": [
+       {
+        "id": "166324039",
+        "name": "Chicken Lababdar Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken in a rich, creamy lababdar gravy that makes every bite feel comforting. Go with rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/1ad9186b-278c-40dd-8932-e99a605a753e_ba90a7bc-8224-4272-aff4-ed54bee1259b.jpeg"
+       },
+       {
+        "id": "205029208",
+        "name": "High-Protein Butter Chicken Rice Bowl with Chicken Tikki",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Buttery, creamy chicken with a juicy chicken tikki, packed into one seriously satisfying bowl. Choos...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/1e3c0c7b-8f9f-49ad-a671-4403dafc6ff8_02eb0195-73e6-42a2-9de2-2f13d966f8ce.jpeg"
+       },
+       {
+        "id": "205029205",
+        "name": "Chicken Tikka Masala Bowl with Chicken Tikki",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken tikka in a creamy masala, served with a chicken tikki on the side. Keep it classic wit...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/7161fae1-3ec0-4a14-866a-3ba26ca05cde_21226dc6-dc8c-4bcf-85e6-55b0f21a758e.jpeg"
+       },
+       {
+        "id": "205029207",
+        "name": "Chicken Lababdar Rice Bowl with Chicken Tikki",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken tikka in a rich, creamy masala, served with a chicken tikki and your choice of rice or...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/482eb9c5-fe3d-4eaf-86bc-d54460ad7278_4a692b03-b976-4c69-a6ec-ddc7077e9a11.jpeg"
+       },
+       {
+        "id": "205029209",
+        "name": "Chicken Biryani Bowl with Chicken Tikki",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken biryani with a juicy chicken tikki on the side. You can keep it classic with flavourful rice...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/a0683b08-6831-4816-a240-1e00b0a9c3e4_087b4ad5-c5bf-4415-87f1-63adcb50bba0.jpeg"
+       },
+       {
+        "id": "205029211",
+        "name": "Mutton Kheema Biryani Bowl with Chicken Tikki",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Rich mutton kheema biryani with a juicy chicken tikki for that extra bite. Choose between flavourful...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/b2f5c78b-8dec-416d-a048-df372dd170a3_b59f6866-ba33-483b-a6c4-c646dd4cadc0.jpeg"
+       },
+       {
+        "id": "205029210",
+        "name": "Egg Biryani Bowl with Chicken Tikki",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Egg, biryani and a chicken tikki come together in one hearty bowl. Pick the flavourful rice or go fo...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/a5acfd9f-d7c1-4015-b610-6936130a2243_a5d4ba7e-823b-48c7-8fb8-5ec22e690098.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "20g+ Protein Bowls",
+      "categoryId": "75734340",
+      "items": [
+       {
+        "id": "167691807",
+        "name": "Butter Chicken Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken in rich, buttery gravy that pairs perfectly with a hearty base. Go classic with rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/81a5f24d-8cba-4836-9d7d-92e1bf52b14e_eb773c67-6650-46f4-a429-cf06fd456c2e.jpeg"
+       },
+       {
+        "id": "166323985",
+        "name": "Grilled Mughlai Chicken Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy grilled chicken with rich Mughlai flavours over your choice of rice or supergrains. Smoky, cre...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/be1acb36-41c0-44dc-a3db-d6d59a0997dd_fa4724ef-cfec-4c12-9bec-ad17e6e71103.jpeg"
+       },
+       {
+        "id": "166324021",
+        "name": "Lucknowi Chicken Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken layered into long-grain rice with balanced Awadhi spices. (Allergen info : Gluten, Mi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/d0438b11-305f-4b68-bdf7-6bbb8427abe4_8d168e61-aa90-4950-ae49-dd2da9d86c17.jpeg"
+       },
+       {
+        "id": "185267554",
+        "name": "Chicken Tikki & Egg Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Crispy chicken tikki and soft egg served with your preferred base : spicy Hyderabadi rice or Supergr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/9d8b25c6-6f28-4efe-be19-0a9d203467c9_259b5fb5-be22-4f3d-8619-2fb9ce30ca95.jpeg"
+       },
+       {
+        "id": "185267553",
+        "name": "Chicken Tikka Masala Bowl",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken tikka in a creamy gravy, paired with your preferred base: spicy Hyderabadi rice or Supergrai...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/16/d6b6d2a0-9837-4ac7-af04-ee64da3ed25b_a2208b90-e466-4127-ab19-9e0b3dac4bea.png"
+       },
+       {
+        "id": "200775228",
+        "name": "Hyderabadi Egg Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Flavourful eggs and biryani spices served with our spicy Hyderabadi rice. (Allergen info : Gluten, M...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ba7ed355-84eb-4826-aff0-8fb4aaa02bcc_be6f713a-b169-4fe1-90c7-2e569251c2be.jpeg"
+       },
+       {
+        "id": "190401311",
+        "name": "Nawabi Paneer Masala Bowl",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer in a rich, indulgent masala with your choice of rice or supergrains. Royal flavours, pro...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/0794a16f-0b54-4d50-b10b-372dbfa1883d_c25dff59-fb0a-4427-ae81-38f90792d321.jpeg"
+       },
+       {
+        "id": "166323621",
+        "name": "Creamy Mushroom Masala Bowl",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Mushrooms simmered in a homestyle masala, served over your choice of spicy Hyderabadi rice or superg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/eede37b2-52e7-4bd5-810e-5a3c40060264_389402f3-b982-425c-858a-c5ada784a7f1.jpeg"
+       },
+       {
+        "id": "200775229",
+        "name": "Lucknowi Egg Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Proper Lucknowi style rice with perfectly cooked egg. (Allergen info : Gluten, Milk, Egg, Soybean, T...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/59ed811f-8289-40e1-b795-99d9b8325df2_1eb0f0e3-5f2c-4ec0-a48b-ba6186a3f61f.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryani Bowls",
+      "categoryId": "75175487",
+      "items": [
+       {
+        "id": "209126977",
+        "name": "Hyderabadi Chicken Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Juicy, spice-marinated chicken cooked to perfection in a traditional Hyderabadi dum biryani. (Allerg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/15/45688fae-7d14-4379-b824-99e6a232eecd_afa2a527-9038-47be-9980-ee962a6496d0.jpeg"
+       },
+       {
+        "id": "166324003",
+        "name": "Hyderabadi Paneer Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cooked with biryani spices and served with spicy Hyderabadi rice. (Allergen info : Glute...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/f1f866bc-5fca-47e9-bf14-3e81398fe7ac_be6b22c1-8293-49af-acfd-5e6fc0c64aab.jpeg"
+       },
+       {
+        "id": "200775232",
+        "name": "Lucknowi Paneer Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft, marinated paneer infused with rich Lucknowi spices, layered with aromatic biryani. (Allergen i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/3bbdb70b-1741-4a09-aaa8-2d9728389616_527f6e47-427f-41ac-807b-7406d02cfce8.jpeg"
+       },
+       {
+        "id": "200775231",
+        "name": "Hyderabadi Veg Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A mix of veggies cooked with aromatic spices and served with spicy Hyderabadi rice. (Allergen info :...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/497592eb-366e-4a30-a05e-49ac1e1e87fc_edfa6b14-6377-4260-a42b-2d82c60a128b.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Under 500 Calories Bowls",
+      "categoryId": "75175488",
+      "items": [
+       {
+        "id": "167691782",
+        "name": "Rajma Chawal Bowl",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Soft, comforting rajma with rice, just like the kind of meal you crave on a lazy day. Stick to the c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/e9c923c0-ebf9-4ae3-91ee-c23843a35a52_54f43328-7f8d-4ffb-bc23-a8016ab63d2e.jpeg"
+       },
+       {
+        "id": "166324215",
+        "name": "Dal Makhani Bowl",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Creamy, buttery dal makhani with rice, made for those simple, comforting cravings. Keep it classic w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/3556ad19-1d88-4f55-8f9c-39aaa5d1f465_94bf034e-b83d-4e9d-b592-97d3dfca9f05.jpeg"
+       },
+       {
+        "id": "167691779",
+        "name": "Paneer Lababdar Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Paneer in a creamy, mildly spiced lababdar gravy. Pair it with comforting rice or switch things up w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/c47e66d8-8bfb-4365-b615-d0f13e682c71_76f85b18-4eb8-4b00-adc8-2987a8f2aae0.jpeg"
+       },
+       {
+        "id": "166324199",
+        "name": "Corn Masala Gharwala Bowl",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Sweet corn cooked in a homestyle masala, served with a hearty base. Go with rice or switch to superg...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/fdaff0da-9910-4716-8300-f40fc98eec70_b18ccd9c-a527-49cd-b3b6-430cc47cc3ca.jpeg"
+       },
+       {
+        "id": "166324230",
+        "name": "Homestyle Veggie Delight Bowl",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "A comforting mix of veggies and flavourful gravy, served with your choice of rice or supergrains. Si...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/01f349c1-48b4-4c8a-8e67-59a328595506_9833e833-84d7-4f1a-bbda-65b5e48f6332.jpeg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Indulgent Bowls",
+      "categoryId": "75230619",
+      "items": [
+       {
+        "id": "166323692",
+        "name": "Smoked Tandoori Chicken Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky tandoori chicken packed with flavour, served with base of your choice: spicy Hyderabadi rice o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/25be320f-0885-4f5b-8dca-bfc5a7ec4fa8_cb681af1-bda8-44ea-a8ea-115b22217f38.jpeg"
+       },
+       {
+        "id": "166323607",
+        "name": "Chicken Kheema Masala Bowl",
+        "price": 269,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Chicken kheema cooked in a spicy, flavourful masala. Pair it with spicy Hyderabadi rice or keep it h...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/443832a0-f8b9-4c88-8b0e-eb5d39ba5a3d_113fc3e7-08d6-4b79-a6ae-753f7240677b.jpeg"
+       },
+       {
+        "id": "167691765",
+        "name": "Bhuna Chicken Rice Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken cooked in a rich bhuna masala. Pick spicy Hyderabadi rice for extra flavour or switch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/209e91c6-14fe-46f3-9c80-467c37401ccf_6779f8b5-5ff0-4775-a863-cbabfbd12182.jpeg"
+       },
+       {
+        "id": "166323593",
+        "name": "Charred BBQ Chicken Bowl",
+        "price": 289,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken with smoky BBQ flavours. Take it with spicy Hyderabadi rice or make the switch to supe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/670d1a1d-96c0-4f1b-a907-7fb1ad8a3897_cbaa6b75-ca4d-42a6-a253-7600cfa4723f.jpeg"
+       },
+       {
+        "id": "166323679",
+        "name": "Peri Peri Chicken Zing Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken with a spicy peri peri kick, served with base of your choice : spicy Hyderabadi rice o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/0c334eb8-c4a4-4df8-9389-e445acd5508c_485a151c-1c10-440a-8d1e-63aa38d37770.jpeg"
+       },
+       {
+        "id": "166323634",
+        "name": "Creamy Tandoori Chicken Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Juicy chicken tikka in a creamy, flavour-packed gravy. Your call: spicy Hyderabadi rice or a supergr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/d4ffa73e-d5b8-4b0b-af54-adcfea3d629f_97dd27d3-7f01-46c6-98e7-b4ac9e38ad20.jpeg"
+       },
+       {
+        "id": "167691812",
+        "name": "Tandoori Paneer Delight Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Smoky tandoori paneer with flavourful gravy and a hearty base. Keep it classic with rice or give it ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ee8c0463-9868-41e6-96cd-bf5d40e783f3_82f77623-9b93-4f7d-a5fd-54b4f48d668c.jpeg"
+       },
+       {
+        "id": "200858789",
+        "name": "Paneer Tikka Masala Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Smoky paneer tikka, loaded with flavour and ready to be paired with your favourite base. Go for spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/dd9869d8-1bfe-4b3c-bfdd-dc297b0866ca_1c5779e3-f957-45fc-b13e-bceb3890fe90.jpeg"
+       },
+       {
+        "id": "166323650",
+        "name": "Falafel & Curry Bowl",
+        "price": 279,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Crispy falafel with rich Mughlai flavours for a bowl that is anything but boring. Pair it with spicy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/9541bd1c-f6df-4c12-84e6-a6e45a9ac5ad_7a84020f-e0c8-4e23-a27c-d07a627c0c6b.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Combos for 2",
+      "categoryId": "64592053",
+      "items": [
+       {
+        "id": "178179058",
+        "name": "Non Veg Combo",
+        "price": 450,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Cant settle on one, Double the flavour with our irresistible Non-Veg Combo Bowls!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/30/117a89ef-38f0-4836-bacc-6c8a77ba0d73_bf55bbd5-f149-4e96-a961-4ccdb3881983.jpeg"
+       },
+       {
+        "id": "177500509",
+        "name": "Veg Combo",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Cant decide on just one, Get the best of both worlds with our Veg Combo Bowls!",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/22/e46b5066-a0fd-462d-bc06-09824bc521ac_e903f887-e3f0-4580-b30e-29550f812157.png"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 11,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1054011",
+     "name": "Truth Bowl",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "North Indian",
+      "High Protein"
+     ],
+     "avgRating": 4.4,
+     "avgRatingString": "4.4",
+     "totalRatingsString": "547 ratings",
+     "costForTwoMessage": "₹200 for two",
+     "isOpen": true,
+     "deliveryTime": 32,
+     "slaString": "25-30 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/6/2/9ec6296e-bb76-4e12-84ff-f4006a7e335a_1054011.JPG"
+    },
+    "categories": [
+     {
+      "title": "Upvas Specials",
+      "categoryId": "64375409",
+      "items": [
+       {
+        "id": "213134767",
+        "name": "Classic Sabudana Khichdi",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Light and fluffy Sabudana Khichdi, seasoned with mild spices and sendha namak. No onion or garlic, j...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/11/1b8613f0-9981-4f2f-af52-9ff6184f9fdb_66ae6e6a-fc3d-4e3c-92a1-737b40e4a2cc.jpeg"
+       },
+       {
+        "id": "206879461",
+        "name": "Sabudana Khichdi",
+        "price": 239,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak)\nSoft Sabudana cooked with potatoes, green chillies, c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/15/0e3a649f-fb3b-41e5-ae8d-2a79964fef2e_fa7861b9-239c-4535-85e0-5e983353a982.jpeg"
+       },
+       {
+        "id": "213134765",
+        "name": "Sabudana Vada with Green Chutney",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak)\nCrispy Sabudana Vadas made with soaked Sabudana, mash...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/23/e2e3e872-6ebd-415e-ba7a-107b345776ae_a3d038d5-da96-43d0-97e3-09ec096dea7a.jpeg"
+       },
+       {
+        "id": "213134772",
+        "name": "Aloo Pattice & Sabudana Vada Combo with Imli Chutney",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Not sure if vrat food can taste amazing...\nHere is proof it can. This combo includes 2 crispy Sabuda...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/1/7b3b14d9-af3c-4ca4-a795-a7a9cd027589_2c5472d9-c6b1-43f4-9421-dbb0a83a7d2f.jpeg"
+       },
+       {
+        "id": "206879463",
+        "name": "Upvas Aloo Pattice (2pcs)",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - 2 pcs Crisp Upwas Aloo Pattice with a soft, flavourful center an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/d00ff042-c810-4db2-8be0-21f0aa94a0e0_81ef582e-0276-4114-a3e2-156f1eba3005.jpeg"
+       },
+       {
+        "id": "213134764",
+        "name": "2pcs - Sabudana Vada",
+        "price": 100,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - 2 pcs of Crispy Sabudana Wada made with soaked sabudana and mild...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/1433ef06-412c-4414-8f49-feb9f5b5201e_0a678ee0-8023-40ec-a069-bbcb3adbf01d.jpeg"
+       },
+       {
+        "id": "213134770",
+        "name": "Aloo Pattice (2 Pcs) with Imli Chutney",
+        "price": 59,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(Allergens: Peanuts and their products)"
+       },
+       {
+        "id": "212671671",
+        "name": "Crispy Sabudana Vada (4 Pcs)",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "No Onion, No Garlic, Sendha Namak - 4 pcs of Crispy Sabudana Wada made with soaked sabudana and mild...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/3/18/ddf82cb3-c1d0-42f0-9288-57285b9944bc_5c56f47d-95ec-4b9e-bab4-e43a2ddd8535.jpeg"
+       },
+       {
+        "id": "212671672",
+        "name": "Sabudana Vada & Imli Chutney",
+        "price": 150,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(No Onion, No Garlic & Made with Sendha Namak) Crispy Sabudana Vadas made with soaked sabudana, pean...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/9/23/c9cb2c25-f946-476b-b93f-1738f5488bdb_1712b06a-1138-41f9-9062-654b780e36be.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "59729129",
+      "items": [
+       {
+        "id": "166476200",
+        "name": "Masala Lemonade (200 mL)",
+        "price": 69,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A refreshing classic drink with combined goodness of fresh lime , himalayan pink salt & infused spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/69816644-1260-45f9-9eab-734f32b25ceb_1990a3cb-ae63-4eb7-99e0-ce1dd9df385b.jpeg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "167691807",
+        "name": "Butter Chicken Bowl",
+        "price": 259,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken in rich, buttery gravy that pairs perfectly with a hearty base. Go classic with rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/81a5f24d-8cba-4836-9d7d-92e1bf52b14e_eb773c67-6650-46f4-a429-cf06fd456c2e.jpeg"
+       },
+       {
+        "id": "166324003",
+        "name": "Hyderabadi Paneer Biryani Bowl",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft paneer cooked with biryani spices and served with spicy Hyderabadi rice. (Allergen info : Glute...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/f1f866bc-5fca-47e9-bf14-3e81398fe7ac_be6b22c1-8293-49af-acfd-5e6fc0c64aab.jpeg"
+       },
+       {
+        "id": "167691782",
+        "name": "Rajma Chawal Bowl",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Soft, comforting rajma with rice, just like the kind of meal you crave on a lazy day. Stick to the c...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/e9c923c0-ebf9-4ae3-91ee-c23843a35a52_54f43328-7f8d-4ffb-bc23-a8016ab63d2e.jpeg"
+       },
+       {
+        "id": "166324039",
+        "name": "Chicken Lababdar Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken in a rich, creamy lababdar gravy that makes every bite feel comforting. Go with rice ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/1ad9186b-278c-40dd-8932-e99a605a753e_ba90a7bc-8224-4272-aff4-ed54bee1259b.jpeg"
+       },
+       {
+        "id": "166323692",
+        "name": "Smoked Tandoori Chicken Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky tandoori chicken packed with flavour, served with base of your choice: spicy Hyderabadi rice o...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/25be320f-0885-4f5b-8dca-bfc5a7ec4fa8_cb681af1-bda8-44ea-a8ea-115b22217f38.jpeg"
+       },
+       {
+        "id": "167691779",
+        "name": "Paneer Lababdar Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Paneer in a creamy, mildly spiced lababdar gravy. Pair it with comforting rice or switch things up w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/c47e66d8-8bfb-4365-b615-d0f13e682c71_76f85b18-4eb8-4b00-adc8-2987a8f2aae0.jpeg"
+       },
+       {
+        "id": "166324215",
+        "name": "Dal Makhani Bowl",
+        "price": 209,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Creamy, buttery dal makhani with rice, made for those simple, comforting cravings. Keep it classic w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/3556ad19-1d88-4f55-8f9c-39aaa5d1f465_94bf034e-b83d-4e9d-b592-97d3dfca9f05.jpeg"
+       },
+       {
+        "id": "185267553",
+        "name": "Chicken Tikka Masala Bowl",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Chicken tikka in a creamy gravy, paired with your preferred base: spicy Hyderabadi rice or Supergrai...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/16/d6b6d2a0-9837-4ac7-af04-ee64da3ed25b_a2208b90-e466-4127-ab19-9e0b3dac4bea.png"
+       },
+       {
+        "id": "167691765",
+        "name": "Bhuna Chicken Rice Bowl",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Tender chicken cooked in a rich bhuna masala. Pick spicy Hyderabadi rice for extra flavour or switch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/209e91c6-14fe-46f3-9c80-467c37401ccf_6779f8b5-5ff0-4775-a863-cbabfbd12182.jpeg"
+       },
+       {
+        "id": "200858789",
+        "name": "Paneer Tikka Masala Bowl",
+        "price": 329,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Smoky paneer tikka, loaded with flavour and ready to be paired with your favourite base. Go for spic...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/dd9869d8-1bfe-4b3c-bfdd-dc297b0866ca_1c5779e3-f957-45fc-b13e-bceb3890fe90.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 11,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

@@ -1,0 +1,1640 @@
+{
+ "kind": "menu",
+ "key": "691805",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "691805",
+     "name": "UBQ-Meals,Thalis & Bowls",
+     "city": "Dehradun",
+     "areaName": "GMS Road",
+     "cuisines": [
+      "North Indian",
+      "Kebabs"
+     ],
+     "avgRating": 3.7,
+     "avgRatingString": "3.7",
+     "totalRatingsString": "1.2K+ ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 48,
+     "slaString": "45-50 MINS",
+     "address": "2nd Floor, Solus Towers, Kamla Palace tri junction, GMS Road, Dehradun, Uttarakhand, Dehradun Nagar Nigam, Dehradun, Uttarakhand-248146",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/7/10/3ba57683-63f5-4600-a37c-198420b83054_691805.JPG"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "186895500",
+        "name": "Tandoori Chicken Wings (6 Pcs)",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky, tender chicken wings coated in mild spices. Juicy, flavourful, and perfect for a quick snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/e1eac873-9f3a-4ce5-a576-068b25bef6bb_26ef2c57-df5f-456b-abb8-a227a9c1877c.jpg"
+       },
+       {
+        "id": "186895512",
+        "name": "Tandoori Trio Combo - (Non Veg)",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A tasty combo of hariyali chicken tikka bites (6 Pcs), smoky wings (3 Pcs) and a juicy tangdi (1 Pc)...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/5392a24d-475a-4de8-8400-e5bd208aee6e_5098b8c3-5b61-4ef4-b159-bc57537db760.png_compressed"
+       },
+       {
+        "id": "115998521",
+        "name": "Tandoori Chicken Wings (12 Pcs)",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Nothing better than a spicy & juicy chicken wing.These  perennial party favorite  spicy whole wings ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/ba76ee64-8817-434f-a615-ee6597002c59_b912ccd1-153f-4b46-809c-f17940d240d6.jpg"
+       },
+       {
+        "id": "186895498",
+        "name": "Grilled Chicken Bites (9 Pcs)",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Soft and juicy grilled chicken pieces seasoned with mild spices. Tasty, healthy, and perfect for sna...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2ec43a5c-4948-41bd-96ab-dda126264f36_c0ba9607-fa0f-47dc-b320-6451f1efaf76.jpg"
+       },
+       {
+        "id": "139085602",
+        "name": "Butter Chicken & Dal Makhani Thali",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Butter Chicken Masala + Dal Makhani + Choice of Bread & Rice + Angoori Gulab Jamun (2 Nos) — a heart...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/5af1f4eb-354e-4940-bc2d-4345bdefd2a3_16d66dbd-f239-4fb8-b696-ebbbbcdaba87.jpg"
+       },
+       {
+        "id": "115998558",
+        "name": "Premium Non-Veg Chicken Thali",
+        "price": 549,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Choice of Rice, Main Course - Butter Chicken, Dal Makhani, Subz-Diwani Handi, Starter - Hariyali Chi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/3f84e72d-b29f-4add-860d-26f15c2c9241_68d54bc2-4716-4538-8fc9-0432ee53f26e.png_compressed"
+       },
+       {
+        "id": "137287432",
+        "name": "Dal Makhani & Subz-Diwani Handi Thali",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Choice of Rice, Main Course - Subz-Diwani Handi, Dal Makhani, Dessert - Angoori Jamun",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/9b425a16-bbec-4a57-90dc-8a2ccabb4b42_12f3b7ab-dc32-4ff4-9c9f-a0a42a4e7222.jpg"
+       },
+       {
+        "id": "168568319",
+        "name": "Chicken Tikka Biryani Bowl",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A flavorful combination of aromatic Biryani rice, Chicken tikka (4 Pcs). Served with raita, this bow...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/19/27a95d99-dd2f-45df-b0c0-ad16eb2e9e1e_3be2df4d-c17c-4c06-80a9-9ecb24baf3be.png_compressed"
+       },
+       {
+        "id": "115998552",
+        "name": "Chicken Seekh (6 Pcs)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent kebabs (6Nos) made from tender meat, masalas and seasoning,grilled on skewers till perfect...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5a8f16c-a07b-49bb-bfd4-7cd0e0a03ff1_8fc950d5-7d08-4223-a805-72655cac41ce.jpg"
+       },
+       {
+        "id": "137287434",
+        "name": "Paneer Makhani & Dal Makhani Thali",
+        "price": 369,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Main Course - Paneer Makhani, Dal Makhani, Steamed Basmati Rice /Whole Wheat Paratha/Both, Dessert -...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/a668551e-3940-4f9f-9f2f-7fff5b30ed6a_cf065c32-8d38-49e8-896f-220d2cff8b03.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Thalis (Desk Friendly)",
+      "categoryId": "71015204",
+      "subcategories": [
+       {
+        "title": "Premium Thalis",
+        "categoryId": "71015207",
+        "items": [
+         {
+          "id": "115998558",
+          "name": "Premium Non-Veg Chicken Thali",
+          "price": 549,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Choice of Rice, Main Course - Butter Chicken, Dal Makhani, Subz-Diwani Handi, Starter - H...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/3f84e72d-b29f-4add-860d-26f15c2c9241_68d54bc2-4716-4538-8fc9-0432ee53f26e.png_compressed"
+         },
+         {
+          "id": "115998560",
+          "name": "Premium Veg Thali",
+          "price": 499,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.1",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Choice of Rice + Main Course - Paneer Makhani, Dal Makhani, Subz-Diwani Handi, Starter - ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/d52ea473-3ba7-4812-8399-1fce1a3c000e_e672bce6-1efb-44b4-b5c8-8a291005c16b.jpg_compressed"
+         },
+         {
+          "id": "181644526",
+          "name": "Punjabi Thali - Non Veg",
+          "price": 539,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavorful Punjabi meal with Tandoori Chicken Tikka (2 pieces), Chicken Butter Masala, C...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/cf7dad87-31d2-4d8f-b9e8-60ffca20ba91_ea967431-cb12-4cdf-8ef5-72259e0c94e5.png_compressed"
+         },
+         {
+          "id": "181644527",
+          "name": "Punjabi Thali - Veg",
+          "price": 499,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Tandoori Paneer Tikka (2 Pcs) + Paneer Butter Masala + Chole Masala + Dal Makhani + Choic...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/85cf18c7-f8e6-4abc-b027-ccf0e3eaeddc_0c07134e-d129-4fed-84a9-e3458ba40652.png_compressed"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Thalis",
+        "categoryId": "71015208",
+        "items": [
+         {
+          "id": "137287432",
+          "name": "Dal Makhani & Subz-Diwani Handi Thali",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Choice of Rice, Main Course - Subz-Diwani Handi, Dal Makhani, Dessert - Angoori Jamun",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/9b425a16-bbec-4a57-90dc-8a2ccabb4b42_12f3b7ab-dc32-4ff4-9c9f-a0a42a4e7222.jpg"
+         },
+         {
+          "id": "181644524",
+          "name": "Chicken Biryani and Butter Chicken Thali.",
+          "price": 459,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Main Course - Chicken Biryani, Butter Chicken, Whole Wheat Paratha, Dessert - Angoori Jam...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/10ec924a-bee4-4341-aef2-669293ae7e85_6bec84b9-421d-47d6-9bd8-9e997d9033f5.jpg"
+         },
+         {
+          "id": "137287434",
+          "name": "Paneer Makhani & Dal Makhani Thali",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Main Course - Paneer Makhani, Dal Makhani, Steamed Basmati Rice /Whole Wheat Paratha/Both...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/a668551e-3940-4f9f-9f2f-7fff5b30ed6a_cf065c32-8d38-49e8-896f-220d2cff8b03.jpg"
+         },
+         {
+          "id": "139085602",
+          "name": "Butter Chicken & Dal Makhani Thali",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Butter Chicken Masala + Dal Makhani + Choice of Bread & Rice + Angoori Gulab Jamun (2 Nos...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/5af1f4eb-354e-4940-bc2d-4345bdefd2a3_16d66dbd-f239-4fb8-b696-ebbbbcdaba87.jpg"
+         },
+         {
+          "id": "181644525",
+          "name": "Egg Masala & Dal Makhani Thali",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.2",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Choice of Rice, Main Course - Egg Masala, Dal Makhani, Dessert - Angoori Jamun",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/beeb7350-8ea1-4695-9fd8-3dfcb45b5bf4_b7dedacb-c9ed-4764-ae3e-d9f4de72f34a.jpg"
+         },
+         {
+          "id": "181644472",
+          "name": "Fish Masala & Veg Thali",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Main Course - Fish Masala, Choice of Bread & Rice, Subz-Diwani Handi, Dessert - Angoori J...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/3ce6f536-8ebf-4f91-a821-54e42623c258_0669ad8c-1b3a-44e4-8d8c-0b7225365993.jpg"
+         },
+         {
+          "id": "181644479",
+          "name": "Rajma & Dal Makhani Thali",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Main Course - Rajma, Dal Makhani, Choice of Bread & Rice, Dessert - Angoori Jamun",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/9ce9aeae-7392-4902-b571-4a1e26112b93_8a34910f-bb46-4b15-9f09-9737044568ac.png_compressed"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Mini Thalis",
+        "categoryId": "72725329",
+        "items": [
+         {
+          "id": "181644453",
+          "name": "Fish Masala Mini Thali",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Tender fish cooked in a tangy, spiced curry, served with steamed basmati rice & veg mix",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/8/2af370bc-7c54-483b-b722-316a693b5a5c_209b8896-bfb7-47c8-8290-97c20339e9d6.jpg"
+         },
+         {
+          "id": "169214245",
+          "name": "Butter Chicken Mini Thali",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Tender butter chicken cooked in a rich, creamy tomato gravy, served with fragrant Steamed...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/18/3514639d-fbe3-4d5b-afc7-990886deb28a_67c63109-fc82-40f4-93c7-4d87ed22298e.png_compressed"
+         },
+         {
+          "id": "181644449",
+          "name": "Egg Masala Mini Thali",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Perfectly boiled eggs (2 Nos)  simmered in a bold, aromatic masala gravy, served with Ste...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/18/b6f97c42-0f18-4203-883b-c875823d68f3_a6052fd5-8fc5-478c-b9f4-d041075714b1.png_compressed"
+         },
+         {
+          "id": "169214243",
+          "name": "Paneer Makhani Mini Thali.",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft paneer cubes in a rich, buttery tomato gravy,  served with Steamed basmati rice Or W...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/18/5ac1d8e6-c211-43f0-84ed-e5415af33e3f_375d7abd-4329-46c4-bac3-618bca125b58.png_compressed"
+         },
+         {
+          "id": "181644461",
+          "name": "Rajma Mini Thali",
+          "price": 279,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | A North Indian comfort classic—rajma cooked in a spiced onion-tomato gravy, served with S...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/18/16620662-bf77-423c-af70-79d99fc1db94_13f11885-b75b-457c-848e-04163b361ad9.png_compressed"
+         },
+         {
+          "id": "169214239",
+          "name": "Dal Makhani Mini Thali",
+          "price": 279,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": true,
+          "hasAddons": true,
+          "description": "Serves 1 | Black lentils cooked in a buttery, creamy gravy, served with Steamed basmati rice Or Whol...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/18/41e81b73-2367-4786-a26e-82ae966a9c7f_c0df69fb-1082-4e32-a03d-52640ad48970.png_compressed"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Rice & Biryani Bowls",
+      "categoryId": "71015205",
+      "subcategories": [
+       {
+        "title": "Biryani Bowls",
+        "categoryId": "71015210",
+        "items": [
+         {
+          "id": "168568319",
+          "name": "Chicken Tikka Biryani Bowl",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavorful combination of aromatic Biryani rice, Chicken tikka (4 Pcs). Served with rait...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/19/27a95d99-dd2f-45df-b0c0-ad16eb2e9e1e_3be2df4d-c17c-4c06-80a9-9ecb24baf3be.png_compressed"
+         },
+         {
+          "id": "168568321",
+          "name": "Prawn Tikka Biryani Bowl",
+          "price": 419,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Prawn Tikka (6 Pcs). Served with rai...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/446fa428-19c3-4545-951a-bd444f57d241_4be7f6ae-acd2-4112-a7f1-601b5b5ef9a2.jpg"
+         },
+         {
+          "id": "168568323",
+          "name": "Paneer Tikka Biryani Bowl",
+          "price": 389,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Paneer Tikka (4 Pcs). Served with ra...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/9d6cc77a-feac-4f3c-a2e5-8fc32ba222b8_b5b7f819-bff8-466e-8442-fe54b30126dc.jpg"
+         },
+         {
+          "id": "168568322",
+          "name": "Egg Biryani Bowl",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavorful combination of aromatic Biryani rice and Egg (2 Nos). Served with raita, this...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/dc762858-26af-441f-9bb8-887bfb93421d_85879109-4ece-443b-874a-c7c9880eb96d.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Rice Bowls",
+        "categoryId": "71015209",
+        "items": [
+         {
+          "id": "181644489",
+          "name": "Fish Masala Rice Bowl",
+          "price": 409,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Savor authentic Fish Curry served half and half with steamed basmati rice. Accompanied by...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/bb45d5b9-8b0c-4459-8267-58f3a329d919_a727321e-7997-4c66-9142-233e797c3eb7.jpg"
+         },
+         {
+          "id": "115998511",
+          "name": "Butter Chicken Rice Bowl",
+          "price": 379,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Succulent boneless chicken in rich gravy, served half and half with steamed basmati rice....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/08836d58-a32f-4ea1-a7b6-d0cb37632e60_ca3d88fb-b82a-4b9f-b102-253dcb60be23.jpg"
+         },
+         {
+          "id": "181644493",
+          "name": "Kadai Paneer Rice Bowl",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Savor authentic Kadai Paneer served half and half with steamed basmati rice. Accompanied ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/04b5286b-6dca-4543-a1a8-ae4a0ed89ccf_ac7b0235-802e-44ac-918a-4fe935f5fc97.jpg"
+         },
+         {
+          "id": "181644497",
+          "name": "Rajma Chawal Bowl",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Savor authentic Rajma Chawal served half and half with steamed basmati rice. Accompanied ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6a077589-5381-46ff-87d9-07e6b78235f9_1e95096c-2f7a-4101-b99a-481bd5f414ee.jpg"
+         },
+         {
+          "id": "115998513",
+          "name": "Paneer Makhani Rice Bowl",
+          "price": 345,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Tender cubes of paneer in a flavorful gravy, served half and half with aromatic steamed b...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/26aeff97-a183-4926-ab9c-867092884af8_b4217333-57f3-4fa2-b2d4-4ae39b1c847f.jpg"
+         },
+         {
+          "id": "155578210",
+          "name": "Egg Masala Rice Bowl",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Delight in flavorful egg masala gravy, served half and half with steamed basmati rice. Ac...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6e31e09a-1664-4331-92af-331755733fd3_920ac923-42e8-4a1c-bd40-2444db712f85.jpg"
+         },
+         {
+          "id": "115998515",
+          "name": "Dal Makhani Rice Bowl",
+          "price": 349,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Savor authentic dal makhani served half and half with steamed basmati rice. Accompanied b...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/11/f2f76ac7-3c22-40b2-98a2-d8539bcdb520_d64d8918-3dbc-4995-affe-6fa604a7c329.jpg"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Mini Rice Bowls",
+      "categoryId": "76875029",
+      "items": [
+       {
+        "id": "204065650",
+        "name": "Butter Chicken Mini Rice Bowl",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A hearty mini bowl with Butter Chicken gravy, steamed rice, mint chutney, raita and onion...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/4fd075a2-8709-41c6-a6c6-8a268002784e_49cd66a8-60c9-458d-a480-5cf010cf567b.png_compressed"
+       },
+       {
+        "id": "204065653",
+        "name": "Paneer Makhani Mini Rice Bowl",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A flavorful mini bowl with Paneer Butter Masala, steamed rice, mint chutney, raita and on...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/c1e19e31-a855-4bbc-be51-f94e7488e500_8ced0058-5377-4c02-804b-2573ca585895.png_compressed"
+       },
+       {
+        "id": "204065652",
+        "name": "Dal Makhani Mini Rice Bowl",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A comforting mini bowl with creamy Dal Makhani, steamed rice, mint chutney, raita and oni...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/131b78d9-e8bb-46ef-8f97-5db2c5886d3e_8314b619-7e3f-4069-9e87-865ee6e349c8.png_compressed"
+       },
+       {
+        "id": "204065654",
+        "name": "Rajma Mini Rice Bowl",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | A wholesome mini bowl with Rajma gravy, steamed rice, mint chutney, raita and onion.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/7d84449e-ef2c-40ab-99f9-cb808ea3ffe1_3096f6b1-d342-42ed-a0ed-4fa841d8f69d.png_compressed"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Biryanis",
+      "categoryId": "34955415",
+      "items": [
+       {
+        "id": "115998568",
+        "name": "Prawns Biryani",
+        "price": 489,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | For all the Prawns lovers, freshly spiced prawns (11-12Pcs)cooked with aromatic Basmati r...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/2470c9f8-e2db-4155-90f4-567bb5a1d03a_992b0f0f-9a67-4adc-8731-1ef0c9a41ea6.jpg_compressed"
+       },
+       {
+        "id": "115998504",
+        "name": "Chicken Biryani",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Chicken marinated in house blend of Indian spices and layered between aromatic rice. Serv...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/806841d3-2484-460f-801e-3e4b0e0f2e36_dcfbf996-8cd6-4a53-872f-b5e6960ae776.jpg_compressed"
+       },
+       {
+        "id": "115998567",
+        "name": "Chicken Tikka Biryani (Boneless)",
+        "price": 439,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Boneless, succulent chicken chunks (7-8 Pcs) marinated in exquisite in-house spices and l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6411a7e6-e1b8-432e-ba69-36a0d4611ab3_96cdbf88-049a-4ab3-b48e-cdd466eee09e.jpg_compressed"
+       },
+       {
+        "id": "115998530",
+        "name": "Paneer Tikka Biryani",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | Cottage Cheese marinated in Indian spices and hung curd cooked in clay oven -Tandoor laye...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/692a85e9-0faa-4e59-9968-a82e14e02f32_67065dfd-2df6-409d-997e-d17d5eedcc1f.jpg_compressed"
+       },
+       {
+        "id": "115998506",
+        "name": "Veg Biryani",
+        "price": 389,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 1 | \"For all the Barbeque lovers, an assortment of fresh vegetables barbecued with a smoky fi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/ffd6b1c6-5275-40da-84ad-1ba3886a1a21_c6d9f8b2-0d4d-4a32-9583-010319a768bf.jpg_compressed"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Kebabs Platter And Starters",
+      "categoryId": "73791361",
+      "subcategories": [
+       {
+        "title": "Starter Bites",
+        "categoryId": "73791364",
+        "items": [
+         {
+          "id": "186895500",
+          "name": "Tandoori Chicken Wings (6 Pcs)",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Smoky, tender chicken wings coated in mild spices. Juicy, flavourful, and perfect for a q...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/e1eac873-9f3a-4ce5-a576-068b25bef6bb_26ef2c57-df5f-456b-abb8-a227a9c1877c.jpg"
+         },
+         {
+          "id": "186895512",
+          "name": "Tandoori Trio Combo - (Non Veg)",
+          "price": 369,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A tasty combo of hariyali chicken tikka bites (6 Pcs), smoky wings (3 Pcs) and a juicy ta...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/5392a24d-475a-4de8-8400-e5bd208aee6e_5098b8c3-5b61-4ef4-b159-bc57537db760.png_compressed"
+         },
+         {
+          "id": "186895498",
+          "name": "Grilled Chicken Bites (9 Pcs)",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft and juicy grilled chicken pieces seasoned with mild spices. Tasty, healthy, and perf...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2ec43a5c-4948-41bd-96ab-dda126264f36_c0ba9607-fa0f-47dc-b320-6451f1efaf76.jpg"
+         },
+         {
+          "id": "186895506",
+          "name": "Grilled Paneer Bites  (9 Pcs)",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft, marinated paneer cubes grilled to a light smoky flavour. Tasty, healthy and perfect...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/9838cda0-0156-4c3d-bd43-c7d3633e581e_6fa307d9-c759-476a-97a8-753b086360f4.jpg"
+         },
+         {
+          "id": "186895513",
+          "name": "Tandoori Trio Combo - (Veg)",
+          "price": 319,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A flavourful combo of paneer tikka bites (6 Pcs), sweet chilli pineapple (6 Pcs) and leba...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/2845404a-5e9a-460e-a2f3-cbb104ce3bcf_140a6922-6447-4ba8-a074-60e310493e28.jpg"
+         },
+         {
+          "id": "186895502",
+          "name": "Tandoori Tangadi Solo (1 Pc)",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Juicy tandoori chicken leg marinated in mild spices and grilled to perfection. Flavourful...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/bad96266-8663-42c6-8842-2b01b1cc8677_7ca6d3fe-268d-48fb-a4b6-9baea13976c2.png_compressed"
+         },
+         {
+          "id": "186895508",
+          "name": "Sweet Chilli Pineapple Bites (6 Pcs)",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Sweet pineapple cubes grilled with a light BBQ glaze. Smoky, juicy and perfect for a refr...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/15/40315a21-9fe3-4990-ae92-94698477680f_90d077e0-eab5-4ade-a101-85c4717dd967.jpg_compressed"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Kebabs Platter",
+        "categoryId": "73791363",
+        "items": [
+         {
+          "id": "115998561",
+          "name": "Chicken Tikka & Kebab Platter",
+          "price": 629,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 2 | Hariyali Chicken Tikka (Boneless), Tandoori Tangdi, Chicken Seekh, Tandoori Chicken Wings..."
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Starters",
+        "categoryId": "73791362",
+        "items": [
+         {
+          "id": "115998521",
+          "name": "Tandoori Chicken Wings (12 Pcs)",
+          "price": 399,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Nothing better than a spicy & juicy chicken wing.These  perennial party favorite  spicy w...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/ba76ee64-8817-434f-a615-ee6597002c59_b912ccd1-153f-4b46-809c-f17940d240d6.jpg"
+         },
+         {
+          "id": "115998505",
+          "name": "Garlic Mustard Fish Tikka",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Fish tikka marinated with garlic and mustard, grilled to perfection for a bold and tangy ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/29/f7ffd595-c1ae-4814-90ec-4af28a0c7fba_645afa94-6fd6-4d2e-bbe5-b10c2d81df0b.jpg"
+         },
+         {
+          "id": "115998552",
+          "name": "Chicken Seekh (6 Pcs)",
+          "price": 339,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Succulent kebabs (6Nos) made from tender meat, masalas and seasoning,grilled on skewers t...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5a8f16c-a07b-49bb-bfd4-7cd0e0a03ff1_8fc950d5-7d08-4223-a805-72655cac41ce.jpg"
+         },
+         {
+          "id": "115998522",
+          "name": "Tandoori Tangdi (3Pcs)",
+          "price": 409,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Chicken Drumstick marinated in Indian spices and hung curd cooked in clay oven -Tandoor a...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/362c72d5-9212-4a1b-8688-f0660107b22f_2058cf05-75f9-4cf9-81c3-9144e371b6ac.jpg"
+         },
+         {
+          "id": "115998517",
+          "name": "Tandoori Paneer Tikka (8 Pcs)",
+          "price": 409,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Cottage Cheese marinated in Indian spices and hung curd cooked in clay oven -Tandoor and ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/846b1517-72f9-4d50-8ad4-46b050726f82_a218fc6b-2c3d-4be3-832c-770e803185e5.jpg"
+         },
+         {
+          "id": "193034637",
+          "name": "Hariyali Chicken Tikka Boneless (8 Pcs)",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Tender chicken in a mint-coriander marinade, grilled to perfection.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/31/27abe983-949f-4be9-8135-2a06cd268eef_5d72626c-2852-437e-be66-aedbb5e96f76.jpg"
+         },
+         {
+          "id": "144645867",
+          "name": "Sweet Chilli Pineapple (12 Pcs)",
+          "price": 259,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Grilled pineapple chunks with a caramelized sweetness, served with refreshing mint chutne...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/5cc47e83-6f67-4c70-99c8-f93f7a5cd86f_19b1ef0f-0dc6-4030-85f4-611f4f33f9fc.jpg"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "Barbeque in a Box (Serves 2-3)",
+      "categoryId": "34955416",
+      "items": [
+       {
+        "id": "115998527",
+        "name": "Barbeque in a Box (Chicken Biryani Overload)",
+        "price": 1319,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Chicken Dum Biryani (3pcs), Starters - Hariyali Chicken Tikka (Boneless), T...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/8c53201f-f709-4026-98fd-5c1b5272b69e_c111af25-5ac9-46c4-83d3-61d65f80c688.png_compressed"
+       },
+       {
+        "id": "115998540",
+        "name": "Barbeque in a Box (Non Veg Overload)",
+        "price": 1469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Butter Chicken, Mutton Rogan Josh, Egg Masala, Chicken Biryani, Whole Wheat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/7b0f9caf-f4b2-4244-adcf-a8bd439e1f9c_8037d52e-9a0b-4c30-b8fa-808da74b4be8.png_compressed"
+       },
+       {
+        "id": "115998546",
+        "name": "Barbeque in a Box (Non Veg) Premium (With Prawns and Mutton)",
+        "price": 1429,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Butter Chicken, Mutton Rogan Josh, Dal Makhani, Chicken Biryani, Whole Whea...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/11768332-06a5-417c-a14e-31af0e193c6c_fb079f81-c04a-4dc2-9a1f-23a2581f3ac5.png_compressed"
+       },
+       {
+        "id": "115998551",
+        "name": "Barbeque in a Box - Chicken Overload",
+        "price": 1409,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Butter Chicken, Dal Makhani, Egg Masala, Chicken Biryani, Whole Wheat Parat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/d78af2fb-509d-48e3-8a81-56d464a8b75f_4dcfa920-f118-4305-a3d3-367c88ee9868.png_compressed"
+       },
+       {
+        "id": "115998541",
+        "name": "Barbeque In A Box (Veg) Premium",
+        "price": 1159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Paneer Makhani, Dal Makhani, Subz-Diwani Handi, Veg Biryani, Whole Wheat Pa...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/a65937d1-ef0f-481b-8164-9858ac17b907_edf67633-cf2c-497c-b8ee-d13fabb79a6b.png_compressed"
+       },
+       {
+        "id": "115998550",
+        "name": "Barbeque in a Box (Non Veg) Premium",
+        "price": 1249,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.4",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Serves 3 | Main Course - Butter Chicken, Dal Makhani, Egg Masala, Chicken Biryani, Whole Wheat Parat...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/8a1eee60-7606-4f7d-80b2-e77a48433df9_4fe41031-a135-470b-98f3-cb01bcac545a.png_compressed"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Curries, Rotis & Rice",
+      "categoryId": "74363525",
+      "subcategories": [
+       {
+        "title": "Curries",
+        "categoryId": "74363526",
+        "items": [
+         {
+          "id": "115998525",
+          "name": "Butter Chicken",
+          "price": 459,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "3.5",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | One of the most popular Punjabi style chicken dishes in the world , cooked in tomato pure...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/32c84cb2-47e3-41a2-81d0-80113190630d_5c1bba27-8bc8-4b65-aef5-f15bfccda3b1.jpg"
+         },
+         {
+          "id": "115998526",
+          "name": "Mutton Rogan Josh",
+          "price": 579,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A  mutton delight slow cooked with a blend of Indian spices. Kcal - 643",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/oypa1whl9grzqx9vzyvs"
+         },
+         {
+          "id": "115998524",
+          "name": "Paneer Makhani",
+          "price": 459,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Rich creamy dish of cottage cheese chunks cooked  in a tomato  and cashew paste. mild swe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b6itdmkcsd7twh2dcyoh"
+         },
+         {
+          "id": "181644509",
+          "name": "Kadai Paneer",
+          "price": 429,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Paneer cooked with bell peppers, onions, and spices in a rich, flavorful kadai masala.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/5f458255-67ee-46ac-b715-3abbfbc1b622_7cf8ee57-0ce2-4409-99bc-6a8db3736c32.jpg"
+         },
+         {
+          "id": "115998508",
+          "name": "Dal Makhani",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | India's most loved and sought after Dal. lentils slowly simmered in a very aromatic butte...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/db9pbvznhewszyap6axq"
+         },
+         {
+          "id": "115998514",
+          "name": "Egg Masala",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Flavorful, delicious  dish made with boiled eggs cooked in onion tomato gravy . A comfort...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/uioezl0tmy9dcp1xavaq"
+         },
+         {
+          "id": "115998516",
+          "name": "Subz-Diwani Handi",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | A mélange of garden vegetables cooked in  rich tomato & onion gravy finished with cream.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/fnqt2uv3yb5lqpddrudk"
+         },
+         {
+          "id": "181644506",
+          "name": "Rajma Masala",
+          "price": 249,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Red kidney beans simmered in a spiced tomato-onion gravy for a hearty, flavorful dish.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/033cd66c-ab6e-4ad0-b8e8-a69a1ad99422_e7a73cf8-789d-438b-bfcb-48940a7f4e90.jpg"
+         }
+        ],
+        "totalItems": 8,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Rotis",
+        "categoryId": "75807856",
+        "items": [
+         {
+          "id": "131656412",
+          "name": "Whole Wheat Paratha (1 No)",
+          "price": 55,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Enjoy this warm, crispy layered flatbread delight with any of curries or Kebabs. Kcal - 3...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/eqjzqem69jeifzbbmvnh"
+         },
+         {
+          "id": "131656411",
+          "name": "Butter Naan (1No)",
+          "price": 55,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Indian leavened, oven-baked flatbread topped with butter. Kcal - 445",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/022eb249-cfed-4021-b332-1fc2095fe40a_db61b35a-9fa7-46b0-b30e-2cf525c25842.jpg"
+         },
+         {
+          "id": "181644521",
+          "name": "Garlic Naan (1 No)",
+          "price": 45,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Soft, fluffy naan topped with fragrant garlic, baked to golden perfection.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/5dd1238a-6e50-4e94-8b97-ec239f70ce18_dfa1b289-79a7-4064-b562-c84890ce0b90.jpg"
+         },
+         {
+          "id": "181644522",
+          "name": "Tandoori Roti (1 No)",
+          "price": 45,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Whole wheat flatbread cooked in a tandoor for a smoky, crisp, and soft texture.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/4f29f72b-9fd2-48d8-bf5b-6399cdb900d1_127e39f4-8276-4fbb-a982-14f98c8f7a57.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Rice",
+        "categoryId": "75807855",
+        "items": [
+         {
+          "id": "181644520",
+          "name": "Jeera Rice",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Fragrant basmati rice cooked with cumin seeds .",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/11bc36f6-01b8-4e4f-9810-f7692a9b8548_18af532c-dd69-4767-9d29-16d69bf4475f.jpg"
+         },
+         {
+          "id": "128163098",
+          "name": "Steamed Basmati Rice",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Serves 1 | Steamed Basmati rice, perfect & fluffy. A must try with our mains.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/25ee081c-7c1f-417f-b12d-d183f4794de7_759ccad5-994b-47b5-af4e-0fd75fe2c537.jpg"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     }
+    ],
+    "totalCategories": 12,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "691805",
+     "name": "UBQ-Meals,Thalis & Bowls",
+     "city": "Dehradun",
+     "areaName": "GMS Road",
+     "cuisines": [
+      "North Indian",
+      "Kebabs"
+     ],
+     "avgRating": 3.7,
+     "avgRatingString": "3.7",
+     "totalRatingsString": "1.2K+ ratings",
+     "costForTwoMessage": "₹300 for two",
+     "isOpen": true,
+     "deliveryTime": 48,
+     "slaString": "45-50 MINS",
+     "address": "2nd Floor, Solus Towers, Kamla Palace tri junction, GMS Road, Dehradun, Uttarakhand, Dehradun Nagar Nigam, Dehradun, Uttarakhand-248146",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/7/10/3ba57683-63f5-4600-a37c-198420b83054_691805.JPG"
+    },
+    "categories": [
+     {
+      "title": "Desserts & Beverages",
+      "categoryId": "34636985",
+      "subcategories": [
+       {
+        "title": "Desserts",
+        "categoryId": "73904234",
+        "items": [
+         {
+          "id": "115998502",
+          "name": "Moong Dal Halwa",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Delicious golden brown Halwa  made from Moong lentils and clarified butter and garnished ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/5610b831-bbe9-4852-b682-f985d2891476_32126b17-6334-4d52-86cc-8e90a3f680bd.jpg"
+         },
+         {
+          "id": "118269072",
+          "name": "Angoori Jamun (12 Nos)",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 2 | A bliss to gobble up these small spongy pearl shaped slightly warm gulab jamuns (12 Nos)....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/06c2c8f6-98f1-4dce-9f56-3d92e8c08646_10ecc54a-f0c4-4cad-adc5-3ed27bd63d3a.jpg"
+         },
+         {
+          "id": "181644523",
+          "name": "Phirnee",
+          "price": 209,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Creamy dessert flavored with cardamom and topped with nuts. Served cold.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/fa4933db-632c-45db-befc-1339082d2466_e3f25ca9-b952-4f4c-a716-07f8841003a5.jpg"
+         },
+         {
+          "id": "115998501",
+          "name": "Chocolate Brownie",
+          "price": 179,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Perfect fudge square of chocolate topped with hot chocolate sauce. Kcal - 674",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/17c216be-6fce-456d-a6a4-768b948415e0_a787281f-cc2c-4965-992d-dc43cb44b6cb.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "73904235",
+        "items": [
+         {
+          "id": "131715964",
+          "name": "Coolberg Non Alcoholic Beer",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Serves 1 | Coolberg Non-Alcoholic Beer with different Flavours",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mqiknqggbntzl0fretm1"
+         },
+         {
+          "id": "204480968",
+          "name": "Sweet Lassi",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Creamy and refreshing traditional sweet lassi topped with crunchy dry fruits for a rich d...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/6aa7c9a9-8a26-40d9-9cba-1056915d50d4_6ce81b65-de36-46f8-9f91-76a8e165e321.png_compressed"
+         },
+         {
+          "id": "204480967",
+          "name": "Masala Chaas",
+          "price": 89,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Refreshing chilled chaas topped with roasted jeera powder and freshly chopped coriander f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ddb87590-ef9b-4b7c-9715-7db22598e896_0021f2ef-fbdc-424a-b2d3-0fb8ebba5812.png_compressed"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Late Night Hunger",
+      "categoryId": "77488045",
+      "subcategories": [
+       {
+        "title": "Rice Bowls",
+        "categoryId": "77488046",
+        "items": [
+         {
+          "id": "174610534",
+          "name": "Butter Chicken Rice Bowl.",
+          "price": 379,
+          "isVeg": false,
+          "rating": "3.1",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Succulent boneless chicken in rich gravy, served half and half with steamed basmati rice....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/08836d58-a32f-4ea1-a7b6-d0cb37632e60_ca3d88fb-b82a-4b9f-b102-253dcb60be23.jpg"
+         },
+         {
+          "id": "174610533",
+          "name": "Paneer Makhani Rice Bowl.",
+          "price": 359,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Tender cubes of paneer in a flavorful gravy, served half and half with aromatic steamed b...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/26aeff97-a183-4926-ab9c-867092884af8_b4217333-57f3-4fa2-b2d4-4ae39b1c847f.jpg"
+         },
+         {
+          "id": "205319376",
+          "name": "Egg Masala Rice Bowl.",
+          "price": 289,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Delight in flavorful egg masala gravy, served half and half with steamed basmati rice. Ac...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/6e31e09a-1664-4331-92af-331755733fd3_920ac923-42e8-4a1c-bd40-2444db712f85.jpg"
+         },
+         {
+          "id": "205319359",
+          "name": "Butter Chicken Rice Bowl (Mini)",
+          "price": 219,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A hearty mini bowl with Butter Chicken gravy, steamed rice, mint chutney, raita and onion...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/4fd075a2-8709-41c6-a6c6-8a268002784e_49cd66a8-60c9-458d-a480-5cf010cf567b.png_compressed"
+         },
+         {
+          "id": "205319366",
+          "name": "Paneer Makhani Rice Bowl (Mini)",
+          "price": 219,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A flavorful mini bowl with Paneer Butter Masala, steamed rice, mint chutney, raita and on...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/c1e19e31-a855-4bbc-be51-f94e7488e500_8ced0058-5377-4c02-804b-2573ca585895.png_compressed"
+         },
+         {
+          "id": "174610521",
+          "name": "Dal Makhani Rice Bowl.",
+          "price": 349,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Savor authentic dal makhani served half and half with steamed basmati rice. Accompanied b...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/11/f2f76ac7-3c22-40b2-98a2-d8539bcdb520_d64d8918-3dbc-4995-affe-6fa604a7c329.jpg"
+         },
+         {
+          "id": "205319364",
+          "name": "Dal Makhani Rice Bowl (Mini)",
+          "price": 189,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A comforting mini bowl with creamy Dal Makhani, steamed rice, mint chutney, raita and oni...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/6/131b78d9-e8bb-46ef-8f97-5db2c5886d3e_8314b619-7e3f-4069-9e87-865ee6e349c8.png_compressed"
+         }
+        ],
+        "totalItems": 7,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Biryani",
+        "categoryId": "77488047",
+        "items": [
+         {
+          "id": "205319381",
+          "name": "Chicken Biryani.",
+          "price": 449,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Chicken marinated in house blend of Indian spices and layered between aromatic rice. Serv...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/806841d3-2484-460f-801e-3e4b0e0f2e36_dcfbf996-8cd6-4a53-872f-b5e6960ae776.jpg_compressed"
+         },
+         {
+          "id": "205319385",
+          "name": "Veg Biryani.",
+          "price": 389,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | \"For all the Barbeque lovers, an assortment of fresh vegetables barbecued with a smoky fi...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/zdhvp16taomwukt5tj8r"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "A la Carte",
+        "categoryId": "77488048",
+        "items": [
+         {
+          "id": "205319390",
+          "name": "Butter Chicken.",
+          "price": 459,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | One of the most popular Punjabi style chicken dishes in the world , cooked in tomato pure...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/32c84cb2-47e3-41a2-81d0-80113190630d_5c1bba27-8bc8-4b65-aef5-f15bfccda3b1.jpg"
+         },
+         {
+          "id": "205319403",
+          "name": "Paneer Makhani.",
+          "price": 459,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Rich creamy dish of cottage cheese chunks cooked  in a tomato  and cashew paste. mild swe...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b6itdmkcsd7twh2dcyoh"
+         },
+         {
+          "id": "205319398",
+          "name": "Dal Makhani.",
+          "price": 359,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | India's most loved and sought after Dal. lentils slowly simmered in a very aromatic butte...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/db9pbvznhewszyap6axq"
+         },
+         {
+          "id": "205319400",
+          "name": "Egg Masala.",
+          "price": 309,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Flavorful, delicious  dish made with boiled eggs cooked in onion tomato gravy . A comfort...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/uioezl0tmy9dcp1xavaq"
+         },
+         {
+          "id": "205319405",
+          "name": "Steamed Basmati Rice.",
+          "price": 159,
+          "isVeg": true,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Steamed Basmati rice, perfect & fluffy. A must try with our mains.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/25ee081c-7c1f-417f-b12d-d183f4794de7_759ccad5-994b-47b5-af4e-0fd75fe2c537.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "77488049",
+        "items": [
+         {
+          "id": "205319407",
+          "name": "Coolberg Non Alcoholic Beer (Cranberry)",
+          "price": 99,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Coolberg Non-Alcoholic Beer-Cranberry (330 Ml)",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/mqiknqggbntzl0fretm1"
+         },
+         {
+          "id": "205319409",
+          "name": "Masala Chaas.",
+          "price": 89,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Refreshing chilled chaas topped with roasted jeera powder and freshly chopped coriander f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/27/ddb87590-ef9b-4b7c-9715-7db22598e896_0021f2ef-fbdc-424a-b2d3-0fb8ebba5812.png_compressed"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Desserts",
+        "categoryId": "77488050",
+        "items": [
+         {
+          "id": "152381036",
+          "name": "Moong Dal Halwa.",
+          "price": 209,
+          "isVeg": true,
+          "rating": "3.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Delicious golden brown Halwa  made from Moong lentils and clarified butter and garnished ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/5610b831-bbe9-4852-b682-f985d2891476_32126b17-6334-4d52-86cc-8e90a3f680bd.jpg"
+         },
+         {
+          "id": "205319412",
+          "name": "Angoori Gulab Jamun (12 Nos)",
+          "price": 209,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | A bliss to gobble up these small spongy pearl shaped slightly warm gulab jamuns (12 Nos)....",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/v6ggqxvp3elafb5xwp05"
+         },
+         {
+          "id": "205319413",
+          "name": "Chocolate Brownie.",
+          "price": 179,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Serves 1 | Perfect fudge square of chocolate topped with hot chocolate sauce. Kcal - 674",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/17c216be-6fce-456d-a6a4-768b948415e0_a787281f-cc2c-4965-992d-dc43cb44b6cb.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 5
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "186895500",
+        "name": "Tandoori Chicken Wings (6 Pcs)",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Smoky, tender chicken wings coated in mild spices. Juicy, flavourful, and perfect for a quick snack.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/11/19/e1eac873-9f3a-4ce5-a576-068b25bef6bb_26ef2c57-df5f-456b-abb8-a227a9c1877c.jpg"
+       },
+       {
+        "id": "193034637",
+        "name": "Hariyali Chicken Tikka Boneless (8 Pcs)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Tender chicken in a mint-coriander marinade, grilled to perfection.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/31/27abe983-949f-4be9-8135-2a06cd268eef_5d72626c-2852-437e-be66-aedbb5e96f76.jpg"
+       },
+       {
+        "id": "115998505",
+        "name": "Garlic Mustard Fish Tikka",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Fish tikka marinated with garlic and mustard, grilled to perfection for a bold and tangy flavour.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/29/f7ffd595-c1ae-4814-90ec-4af28a0c7fba_645afa94-6fd6-4d2e-bbe5-b10c2d81df0b.jpg"
+       },
+       {
+        "id": "115998511",
+        "name": "Butter Chicken Rice Bowl",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent boneless chicken in rich gravy, served half and half with steamed basmati rice. Accompanie...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/08836d58-a32f-4ea1-a7b6-d0cb37632e60_ca3d88fb-b82a-4b9f-b102-253dcb60be23.jpg"
+       },
+       {
+        "id": "115998552",
+        "name": "Chicken Seekh (6 Pcs)",
+        "price": 339,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Succulent kebabs (6Nos) made from tender meat, masalas and seasoning,grilled on skewers till perfect...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/9/d5a8f16c-a07b-49bb-bfd4-7cd0e0a03ff1_8fc950d5-7d08-4223-a805-72655cac41ce.jpg"
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Large Order",
+      "items": [
+       {
+        "id": "115998541",
+        "name": "Barbeque In A Box (Veg) Premium",
+        "price": 1159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Main Course - Paneer Makhani, Dal Makhani, Subz-Diwani Handi, Veg Biryani, Whole Wheat Paratha (3pcs...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/a65937d1-ef0f-481b-8164-9858ac17b907_edf67633-cf2c-497c-b8ee-d13fabb79a6b.png_compressed"
+       },
+       {
+        "id": "115998546",
+        "name": "Barbeque in a Box (Non Veg) Premium (With Prawns and Mutton)",
+        "price": 1429,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Main Course - Butter Chicken, Mutton Rogan Josh, Dal Makhani, Chicken Biryani, Whole Wheat Paratha (...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/11768332-06a5-417c-a14e-31af0e193c6c_fb079f81-c04a-4dc2-9a1f-23a2581f3ac5.png_compressed"
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 12,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

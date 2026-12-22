@@ -1,0 +1,202 @@
+{
+ "kind": "search",
+ "key": "sabji",
+ "recorded_at": "2026-12-19 19:58",
+ "data": {
+  "restaurants": [
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "934",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 4.1,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/452d1f5f5076476894da811bb5a2e8cc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1307574",
+    "name": "Rominus Pizza and Burger",
+    "cuisines": [
+     "Pizzas",
+     "Italian-American",
+     "American",
+     "Barbecue",
+     "Snacks",
+     "Grill",
+     "Italian",
+     "Pastas",
+     "Sweets",
+     "Desserts"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "4.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 2.7,
+    "deliveryTimeMinutes": 35,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/1/19/c5e75616-2c8a-4ca6-973a-58b6329e9905_1307574.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "97172",
+    "name": "Dana Pani Restaurant (Old One)",
+    "cuisines": [
+     "Indian"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "4.5K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Majra",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 33,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b9asgmfvrnfnopvnuhqc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "94232",
+    "name": "Tuhada Dhaba",
+    "cuisines": [
+     "Thalis",
+     "North Indian"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "17K+",
+    "costForTwo": "₹250 for two",
+    "areaName": "Majra",
+    "distanceKm": 2.2,
+    "deliveryTimeMinutes": 27,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ajamvrqdc0owkcumv3hm",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "258058",
+    "name": "Walk In Woods",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "20K+",
+    "costForTwo": "₹500 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 4.5,
+    "deliveryTimeMinutes": 42,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/shazu3f8od15s6wwwm28",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "606314",
+    "name": "The K Tiffin Story (Veg.)",
+    "cuisines": [
+     "North Indian",
+     "Beverages",
+     "Chinese",
+     "Italian"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "4.4K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 40,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/42a718fa45194447e010363f44f12a0d",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "947582",
+    "name": "Kumar Sweets And Restaurant (Ad)",
+    "cuisines": [
+     "Sweets",
+     "North Indian",
+     "South Indian",
+     "Tandoor",
+     "Chinese"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "808",
+    "costForTwo": "₹550 for two",
+    "areaName": "Sahastradhara Road",
+    "distanceKm": 8.3,
+    "deliveryTimeMinutes": 50,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/8/26/0a226512-b425-4103-a172-33b45a389581_947582.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "585639",
+    "name": "Street Momos",
+    "cuisines": [
+     "Chinese",
+     "Momos"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "384",
+    "costForTwo": "₹159 for two",
+    "areaName": "Patel Nagar",
+    "distanceKm": 1.7,
+    "deliveryTimeMinutes": 24,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/85510ea06777bc18073a9784042e19df",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "671903",
+    "name": "Wow! China (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Asian",
+     "fastfood",
+     "Beverages",
+     "Snacks"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Hathibarkala Salwala",
+    "distanceKm": 8.9,
+    "deliveryTimeMinutes": 64,
+    "deliveryTimeRange": "60-70 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/10/22/27b55e78-51e7-4d6f-a9a9-c5290b9351f7_671903.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "901524",
+    "name": "Prabh Da Dhaba",
+    "cuisines": [
+     "Indian",
+     "Chinese"
+    ],
+    "avgRating": 4,
+    "totalRatings": "118",
+    "costForTwo": "₹200 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 2.3,
+    "deliveryTimeMinutes": 27,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/5/31/8f7ac5d2-feb4-4c60-9c43-2bd92bab5e3d_901524.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 278,
+  "totalDishes": 0,
+  "query": "sabji",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

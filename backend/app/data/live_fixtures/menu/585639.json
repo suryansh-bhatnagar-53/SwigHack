@@ -1,0 +1,1388 @@
+{
+ "kind": "menu",
+ "key": "585639",
+ "recorded_at": "2026-12-19 19:58",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "585639",
+     "name": "Street Momos",
+     "city": "Dehradun",
+     "areaName": "Patel Nagar",
+     "cuisines": [
+      "Chinese",
+      "Momos"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "384 ratings",
+     "costForTwoMessage": "₹159 for two",
+     "isOpen": true,
+     "deliveryTime": 38,
+     "slaString": "35-40 MINS",
+     "address": "VIDYA VIHAR, F-2, PATHRI BAGH,Kali Mandir, Opposite Gladiator Gym, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/85510ea06777bc18073a9784042e19df"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "203403734",
+        "name": "Veg Darjeeling Momos [8 Pieces]",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Comes with a real street juicy taste.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/536bb31a-5a30-40a8-82e5-b74e9e6fbfcd_1df57d49-c1e0-4403-b0e7-c8f4c8c5a907.jpg"
+       },
+       {
+        "id": "203403736",
+        "name": "Chicken Darjeeling Steamed Momos [6 Pieces]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A fine juicy flavor comes with darjeeling recipe.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/36420ff3-9a85-44eb-aa32-066e379d7a5e_73f71d46-ac2b-4b23-b547-cd4522abc83b.jpg"
+       },
+       {
+        "id": "106420632",
+        "name": "Chicken Momos Platter",
+        "price": 307,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Chicken Tandoori Momos [2 Pieces]+Chicken Afghani Malai Momos [2 Pieces]+Chicken Achari Momos [2 Pie...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/20/0e86a63a-75f3-4b2e-8ae3-53db995f03e3_2485884e-87f0-4258-9109-b8b58127c86d.jpg"
+       },
+       {
+        "id": "203403749",
+        "name": "Veg Kurkure Momos [6 Pieces]",
+        "price": 162,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "We commit the best taste.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/60c98024-f1e2-453e-b9aa-2db5a15f1b32_180b9ef8-92a1-4d81-aa68-aee31ed13992.jpg"
+       },
+       {
+        "id": "97502303",
+        "name": "Veg Afghani Malai Momos [5 Pieces]",
+        "price": 142,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ae897b8884024a9584028ee0ff849404"
+       },
+       {
+        "id": "132424000",
+        "name": "Chicken Noodles",
+        "price": 164,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "A classic plate of soft noodles tossed with flavourful chicken for a hearty meal.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/d0c3333c-ac7a-4a03-8f63-a5b10082e02a_cbdd036b-e5e1-4f88-bbc9-92fd5b3082b8.jpg"
+       },
+       {
+        "id": "201715154",
+        "name": "Double Egg Double Chicken Roll",
+        "price": 263,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Best seller yummy and healthy.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/6ec08c9f-09a4-44f4-81af-3a7c7df2a182_dae69a7b-2ba1-4e7f-8b4e-0f4c6de6ee31.jpg"
+       },
+       {
+        "id": "203403759",
+        "name": "Egg Chicken Roll",
+        "price": 186,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "[Serves 1] Wrapped with egg and loaded with yummy chicken.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f1cd3620-7fdf-4ccc-a125-8ba7143c7cb6_b2042292-3329-4f88-aaab-15d79b330b4a.jpg"
+       },
+       {
+        "id": "203403778",
+        "name": "Tandoori Chaap [6 Pieces]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Comes with a yummy flavour of tandoori.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/ae21a68e-df17-4baf-86e9-700aa0a2db89_e28cb6cd-a5ea-456c-805d-27a8286f4944.jpg"
+       },
+       {
+        "id": "203403751",
+        "name": "Cheese Kurkure Momos [6 Pieces]",
+        "price": 229,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.2",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "We commit the best taste.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/b965babe-ea7f-4c84-8c16-29609bae4f16_cfb8a108-67cc-4e03-8381-761cf091f783.jpg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Noodles",
+      "categoryId": "44387483",
+      "subcategories": [
+       {
+        "title": "Non Veg Noodles",
+        "categoryId": "76540012",
+        "items": [
+         {
+          "id": "132424000",
+          "name": "Chicken Noodles",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "4.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A classic plate of soft noodles tossed with flavourful chicken for a hearty meal.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/d0c3333c-ac7a-4a03-8f63-a5b10082e02a_cbdd036b-e5e1-4f88-bbc9-92fd5b3082b8.jpg"
+         },
+         {
+          "id": "201722255",
+          "name": "Egg Noodles",
+          "price": 142,
+          "inStock": 1,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A classic plate of egg noodles, perfect for a quick, tasty meal or sharing.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/425b6322-9dfd-4de0-90d6-84b4bb60e06b_d77f9a3f-a5bd-424e-84ca-29cf8b9da5a7.jpg"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Veg Noodles",
+        "categoryId": "76540013",
+        "items": [
+         {
+          "id": "131962691",
+          "name": "Vegetable Noodles",
+          "price": 99,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetables onion, capsicum, beans, cabbage, carrot.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/22/21caa55c-009f-44bb-96f4-7b5213beb7c6_90b4cebc-9fdd-4f70-bd5f-b29e6e3416c6.JPG"
+         },
+         {
+          "id": "132164745",
+          "name": "Hakka Noodles",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.1",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetables.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/22/0a6f8dea-ff54-4b6d-a0ca-3050bc94e226_234bc28a-0148-4c0a-ada3-aadc32393bf1.JPG"
+         },
+         {
+          "id": "131969251",
+          "name": "Paneer Noodles",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetables & paneer.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/3/22/b158d703-a089-4f15-8106-c5fc72addd54_71fb9b59-a079-48db-b08a-6b310bf7ad3b.JPG"
+         },
+         {
+          "id": "132417593",
+          "name": "Chilli Garlic Noodles",
+          "price": 142,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "2.8",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A bold, garlicky noodle dish thats all veg and perfect for your next meal or munch.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/10/5/da3692f0-4492-4d1c-bbca-1f499fcd5e9f_349d0d2f-f483-4f56-bf29-1906f1e3f147.jpg"
+         },
+         {
+          "id": "145870840",
+          "name": "Schezwan Noodles",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A flavour packed noodle dish with a bold schezwan twist, perfect for veg lovers.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/595dff07-13dd-4ffe-9a6f-8a003e48f89f_548dce18-71b7-4371-ade6-f35ef48b2de2.JPG"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Tikka",
+      "categoryId": "44534271",
+      "subcategories": [
+       {
+        "title": "Paneer Tikka",
+        "categoryId": "76540024",
+        "items": [
+         {
+          "id": "203403740",
+          "name": "Tandoori Paneer Tikka [6 Pieces]",
+          "price": 274,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Cubes of cottage cheese marinated with our special spices and roasted in clay oven",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/9465e628-d2e6-4c14-a1bc-30a22d19dba4_b9bae04c-f853-4c3a-ab0a-50af6bb35a49.jpg"
+         },
+         {
+          "id": "203403742",
+          "name": "Achari Paneer Tikka [6 Pieces]",
+          "price": 274,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Soft paneer tikka cubes marinated in spiced yoghurt and grilled until lightly charred"
+         },
+         {
+          "id": "203403744",
+          "name": "Afghani Malai Paneer Tikka [6 Pieces]",
+          "price": 296,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/d598e7a7-af64-41d8-8369-bd9e849bff29_c6630aa9-00d9-4115-bfbd-a4b1bc9a6d59.jpg"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Chicken Tikka",
+        "categoryId": "76540025",
+        "items": [
+         {
+          "id": "203403750",
+          "name": "Afghani Malai Chicken Tikka [6 Pieces]",
+          "price": 307,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false
+         },
+         {
+          "id": "203403746",
+          "name": "Tandoori Chicken Tikka Masala [6 Pieces]",
+          "price": 285,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true
+         },
+         {
+          "id": "203403748",
+          "name": "Achari Chicken Tikka [6 Pieces] ",
+          "price": 285,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Boneless chicken cubes marinated in achari marination and roasted till"
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Momos",
+      "categoryId": "76539993",
+      "subcategories": [
+       {
+        "title": "Steamed Momos",
+        "categoryId": "76540005",
+        "items": [
+         {
+          "id": "203403734",
+          "name": "Veg Darjeeling Momos [8 Pieces]",
+          "price": 129,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Comes with a real street juicy taste.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/536bb31a-5a30-40a8-82e5-b74e9e6fbfcd_1df57d49-c1e0-4403-b0e7-c8f4c8c5a907.jpg"
+         },
+         {
+          "id": "203403736",
+          "name": "Chicken Darjeeling Steamed Momos [6 Pieces]",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A fine juicy flavor comes with darjeeling recipe.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/36420ff3-9a85-44eb-aa32-066e379d7a5e_73f71d46-ac2b-4b23-b547-cd4522abc83b.jpg"
+         },
+         {
+          "id": "203403735",
+          "name": "Cheese Momos [6 Pieces]",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "We use pure Amul cheese, fresh capsicum & onion.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/0fae676a-60e8-4396-a474-402813b374ae_6e5c3cf4-a194-4841-8315-645da1dfff14.jpg"
+         },
+         {
+          "id": "203403738",
+          "name": "Paneer Momos [6 Piece]",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Using good quality [malai] paneer with thin layer.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/36420ff3-9a85-44eb-aa32-066e379d7a5e_73f71d46-ac2b-4b23-b547-cd4522abc83b.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Fried Momos",
+        "categoryId": "76540006",
+        "items": [
+         {
+          "id": "203403745",
+          "name": "Chicken Fried Momos [6 Pieces, Serves 1]",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Fried in fresh oil."
+         },
+         {
+          "id": "203403739",
+          "name": "Veg Fried Momos [8 Pieces]",
+          "price": 129,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Fried in fresh oil.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/a3d76914-554d-4e89-86e8-bf2994857fec_f892fb91-cb63-42c6-b00f-64d1a654ead7.jpg"
+         },
+         {
+          "id": "203403741",
+          "name": "Cheese Fried Momos [6 Pieces]",
+          "price": 142,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Fried in fresh oil. Filled with melted cheese.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/8866926b-e356-4044-a88e-1da9cb30bd57_5230ef5e-969d-4ae7-b272-c42648d38cb3.jpg"
+         },
+         {
+          "id": "203403743",
+          "name": "Paneer Fried Momos [6 Pieces]",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Fried in fresh oil.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/8866926b-e356-4044-a88e-1da9cb30bd57_5230ef5e-969d-4ae7-b272-c42648d38cb3.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Kurkure Momos",
+        "categoryId": "76540007",
+        "items": [
+         {
+          "id": "203403749",
+          "name": "Veg Kurkure Momos [6 Pieces]",
+          "price": 162,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "We commit the best taste.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/60c98024-f1e2-453e-b9aa-2db5a15f1b32_180b9ef8-92a1-4d81-aa68-aee31ed13992.jpg"
+         },
+         {
+          "id": "203403751",
+          "name": "Cheese Kurkure Momos [6 Pieces]",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "We commit the best taste.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/b965babe-ea7f-4c84-8c16-29609bae4f16_cfb8a108-67cc-4e03-8381-761cf091f783.jpg"
+         },
+         {
+          "id": "203403753",
+          "name": "Chicken Kurkure Momos [6 Pieces, Serves 1]",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/f1e7b060-f940-4bd1-88ee-5cfbbfcebdd4_4a2b0336-8089-429b-820e-2cff0e8aa1c0.jpg"
+         },
+         {
+          "id": "203403752",
+          "name": "Paneer Kurkure Momos [6 Pieces]",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "We commit the best taste.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/31f8f93a-8df9-457d-a5a7-45e72aed8a8f_84e5591d-2f33-4760-a1db-8e3534fa042e.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Tandoori Momos",
+        "categoryId": "76540008",
+        "items": [
+         {
+          "id": "97925758",
+          "name": "Veg Tandoori Momos [5 Pieces]",
+          "price": 142,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.6",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Stuffed with fresh veggies and a thin layer. Giving the best version of tandoori flavour.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/e7074ece-3718-4784-9d53-d2dab6e76a04_a6000c9d-b0b6-4454-896e-d9e0e7b3b818.jpg"
+         },
+         {
+          "id": "203403758",
+          "name": "Chicken Tandoori Momos [5 Pieces, Serves 1]",
+          "price": 155,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Giving the best version of tandoori flavour.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/a068d33c-455b-411c-8f8c-65e86373d4b2_aa274501-ebe0-4b65-bd1b-6e5015eeaf40.jpg"
+         },
+         {
+          "id": "97502301",
+          "name": "Paneer Tandoori Momos [5 Pieces]",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.2",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Giving the best version of tandoori flavour.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/23b1dbbd-9cb5-4a3f-bc42-4b9c1dbdd1f3_34639c5a-1ad7-4e8e-b676-2c2994c8c942.jpg"
+         },
+         {
+          "id": "203403756",
+          "name": "Cheese Tandoori Momos [5 Pieces]",
+          "price": 189,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Giving the best version of tandoori flavour.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/27/a068d33c-455b-411c-8f8c-65e86373d4b2_aa274501-ebe0-4b65-bd1b-6e5015eeaf40.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Achari Momos",
+        "categoryId": "76540009",
+        "items": [
+         {
+          "id": "97502308",
+          "name": "Cheese Achari Momos [5 Pieces]",
+          "price": 186,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Filled with melted cheese comes with pure achari flavour."
+         },
+         {
+          "id": "97502309",
+          "name": "Paneer Achari Momos [5 Pieces]",
+          "price": 153,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Comes with pure achari flavour."
+         },
+         {
+          "id": "97502307",
+          "name": "Veg Achari Momos [5 Pieces]",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.9",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Stuffed with fresh veggies and a thin layer. Comes with pure achari flavour.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/30858da8a9506b8d5a7f5fd487d48e00"
+         },
+         {
+          "id": "203403760",
+          "name": "Chicken Achari Momos [5 Pieces, Serves 1]",
+          "price": 153,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Comes with pure achari flavour."
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 7
+     },
+     {
+      "title": "Chinese",
+      "categoryId": "76539998",
+      "subcategories": [
+       {
+        "title": "Chinese And More",
+        "categoryId": "76540017",
+        "items": [
+         {
+          "id": "203403787",
+          "name": "Chilli Chicken dry",
+          "price": 390,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Special dish.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/5/2e04fa4d-126a-4e96-9532-0416649b8846_4bb66140-ae52-4e6a-811f-ed099490f646.jpg"
+         },
+         {
+          "id": "204621093",
+          "name": "Chilly Chicken Gravy",
+          "price": 449,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tender chicken pieces are enveloped in a savory, bold sauce, creating a delightful harmony of flavor...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/5/3f9aabaa-feda-45ae-8ab4-6bd365e025d3_1e5ccbbb-ee1b-4721-921c-ab5b9b98d1cd.jpg"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Others",
+        "categoryId": "80447100",
+        "items": [
+         {
+          "id": "132423438",
+          "name": "Chicken Tandoori Momos [6 Piece]",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": false
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "beverages",
+      "categoryId": "83418068",
+      "items": [
+       {
+        "id": "217466440",
+        "name": "Thums Up (180 ml)",
+        "price": 29,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Enjoy Thums Up to make your food rise up to max levels of awesomeness"
+       },
+       {
+        "id": "217466458",
+        "name": "Bisleri (1.0 L)",
+        "price": 19,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 2,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Momos Platter",
+      "categoryId": "76539994",
+      "subcategories": [
+       {
+        "title": "Street Specials",
+        "categoryId": "76540021",
+        "items": [
+         {
+          "id": "106420632",
+          "name": "Chicken Momos Platter",
+          "price": 307,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Chicken Tandoori Momos [2 Pieces]+Chicken Afghani Malai Momos [2 Pieces]+Chicken Achari Momos [2 Pie...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/20/0e86a63a-75f3-4b2e-8ae3-53db995f03e3_2485884e-87f0-4258-9109-b8b58127c86d.jpg"
+         },
+         {
+          "id": "203403773",
+          "name": "Cheese Momos Platter",
+          "price": 318,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Cheese Tandoori [2 Pieces]+Cheese Afghani [2 Pieces]+Cheese Achari [2 Pieces]+Cheese Kurkure [2 Piec..."
+         },
+         {
+          "id": "203403772",
+          "name": "Veg Momos Platter",
+          "price": 299,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Veg Tandoori Momos [2 Pieces]+Veg Afghani Momos [2 Pieces]+Veg Achari Momos [2 Pieces]+Veg Kurkure M..."
+         },
+         {
+          "id": "203403775",
+          "name": "Paneer Momos Platter",
+          "price": 296,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Paneer Tandoori Momos [2 Pieces]+Paneer Afghani Momos [2 Pieces]+Paneer Achari Momos [2 Pieces]+Pane..."
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Kaathi Rolls",
+      "categoryId": "76539996",
+      "subcategories": [
+       {
+        "title": "Kaathi Rolls",
+        "categoryId": "76540022",
+        "items": [
+         {
+          "id": "201715154",
+          "name": "Double Egg Double Chicken Roll",
+          "price": 263,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Best seller yummy and healthy.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/6ec08c9f-09a4-44f4-81af-3a7c7df2a182_dae69a7b-2ba1-4e7f-8b4e-0f4c6de6ee31.jpg"
+         },
+         {
+          "id": "201715058",
+          "name": "Double Chicken Roll",
+          "price": 208,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1-2] Loaded with full and fresh yummy chicken a healthy and tasty treat.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/8344a751-028b-43b7-a956-b5fc14168e98_b35b780b-2df7-4a65-b587-f1fe63bbced2.jpg"
+         },
+         {
+          "id": "203403759",
+          "name": "Egg Chicken Roll",
+          "price": 186,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1] Wrapped with egg and loaded with yummy chicken.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f1cd3620-7fdf-4ccc-a125-8ba7143c7cb6_b2042292-3329-4f88-aaab-15d79b330b4a.jpg"
+         },
+         {
+          "id": "134367846",
+          "name": "Paneer Kaathi Roll",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A paneer kathi roll consists of a soft or crispy flaky flatbread (typically paratha or roti) stuffed...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/82ef69cd-d507-4f0b-ad4e-ace9f3d3c5b6_54f38eef-1047-4d05-a72e-2c32784b0cf8.jpg"
+         },
+         {
+          "id": "201715740",
+          "name": "Paneer Tikka Roll",
+          "price": 186,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A hearty paneer roll packed with flavours, perfect as a satisfying on the go snack.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/82ef69cd-d507-4f0b-ad4e-ace9f3d3c5b6_54f38eef-1047-4d05-a72e-2c32784b0cf8.jpg"
+         },
+         {
+          "id": "201715043",
+          "name": "Double Egg Roll",
+          "price": 142,
+          "inStock": 1,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1] Yummy and loaded with veggies.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/d84b00a4-c19a-4569-a37c-9b52d460a7e1_0af3ba2e-d65a-4f4d-a4d8-7e520f2187ef.jpg"
+         },
+         {
+          "id": "203403755",
+          "name": "Noodles Roll",
+          "price": 98,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Yummy",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/dc16365f-a84f-4948-a71e-f5f19c9958d9_b602813a-a55e-493b-b756-1365be8eea63.jpg"
+         },
+         {
+          "id": "203403754",
+          "name": "Veg Kaathi Rolls",
+          "price": 119,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Wrap with vegetables with yummy flavour."
+         },
+         {
+          "id": "201715367",
+          "name": "Chicken Tikka Roll",
+          "price": 219,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A filling chicken roll made with juicy tikka pieces, perfect as a quick snack or meal.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/c4963908-f802-4685-85f5-8e6950f6a964_62d927fc-d6e5-4e77-a634-1b2e7b7a6365.jpg"
+         },
+         {
+          "id": "203403757",
+          "name": "Chicken Kaathi Roll",
+          "price": 186,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A Chicken Kaathi Roll succulent, spicy chicken skewers wrapped in a soft, flaky paratha flatbread."
+         }
+        ],
+        "totalItems": 11,
+        "hasMoreItems": true
+       },
+       {
+        "title": "Chaap Rolls",
+        "categoryId": "76540023",
+        "items": [
+         {
+          "id": "203403763",
+          "name": "Tandoori Chaap Roll [1 Piece]",
+          "price": 189,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tandoori chaap rumali roll."
+         },
+         {
+          "id": "203403765",
+          "name": "Afghani Malai Chaap Roll [1 Piece]",
+          "price": 189,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     }
+    ],
+    "totalCategories": 17,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "585639",
+     "name": "Street Momos",
+     "city": "Dehradun",
+     "areaName": "Patel Nagar",
+     "cuisines": [
+      "Chinese",
+      "Momos"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "384 ratings",
+     "costForTwoMessage": "₹159 for two",
+     "isOpen": true,
+     "deliveryTime": 38,
+     "slaString": "35-40 MINS",
+     "address": "VIDYA VIHAR, F-2, PATHRI BAGH,Kali Mandir, Opposite Gladiator Gym, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/85510ea06777bc18073a9784042e19df"
+    },
+    "categories": [
+     {
+      "title": "Combos And Meals",
+      "categoryId": "76540000",
+      "subcategories": [
+       {
+        "title": "Chaap Combo With Roti",
+        "categoryId": "76540019",
+        "items": [
+         {
+          "id": "203403795",
+          "name": "Malai Chaap With 2 Rumali Roti",
+          "price": 239,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Thin handkerchief-style rumali roti, soft and folded, served fresh from the kitchen."
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Soya Chaap",
+      "categoryId": "25378004",
+      "subcategories": [
+       {
+        "title": "Soya Chaap",
+        "categoryId": "76540014",
+        "items": [
+         {
+          "id": "203403778",
+          "name": "Tandoori Chaap [6 Pieces]",
+          "price": 149,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Comes with a yummy flavour of tandoori.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/ae21a68e-df17-4baf-86e9-700aa0a2db89_e28cb6cd-a5ea-456c-805d-27a8286f4944.jpg"
+         },
+         {
+          "id": "203403780",
+          "name": "Afghani Malai Chaap [6 Pieces]",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Malai made with cashew, magaz seeds, Amul cream, Amul butter and our secret recipe which make it a q..."
+         },
+         {
+          "id": "203403781",
+          "name": "Tandoori Masala Chaap [6 Pieces]",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Comes with tandoori chatpata and spicy flavour."
+         },
+         {
+          "id": "203403782",
+          "name": "Achari Chaap [6 Pieces]",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Comes with a flavour of pure achari."
+         },
+         {
+          "id": "203403783",
+          "name": "Lemon Chaap",
+          "price": 169,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "[Serves 1] Smokey roasted with tossed and lemon.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ba196876-f142-4ca1-8971-212677e3e84a_ab7b3e31-dad7-4ee7-9436-dc3cc2a60b55.jpg"
+         }
+        ],
+        "totalItems": 5,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Gravy Chaap",
+        "categoryId": "76540015",
+        "items": [
+         {
+          "id": "203403785",
+          "name": "Butter Gravy Chaap",
+          "price": 289,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "The sauce is a blend of tomatoes, cream, cashew nuts, and butter, resulting in a smooth, thick, and ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/12b425d0-1b25-457f-871a-66341349be36_db69ce09-fe1a-43f2-886a-f5d9c6a24852.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 2
+     },
+     {
+      "title": "Fries",
+      "categoryId": "50640649",
+      "subcategories": [
+       {
+        "title": "Fries",
+        "categoryId": "76540003",
+        "items": [
+         {
+          "id": "203403777",
+          "name": "Honey Chilli Potato",
+          "price": 208,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "A crispy and flavorful snack with a touch of sweet and zesty notes.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/5e33b6c9-bf3d-4628-82ce-7f59b674aef5_e7351eaa-1b0b-4465-bdd8-20312bf84ce2.jpg"
+         },
+         {
+          "id": "203403776",
+          "name": "Chilli Potato",
+          "price": 186,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "\"Crispy and flavourful potato snack, perfect for a quick bite or sharing with friends.\"",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/e6ad7e8e-9b92-4638-b313-548937bf3a6b_da817b20-e176-44c1-9576-b9f3f186bb0d.jpg"
+         },
+         {
+          "id": "203403774",
+          "name": "Peri Peri Fries",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Crispy and bold, these peri peri spiced fries are a perfect veg snack for any time.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/084ec380-2ce1-4075-ac7b-45f7b4e292f0_89bc3b3f-e310-458e-9994-e014987a7b7f.jpg"
+         },
+         {
+          "id": "145870843",
+          "name": "French Fries",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Crispy with light masala.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/bf2a15158476f2554c6add867a86f3f1"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Spring Rolls",
+      "categoryId": "76539995",
+      "subcategories": [
+       {
+        "title": "Spring Rolls",
+        "categoryId": "76540001",
+        "items": [
+         {
+          "id": "203403796",
+          "name": "Veg Spring Roll Full [2 Piece]",
+          "price": 159,
+          "inStock": 1,
+          "isVeg": true,
+          "isBestseller": true,
+          "rating": "5.0",
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1] Filled with fresh vegetables [cabbage, carrot, capsicum, onion] with a yummy crispy flavo..."
+         },
+         {
+          "id": "203403797",
+          "name": "Kurkure Spring Roll [1 Piece]",
+          "price": 120,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A yummy crispy spring roll comes with more crispy and kurkure."
+         },
+         {
+          "id": "203403737",
+          "name": "Afghani Malai Spring [1 Piece]",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Comes with yummy malai and crispy."
+         }
+        ],
+        "totalItems": 3,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Rice",
+      "categoryId": "49366751",
+      "subcategories": [
+       {
+        "title": "Fried Rice",
+        "categoryId": "49366760",
+        "items": [
+         {
+          "id": "142830165",
+          "name": "Chicken Fried Rice",
+          "price": 164,
+          "inStock": 1,
+          "isVeg": false,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetable and chicken with mint sauce.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/18/4afca341-bc2d-45f8-8354-91819af21f65_5b55f721-b10f-4735-ba3c-c2be75ac351f.JPG"
+         },
+         {
+          "id": "142830307",
+          "name": "Egg Fried Rice",
+          "price": 142,
+          "inStock": 1,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetable and egg with mint sauce.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/88f28ad2-ff9b-4b13-9de7-1c524f54ca81_5878d056-67c8-4568-946d-a3a3e76d38ed.JPG"
+         },
+         {
+          "id": "203403771",
+          "name": "Paneer Fried Rice",
+          "price": 153,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetable and paneer with mint sauce.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/853fea2b-f9b3-40ab-abe2-1e38213c7a63_6f165a65-de31-473c-89f8-38b403cb3779.jpg"
+         },
+         {
+          "id": "142830136",
+          "name": "Veg Fried Rice",
+          "price": 131,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "Tossed with fresh vegetable with mint sauce.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/15/0f46cd11-f576-4cbf-a945-fb00caf0d7f5_2b0eeac7-83c4-44a0-9164-f21092d2f619.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Beverages",
+      "categoryId": "49636565",
+      "subcategories": [
+       {
+        "title": "Cold Coffee & Shakes",
+        "categoryId": "76540020",
+        "items": [
+         {
+          "id": "201713798",
+          "name": "Oreo Shake",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1]",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/ad3f1360-1730-4cbe-aac6-a1a33cbf6a81_adc6461c-81af-49dd-bf2b-727dd2d06106.jpg"
+         },
+         {
+          "id": "201714637",
+          "name": "Cold Coffee",
+          "price": 142,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": true,
+          "description": "[Serves 1]",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/b42a0b2a-ecda-421f-9010-b4f9042ec950_ae328546-aeff-4690-80a5-3ee373760427.jpg"
+         },
+         {
+          "id": "201714258",
+          "name": "Strawberry Shake",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "[Serves 1]",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/3324a195-4d75-45e1-934d-d8b53cc5d3b6_ccba888d-20a6-4b9e-b24e-2aee79567249.jpg"
+         },
+         {
+          "id": "203403784",
+          "name": "Vanilla Shake",
+          "price": 175,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "[Serves 1]",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/bdb2dfd1-7044-4c42-879a-99e40efe9350_131cf8f1-3777-48dd-87d9-1df2e67f1207.jpg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Bread",
+      "categoryId": "76539997",
+      "subcategories": [
+       {
+        "title": "Rumali Roti",
+        "categoryId": "76540002",
+        "items": [
+         {
+          "id": "201724134",
+          "name": "Rumali Roti [1 Piece]",
+          "price": 35,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "[Serves 1]",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/472e6fe6-e06d-49bb-961c-eead8a4110cf_bf7cf6aa-01d3-4ecb-9a47-4073e0f24229.jpg"
+         }
+        ],
+        "totalItems": 1,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     },
+     {
+      "title": "Pasta",
+      "categoryId": "76539999",
+      "subcategories": [
+       {
+        "title": "Pasta",
+        "categoryId": "76540016",
+        "items": [
+         {
+          "id": "203403792",
+          "name": "Red Sauce Pasta",
+          "price": 318,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Yummy creamy tossed with veggies and quality sauce.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/39a9195d-0d4c-4929-87f2-629eae0a0140_087623ea-e725-49c2-9f82-39ac27198466.jpg"
+         },
+         {
+          "id": "203403793",
+          "name": "White Sauce Pasta",
+          "price": 318,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Creamy yummy pasta tossed with fresh vegetables and quality sauce and amul cream.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b53a96ee-4481-4a26-ab89-b040495033f5_a905e8ce-c5df-4a64-ab38-e1959a803791.jpg"
+         }
+        ],
+        "totalItems": 2,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 1
+     }
+    ],
+    "totalCategories": 17,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "585639",
+     "name": "Street Momos",
+     "city": "Dehradun",
+     "areaName": "Patel Nagar",
+     "cuisines": [
+      "Chinese",
+      "Momos"
+     ],
+     "avgRating": 4.3,
+     "avgRatingString": "4.3",
+     "totalRatingsString": "384 ratings",
+     "costForTwoMessage": "₹159 for two",
+     "isOpen": true,
+     "deliveryTime": 38,
+     "slaString": "35-40 MINS",
+     "address": "VIDYA VIHAR, F-2, PATHRI BAGH,Kali Mandir, Opposite Gladiator Gym, Dehradun Nagar Nigam, Dehradun, Uttarakhand - 248001",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/85510ea06777bc18073a9784042e19df"
+    },
+    "categories": [
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "203403778",
+        "name": "Tandoori Chaap [6 Pieces]",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Comes with a yummy flavour of tandoori.",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/6/22/ae21a68e-df17-4baf-86e9-700aa0a2db89_e28cb6cd-a5ea-456c-805d-27a8286f4944.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 17,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

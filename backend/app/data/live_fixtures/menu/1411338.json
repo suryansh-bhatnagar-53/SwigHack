@@ -1,0 +1,1642 @@
+{
+ "kind": "menu",
+ "key": "1411338",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "1411338",
+     "name": "Go Dutch Cafe & Restaurant",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani",
+      "South Indian"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "10 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 24,
+     "slaString": "20-25 MINS",
+     "address": "GO DUTCH CAFE & RESTAURANT 581 POST OFFICE ROAD ,Bharu Wala Grant,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/21/593eb442-b0e6-4d0d-b802-73fae81b5dda_1411338.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "205990398",
+        "name": "Kadhai Chicken",
+        "price": 425,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/3ec74cdd-bbb1-40c4-b797-f6b85c90ce46_a293655c-84f4-4702-a289-f83b06ac2af2.jpg"
+       },
+       {
+        "id": "205990435",
+        "name": "Veg Hakka Noodles",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/cdd88450-fd37-4121-9562-9e9bcd58368b_64ca35ee-bb44-4d65-83ed-449e9f793656.jpg"
+       },
+       {
+        "id": "205990440",
+        "name": "Corn & Cheese Pizza",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/68a81156-ef4d-4b35-a7e1-dfdcb3b78d23_4f1d1b82-bc60-42f8-8756-ea819bbb1798.jpg"
+       },
+       {
+        "id": "205990388",
+        "name": "White Sauce Pasta",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b53a96ee-4481-4a26-ab89-b040495033f5_a905e8ce-c5df-4a64-ab38-e1959a803791.jpg"
+       },
+       {
+        "id": "205990354",
+        "name": "Cheese Loaded French Fries",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/4add43a2-2dca-4fdf-99e7-d7fe9ce580b5_f6efc691-44f9-4e07-93e5-1e1f537e5887.jpeg"
+       },
+       {
+        "id": "205990370",
+        "name": "Honey Chilli Potato",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/5e33b6c9-bf3d-4628-82ce-7f59b674aef5_e7351eaa-1b0b-4465-bdd8-20312bf84ce2.jpg"
+       },
+       {
+        "id": "205990387",
+        "name": "Red Sauce Pasta",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d71b384c-76cd-4268-a9a2-924f527cbc6c_ddbd8104-253b-4661-8418-7cb8b15b71c8.jpg"
+       },
+       {
+        "id": "205990456",
+        "name": "Rajma Rice Bowl",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/770d2152-1e46-422a-aace-5645e8bea84b_f84d218b-a283-41ab-817d-de013753b5e8.jpg"
+       },
+       {
+        "id": "205990359",
+        "name": "Go-chicken-patty Burger",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/2ee613f1-3274-4082-8bc7-edcf1fbe346a_ca93516c-04d0-48e9-b2c4-ca2aa95c2fac.jpeg"
+       },
+       {
+        "id": "205795073",
+        "name": "Jeera Rice",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/0e418f54-5d86-4d08-bf86-883a7bab616f_6ebbc181-9b6c-4d80-a335-6237b857f373.jpg"
+       }
+      ],
+      "totalItems": 16,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Thalis",
+      "categoryId": "77828069",
+      "items": [
+       {
+        "id": "205990463",
+        "name": "Premium Thali - Veg",
+        "price": 325,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Dal Makhni, Paneer Item, Rice, 1\nlachha Paratha, 2 Tandoori Roti,\nRaita, salad, dessert )"
+       },
+       {
+        "id": "205990462",
+        "name": "Premium Thali - Non -veg",
+        "price": 350,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(Chicken Curry, Rice, 1 Lachha\nParatha/ 2 Tandoori Roti, Raita,\nsalad, dessert)"
+       },
+       {
+        "id": "205789795",
+        "name": "Egg Thali",
+        "price": 235,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "(Egg curry, Rice, 3 Tandoori\nRoti, Raita, salad and\ndessert)"
+       },
+       {
+        "id": "205789789",
+        "name": "Student Thali",
+        "price": 180,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Any Dal, Sabji, Rice, 4 Tawa,\nsalad)"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Rice & Biryani",
+      "categoryId": "77828067",
+      "items": [
+       {
+        "id": "205990453",
+        "name": "Chicken Biriyani",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/a71493ef-aa01-449a-adc1-bc3f849f9306_a4cf7081-dff6-4c47-9dd1-a0053e5611fd.jpg"
+       },
+       {
+        "id": "205795079",
+        "name": "Veg Fried Rice",
+        "price": 220,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/36f3f711-bd9c-492a-9637-0bbe65087113_929d9f2c-57c0-4ef4-8113-e59d9eda2243.jpg"
+       },
+       {
+        "id": "205795073",
+        "name": "Jeera Rice",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/0e418f54-5d86-4d08-bf86-883a7bab616f_6ebbc181-9b6c-4d80-a335-6237b857f373.jpg"
+       },
+       {
+        "id": "205990456",
+        "name": "Rajma Rice Bowl",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/770d2152-1e46-422a-aace-5645e8bea84b_f84d218b-a283-41ab-817d-de013753b5e8.jpg"
+       },
+       {
+        "id": "205990455",
+        "name": "Kadi Rice Bowl",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205795059",
+        "name": "Steam Rice",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/bb311143-99c9-454b-8378-43ad2b108dab_bd706cd0-6975-4702-81e3-9b0bf951a682.jpg"
+       },
+       {
+        "id": "205990454",
+        "name": "Chole Rice Bowl",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990457",
+        "name": "Veg Biriyani With Raita",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Indian Veg Main Course",
+      "categoryId": "77828057",
+      "items": [
+       {
+        "id": "205990403",
+        "name": "Paneer Butter Masala",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/7fd1f9f5-2e90-4191-8c07-c9729fbb832b_04964f79-2783-4799-bc42-dc59724712ca.jpg"
+       },
+       {
+        "id": "205990401",
+        "name": "Kadhai Paneer",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/dba4a8ac-dffb-48f7-8654-1900f4ed1edd_3b128dba-4661-4d46-88ae-ee7be1bad1e0.jpg"
+       },
+       {
+        "id": "205990399",
+        "name": "Daal Makhni",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990402",
+        "name": "Mix Veg",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/4b4a26b7-d5d4-4f8a-9988-0e7ca8ccb637_588aaca5-d9e7-439f-bf86-4270ea5b8ce9.jpg"
+       },
+       {
+        "id": "205990400",
+        "name": "Daal Tadka",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Chinese Starters",
+      "categoryId": "77828052",
+      "items": [
+       {
+        "id": "205990364",
+        "name": "Chilli Chicken Dry",
+        "price": 390,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/e74776d3-aee7-43fc-b041-4ae07221c9e7_3b0cf8d8-d781-4716-a1ba-0e023c7eaa6a.jpg"
+       },
+       {
+        "id": "205990372",
+        "name": "Manchurian Gravy",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/25dc9795-2a8b-4859-9e46-4a42dd03e42c_81e658c7-ab8d-4223-9737-f8527589f802.jpg"
+       },
+       {
+        "id": "205990367",
+        "name": "Chilli Paneer Dry (10 Pcs)",
+        "price": 325,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/25/444eaa06-b36d-4948-842e-086b703e816e_a5ae2ef9-4e6f-4656-8c53-0fef12482a42.jpeg"
+       },
+       {
+        "id": "205990370",
+        "name": "Honey Chilli Potato",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/5e33b6c9-bf3d-4628-82ce-7f59b674aef5_e7351eaa-1b0b-4465-bdd8-20312bf84ce2.jpg"
+       },
+       {
+        "id": "205990369",
+        "name": "Chilli Potato",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/e6ad7e8e-9b92-4638-b313-548937bf3a6b_da817b20-e176-44c1-9576-b9f3f186bb0d.jpg"
+       },
+       {
+        "id": "205990365",
+        "name": "Chilli Mushroom Dry",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/25/d2d6ffe9-9d8f-4b87-8159-7e94ccfd9e51_2060cf21-97dd-4192-83bf-f6180b9bf346.jpeg"
+       },
+       {
+        "id": "205990366",
+        "name": "Chilli Mushroom Gravy",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/967c226f-b71d-41c6-9991-4c2a9c966ff5_69d868cd-5fe2-41eb-8719-c3cd601f9838.jpg"
+       },
+       {
+        "id": "205990368",
+        "name": "Chilli Paneer Gravy",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/4d08ae4d-7a2a-4cfc-b3e4-49d5152c73cd_511e8a24-e9e4-461d-ab99-880d465fb700.jpg"
+       },
+       {
+        "id": "205990371",
+        "name": "Manchurian Dry",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d194b326-67e7-48c4-b2ab-f4c06f9ef032_03cff60a-0ac4-49a3-ac65-1979df1df6a9.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Indian Non-veg Main Course",
+      "categoryId": "77828056",
+      "items": [
+       {
+        "id": "205990398",
+        "name": "Kadhai Chicken",
+        "price": 425,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/3ec74cdd-bbb1-40c4-b797-f6b85c90ce46_a293655c-84f4-4702-a289-f83b06ac2af2.jpg"
+       },
+       {
+        "id": "205990393",
+        "name": "Butter Chicken",
+        "price": 440,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/6fb48e9d-07ca-4c1a-a2e0-dbcaf4be51f5_95332b0e-8e16-4f9a-a7b7-2723716f61dc.jpg"
+       },
+       {
+        "id": "205990394",
+        "name": "Chicken Curry",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c9f6e7cb-3ad6-4a3a-9020-cf446c3cdbb1_fb45897b-c4fa-4e8d-95d1-1bfc9d3de86b.jpg"
+       },
+       {
+        "id": "205990395",
+        "name": "Egg Bhurji",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c68531f6-6c97-40fe-9c54-782e51a99212_6b5df858-8e53-40fe-9e48-2aefd30869d9.jpg"
+       },
+       {
+        "id": "205990396",
+        "name": "Egg Curry",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/29/f6b18e0e-25e8-4a58-931d-8f639c936d15_ae566daa-3288-472e-94bb-98abbff5c116.jpg"
+       },
+       {
+        "id": "205990397",
+        "name": "Chicken Kaali Mirch",
+        "price": 470,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Main Course Veg",
+      "categoryId": "77828058",
+      "items": [
+       {
+        "id": "205990411",
+        "name": "Paneer Butter Masala'",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/a8b55400-8695-40c4-a4d0-6a13d8687b7a_7efbf7b1-a41e-4b9d-b9a7-3ed8e5581908.jpeg"
+       },
+       {
+        "id": "205990406",
+        "name": "Dal Makhni",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/327aec1c-2154-4c0a-91a8-439ac8b38631_a644e28b-b35a-479d-95a3-672f224723dd.jpg"
+       },
+       {
+        "id": "205990410",
+        "name": "Mushroom Masala",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ad966d13-a9a3-4503-8aef-47c3345ef5a5_c4877c83-1dff-43a9-9bec-53698cc059d1.jpg"
+       },
+       {
+        "id": "205990404",
+        "name": "Aloo Gobhi",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/9fe79362-ea9d-48bc-815c-6441f983217c_b45cb087-1407-4ef5-a381-0e79adf342b5.jpg"
+       },
+       {
+        "id": "205826705",
+        "name": "Yellow Dal Tadka",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/ddd3f84c-002e-4547-acb2-c9be06400fd4_8ef286bc-2bbf-4e99-bdda-a72d0142aa55.jpg"
+       },
+       {
+        "id": "205990405",
+        "name": "Aloo Jeera",
+        "price": 240,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/60076a73-4336-4d75-b93e-74b1be2a3cae_e5e056e6-d560-4728-9357-bf636a9aa52b.jpg"
+       },
+       {
+        "id": "205990407",
+        "name": "Kadhai Paneeer",
+        "price": 360,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/9b0aeea2-01c2-48aa-beab-59229a9aa6d5_4333f84a-c9cb-4176-b82d-0430183d3bea.jpeg"
+       },
+       {
+        "id": "205990408",
+        "name": "Masala Chaap",
+        "price": 370,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c15b11c3-7973-4a8a-a01d-56677d111744_de501090-701e-4dc6-92e4-9324bf6c1a75.jpg"
+       },
+       {
+        "id": "205990409",
+        "name": "Mix Vg",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/77c15eb3-f970-4dfe-a6c3-ffb28d856d16_564abcff-f2eb-483f-a0ec-77eebda4a5c0.jpeg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Burger",
+      "categoryId": "77828050",
+      "items": [
+       {
+        "id": "205990354",
+        "name": "Cheese Loaded French Fries",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/4add43a2-2dca-4fdf-99e7-d7fe9ce580b5_f6efc691-44f9-4e07-93e5-1e1f537e5887.jpeg"
+       },
+       {
+        "id": "205990359",
+        "name": "Go-chicken-patty Burger",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/2ee613f1-3274-4082-8bc7-edcf1fbe346a_ca93516c-04d0-48e9-b2c4-ca2aa95c2fac.jpeg"
+       },
+       {
+        "id": "205990360",
+        "name": "Peri Peri French Fries",
+        "price": 169,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/175487c2-7c3a-4860-adda-a0ddbaf1ff81_835d8669-2463-49c9-a3be-7ceb4df75b72.jpg"
+       },
+       {
+        "id": "205990356",
+        "name": "GO Cheese Burger",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/3b7f58e4-dfd6-48c1-a367-9281e7bb2e03_289e07e3-a0a3-49be-b5ce-d87c99ad781a.jpeg"
+       },
+       {
+        "id": "205990355",
+        "name": "Classic French Fries",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c044e9e7-b829-44c8-9eeb-af6ab2df59ad_2e2d81f3-7330-4dc9-942c-16d30ad6c60f.jpg"
+       },
+       {
+        "id": "205990357",
+        "name": "Go-aloo-tikki Burger",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/faebcbfe-c486-492c-a4e7-423307465542_c59ec9fe-9031-4ba5-89af-977ecb1eb510.jpeg"
+       },
+       {
+        "id": "205990358",
+        "name": "Go-chicken-cheese-bomb Burger",
+        "price": 249,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/4ce40727-d92d-47d7-ae6e-5574cc28af67_5af95013-1c4a-4815-ab49-4df4ae8cdd63.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 23,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1411338",
+     "name": "Go Dutch Cafe & Restaurant",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani",
+      "South Indian"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "10 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 24,
+     "slaString": "20-25 MINS",
+     "address": "GO DUTCH CAFE & RESTAURANT 581 POST OFFICE ROAD ,Bharu Wala Grant,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/21/593eb442-b0e6-4d0d-b802-73fae81b5dda_1411338.jpg"
+    },
+    "categories": [
+     {
+      "title": "Momos",
+      "categoryId": "77828061",
+      "items": [
+       {
+        "id": "205990427",
+        "name": "Veg Afgani Momos (6 Pcs)",
+        "price": 240,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990426",
+        "name": "Spring Roll",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true
+       },
+       {
+        "id": "205990431",
+        "name": "Veg Tandoori Momos",
+        "price": 195,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/36a3f678-f5c6-4ea4-be81-5cc84305e508_fcc2c0e8-7bee-4043-a30c-fd17658dd32d.jpg"
+       },
+       {
+        "id": "205990428",
+        "name": "Veg Fried Momos (6 Pcs)",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true
+       },
+       {
+        "id": "205990430",
+        "name": "Veg Momos (6 Pcs)",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": true
+       },
+       {
+        "id": "205990429",
+        "name": "Veg Kurkure Momos",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/cd845796-f32e-4e7a-8497-1b93cec57ebf_c723d1e9-20de-4965-84f0-8e95dbda94ca.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Pizza",
+      "categoryId": "77828065",
+      "items": [
+       {
+        "id": "205990439",
+        "name": "Chicken Tikka Pizza",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/a0e2afb1-b068-4988-b49a-a09d71e60448_8ab017ea-c810-4774-a490-468344749440.jpg"
+       },
+       {
+        "id": "205990440",
+        "name": "Corn & Cheese Pizza",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/68a81156-ef4d-4b35-a7e1-dfdcb3b78d23_4f1d1b82-bc60-42f8-8756-ea819bbb1798.jpg"
+       },
+       {
+        "id": "205990444",
+        "name": "Paneer Tikka Pizza",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b4f63898-9107-41b1-bd28-02e13ebce03a_af61615c-04b1-4115-92fb-ed2d76603a1f.jpg"
+       },
+       {
+        "id": "205990441",
+        "name": "Farm House Pizza",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ce8b9045-1557-4bdd-a670-58340e69fcbd_5b6d74da-ea51-4166-89da-97024373e292.jpg"
+       },
+       {
+        "id": "205990442",
+        "name": "Margherita Pizza",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/9eb22bac-c61e-4227-8196-db68619ac3ed_444d5e2d-4d60-4aee-a733-516ff90e1737.jpg"
+       },
+       {
+        "id": "205990443",
+        "name": "Mushroom Capcicum Pizza",
+        "price": 260,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Breads",
+      "categoryId": "77828049",
+      "items": [
+       {
+        "id": "205793983",
+        "name": "Laccha Paratha",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/ee9729ee-9a43-4f1e-a839-c1fc99369004_7879472b-7292-4c3d-a2f3-423162e4cf42.jpg"
+       },
+       {
+        "id": "205793880",
+        "name": "Garlic Naan",
+        "price": 85,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f2589c08-4c0b-41d6-af35-9a982a6fec25_1a290b45-fae9-4d46-be7a-ad24ff1e829e.jpg"
+       },
+       {
+        "id": "205793850",
+        "name": "Butter Naan",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/804fbb08-5a3e-4157-bcbc-cd9f20dcdc3d_5009667e-4fd4-4f08-b1e0-1b5fff486b74.jpg"
+       },
+       {
+        "id": "205793808",
+        "name": "Plain Naan",
+        "price": 65,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/3368f325-3bd0-4351-a949-b71de58a6b26_ebaaf837-81b7-4432-accc-964edba3d7b2.jpg"
+       },
+       {
+        "id": "205793427",
+        "name": "Butter Tandoori Roti",
+        "price": 40,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/8b8b295c-cd79-417a-aea6-9504629e8198_1d229143-e365-4eaa-b2a8-684dbfa5dc79.jpg"
+       },
+       {
+        "id": "205792279",
+        "name": "Butter Tawa Roti",
+        "price": 32,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/4b030a3d-ab5f-4649-9a2d-20a5f7c5ce06_97d8e295-a496-4b85-845f-8ea7e5780346.jpg"
+       },
+       {
+        "id": "205792810",
+        "name": "Plain Tandoori Roti",
+        "price": 32,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/8b8b295c-cd79-417a-aea6-9504629e8198_1d229143-e365-4eaa-b2a8-684dbfa5dc79.jpg"
+       },
+       {
+        "id": "205793914",
+        "name": "Missi Roti",
+        "price": 80,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/57ddafdd-b6cc-43bf-8b2d-7052530b59fc_40706c9e-3dbc-4c2a-aa0e-a7499d55833a.jpeg_compressed"
+       },
+       {
+        "id": "205792245",
+        "name": "Plain Tawa Roti",
+        "price": 26,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/a9f69fcb-cf1c-4804-95a5-13ccd75d727c_c542ddcf-aef8-4632-8f8d-f3120f9eea56.jpg"
+       }
+      ],
+      "totalItems": 9,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Continental",
+      "categoryId": "77828054",
+      "items": [
+       {
+        "id": "205990388",
+        "name": "White Sauce Pasta",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b53a96ee-4481-4a26-ab89-b040495033f5_a905e8ce-c5df-4a64-ab38-e1959a803791.jpg"
+       },
+       {
+        "id": "205990387",
+        "name": "Red Sauce Pasta",
+        "price": 280,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d71b384c-76cd-4268-a9a2-924f527cbc6c_ddbd8104-253b-4661-8418-7cb8b15b71c8.jpg"
+       },
+       {
+        "id": "205990385",
+        "name": "Grilled Veg Sandwich",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b1c55950-ff91-47dc-857c-cf95f9992205_48ccde3a-23c5-41d5-b2a2-243fd2d55e32.jpg"
+       },
+       {
+        "id": "205990383",
+        "name": "Bread Omelette",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/25/c9f4092e-26d9-4fae-b8a5-e7c197b432dd_78c45839-e883-4e58-b5b5-c40a504a4d89.jpeg"
+       },
+       {
+        "id": "205990384",
+        "name": "Grilled Cheese Sandwich",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/1090356b-43cf-4581-9ead-2bca0796c2b7_390b9779-b173-4bf3-be1a-0daa2bc06bf7.jpg"
+       },
+       {
+        "id": "205990386",
+        "name": "Pink Sauce Pasta",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/00a6b31b-a2e6-46ab-a332-1695d0b57822_51e76cd3-9aca-4910-bda1-5fbe23f39583.jpg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Coffee & Shake",
+      "categoryId": "77828053",
+      "items": [
+       {
+        "id": "205990381",
+        "name": "Oreo Shake",
+        "price": 180,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/0abdc1a4-cc4b-4247-9e93-271fc9c6ac9f_2af51858-f00c-47c2-92c5-cb9b85ff1bbe.jpg"
+       },
+       {
+        "id": "205990374",
+        "name": "Blueberry Shake",
+        "price": 170,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/28dd8361-eeba-4283-8249-edbeb8da0246_85bf9388-3683-4e30-b80d-f4bdda9a02f4.jpg"
+       },
+       {
+        "id": "205990380",
+        "name": "Kitkat Shake",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/538ddaf4-5133-4cd5-82ba-0899235624ba_95070cfd-e46b-4e72-9c9f-322738e5029b.jpg"
+       },
+       {
+        "id": "205990378",
+        "name": "Hazelnut Cold Coffee",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/99b11c4e-9bca-42b8-b1ed-8fe6af05cfcc_b36eb3fd-a7ef-443d-8a28-6650f5f21890.jpg"
+       },
+       {
+        "id": "205990373",
+        "name": "Banana Shake",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/c71ccc57-c535-4d56-b195-2b1508d39564_3dc4201d-ecd3-4726-81a1-9720d39de239.jpeg"
+       },
+       {
+        "id": "205990375",
+        "name": "Classic Cold Coffee",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d6e66f22-79e2-44b0-955b-a6b43bc5ffb1_0f9559a7-fab7-49b1-a6a9-8cd9bbd2bc9c.jpg"
+       },
+       {
+        "id": "205990376",
+        "name": "Classic Cold Coffee + Ice Cream",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/315faf91-a141-47a2-ad42-1ec9dbe7031e_109497cd-ed9f-4565-b798-4b471fab1bee.jpeg"
+       },
+       {
+        "id": "205990377",
+        "name": "Dark Chocolate Shake",
+        "price": 190,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/315faf91-a141-47a2-ad42-1ec9dbe7031e_109497cd-ed9f-4565-b798-4b471fab1bee.jpeg"
+       },
+       {
+        "id": "205990379",
+        "name": "Hazelnut Cold Coffee + Ice Cream",
+        "price": 145,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/26/50d94aac-a4ec-484b-80f9-5a97201e9f15_8efa3083-4cfe-4be5-bca8-7c333c8ec141.jpeg"
+       },
+       {
+        "id": "205990382",
+        "name": "Strawberry Shake",
+        "price": 155,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/352e77ed-714b-4893-8050-d22d76fe8038_3a5b220b-aea0-4dd6-bfa7-df5345ac3305.jpg"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Soups",
+      "categoryId": "77828068",
+      "items": [
+       {
+        "id": "205990459",
+        "name": "Chicken Soup",
+        "price": 190,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/97eb9f9d-b0fe-49c4-9aef-f891123925bc_27bfbb3b-a4ba-42d1-96e1-940fcfbc522e.jpg"
+       },
+       {
+        "id": "205990460",
+        "name": "Manchow Soup",
+        "price": 160,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d045deac-b1d5-4491-85c1-028aeed7e9e4_a0f9d44a-9ec4-481f-91db-987689b9a136.jpg"
+       },
+       {
+        "id": "205990461",
+        "name": "Tomato Soup",
+        "price": 140,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/2a4f59af-261c-49b6-96c6-a65cef229ee1_f5a4b951-6cf6-4ac6-a62d-0b5ad62059a7.jpg"
+       },
+       {
+        "id": "205990458",
+        "name": "Chicken Manchow Soup",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/1/5b510f9c-81e5-43f7-a9f7-0fa3f25ecab5_e205bf76-acc9-4b2e-89dc-d3afcd721c2b.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Chaap",
+      "categoryId": "77828051",
+      "items": [
+       {
+        "id": "205990361",
+        "name": "Malai Chaap",
+        "price": 330,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/23a28194-8195-4f5d-9acb-f57896bf85d3_237ac2cc-740c-4fb1-835f-7b6bab3be42c.jpg"
+       },
+       {
+        "id": "205990362",
+        "name": "Masala Chaap Gravy",
+        "price": 299,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/86138185-3669-4304-be21-78a726252130_a55099b9-c144-498b-9c1d-e35e27d7980b.jpg"
+       },
+       {
+        "id": "205990363",
+        "name": "Tandoori Chaap",
+        "price": 320,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/37b27afc-3a6d-4843-9c81-44aa802c41e6_657269ad-889b-4d74-87d3-9c19545d32b9.jpg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Noodles",
+      "categoryId": "77828063",
+      "items": [
+       {
+        "id": "205990435",
+        "name": "Veg Hakka Noodles",
+        "price": 210,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/cdd88450-fd37-4121-9562-9e9bcd58368b_64ca35ee-bb44-4d65-83ed-449e9f793656.jpg"
+       },
+       {
+        "id": "205795115",
+        "name": "Veg Noodles",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/5d455a96-9877-4656-b534-f5babf016c46_aac92c3d-35a9-43ef-ac65-0f74f3e873bc.jpg"
+       },
+       {
+        "id": "205795161",
+        "name": "Egg Noodles",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/9955df4d-bc88-44f4-9ecc-8af04a7d319a_901f4e3c-3b0d-4b7f-8637-eb2ff8137e3b.jpg"
+       },
+       {
+        "id": "205795172",
+        "name": "Chicken Noodles",
+        "price": 300,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/ec9e3717-5530-4661-ba36-0d310cb582b7_96fba92e-400b-472a-b34c-9a5f080598c0.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 23,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "1411338",
+     "name": "Go Dutch Cafe & Restaurant",
+     "city": "Dehradun",
+     "areaName": "Deh_Patel Nagar",
+     "cuisines": [
+      "Biryani",
+      "South Indian"
+     ],
+     "avgRating": 4.1,
+     "avgRatingString": "4.1",
+     "totalRatingsString": "10 ratings",
+     "costForTwoMessage": "₹400 for two",
+     "isOpen": true,
+     "deliveryTime": 24,
+     "slaString": "20-25 MINS",
+     "address": "GO DUTCH CAFE & RESTAURANT 581 POST OFFICE ROAD ,Bharu Wala Grant,Dehradun Nagar Nigam,Dehradun,Uttarakhand-248002",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/21/593eb442-b0e6-4d0d-b802-73fae81b5dda_1411338.jpg"
+    },
+    "categories": [
+     {
+      "title": "Non-veg Starters",
+      "categoryId": "77828062",
+      "items": [
+       {
+        "id": "205990433",
+        "name": "Tandoori Chicken",
+        "price": 455,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/96cfdf03-f4f3-4b5b-8013-d687d3bdcb8a_ff8f6edf-82ee-4df9-88b7-4ab1a33c6148.jpg"
+       },
+       {
+        "id": "205990432",
+        "name": "Afgani Chicken Tikka (8 Pcs)",
+        "price": 565,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990434",
+        "name": "Tandoori Chicken Tikka (8 Pcs)",
+        "price": 499,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Parathas",
+      "categoryId": "77828064",
+      "items": [
+       {
+        "id": "205990436",
+        "name": "Aloo Paratha",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/a7e3c060-13c3-44df-a39e-38a0dfe8d9ce_dc3c7175-b127-4f93-a714-649cb711058e.jpg"
+       },
+       {
+        "id": "205990437",
+        "name": "Aloo Pyaaz Paratha",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/222f611c-379c-4ccc-a853-b78fb94bfefd_0f5e7a0e-f79b-45c1-931f-9a0d1ec2c7e7.jpg"
+       },
+       {
+        "id": "205819523",
+        "name": "Gobhi Paratha",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/2916e789-1b09-49b7-a1e3-0d384326291e_123f2614-011b-4d0f-9cc8-765fdcf1a28c.jpg"
+       },
+       {
+        "id": "205819558",
+        "name": "Paneer Paratha",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/b4dda2ee-57d2-4810-8b75-305979640106_718e3a53-979a-424d-9822-84a3ee2948bc.jpg"
+       },
+       {
+        "id": "205823137",
+        "name": "Egg Paratha",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/f636d3d0-ce61-4f6c-8830-6c99fbc599dc_9a20746f-1e8d-425d-bf87-bfffdf053001.jpg"
+       },
+       {
+        "id": "205823252",
+        "name": "Plain Paratha",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/22/f1f85e2a-99d4-40f8-a237-c1bf7a693534_06addf06-0810-430b-86a3-cbea594d5b9a.jpeg"
+       },
+       {
+        "id": "205990438",
+        "name": "Mooli Paratha",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/85966722-4fbd-42d0-8412-2862005f465c_369a82b9-1596-481e-afbd-e85fd8ff77a1.jpg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Raita & Salads",
+      "categoryId": "77828066",
+      "items": [
+       {
+        "id": "205990450",
+        "name": "Mix Raita",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/22/55c5e6c1-37ed-41c2-9cce-f43f76cd7464_f9b2a09b-1bb3-4458-89ac-575bf2dbc7c2.JPG"
+       },
+       {
+        "id": "205990446",
+        "name": "Green Salad",
+        "price": 120,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/2f3c401a-f3a5-403d-9466-98adb1977ae8_c5c97b90-cb4e-4ea1-a237-2e6d74903420.jpg"
+       },
+       {
+        "id": "205990452",
+        "name": "Roasted Papad (2 Pcs)",
+        "price": 50,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990445",
+        "name": "Boondi Raita",
+        "price": 105,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/a28975cf-be5e-4539-b07f-3a214f023d26_bb5f43d7-8703-4765-8dc8-143d078b27df.jpg"
+       },
+       {
+        "id": "205990447",
+        "name": "Lassi",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/32b8c85a-e5cd-4c58-9368-1dbce9676f11_9c107315-4170-4f65-ae67-020e123f114e.jpg"
+       },
+       {
+        "id": "205990448",
+        "name": "Masala Chaach",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/948d9fed-8d75-4b54-8e0a-4dacf0606758_97215ad3-870e-4536-8aaa-0fdfda536e18.jpg"
+       },
+       {
+        "id": "205990449",
+        "name": "Masala Papad (2 Pcs)",
+        "price": 130,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990451",
+        "name": "Pineapple Raita",
+        "price": 175,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/c2b3e614-d637-49a0-88b4-8e1be662ee16_129ec9fe-9d6e-41a1-94ca-55704b411e07.jpg"
+       }
+      ],
+      "totalItems": 8,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Main Cousre Non- Veg",
+      "categoryId": "77828059",
+      "items": [
+       {
+        "id": "205990415",
+        "name": "Egg Curry (2 Eggs)",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/22/8440a5d6-7068-4486-83f2-03d4dd77ca7b_b33fd5f9-7fdb-47af-9135-788bb3cd17c1.jpg"
+       },
+       {
+        "id": "205990412",
+        "name": "Butter Chickenn",
+        "price": 440,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990413",
+        "name": "Chicken Currry",
+        "price": 380,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990414",
+        "name": "Egg Bhurji (4 Eggs)",
+        "price": 230,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Desserts",
+      "categoryId": "77828055",
+      "items": [
+       {
+        "id": "205990390",
+        "name": "Gulab Jamun (2pic)",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/11/7/2fa13285-ee8a-45ec-846e-70d6c0e16547_8dcbe283-7539-48f6-af8c-d18e397bd81b.jpg"
+       },
+       {
+        "id": "205990389",
+        "name": "Butterscotch Ice-cream",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990391",
+        "name": "Strawberry Ice-cream",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990392",
+        "name": "Vanilla Ice Cream",
+        "price": 99,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/d16f434c-9549-4867-8a02-59f64f4977ff_5c96c9d8-07c4-498b-b675-189ee25b9a9d.jpg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Veg Starters",
+      "categoryId": "77828070",
+      "items": [
+       {
+        "id": "205990464",
+        "name": "Afgani Mushroom Tikka (8 Pcs)",
+        "price": 410,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990465",
+        "name": "Afgani Paneer Tikka (8 Pcs)",
+        "price": 410,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990466",
+        "name": "Mushroom Tikka (8 Pcs)",
+        "price": 370,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       },
+       {
+        "id": "205990467",
+        "name": "Tandoori Paneer Tikka (8 Pcs)",
+        "price": 370,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/24/42500408-bd3f-4a24-a16a-33b1a5cdb9ed_edc9792f-c98c-4c52-8a7d-8eba315444eb.jpg"
+       },
+       {
+        "id": "205990468",
+        "name": "Veg Seekh Kebab (8 Pcs)",
+        "price": 290,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false
+       }
+      ],
+      "totalItems": 5,
+      "hasMoreItems": false
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "205990433",
+        "name": "Tandoori Chicken",
+        "price": 455,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/96cfdf03-f4f3-4b5b-8013-d687d3bdcb8a_ff8f6edf-82ee-4df9-88b7-4ab1a33c6148.jpg"
+       }
+      ],
+      "totalItems": 1,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 23,
+    "page": 3,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

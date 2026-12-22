@@ -1,0 +1,1427 @@
+{
+ "kind": "menu",
+ "key": "992701",
+ "recorded_at": "2026-12-22 18:09",
+ "data": {
+  "pages": [
+   {
+    "restaurant": {
+     "id": "992701",
+     "name": "Behrouz Biryani",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "817 ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "deliveryTime": 45,
+     "slaString": "40-50 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/18/a4fa1828-9598-42bb-be78-3fdbe6d17f1f_992701.jpg"
+    },
+    "categories": [
+     {
+      "title": "Recommended",
+      "items": [
+       {
+        "id": "188461322",
+        "name": "Hyderabadi Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)(Spicy)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Tender,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/8579fdd2-d448-4b34-8b6c-19a9d99649ad_324a5c58-910f-4567-83e5-174d560438ee.jpeg"
+       },
+       {
+        "id": "208071329",
+        "name": "Classic Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)(Mild Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Tender, boneless murgh and the longest...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/5/19937c27-00dd-49b7-8750-d50ed83b4c42_bd98d841-c99f-4dec-8034-77775a34254f.jpeg"
+       },
+       {
+        "id": "155773611",
+        "name": "Murgh Seekh Kebab",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. One of the most revered kebab delicacies,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/7d467d36-7566-4ca6-bcf2-01cba33a7b28_b460e207-e014-42f5-a552-2afe94eff363.jpeg"
+       },
+       {
+        "id": "155773808",
+        "name": "Aftaabi Murgh Tikka Masala",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk. Enjoy this royal curry made with authentic spicy masalas and juicy, succulent chicken...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/27/1e4e0f01-654e-451b-90e0-e19f6ff9b468_75317044-8637-43ed-a901-e640691c9d2e.jpeg"
+       },
+       {
+        "id": "208071304",
+        "name": "Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May also contain traces of mustard. A ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/8579fdd2-d448-4b34-8b6c-19a9d99649ad_324a5c58-910f-4567-83e5-174d560438ee.jpeg"
+       },
+       {
+        "id": "188461327",
+        "name": "Hyderabadi Murgh Tikka Biryani (Chicken Tikka Dum Biryani)(Spicy)",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Juicy, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/b9d7e190-48a3-47d6-b91e-3f4b137576fc_d3339513-238f-4e90-a27b-c0d4bfa0cca2.jpeg"
+       },
+       {
+        "id": "160689087",
+        "name": "Chicken Tikka Kathi Roll",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Succulent Chicken Tikka chunks embraced in a l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/e466fc47-351b-45c2-ab1d-f85d288273ed_fc6319a9-b381-4e1e-a2df-c5f762475e94.jpeg"
+       },
+       {
+        "id": "188461324",
+        "name": "Hyderabadi Zaikedaar Paneer Biryani (Paneer Dum Biryani)(Spicy)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Tender ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/53f43657-cbd6-48ad-98b4-5d8ee82755a9_33c1b066-1ae9-41ef-96f9-c32dc9c3aa04.jpeg"
+       },
+       {
+        "id": "194150693",
+        "name": "Gosht Haleem (Mutton-Haleem)",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Tender gosht slow-cooked with lentils, barley, and 23 s...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/0ddc78b5-d050-400a-8c87-e5e3c2495cb1_4c3c98e1-7f37-4905-9527-9f46fefbcd57.jpeg"
+       },
+       {
+        "id": "155773787",
+        "name": "Shabnami Murgh Lababdar",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, soybean, peanut and tree nuts. Get ready for a shaandaar peshkash of this mildly swee...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/27/ab3712ab-e918-4a46-aa4f-e0c235d6851a_19740221-19cc-4554-82da-e36b7c2a4557.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Behrouz Recommends",
+      "categoryId": "78908326",
+      "items": [
+       {
+        "id": "208071304",
+        "name": "Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May also contain traces of mustard. A ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/8579fdd2-d448-4b34-8b6c-19a9d99649ad_324a5c58-910f-4567-83e5-174d560438ee.jpeg"
+       },
+       {
+        "id": "208071303",
+        "name": "Dum Gosht Biryani (Dum Mutton Biryani, Boneless)",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Indulge in this culinary jewel, infuse...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/a513b410-0885-472a-aad4-5fbfa0e807ed_cb986108-6eaa-431a-843b-5361ddc3b95b.jpeg"
+       },
+       {
+        "id": "208071305",
+        "name": "Zaikedaar Paneer Biryani (Paneer Dum Biryani)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May also contain traces of mustard. In...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/1750e6f3-e164-4d33-a859-cc1485f4c02e_b7bb6095-677e-477f-bb27-c26b02e7604b.jpeg"
+       }
+      ],
+      "totalItems": 3,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Christmas Specials",
+      "categoryId": "83612531",
+      "items": [
+       {
+        "id": "188888356",
+        "name": "Plum Cake (100 gm)",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A soft, flavour-packed slice of classic plum cake rich with fruits, subtly spiced, and perfectly moi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/dafa8cca-baf8-4f4b-9d78-1d799e0b2b7c_7c3de209-27f1-49a3-bc89-625f5c9202c1.jpeg"
+       },
+       {
+        "id": "218123174",
+        "name": "Strawberry Tres Leches - Jar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Soft, airy sponge soaked in a creamy milk mixture until lusciously moist, topped with cream and stra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/5d5e7bbd-c9b5-48f7-8f2b-a0e1e19820a2_1be96182-5f54-4ec3-9cdd-dc1e9ea18fb2.jpeg"
+       },
+       {
+        "id": "218123173",
+        "name": "Strawberry Choco Mousse - Jar",
+        "price": 199,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Silky chocolate mousse layered with sweet strawberry, so every spoonful has a bit of both. Creamy, i...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/59854b4c-b951-4bdf-bd75-a5791f366ce2_c519ab2d-d76d-4eee-822d-37eb894c0430.jpeg"
+       },
+       {
+        "id": "218462322",
+        "name": "Christmas Tree-Shaped Plum Cake (250gm)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A rich, moist plum cake made with a generous blend of fruits and warm spices, baked slow for deep fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/12/17/c84e3daf-e371-4d86-b92c-982b69af8d72_b032c325-74df-4b2f-ae73-8fba39a2c121.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Classic Biryani (Signature Recipe-Mild Spicy)",
+      "categoryId": "78908327",
+      "items": [
+       {
+        "id": "208071329",
+        "name": "Classic Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)(Mild Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Tender, boneless murgh and the longest...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/5/19937c27-00dd-49b7-8750-d50ed83b4c42_bd98d841-c99f-4dec-8034-77775a34254f.jpeg"
+       },
+       {
+        "id": "208071337",
+        "name": "Classic Dum Gosht Biryani (Dum Mutton Biryani, Boneless)(Mild Spicy)",
+        "price": 599,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. A dum-pukht perfection of mulayam, bon...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/a513b410-0885-472a-aad4-5fbfa0e807ed_cb986108-6eaa-431a-843b-5361ddc3b95b.jpeg"
+       },
+       {
+        "id": "208071376",
+        "name": "Classic Subz-e-Biryani (Veg Dum Biryani)(Mild Spicy)",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Subz and the longest-grain basmati ric...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/0419701e-9f2c-4048-975c-8e4f41787f78_3735bcf3-f02b-429e-b7ec-d85350761744.jpeg"
+       },
+       {
+        "id": "208071374",
+        "name": "Classic Paneer Subz Biryani (Paneer Dum and Veg Biryani)(Mild Spicy)",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Narm paneer and subz layered with long...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/5/f5855e82-c8bc-4cf0-a672-0d06ad977ec4_0aa5f687-55c8-4f73-89c4-1ccd0ecabb34.jpeg"
+       },
+       {
+        "id": "208071333",
+        "name": "Classic Zaikedaar Paneer Biryani (Paneer Dum Biryani)(Mild Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Narm paneer and the longest-grain basm...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/1750e6f3-e164-4d33-a859-cc1485f4c02e_b7bb6095-677e-477f-bb27-c26b02e7604b.jpeg"
+       },
+       {
+        "id": "208071384",
+        "name": "Classic Murgh Afghani Tikka Biryani (Mild Spicy)",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Tender, spiced murgh tikka and the lon...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/33c86b32-6af2-4307-beb5-52b848ddfa8e_39b6f9e5-b15a-4b9e-a48e-ba316de5e626.jpeg"
+       },
+       {
+        "id": "208071382",
+        "name": "Classic Murgh Tikka Biryani (Chicken Tikka Dum Biryani)(Mild Spicy)",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Tender, spiced murgh tikka and the lon...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/e3e72d6d-f1ad-4c38-ba2c-3fbdfb733505_a9a743f3-861a-4bdf-9b06-77271fbef3e2.jpeg"
+       },
+       {
+        "id": "208071369",
+        "name": "Classic Do Gosht ki Dum Biryani (Mutton & Chicken Dum)(Mild Spicy)",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean. Juicy boneless mutton and tender boneless chicken layered wi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/e8890209-6af3-4064-919d-1e11a8a3c595_de643e37-2059-42c8-a186-4d4c4a406ec0.jpeg"
+       },
+       {
+        "id": "208071351",
+        "name": "Classic Tokhm-e-Biryani (Classic Egg Dum Biryani)(Mild Spicy)",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Flavour-rich whole eggs and the l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/9fc7da82-c909-4ff0-bea1-cc6ce75f3bbf_4203e9d3-0cf5-4db6-924c-915bdb5f9b78.jpeg"
+       },
+       {
+        "id": "208071379",
+        "name": "Classic Taj-e-Khumb Biryani (Mushroom Biryani)(Mild Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. Tender mushrooms and the longe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/68cfc817-948f-4f65-b670-a71008eb3606_58c22745-4cbb-4190-b9ae-7f4ace717677.jpeg"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Hyderabadi Biryani (Spicy)",
+      "categoryId": "78908328",
+      "items": [
+       {
+        "id": "188461322",
+        "name": "Hyderabadi Lazeez Bhuna Murgh Biryani (Dum Chicken Biryani)(Spicy)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.2",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Tender,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/8579fdd2-d448-4b34-8b6c-19a9d99649ad_324a5c58-910f-4567-83e5-174d560438ee.jpeg"
+       },
+       {
+        "id": "188461323",
+        "name": "Hyderabadi Dum Gosht Biryani (Dum Mutton Biryani, Boneless)(Spicy)",
+        "price": 609,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "2.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Mulayam...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/3248692a-8cd2-47b1-a076-908215555931_e7bfd796-9012-4ca8-aeae-701ca8f1f3dc.jpeg"
+       },
+       {
+        "id": "188461327",
+        "name": "Hyderabadi Murgh Tikka Biryani (Chicken Tikka Dum Biryani)(Spicy)",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Juicy, ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/b9d7e190-48a3-47d6-b91e-3f4b137576fc_d3339513-238f-4e90-a27b-c0d4bfa0cca2.jpeg"
+       },
+       {
+        "id": "188461324",
+        "name": "Hyderabadi Zaikedaar Paneer Biryani (Paneer Dum Biryani)(Spicy)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Tender ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/53f43657-cbd6-48ad-98b4-5d8ee82755a9_33c1b066-1ae9-41ef-96f9-c32dc9c3aa04.jpeg"
+       },
+       {
+        "id": "188461328",
+        "name": "Hyderabadi Paneer Subz Biryani (Paneer and Veg Dum Biryani)(Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "isBestseller": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain mustard. subz and narm pan...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/00679936-9c56-454d-93d4-332c37f35a9c_f252fe0a-df47-4782-a2c7-dc31fdf8e7d4.jpeg"
+       },
+       {
+        "id": "188461325",
+        "name": "Hyderabadi Subz-e-Biryani (Veg Dum Biryani)(Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.3",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. subz an...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/61361274-bde6-4cbf-934c-3870263b62dd_573d1283-6e02-4b05-91ec-8ebe2298694d.jpeg"
+       },
+       {
+        "id": "188461331",
+        "name": "Hyderabadi Taj-e-Khumb Biryani (Mushroom Biryani)(Spicy)",
+        "price": 429,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. May contain traces of mustard....",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/991f93ff-6291-463c-8a93-b6c35d1f35f0_2de7a04e-ff4a-42eb-9085-9dde6faa5677.jpeg"
+       },
+       {
+        "id": "188461329",
+        "name": "Hyderabadi Do Gosht ki Dum Biryani (Mutton & Chicken Dum)(Spicy)",
+        "price": 539,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean. Juicy boneless mutton and tender boneless chicken layered wi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/f23ccb26-da58-49f1-8004-338e7e98871a_d4607bf7-4906-4c95-a9d9-723f002ac61e.jpeg"
+       },
+       {
+        "id": "188461326",
+        "name": "Hyderabadi Murgh Afghani Tikka Biryani (Spicy)",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Creamy ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/3bccc2eb-7e08-4d8a-8185-6ae5b804c729_8aac6f3c-a475-477e-b763-f14c4cb08ea9.jpeg"
+       },
+       {
+        "id": "188461330",
+        "name": "Hyderabadi Tokhm-e-Biryani (Hyderabadi Egg Dum Biryani)(Spicy)",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. May contain traces of mustard. Fl...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/243190e7-f628-4eef-95b6-5d535431a8da_f34b94d0-d28e-43d2-bf1f-7a987669f798.jpeg"
+       }
+      ],
+      "totalItems": 10,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Kathi Rolls",
+      "categoryId": "59166143",
+      "items": [
+       {
+        "id": "160689087",
+        "name": "Chicken Tikka Kathi Roll",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Succulent Chicken Tikka chunks embraced in a l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/e466fc47-351b-45c2-ab1d-f85d288273ed_fc6319a9-b381-4e1e-a2df-c5f762475e94.jpeg"
+       },
+       {
+        "id": "160689086",
+        "name": "Murgh Seekh Kebab Kathi Roll",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. Spiced Murgh Seekh Kebab cradled in a lac...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/0b6128ee-6c93-4ee6-a6e0-92e46fe207a2_195084fa-5a2a-4ea2-b63e-87c81a0bde81.jpeg"
+       },
+       {
+        "id": "172538343",
+        "name": "Mutton Kofta Kathi Roll",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Delicately spiced mutton koftas wrapped in a l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/f2da778e-3f8a-4fef-ad71-191a386a3cd1_1ff86636-e686-4b87-865f-d94bb924fd9e.jpeg"
+       },
+       {
+        "id": "172538344",
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Spiced Paneer Tikka chunks cradled within a la...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/918d1b9f-0ae7-4c29-ba4f-8f43c7646e94_6fbc9f9b-5d96-4880-b1a5-246ee4ca001e.jpeg"
+       }
+      ],
+      "totalItems": 4,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Haleem Specials ",
+      "categoryId": "72001196",
+      "items": [
+       {
+        "id": "194150693",
+        "name": "Gosht Haleem (Mutton-Haleem)",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Tender gosht slow-cooked with lentils, barley, and 23 s...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/0ddc78b5-d050-400a-8c87-e5e3c2495cb1_4c3c98e1-7f37-4905-9527-9f46fefbcd57.jpeg"
+       },
+       {
+        "id": "205035122",
+        "name": "Dum Gosht Biryani (Serves 1) with Mutton Haleem (300 Gm)",
+        "price": 809,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Classic boneless mutton biryani paired with thick, slow-cooked mutton haleem for a rich and satisfyi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/33d1472f-dfc2-4ce8-b6d0-fe3f04e56c0c_754dd162-4f92-4613-a36c-437dda890ea9.jpeg"
+       },
+       {
+        "id": "194150694",
+        "name": "Murgh Haleem (Chicken-Haleem)",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat) and tree nuts. A thick, creamy, porridge textured dish of slow-cooked ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/7/bc3111ed-bd2f-4cf1-921d-287483322c5d_e1494a92-3ac9-4ec7-99cc-ac25bf78790a.jpeg"
+       },
+       {
+        "id": "205035124",
+        "name": "Lazeez Bhuna Murgh Biryani (Serves 1) with Chicken Haleem (300 Gm)",
+        "price": 589,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Mildly spiced bhuna chicken biryani served with creamy, slow-cooked chicken haleem for a complete ro...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/7/10/faf8b44e-dd6b-42e5-b1d4-96a6434ea27a_8e6a67ca-bece-474a-a1cf-33372f34b3e3.jpeg"
+       },
+       {
+        "id": "167357146",
+        "name": "Gosht-e-Haleem & Bread combo",
+        "price": 469,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Savor the rich, creamy Haleem, slow-cooked with tender mutton, lentils, barley, and aromatic masalas...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/46221363-f2e3-4c36-a875-b814222c7c55_919f33a6-7714-4ae8-a436-f88d19cb77a0.jpeg"
+       },
+       {
+        "id": "167357152",
+        "name": "Murgh-e-Haleem & Bread combo",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Indulge in the creamy, thick Chicken Haleem, slow-cooked with tender chicken, lentils, barley, and a...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/917e1715-2fff-4526-bce3-0fa366582c1d_43912528-aa65-46ac-b0af-4bd44a9aad8b.jpeg"
+       }
+      ],
+      "totalItems": 6,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Dastaan e Kebabs",
+      "categoryId": "55273412",
+      "items": [
+       {
+        "id": "155773611",
+        "name": "Murgh Seekh Kebab",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. One of the most revered kebab delicacies,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/7d467d36-7566-4ca6-bcf2-01cba33a7b28_b460e207-e014-42f5-a552-2afe94eff363.jpeg"
+       },
+       {
+        "id": "155773586",
+        "name": "Murgh Koobideh (Chicken Tikki Kebab)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Ground chicken flavored with cardamom & green ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/6c12325e-afaa-4c7f-8423-ab33638204e1_799b4bc2-b8bc-4236-9769-e3059ea51848.jpeg"
+       },
+       {
+        "id": "165921520",
+        "name": "Angara Murgh Tikka (Chicken Tandoori Kebab)",
+        "price": 189,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Succulent chicken kebabs marinated in a fiery ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/65c3634d-97cf-411b-8fc2-39bb3dfcb967_0f08ef98-273e-4220-8938-a005ac4d8b0d.jpeg"
+       },
+       {
+        "id": "155773569",
+        "name": "Dahi Labneh Kebab",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Enriched with gentle flavours of Curd, this kebab is de...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c5600cf8-e628-4582-a214-240b76c9e167_881460ab-a02d-4e39-8e13-3a6dc7025ef5.jpeg"
+       },
+       {
+        "id": "155773558",
+        "name": "Falafel-E-Khaas",
+        "price": 129,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.8",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and sesame. Savour the great taste with shallow fried chickpe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c00e9961-de6c-41bc-b901-3a0f9b4b67ce_a219b85d-6745-4ebb-b944-0494bc5fcb22.jpeg"
+       },
+       {
+        "id": "155773617",
+        "name": "Aloo Chaap Tikki",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, peanut and tree nuts. A street favourite recipe that now resides in our royal kitchen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4327745d-7075-4b07-926b-4cfb2d9f7fdb_c39633b2-26c7-4d6a-b0b0-852af4091fc2.jpeg"
+       },
+       {
+        "id": "190684803",
+        "name": "Aloo Chaap Tikki (3 Pcs)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, peanut and tree nuts. A street favourite recipe that now resides in our royal kitchen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4327745d-7075-4b07-926b-4cfb2d9f7fdb_c39633b2-26c7-4d6a-b0b0-852af4091fc2.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     }
+    ],
+    "totalCategories": 13,
+    "page": 1,
+    "pageSize": 8,
+    "hasMore": true
+   },
+   {
+    "restaurant": {
+     "id": "992701",
+     "name": "Behrouz Biryani",
+     "city": "Dehradun",
+     "areaName": "Central Doon",
+     "cuisines": [
+      "Biryani",
+      "Mughlai"
+     ],
+     "avgRating": 4.2,
+     "avgRatingString": "4.2",
+     "totalRatingsString": "817 ratings",
+     "costForTwoMessage": "₹500 for two",
+     "isOpen": true,
+     "deliveryTime": 45,
+     "slaString": "40-50 MINS",
+     "address": "First Floor, Khasra No. 319, Mouza Azabpur Khurd, Pargana, Central Doon, Dehradun",
+     "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/18/a4fa1828-9598-42bb-be78-3fdbe6d17f1f_992701.jpg"
+    },
+    "categories": [
+     {
+      "title": "Biryani & Kebab Thali",
+      "categoryId": "62548992",
+      "items": [
+       {
+        "id": "172415128",
+        "name": "Lazeez Bhuna Murgh Biryani Thali with Kebabs",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "3.5",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Lazeez Bhuna Murgh Biryani, slow-cooke...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/f98295c5-cd08-43c6-b6f4-497db9030840_0b1748b7-ab42-41fd-9692-6e6db8e2ed80.jpeg"
+       },
+       {
+        "id": "172415138",
+        "name": "1 + 1 Lazeez Bhuna Murgh Biryani & Kebab Thali Combo",
+        "price": 759,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A combo of Thali with Lazeez Bhuna Murgh Biryani Two crispy tikkis Mint raita Onion lemon salad and ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/13/9cef3fe8-fe47-4930-82c8-05b8eef123d4_6609d267-7200-4067-aa5f-a66e8e699a70.jpeg"
+       },
+       {
+        "id": "172415137",
+        "name": "1 +1 Zaikedaar Paneer Biryani & Kebab Thali Combo",
+        "price": 759,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "A combo of Thali with Zaikedaar Paneer Biryani six Falafels Onion lemon salad and mint raita Finishe...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/13/5c0b5bb0-a1fc-44fa-bab1-6c856643aab0_f29fa8d4-222b-49b1-8748-0cd450a08724.jpeg"
+       },
+       {
+        "id": "172415129",
+        "name": "Dum Gosht Biryani Thali with Kebabs",
+        "price": 519,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Tender Dum Gosht Biryani with 2 crispy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/71333fbe-e7b0-4f33-a0f0-3939ada5f0e0_b6b8792b-9a97-49bd-9a98-01d4427a6567.jpeg"
+       },
+       {
+        "id": "172415131",
+        "name": "Paneer Subz Biryani Thali with Kebabs",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Lazzatdar Paneer Subz Biryani with 6 F...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/266383a9-1895-47b9-91d9-ec4b5813177a_56f75602-c133-40b7-b195-e97e1d6278fb.jpeg"
+       },
+       {
+        "id": "172415136",
+        "name": "Tokhm-e-Biryani Thali with Kebabs",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, egg, gluten (wheat), soybean, tree nuts and sesame. Mehekti Tokhm-e-Biryani with 2 cr...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/93baf45c-6800-4b2c-8275-6ab0b8358130_122ed732-b1b5-4c3b-91f8-8575f62b5f64.jpeg"
+       },
+       {
+        "id": "172415130",
+        "name": "Zaikedaar Paneer Biryani Thali with Kebabs",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean and sesame. Zaikedaar Paneer Biryani with 6 Falafels, Onion L...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/2bd0380f-3c56-4ffe-969e-2dae62a135fe_89b9f61c-e450-413b-ba17-9925246b23d5.jpeg"
+       },
+       {
+        "id": "172415133",
+        "name": "Taj-e-Khumb Biryani Thali with Kebabs",
+        "price": 419,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "3.9",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. Taj-e-Khumb Biryani with 6 Fal...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/84fb756e-ddaa-4b44-b385-c352487ee235_2267a74a-36bf-49b1-a873-eb4c1716e22b.jpeg"
+       },
+       {
+        "id": "172415132",
+        "name": "Subz-E-Biryani Thali with Kebabs",
+        "price": 399,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Mehekti Subz-E-Biryani with 6 Falafels...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/42b66d26-5922-41bb-a003-3a6604abd3e6_831707d7-a47e-4771-975c-af41fda8b802.jpeg"
+       },
+       {
+        "id": "172415134",
+        "name": "Mehfooz Makhmali Murgh Thali with Kebabs(Murgh Afghani Tikka Biryani)",
+        "price": 449,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "5.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Shandaar Murgh Afghani Tikka Biryani w...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/9/bfc97c3c-a04f-4e81-969e-9971855fe3cd_0f843700-abd6-4bb6-a725-7d3c554eca59.jpeg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Royal Curry & Thali",
+      "categoryId": "66966708",
+      "items": [
+       {
+        "id": "182869519",
+        "name": "Royal Murgh Tikka Masala Thali",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Sunehri Murgh Tikka Masala with 2 portions of paratha or Kulcha, 2 lajawab tawa chicken tikkis, onio...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/6d109745-3df3-4e05-84e4-d6dc828fc1a8_fc67d50a-6f94-49aa-bf97-a3c2a9a0d380.jpeg"
+       },
+       {
+        "id": "182869517",
+        "name": "Royal Murgh Lababdar Thali",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Rich Murgh Lababdar gravy with 2 portions of paratha or Kulcha, 2 lajawab tawa chicken tikkis, onion...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/43ef01cd-0187-4862-857f-0b122df4a5dc_bfd699c8-0a4f-46b9-9530-543f81f82baf.jpeg"
+       },
+       {
+        "id": "182869512",
+        "name": "Royal Murgh Tikka Masala Thali with Rice",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. Sunehri Murgh Tikka Masala with fragra...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/c41c3793-1033-4093-86ae-24b2ac3bc965_fd2cafce-3e3a-486d-8244-5d721cf7c25e.jpeg"
+       },
+       {
+        "id": "182869513",
+        "name": "Royal Murgh Lababdar Thali with Rice",
+        "price": 409,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. Rich Murgh Lababdar gravy with...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/66b8611d-edc3-409c-beb2-10df1afa7e6f_42cafcf0-2d1b-4ddc-9ea6-463dde1862b7.jpeg"
+       },
+       {
+        "id": "182869520",
+        "name": "Royal Paneer Tikka Masala Thali",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean and sesame. Decadent Aftaabi Paneer Tikka Masala served with ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/b3347c05-baec-40c5-b569-c64719df3e10_4117a927-0366-4df6-800a-332db7e4bd88.jpeg"
+       },
+       {
+        "id": "182869518",
+        "name": "Royal Paneer Lababdar Thali",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Contains milk, gluten (wheat), soybean, peanut, tree nuts and sesame. Makhmali Paneer Lababdar gravy...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/3b17d860-2d69-4af5-9cb7-4c7307fdd804_4c9862ca-13f3-4bf0-99ba-916ff9589c08.jpeg"
+       },
+       {
+        "id": "182869521",
+        "name": "Royal Dal Makhani Thali",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": false,
+        "description": "Makhmali Dal Makhani with 2 portions of paratha, Kulcha, or Rice, Falafel, onions, and lemon. Finish...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/25/ad22dddd-63d7-499f-bcc2-0e935608064f_36b2f27a-9001-40cf-af87-7b0940430246.jpeg"
+       }
+      ],
+      "totalItems": 7,
+      "hasMoreItems": false
+     },
+     {
+      "title": "Royal Curries & Breads",
+      "categoryId": "55273414",
+      "items": [
+       {
+        "id": "155773808",
+        "name": "Aftaabi Murgh Tikka Masala",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.4",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk. Enjoy this royal curry made with authentic spicy masalas and juicy, succulent chicken...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/27/1e4e0f01-654e-451b-90e0-e19f6ff9b468_75317044-8637-43ed-a901-e640691c9d2e.jpeg"
+       },
+       {
+        "id": "155773891",
+        "name": "Shaandaar Murgh Curries Combo (Serves 2)",
+        "price": 919,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "1 Murgh Curry (500gm), Choice of Bread (Pack of 4), Kebab (6pcs) and a Beverage.\nDaawat ka aaghaz ka...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c0e31f82-39db-4727-a84c-796ecc03e079_b457e598-caa6-44b9-85c3-0c7be94dd61e.jpeg"
+       },
+       {
+        "id": "155773787",
+        "name": "Shabnami Murgh Lababdar",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, soybean, peanut and tree nuts. Get ready for a shaandaar peshkash of this mildly swee...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/27/ab3712ab-e918-4a46-aa4f-e0c235d6851a_19740221-19cc-4554-82da-e36b7c2a4557.jpeg"
+       },
+       {
+        "id": "155773900",
+        "name": "Shaandaar Paneer Curries Combo (Serves 2)",
+        "price": 899,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "1 Paneer Curry (500gm), Choice of Bread (Pack of 4), Kebab (6pcs) and a Beverage.\nDaawat ka aaghaz k...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/8183a454-d159-4e7b-a995-202ee319df84_d91c72f2-2f30-4d44-8889-bfccba9fd571.jpeg"
+       },
+       {
+        "id": "155773936",
+        "name": "Royal Paneer Daawat Combo (Serves 2)",
+        "price": 669,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "5.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(1 Shahi Biryani with choice of Paneer Curry & Breads) A khaas daawat for the paneer shaukeens! Reli...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/2/d386e825-ad2b-410c-8cfa-29be86ce0c59_47ba9bf3-af04-4958-86bd-cd8769d914d8.jpeg"
+       },
+       {
+        "id": "155773909",
+        "name": "Rivayati Murgh Curry Combo (Serves 2)",
+        "price": 639,
+        "inStock": 1,
+        "isVeg": false,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Murgh Curry (500 gm) with Choice of Bread (Pack of 4).\nSet up a wholesome daawat for 2 with your cho...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/6/2/297d936c-8fa1-4291-a4e7-4b36ad299ef8_92f78f71-d55b-402d-9340-68b607a90b55.jpeg"
+       },
+       {
+        "id": "155773815",
+        "name": "Aftaabi Paneer Tikka Masala",
+        "price": 319,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "2.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk. Savour tender, char-grilled paneer chunks with this authentic tikka masala curry. A m...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/a7ebd820-f88e-4401-a221-66b8c4669533_1fc79beb-ae21-4930-b99e-f1535eab41a5.jpeg"
+       },
+       {
+        "id": "155773913",
+        "name": "Rivayati Paneer Curry Combo (Serves 2)",
+        "price": 619,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Paneer Curry (500 gm) with Choice of Bread (Pack of 4).\nSet up a wholesome daawat for 2 with your ch...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/e8ae628f-9d43-405f-9fdf-0d1c08ff6f01_fe72c3cc-ee0f-43c4-9592-00bc2b84952e.jpeg"
+       },
+       {
+        "id": "155773777",
+        "name": "Royal Murgh Curry Combo (Serves 1)",
+        "price": 379,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.8",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(1 Murgh Curry and Bread of your choice) Brighten your World Biryani Day daawat with this North Indi...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c46674fa-7d39-425e-91ec-e86a4812e6d3_8ad8eac2-2061-45fb-a420-533cddfee35c.jpeg"
+       },
+       {
+        "id": "167904379",
+        "name": "Paneer Makhmali Bowl (Half Kg)",
+        "price": 529,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "(Serves 2-3) Creamy Paneer Gravy made with delicious and aromatic spices. (Allergens: Milk and milk ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/7/15/e850d77d-c2c7-455c-aef8-e94d2104c1e0_08fda455-ec24-47ed-813a-08158160ecc9.jpeg"
+       }
+      ],
+      "totalItems": 20,
+      "hasMoreItems": true
+     },
+     {
+      "title": "Sides, Desserts & Beverages",
+      "categoryId": "55273417",
+      "subcategories": [
+       {
+        "title": "Sides",
+        "categoryId": "55886311",
+        "items": [
+         {
+          "id": "165921518",
+          "name": "Sultani Gosht Kheema (Mutton Kheema)",
+          "price": 359,
+          "inStock": 1,
+          "isVeg": false,
+          "rating": "2.7",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Contains milk, gluten (wheat) and soybean. Savour the umda flavours of tender, finely minced gosht k...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/0c89d879-aaa8-4436-87fe-f162e40119f7_b671798f-c36d-4a93-ac54-2ca6ec396831.jpeg"
+         },
+         {
+          "id": "194272410",
+          "name": "Murgh Patti Samosa",
+          "price": 199,
+          "inStock": 1,
+          "isVeg": false,
+          "isBestseller": true,
+          "rating": "4.5",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Crispy, Iranian-style patti samosa filled with murgh blended in 23 shahi masale, fried to golden per...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/9/4b37cfa1-9754-4669-9d2e-0ce6f60511cb_1de7bbba-5aaf-4eee-a727-3f12797f426b.jpeg"
+         },
+         {
+          "id": "155774041",
+          "name": "Mughlai Gravy",
+          "price": 49,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "5.0",
+          "hasVariants": true,
+          "hasAddons": false,
+          "description": "Contains milk. Mughlai Gravy, a classic popular North India dish has a thick & creamy gravy with a f...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/6b70fdab-ae23-46c5-8a29-c2368ecc6682_d5ddf990-2fc2-4499-929b-9fa921e415fb.jpeg"
+         },
+         {
+          "id": "155774054",
+          "name": "Mint Raita (80 gm)",
+          "price": 39,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.8",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk. Mint raita is a refreshing and cooling raita made with mint, whisk yogurt and cumin.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3a4d4cba-263e-4c05-8fc9-af7e28e13851_52c2fcfa-f9e1-4056-a378-9c8152c5b01f.jpeg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Beverages",
+        "categoryId": "55886312",
+        "items": [
+         {
+          "id": "155774118",
+          "name": "Coca Cola Bottle (475 mL)",
+          "price": 66.5,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "475 mL Coca Cola Bottle.",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/74fe8967-82b8-4185-8f79-94fb8bc3ec31_2505aede-4b8f-4dca-9879-e9c7d968e6d6.jpeg"
+         },
+         {
+          "id": "155774108",
+          "name": "Ayran (Buttermilk)",
+          "price": 65,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.7",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk. A popular drinks from the land of Behrouz, Ayran is a Persian take of buttermilk topp...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/24/3580b2f6-f337-475d-8530-a27b5559197c_52e68810-7926-4c45-94f0-e313c162e91b.jpeg"
+         },
+         {
+          "id": "178299913",
+          "name": "Jeera Masala Cola (250 ml)",
+          "price": 69,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Experience a twisty take on the classic bubbly cola, infused with cumin that makes for a refreshing ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/21/1be5791b-e3da-4a0d-836b-67d9550eb46f_345b9b24-1a3a-45b6-a5fe-4afef6fce9c6.jpeg"
+         },
+         {
+          "id": "155774135",
+          "name": "Masala Lemonade (200 mL)",
+          "price": 69,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "A refreshing classic drink with combined goodness of fresh lime , himalayan pink salt & infused spic...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/20/69816644-1260-45f9-9eab-734f32b25ceb_1990a3cb-ae63-4eb7-99e0-ce1dd9df385b.jpeg"
+         }
+        ],
+        "totalItems": 4,
+        "hasMoreItems": false
+       },
+       {
+        "title": "Desserts",
+        "categoryId": "55886313",
+        "items": [
+         {
+          "id": "155774094",
+          "name": "Gulab Jamun Box (Pack of 10)",
+          "price": 329,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.3",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk and gluten (wheat). Gulab Jamun. Soft. Plump and the way we are used to. There is noth...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/56b09ced-f114-48f3-a810-67473981dc45_4c1b911e-e737-4b68-a370-15496b0a7e36.jpeg"
+         },
+         {
+          "id": "155774101",
+          "name": "Moong Dal Halwa (300gm)",
+          "price": 309,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains gluten (wheat) and tree nuts. Add this rich & decadent Indian dessert made with moong lenti...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/17defd9a-aa4d-4352-8afc-86b7ed8ce67d_63a77ba4-7c95-4f2b-aca8-0926ab930fa1.jpeg"
+         },
+         {
+          "id": "158334315",
+          "name": "Chocolate Cheesecake Slice",
+          "price": 229,
+          "inStock": 1,
+          "isVeg": true,
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Cheesecake and chocolate lovers, 'tis one's specially for you! A match made for the season, sure to ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/4/27/edf9b2d5-7dab-460f-a8da-a041aa12b794_c522de54-dd74-4bac-bbe0-55dc094ab47a.jpeg"
+         },
+         {
+          "id": "155774074",
+          "name": "Moong Dal Halwa (80 gm)",
+          "price": 119,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.0",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Add this rich & decadent Indian dessert made with moong lentils, ghee, milk, sugar, garnished with c...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/e14c4cfc-03d6-4bd4-b5d0-49e86311ea11_6febe323-8e52-4297-a59e-a0cf307720ae.jpeg"
+         },
+         {
+          "id": "155774083",
+          "name": "Gulab Jamun (Pack Of 2)",
+          "price": 65,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "3.6",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk and gluten (wheat). Gulab Jamun. Soft. Plump and the way we are used to. There is noth...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/369fb893-7f02-4186-96e9-0229cc57a2ab_321e8038-47fb-4107-bbce-6fbcaf8b0865.jpeg"
+         },
+         {
+          "id": "159377664",
+          "name": "Gulab Jamun - Pack of 1",
+          "price": 39,
+          "inStock": 1,
+          "isVeg": true,
+          "rating": "4.4",
+          "hasVariants": false,
+          "hasAddons": false,
+          "description": "Contains milk and gluten (wheat). These melt in mouth sweet dumplings are the one dessert which can ...",
+          "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/3ae1c9fa-8a03-48d0-959f-4619718d6561_998eac2b-cce3-4003-b53a-4504258f3636.jpeg"
+         }
+        ],
+        "totalItems": 6,
+        "hasMoreItems": false
+       }
+      ],
+      "totalSubcategories": 3
+     },
+     {
+      "title": "EatRight Dishes",
+      "items": [
+       {
+        "id": "160689087",
+        "name": "Chicken Tikka Kathi Roll",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "3.7",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Succulent Chicken Tikka chunks embraced in a l...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/e466fc47-351b-45c2-ab1d-f85d288273ed_fc6319a9-b381-4e1e-a2df-c5f762475e94.jpeg"
+       },
+       {
+        "id": "155773569",
+        "name": "Dahi Labneh Kebab",
+        "price": 159,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat) and tree nuts. Enriched with gentle flavours of Curd, this kebab is de...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/c5600cf8-e628-4582-a214-240b76c9e167_881460ab-a02d-4e39-8e13-3a6dc7025ef5.jpeg"
+       },
+       {
+        "id": "155773611",
+        "name": "Murgh Seekh Kebab",
+        "price": 219,
+        "inStock": 1,
+        "isVeg": false,
+        "isBestseller": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. One of the most revered kebab delicacies,...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/24/7d467d36-7566-4ca6-bcf2-01cba33a7b28_b460e207-e014-42f5-a552-2afe94eff363.jpeg"
+       },
+       {
+        "id": "155773617",
+        "name": "Aloo Chaap Tikki",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, peanut and tree nuts. A street favourite recipe that now resides in our royal kitchen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4327745d-7075-4b07-926b-4cfb2d9f7fdb_c39633b2-26c7-4d6a-b0b0-852af4091fc2.jpeg"
+       },
+       {
+        "id": "160689086",
+        "name": "Murgh Seekh Kebab Kathi Roll",
+        "price": 349,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.9",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, egg, gluten (wheat), soybean and tree nuts. Spiced Murgh Seekh Kebab cradled in a lac...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/0b6128ee-6c93-4ee6-a6e0-92e46fe207a2_195084fa-5a2a-4ea2-b63e-87c81a0bde81.jpeg"
+       },
+       {
+        "id": "155773865",
+        "name": "Dilkhush Narm Kulcha (Pack of 4)",
+        "price": 179,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and sesame. Complete your daawat with this desi, soft-leavene...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/9412d202-8914-4270-bdd1-72f9ce6139b9_9fa89d6e-f29a-483e-8923-0513910adb72.jpeg"
+       },
+       {
+        "id": "172538344",
+        "name": "Paneer Tikka Kathi Roll",
+        "price": 309,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.0",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Spiced Paneer Tikka chunks cradled within a la...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/9/9/918d1b9f-0ae7-4c29-ba4f-8f43c7646e94_6fbc9f9b-5d96-4880-b1a5-246ee4ca001e.jpeg"
+       },
+       {
+        "id": "190684803",
+        "name": "Aloo Chaap Tikki (3 Pcs)",
+        "price": 149,
+        "inStock": 1,
+        "isVeg": true,
+        "hasVariants": false,
+        "hasAddons": false,
+        "description": "Contains milk, peanut and tree nuts. A street favourite recipe that now resides in our royal kitchen...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/4327745d-7075-4b07-926b-4cfb2d9f7fdb_c39633b2-26c7-4d6a-b0b0-852af4091fc2.jpeg"
+       },
+       {
+        "id": "155773586",
+        "name": "Murgh Koobideh (Chicken Tikki Kebab)",
+        "price": 139,
+        "inStock": 1,
+        "isVeg": false,
+        "rating": "4.1",
+        "hasVariants": true,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean and tree nuts. Ground chicken flavored with cardamom & green ...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/6c12325e-afaa-4c7f-8423-ab33638204e1_799b4bc2-b8bc-4236-9769-e3059ea51848.jpeg"
+       },
+       {
+        "id": "155773873",
+        "name": "Afreen Basmati Rice (300 gm)",
+        "price": 79,
+        "inStock": 1,
+        "isVeg": true,
+        "rating": "4.6",
+        "hasVariants": false,
+        "hasAddons": true,
+        "description": "Contains milk, gluten (wheat), soybean, tree nuts and sesame. You cannot go wrong with this absolute...",
+        "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/23/73096eb6-e190-4464-8351-d5c0d1cd45ef_f5d31d75-bce9-4448-a475-f6af86772f75.jpeg"
+       }
+      ],
+      "totalItems": 11,
+      "hasMoreItems": true
+     }
+    ],
+    "totalCategories": 13,
+    "page": 2,
+    "pageSize": 8,
+    "hasMore": false
+   }
+  ]
+ }
+}

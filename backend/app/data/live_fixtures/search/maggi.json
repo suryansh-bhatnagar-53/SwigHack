@@ -1,0 +1,201 @@
+{
+ "kind": "search",
+ "key": "maggi",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "restaurants": [
+   {
+    "id": "75368",
+    "name": "Cafe Bmg (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Snacks"
+    ],
+    "avgRating": 4.4,
+    "totalRatings": "4.1K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Indira Nagar",
+    "distanceKm": 7.6,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/6/77d69611-cc32-4859-9fd0-c93df6fa8111_9158e851-ca8f-4ad9-b538-26ff876db3cc.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "84229",
+    "name": "Punjabi Dhaba",
+    "cuisines": [
+     "North Indian",
+     "Tandoor",
+     "Chinese"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "45K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Paltan Bazaar",
+    "distanceKm": 7.7,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/7/28/4eacd493-0f4b-496e-b100-5b7391d777e1_60bfe69f-a3da-4de1-ac3a-ef45e2cfeced.jpeg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "606086",
+    "name": "Vivan Home Kitchen (Ad)",
+    "cuisines": [
+     "Indian",
+     "Snacks"
+    ],
+    "avgRating": 4.6,
+    "totalRatings": "2.4K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Chukkuwala",
+    "distanceKm": 8.5,
+    "deliveryTimeMinutes": 62,
+    "deliveryTimeRange": "55-65 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f2739771-d661-4b11-97e9-5f20eb2299db_a2fb9024-5060-427b-80d9-c46b4e02b386.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "69447",
+    "name": "Gaylord Express",
+    "cuisines": [
+     "Bakery",
+     "Chinese",
+     "Beverages",
+     "Italian",
+     "Continental"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "85K+",
+    "costForTwo": "₹250 for two",
+    "areaName": "Paltan Bazaar",
+    "distanceKm": 8.6,
+    "deliveryTimeMinutes": 61,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/422e07578e7b2cda84b1586b6afc9df5",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "489215",
+    "name": "Saino Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Fast Food",
+     "Snacks"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "319",
+    "costForTwo": "₹200 for two",
+    "areaName": "Subhash Nagar",
+    "distanceKm": 1.5,
+    "deliveryTimeMinutes": 20,
+    "deliveryTimeRange": "15-20 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/8e2cbb8a00d3c330964b2410d6d65a64",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1024848",
+    "name": "Punjabi Dhaba Pure Veg",
+    "cuisines": [
+     "Snacks"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "4.9K+",
+    "costForTwo": "₹200 for two",
+    "areaName": "Chukkuwala",
+    "distanceKm": 7.7,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-45 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/1/11/fe1e6c08-1900-47e1-8394-7ba37a834892_1024848.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "232269",
+    "name": "The Bambooz Restaurant (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Tandoor",
+     "Beverages",
+     "Desserts"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "807",
+    "costForTwo": "₹350 for two",
+    "areaName": "Kaonli",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 32,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/1/22/d1f65aed-324e-4934-b446-ed0d87317bed_d5a40c5b-36bc-47a0-9299-1a4282e68512.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1417792",
+    "name": "COUPLE KITCHEN",
+    "cuisines": [
+     "Chinese",
+     "South Indian",
+     "Indian",
+     "Home Food",
+     "North Indian"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "136",
+    "costForTwo": "₹300 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 2.1,
+    "deliveryTimeMinutes": 30,
+    "deliveryTimeRange": "25-30 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/8/21/f2739771-d661-4b11-97e9-5f20eb2299db_a2fb9024-5060-427b-80d9-c46b4e02b386.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "474179",
+    "name": "The Banaras (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Indian",
+     "Beverages"
+    ],
+    "avgRating": 3.8,
+    "totalRatings": "308",
+    "costForTwo": "₹600 for two",
+    "areaName": "Balliwala",
+    "distanceKm": 8.7,
+    "deliveryTimeMinutes": 61,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/4/28/0aede0bb-d64d-4204-998b-a9fa0f51050c_1ba31f45-ac40-4108-94fb-236a6835b781.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "808819",
+    "name": "NBC - Nothing Before Coffee",
+    "cuisines": [
+     "Coffee",
+     "Fast Food",
+     "Cafe"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "203",
+    "costForTwo": "₹300 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 9.7,
+    "deliveryTimeMinutes": 50,
+    "deliveryTimeRange": "45-55 MINS",
+    "veg": true,
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/5/20/658f455a-8daf-4e50-bd8b-c7c9f08f3568_83a953e1-5e6a-4a0e-aa50-7c837352074d.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 245,
+  "totalDishes": 0,
+  "query": "maggi",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

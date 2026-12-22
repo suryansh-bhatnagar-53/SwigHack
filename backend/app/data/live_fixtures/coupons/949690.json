@@ -1,0 +1,15 @@
+{
+ "kind": "coupons",
+ "key": "949690",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "status_message": "done successfully",
+  "coupon_sections": [],
+  "summary": {
+   "total_coupons": 0,
+   "applicable_coupons": 0,
+   "sections_count": 0,
+   "filter_applied": "COD only"
+  }
+ }
+}

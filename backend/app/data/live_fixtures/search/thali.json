@@ -1,0 +1,204 @@
+{
+ "kind": "search",
+ "key": "thali",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "restaurants": [
+   {
+    "id": "691805",
+    "name": "UBQ-Meals,Thalis & Bowls",
+    "cuisines": [
+     "North Indian",
+     "Kebabs",
+     "Barbecue",
+     "Biryani",
+     "Street Food",
+     "Snacks"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 5.7,
+    "deliveryTimeMinutes": 47,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/7/10/3ba57683-63f5-4600-a37c-198420b83054_691805.JPG",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1385312",
+    "name": "Rama ki rasoi",
+    "cuisines": [
+     "Thai",
+     "Thalis",
+     "Snacks",
+     "Home Food",
+     "Navratri Special",
+     "Fast Food",
+     "Burgers",
+     "North Indian"
+    ],
+    "avgRating": 4,
+    "totalRatings": "383",
+    "costForTwo": "₹250 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 2,
+    "deliveryTimeMinutes": 35,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2025/11/18/b2dbf04b-b361-4e7b-a658-5a2f38080c83_1266097.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "74373",
+    "name": "Walk In Woods",
+    "cuisines": [
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "32K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 8.2,
+    "deliveryTimeMinutes": 52,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/rx6kpst6wxyw9vvj7wo8",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "936",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 8.4,
+    "deliveryTimeMinutes": 54,
+    "deliveryTimeRange": "50-60 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/452d1f5f5076476894da811bb5a2e8cc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "303121",
+    "name": "New Khana Khajana",
+    "cuisines": [
+     "North Indian",
+     "Mughlai",
+     "Chinese"
+    ],
+    "avgRating": 4,
+    "totalRatings": "1.6K+",
+    "costForTwo": "₹250 for two",
+    "areaName": "Sewla Khurd",
+    "distanceKm": 1.3,
+    "deliveryTimeMinutes": 24,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/aig6s9ukefdxjnh5mh6y",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "691804",
+    "name": "Barbeque Nation",
+    "cuisines": [
+     "North Indian",
+     "Barbecue",
+     "Kebabs",
+     "Biryani",
+     "Street Food",
+     "Snacks"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "1.7K+",
+    "costForTwo": "₹600 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 5.8,
+    "deliveryTimeMinutes": 59,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5b76e27960b44cce42f6b192a6ea2ce2",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "357047",
+    "name": "Jain Veg Corner",
+    "cuisines": [
+     "Indian"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "337",
+    "costForTwo": "₹250 for two",
+    "areaName": "Subhash Nagar",
+    "distanceKm": 1.3,
+    "deliveryTimeMinutes": 16,
+    "deliveryTimeRange": "10-15 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/sbp6ebhbgu4tnzzetpny",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "533546",
+    "name": "Goila Butter Chicken",
+    "cuisines": [
+     "North Indian",
+     "Biryani",
+     "Kebabs",
+     "Desserts"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "2.7K+",
+    "costForTwo": "₹600 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 9.5,
+    "deliveryTimeMinutes": 61,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5e19832da032dd69547565e27104706f",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1411338",
+    "name": "Go Dutch Cafe & Restaurant",
+    "cuisines": [
+     "Biryani",
+     "South Indian",
+     "Indian"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "10",
+    "costForTwo": "₹400 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 1.1,
+    "deliveryTimeMinutes": 26,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/7/21/593eb442-b0e6-4d0d-b802-73fae81b5dda_1411338.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "992708",
+    "name": "LunchBox - Meals and Thalis",
+    "cuisines": [
+     "Thalis",
+     "North Indian",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "586",
+    "costForTwo": "₹350 for two",
+    "areaName": "Central Doon",
+    "distanceKm": 7.1,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2026/10/8/115fa01f-8edf-4b71-9928-4661e99c1bab_992708.JPG",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 231,
+  "totalDishes": 0,
+  "query": "thali",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

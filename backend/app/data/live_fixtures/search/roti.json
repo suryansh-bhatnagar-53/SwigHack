@@ -1,0 +1,205 @@
+{
+ "kind": "search",
+ "key": "roti",
+ "recorded_at": "2026-12-19 19:53",
+ "data": {
+  "restaurants": [
+   {
+    "id": "97172",
+    "name": "Dana Pani Restaurant (Old One)",
+    "cuisines": [
+     "Indian"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "4.5K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Majra",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 29,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/b9asgmfvrnfnopvnuhqc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "94232",
+    "name": "Tuhada Dhaba",
+    "cuisines": [
+     "Thalis",
+     "North Indian"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "17K+",
+    "costForTwo": "₹250 for two",
+    "areaName": "Majra",
+    "distanceKm": 2.2,
+    "deliveryTimeMinutes": 23,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/ajamvrqdc0owkcumv3hm",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "258058",
+    "name": "Walk In Woods",
+    "cuisines": [
+     "North Indian",
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "20K+",
+    "costForTwo": "₹500 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 4.5,
+    "deliveryTimeMinutes": 44,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/shazu3f8od15s6wwwm28",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "716370",
+    "name": "Tawa Restaurant",
+    "cuisines": [
+     "Chinese",
+     "Pizzas"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "934",
+    "costForTwo": "₹350 for two",
+    "areaName": "Dharmpur",
+    "distanceKm": 4.1,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/452d1f5f5076476894da811bb5a2e8cc",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "998135",
+    "name": "Zam Zam Family Restraunt",
+    "cuisines": [
+     "Biryani",
+     "Indian",
+     "Snacks"
+    ],
+    "avgRating": 4,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹550 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 1.7,
+    "deliveryTimeMinutes": 23,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/11/26/c7dfb8e1-cb1d-40c0-b46c-331e4a2bb874_998135.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "691804",
+    "name": "Barbeque Nation",
+    "cuisines": [
+     "North Indian",
+     "Barbecue",
+     "Kebabs",
+     "Biryani",
+     "Street Food",
+     "Snacks"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "1.7K+",
+    "costForTwo": "₹600 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 3.8,
+    "deliveryTimeMinutes": 35,
+    "deliveryTimeRange": "30-35 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5b76e27960b44cce42f6b192a6ea2ce2",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "381399",
+    "name": "New Delhi Darbar Restaurant",
+    "cuisines": [
+     "North Indian",
+     "Biryani"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "1.7K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "Majra",
+    "distanceKm": 3,
+    "deliveryTimeMinutes": 25,
+    "deliveryTimeRange": "20-25 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/roam3mh4fulh3b03sihx",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "854682",
+    "name": "Basil Cafe & Restaurant",
+    "cuisines": [
+     "North Indian",
+     "South Indian",
+     "Chinese",
+     "Continental",
+     "Kebabs",
+     "Tandoor",
+     "Pizzas",
+     "Fast Food",
+     "Mexican",
+     "Snacks"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "183",
+    "costForTwo": "₹400 for two",
+    "areaName": "Dehradun Nagar Nigam",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 59,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/5ac6809926cfeb290552200d240136d1",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "918455",
+    "name": "Gagar Restaurant",
+    "cuisines": [
+     "Chinese",
+     "North Indian",
+     "Tandoor",
+     "Indian",
+     "Mughlai"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "247",
+    "costForTwo": "₹300 for two",
+    "areaName": " Kargi Chowk",
+    "distanceKm": 0.8,
+    "deliveryTimeMinutes": 17,
+    "deliveryTimeRange": "10-15 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/6/30/2c5426d7-50d1-4997-a572-aa59fa490936_918455.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "947582",
+    "name": "Kumar Sweets And Restaurant (Ad)",
+    "cuisines": [
+     "Sweets",
+     "North Indian",
+     "South Indian",
+     "Tandoor",
+     "Chinese"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "808",
+    "costForTwo": "₹550 for two",
+    "areaName": "Sahastradhara Road",
+    "distanceKm": 8.3,
+    "deliveryTimeMinutes": 50,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/RX_THUMBNAIL/IMAGES/VENDOR/2024/8/26/0a226512-b425-4103-a172-33b45a389581_947582.jpg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 252,
+  "totalDishes": 0,
+  "query": "roti",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}

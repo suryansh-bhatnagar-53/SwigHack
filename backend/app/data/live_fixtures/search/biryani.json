@@ -1,0 +1,213 @@
+{
+ "kind": "search",
+ "key": "biryani",
+ "recorded_at": "2026-12-22 18:08",
+ "data": {
+  "restaurants": [
+   {
+    "id": "212001",
+    "name": "Biryani By Kilo (Ad)",
+    "cuisines": [
+     "Biryani",
+     "Hyderabadi",
+     "North Indian",
+     "Kebabs",
+     "Mughlai",
+     "Desserts"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "10K+",
+    "costForTwo": "₹499 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 9.6,
+    "deliveryTimeMinutes": 64,
+    "deliveryTimeRange": "60-70 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/16/bd339be5-163b-4284-9214-29411f84914a_ca88bf94-a8e0-4ee2-ad95-3c3dad4c322e.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1378549",
+    "name": "Bikkgane Biryani",
+    "cuisines": [
+     "Biryani",
+     "Mughlai",
+     "Hyderabadi",
+     "Andhra",
+     "Desserts",
+     "Beverages"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "325",
+    "costForTwo": "₹400 for two",
+    "areaName": "Dharampur",
+    "distanceKm": 8,
+    "deliveryTimeMinutes": 46,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/d77d1649d122f49b06c9c96678d00ba0",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "691806",
+    "name": "Dum Safar Biryani (Ad)",
+    "cuisines": [
+     "Biryani",
+     "Hyderabadi",
+     "Kebabs",
+     "North Indian",
+     "barbeque"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "1.8K+",
+    "costForTwo": "₹500 for two",
+    "areaName": "Solus Towers",
+    "distanceKm": 5.7,
+    "deliveryTimeMinutes": 40,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/8/19/df808c26-afab-4d22-8a55-ac265460e318_757a05a0-c746-41fe-87e3-4a18002ed0fa.png",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "949690",
+    "name": "Zorain Biryani Point",
+    "cuisines": [
+     "Biryani"
+    ],
+    "avgRating": 4.1,
+    "totalRatings": "718",
+    "costForTwo": "₹400 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 5,
+    "deliveryTimeMinutes": 41,
+    "deliveryTimeRange": "35-40 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/9/7/7f066afb-44a8-4e8a-9977-3841ebf363b3_6c0bf5e5-2226-4619-a0ba-d294c46d1d01.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "74373",
+    "name": "Walk In Woods (Ad)",
+    "cuisines": [
+     "Chinese",
+     "Biryani"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "32K+",
+    "costForTwo": "₹450 for two",
+    "areaName": "Ballupur",
+    "distanceKm": 8.2,
+    "deliveryTimeMinutes": 52,
+    "deliveryTimeRange": "45-55 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2024/5/4/317a2779-63ed-4af6-a04c-62a1a550241d_1ccdc481-7e1c-43b5-bcec-d844ed225ea2.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1277503",
+    "name": "Zorain Biryani & Albaik Murga Restaurant",
+    "cuisines": [
+     "Mughlai"
+    ],
+    "avgRating": 4,
+    "totalRatings": "352",
+    "costForTwo": "₹500 for two",
+    "areaName": "Deh_Patel Nagar",
+    "distanceKm": 4.9,
+    "deliveryTimeMinutes": 32,
+    "deliveryTimeRange": "25-30 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2025/12/11/2940e1ed-5050-4ffd-8ad0-c87459ed7e5a_9326936a-3d49-4f9b-b138-636ebb23bb07.jpg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "691804",
+    "name": "Barbeque Nation (Ad)",
+    "cuisines": [
+     "North Indian",
+     "Barbecue",
+     "Kebabs",
+     "Biryani",
+     "Street Food",
+     "Snacks"
+    ],
+    "avgRating": 3.9,
+    "totalRatings": "1.7K+",
+    "costForTwo": "₹600 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 5.8,
+    "deliveryTimeMinutes": 59,
+    "deliveryTimeRange": "55-65 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/whgvtme1hhq9uxtpgjsg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "992701",
+    "name": "Behrouz Biryani",
+    "cuisines": [
+     "Biryani",
+     "Mughlai",
+     "Lucknowi",
+     "Hyderabadi",
+     "Kebabs",
+     "Persian",
+     "Desserts"
+    ],
+    "avgRating": 4.2,
+    "totalRatings": "817",
+    "costForTwo": "₹500 for two",
+    "areaName": "Central Doon",
+    "distanceKm": 7.1,
+    "deliveryTimeMinutes": 45,
+    "deliveryTimeRange": "40-50 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/2/2/8579fdd2-d448-4b34-8b6c-19a9d99649ad_324a5c58-910f-4567-83e5-174d560438ee.jpeg",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "691805",
+    "name": "UBQ-Meals,Thalis & Bowls (Ad)",
+    "cuisines": [
+     "North Indian",
+     "Kebabs",
+     "Barbecue",
+     "Biryani",
+     "Street Food",
+     "Snacks"
+    ],
+    "avgRating": 3.7,
+    "totalRatings": "1.2K+",
+    "costForTwo": "₹300 for two",
+    "areaName": "GMS Road",
+    "distanceKm": 5.7,
+    "deliveryTimeMinutes": 47,
+    "deliveryTimeRange": "40-45 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/19/27a95d99-dd2f-45df-b0c0-ad16eb2e9e1e_3be2df4d-c17c-4c06-80a9-9ecb24baf3be.png_compressed",
+    "availabilityStatus": "OPEN"
+   },
+   {
+    "id": "1030988",
+    "name": "Thalaiva Biryani",
+    "cuisines": [
+     "Biryani",
+     "Mughlai",
+     "Lucknowi",
+     "Hyderabadi",
+     "Kebabs",
+     "Desserts",
+     "Beverages"
+    ],
+    "avgRating": 4.3,
+    "totalRatings": "676",
+    "costForTwo": "₹400 for two",
+    "areaName": "Central Doon",
+    "distanceKm": 7.1,
+    "deliveryTimeMinutes": 43,
+    "deliveryTimeRange": "40-50 MINS",
+    "imageUrl": "https://media-assets.swiggy.com/swiggy/image/upload/FOOD_CATALOG/IMAGES/CMS/2026/5/14/ee77c307-6835-40a1-b039-c79d3427e8ad_749b066a-61e1-45ae-bde6-19ce48a2de39.jpeg",
+    "availabilityStatus": "OPEN"
+   }
+  ],
+  "dishes": [],
+  "total": 10,
+  "totalRestaurants": 326,
+  "totalDishes": 0,
+  "query": "biryani",
+  "hasMore": true,
+  "nextOffset": 10
+ }
+}
